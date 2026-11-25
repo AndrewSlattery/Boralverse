@@ -17,4 +17,4 @@ The Blue Marian Society, which agitated for inheritance and suffrage law reforms
 ## People
 - Albert Siegert (fl. 1744), owner of a leatherworking and cobbling industry based in Lepzi
 - [[Elsebeth Sneider]] (m. 1772, d. ~1830), author and originator of the [[Voidtale|voidtale]] craze with her 1795 work *Through a Black Mirror*
-- Otto Sneider (m. 1772), scholar at the Leipzi Sterncundhaus
+- Otto Sneider (m. 1772), scholar at the Lepzi Sterncundhaus

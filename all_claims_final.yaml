@@ -5559,31 +5559,31 @@ claims:
 - entry: '24.5'
   title: Elsebeth Sneider
   category: work
-  claim: Elsebeth Sneider's most successful work was the 1795 trevold 'Durgh'nen Shorzen Shower' (Through a Black Mirror).
+  claim: Elsebeth Sneider's most successful work was the 1795 trevold 'Durgh'nen Shorzen Shouer' (Through a Black Mirror).
   entities:
   - name: Elsebeth Sneider
     type: person
-  - name: Durgh'nen Shorzen Shower
+  - name: Durgh'nen Shorzen Shouer
     type: work
   dates:
   - '1795'
   relationships:
   - subject: Elsebeth Sneider
     predicate: wrote
-    object: Durgh'nen Shorzen Shower
+    object: Durgh'nen Shorzen Shouer
 - entry: '24.5'
   title: Elsebeth Sneider
   category: work
-  claim: The English title of 'Durgh'nen Shorzen Shower' is 'Through a Black Mirror'.
+  claim: The English title of 'Durgh'nen Shorzen Shouer' is 'Through a Black Mirror'.
   entities:
-  - name: Durgh'nen Shorzen Shower
+  - name: Durgh'nen Shorzen Shouer
     type: work
 - entry: '24.5'
   title: Elsebeth Sneider
   category: work
-  claim: '''Durgh''nen Shorzen Shower'' sparked the decades-long voidtale craze.'
+  claim: '''Durgh''nen Shorzen Shouer'' sparked the decades-long voidtale craze.'
   entities:
-  - name: Durgh'nen Shorzen Shower
+  - name: Durgh'nen Shorzen Shouer
     type: work
   - name: voidtale
     type: concept
@@ -5637,11 +5637,11 @@ claims:
 - entry: '24.5'
   title: Elsebeth Sneider
   category: person
-  claim: Otto Sneider was a scholar at the Stercundhaus in Lepzi.
+  claim: Otto Sneider was a scholar at the Sterncundhaus in Lepzi.
   entities:
   - name: Otto Sneider
     type: person
-  - name: Stercundhaus
+  - name: Sterncundhaus
     type: organisation
   - name: Lepzi
     type: place
@@ -19334,7 +19334,7 @@ claims:
 - entry: 122.5
   title: Vascon Ascendancy
   category: event
-  claim: The Second Great Dying killed almost one in seven people in Vascony, although immigration was high enough to offset
+  claim: The Second Great Dying killed almost one in four people in Vascony, although immigration was high enough to offset
     the population loss by 1550.
   entities:
   - name: Second Great Dying

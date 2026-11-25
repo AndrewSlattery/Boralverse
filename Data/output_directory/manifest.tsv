@@ -117,7 +117,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 24.2	dictionary	sagntroðes "priestess"	sagntroðes	priestess	True	2	122	854	dictionary/24.2_sagntroðes_priestess.md
 24.3	dictionary	gaddar "screw"	gaddar	screw	True	3	120	707	dictionary/24.3_gaddar_screw.md
 24.4	dictionary	quariçtovar "sabotage"	quariçtovar	sabotage	True	2	135	961	dictionary/24.4_quariçtovar_sabotage.md
-24.5	notes	Elsebeth Sneider			False	0	251	1575	notes/24.5_Elsebeth_Sneider.md
+24.5	notes	Elsebeth Sneider			False	0	251	1577	notes/24.5_Elsebeth_Sneider.md
 25.1	excerpt	Josua Monçating			False	0	238	1498	excerpt/25.1_Josua_Monçating.md
 25.2	dictionary	scon stemn "second (cousin)"	scon stemn	second (cousin)	True	2	128	864	dictionary/25.2_scon_stemn_second_(cousin).md
 25.3	dictionary	kerellabr "controversial"	kerellabr	controversial	True	2	104	782	dictionary/25.3_kerellabr_controversial.md
@@ -421,7 +421,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 83.2	dictionary	narreyar "taunt"	narreyar	taunt	True	3	122	800	dictionary/83.2_narreyar_taunt.md
 83.3	dictionary	eir sauf a "all but"	eir sauf a	all but	True	1	117	663	dictionary/83.3_eir_sauf_a_all_but.md
 83.4	dictionary	linaç "lineage"	linaç	lineage	True	3	125	748	dictionary/83.4_linaç_lineage.md
-83.5	notes	Loveless Lepzi			False	0	327	2025	notes/83.5_Loveless_Lepzi.md
+83.5	notes	Loveless Lepzi			False	0	327	2024	notes/83.5_Loveless_Lepzi.md
 84.1	excerpt	Early Provence			False	0	272	1609	excerpt/84.1_Early_Provence.md
 84.2	dictionary	vondrous "grotesque"	vondrous	grotesque	True	3	101	721	dictionary/84.2_vondrous_grotesque.md
 84.3	dictionary	lodrignether "technical"	lodrignether	technical	True	3	107	833	dictionary/84.3_lodrignether_technical.md
@@ -626,7 +626,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 122.2	dictionary	lastumnesc "haggard"	lastumnesc	haggard	True	3	145	932	dictionary/122.2_lastumnesc_haggard.md
 122.3	dictionary	çoir "gym"	çoir	gym	True	1	86	565	dictionary/122.3_çoir_gym.md
 122.4	dictionary	pounçar "flirt"	pounçar	flirt	True	4	140	850	dictionary/122.4_pounçar_flirt.md
-122.5	notes	Vascon Ascendancy			False	0	383	2400	notes/122.5_Vascon_Ascendancy.md
+122.5	notes	Vascon Ascendancy			False	0	383	2399	notes/122.5_Vascon_Ascendancy.md
 123.1	excerpt	Businessmen			False	0	235	1295	excerpt/123.1_Businessmen.md
 123.2	dictionary	arveiðrous "random"	arveiðrous	random	True	3	101	770	dictionary/123.2_arveiðrous_random.md
 123.3	dictionary	ðorof "drove"	ðorof	drove	True	3	127	778	dictionary/123.3_ðorof_drove.md

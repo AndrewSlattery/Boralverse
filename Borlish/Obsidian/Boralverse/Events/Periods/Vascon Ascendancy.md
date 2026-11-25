@@ -17,7 +17,7 @@ The beginning of the Ascendancy is usually placed at the start of the reign of [
 
 Trade with the [[Novomund]], especially once the far more favourable southern route was discovered, enriched Vascony and especially the port towns in Portingale and [[Leon]]. Cities flourished, and there was also an outpouring of new artistic techniques from painting to poetry.
 
-The Ascendancy is by most accounts over by the [[War of the Two Queens]] in the second half of the sixteenth century. By this time the land of both Portingale and Provence had been lost and the polity was reduced to its heartland. Furthermore, the [[Second Great Dying]] killed almost one in seven people in Vascony (although immigration was high enough to offset the loss of population by 1550).
+The Ascendancy is by most accounts over by the [[War of the Two Queens]] in the second half of the sixteenth century. By this time the land of both Portingale and Provence had been lost and the polity was reduced to its heartland. Furthermore, the [[Second Great Dying]] killed almost one in four people in Vascony (although immigration was high enough to offset the loss of population by 1550).
 ## Art
 - I am Ambrose (**Sou Ambroxo**), a 1923 film in Portingale by director Agochino, which is a character study of King Ambrose the Ascendant through his long life. 
 - The Ascendant (**Hwn a Guodoð**), a 1934 film in Welsh by director Dormaget, which chronicles in particle the years immediately after the 1471 Novomundane Landfall.

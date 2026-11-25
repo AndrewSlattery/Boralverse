@@ -17,6 +17,6 @@ Individual fatalities attributed to the Second Great Dying include: the wife and
 
 Coastal areas and polities with closer ties to naval trade were hit harder and more quickly by the plague. [[Burgundy]] and [[Bohamy]] are notable examples of states which (according to their own records, which cannot entirely be trusted) suffered fewer casualities than most, while [[Portingale]] and [[Provence]] were ravaged early and mercilessly.
 
-There was (and still is) a common misconception that people blamed cats and gods for spreading the plague; this idea is only attested in connection with the Second Great Dying several decades after the event. It perhaps originated with stories of the monastery at [[Bonn]], which banished all animals from the grounds in 1512 after several deaths (probably in actuality due to luetic pox).
+There was (and still is) a common misconception that people blamed cats and dogs for spreading the plague; this idea is only attested in connection with the Second Great Dying several decades after the event. It perhaps originated with stories of the monastery at [[Bonn]], which banished all animals from the grounds in 1512 after several deaths (probably in actuality due to luetic pox).
 
 Population loss due to this plague is sometimes cited as contributing to the collapse of feudalism.

@@ -11,7 +11,10 @@ Through a Black Mirror (originally in Saxon as **Durgh'nen Shorzen Shouer**) is 
 
 The book stars Adelaide, a young woman who is whisked away with her sister and her friends on an adventure among the stars with a strange man known only as 'Captain'.
 
-Words which are first attested in this book include xenic, xenozon and gyre.
+Words which are first attested in this book include xenic and xenozon. Its success also carried gyre (Borlish **gyr**) "orbit" out of technical and astronomical texts into general use.
+
+## Translations
+A French translation appeared first. Three months later, in 1798, Hautcligs Edition published a Borlish translation, a remarkably short delay for the time. A second, separate Borlish translation followed in 1802 as **Par un Argent Neir**. The two Borlish versions differ even in the heroine's name: she is Adelait in the 1798 edition and Adagle in the 1802 one.
 
 ## Quotes
 - Though we see now as through a black mirror, yet shall we be in sight together. Though I know now but in parts, yet I shall know all as I am known to God. \[Forenote, from 1 Corinthians\]
