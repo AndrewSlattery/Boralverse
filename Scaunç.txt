@@ -443,7 +443,7 @@ The spaceship will fly back and forth between the Earth and the Moon each month.
 
 gyr /ʒɪʀ/ [ʒɪː] orbit, circular motion
 
-< 16C, from Latin gȳrus “circle, circuit”, probably via French gyre; from Greek γῦρος (gûros) “circle, ring”. Predominantly in technical contexts and in translations of astronomical texts until the success of Elsebeth Sneider's Durgh'nen Shorzen Shouer (Through a Glass, Darkly) in 1795, and the ensuing decades-long fashion for voidtales*.
+< 16C, from Latin gȳrus “circle, circuit”, probably via French gyre; from Greek γῦρος (gûros) “circle, ring”. Predominantly in technical contexts and in translations of astronomical texts until the success of Elsebeth Sneider's Durgh'nen Shorzen Shouer (Through a Black Mirror) in 1795, and the ensuing decades-long fashion for voidtales*.
 
 Nos s'usareu l'ignifex posc y kenonaut arra dou gyr may complið.
 We will run out of oxygen when the ship has completed two more orbits.
