@@ -1,22 +1,22 @@
 Phase 1 Split & Classify — Summary
 ========================================
 
-Total entries:      1274
-Distinct posts:     248
+Total entries:      1288
+Distinct posts:     251
 
 By type:
-  excerpt         247
-  dictionary      779
-  notes           248
+  excerpt         250
+  dictionary      788
+  notes           250
 
 Word count by type:
-  excerpt        67,562 words
-  dictionary    108,439 words
-  notes          91,856 words
-  total         267,857 words
+  excerpt        68,621 words
+  dictionary    110,157 words
+  notes          92,996 words
+  total         271,774 words
 
-Post range:         1 – 248
+Post range:         1 – 251
 
 Source: Scaunç.txt
 Blocks without header skipped: 424
-Blocks with header but empty body skipped: 1
+Blocks with header but empty body skipped: 0

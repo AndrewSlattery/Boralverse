@@ -2533,15 +2533,6 @@
 
 \et Old Borlish < Old English
 
-\lx alf
-\ps n
-
-\ge elf
-\ge fairy
-\ge Folk
-
-\et Old Borlish < Old English
-
 \lx algebr
 \ps n
 
@@ -4700,6 +4691,21 @@
 
 \et Old Borlish < Medieval Latin
 
+\lx Athoray
+\ps n
+
+\ge Pleiades
+\ge Seven Sisters
+\ge seven stars
+\ge parure
+\ge bevy
+\ge gaggle
+
+\xv Ec noit clar porraun ðe veir l'eç Athoray.
+\xe On clear nights they can see the Seven Sisters.
+
+\et early Middle Borlish, borrowed via Vascon from Arabic الثريا • al-thurayyā "the Pleiades" (traditionally "the little many"), probably through translations of Arabic astronomical tables. The seasonal sense comes from the same almanac tradition, referring to the season when the Pleiades set at dawn. The poetic sense of distant lights is early modern, transferred to glittering jewels shortly thereafter. The jocular sense, which alludes to the seven daughters of Atlas, dates from the slang of high society in the early nineteenth century.
+
 \lx atmospher
 \ps n
 
@@ -4917,6 +4923,15 @@
 \ge bandage
 
 \et Latin
+
+\lx auf
+\ps n
+
+\ge elf
+\ge fairy
+\ge Folk
+
+\et Old Borlish < Old English
 
 \lx aug
 \ps n
@@ -6830,6 +6845,25 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \xe Load the boxes into the boot if they'll fit.
 
 \et direct descendant via Old Borlish biȝ "wagon, haycart" from Latin bīga "chariot" (reflecting a reduced bi-iuga "two-yokes"). Revived in the sixteenth century in its historical sense, by which time it had shifted to "a platform for loading cargo", from which the other vehicular senses stem. Applied to the chess piece since the seventeenth century (formerly we see roc < Arabic رُخّ "rook").
+
+\lx big noun
+\ps n
+
+\ge harvest home
+\ge harvest supper
+\ge wrap party
+\ge shore leave
+\ge cloud nine
+\ge bliss
+\ge elation
+\ge seventh heaven
+
+\xv Des y nascenç de lorrell'ivan son ðe ny big noun.
+\xe They've been on cloud nine since the baby was born.
+
+\et idiom from as early as the Old Borlish period, literally "ninth flatbed". At the time the noun biȝ, ancestor of big "flatbed; trunk; sidecar", had the meaning "haycart, wagon", from Latin bīga "two-wheeled chariot". The adjective noun "ninth" descends directly from synonymous nōnus in Latin. A supposed tradition that a good harvest can be gathered in nine wagon trips is probably a retroactive explanation of the idiom. The sense of a more general celebration is early modern, first among sailors and seasonal labourers, and the emotional sense dates from the nineteenth century.
+\mn big
+\mn noun
 
 \lx bilrod
 \ps n
@@ -9153,7 +9187,7 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \ps n
 
 \ge period of forty years
-\ge one's forties
+\ge forties
 
 \lx carbon
 \ps n
@@ -20936,6 +20970,7 @@ The noun ogl "eye" descends unproblematically from Latin oculus "eye"; the verb 
 \ge indexicality
 \ge deixis
 \ge context-dependence
+\ge locality
 \ge place history
 \ge presentism
 \ge immediacy
@@ -23228,6 +23263,27 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 
 \sd Months
 
+\lx feyen
+\ps n
+
+\ge manure
+\ge dung
+\ge muck
+\ge pat
+\ge dropping
+\ge squalor
+\ge filth
+\ge degradation
+\ge adversity
+\ge hardship
+\ge difficulty
+\ge misfortune
+
+\xv Ne feyen voun ros meðes florir.
+\xe Even roses will bloom in dung.
+
+\et from Old Borlish fiem, via a Vulgar Latin femus from Latin fimum, all meaning "dung". The final m shifted irregularly to n in early Middle Borlish, perhaps due to labial dissimilation, and the modern spelling is attested shortly thereafter. The senses of squalor and adversity are early modern, and the latter occurs in several folk aphorisms.
+
 \lx fiað
 \ps n
 
@@ -23663,6 +23719,35 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 \ge kneel
 
 \et Old Borlish < Late Latin
+
+\lx flejovar
+\ps ar v
+
+\ge slaughter
+\ge butcher
+\ge kill
+\ge gralloch
+\ge gut
+\ge field-dress
+\ge joint
+\ge carve
+\ge break down
+\ge asset-strip
+\ge carve up
+\ge break up
+
+\xv Y trocour accatau l'entrpris for por lo flejovar.
+\xe The investor bought the company only to asset-strip it.
+
+\et Middle Borlish back-formation from the agent noun flejover "slaughterman", borrowed from Old English flǣschēawere "butcher", a compound of flǣsc "meat" and hēawere "cutter". The term is distinguished from magler < macellārius "butcher" in Latin by setting: the flejover is in the abattoir or on the hunting-ground, while the magler is behind the shop counter. The financial sense comes from twentieth-century journalism.
+
+\se flejover
+\ps n
+
+\ge slaughterman
+\ge butcher
+
+\et Middle Borlish, borrowed from Old English flǣschēawere "butcher"
 
 \lx fler
 \ps n
@@ -27220,6 +27305,43 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Old Borlish < Latin
 
+\lx guðeç
+\ps n
+
+\ge wits
+\ge shrewdness
+\ge wisdom
+\ge perceptiveness
+\ge acuity
+\ge acumen
+\ge skill
+\ge quickness
+\ge intelligence
+\ge wit
+\ge humour
+\ge quip
+\ge witticism
+\ge zinger
+\ge bon mot
+\ge epigram
+\ge wisecrack
+\ge one-liner
+\ge sound bite
+
+\xv Y heros laiscau sy gran enmig par un guðeç authican.
+\xe The hero abandoned her nemesis with a smug one-liner.
+
+\et Middle Borlish, nominal derivation from now-obsolete guð "shrewd, clever" with the suffix -eç < Latin -itia "-ness". The adjective reflects a dialect variant of Old Borlish aȝuð "sharp, clever", from synonymous acūtus in Latin. The term's association with wittiness and being amusing arose in the early modern period, and it has been used for particular expressions of wittiness since the mid-nineteenth century.
+
+\se guð
+\ps adj
+
+\ue obsolete
+\ge shrewd
+\ge clever
+
+\et dialect variant of Old Borlish aȝuð "sharp, clever" < Latin acūtus
+
 \lx gur
 \ps n
 
@@ -30648,19 +30770,19 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ps n
 
 \ge settlement
-\ge colonisation
-\ge colonization
+\ge colony
 
-\et noun from instançar "settle"
-\mn instançar
+\et Middle Borlish < Italian < Latin
 
 \lx instançment
 \ps n
 
 \ge settlement
-\ge colony
+\ge colonisation
+\ge colonization
 
-\et Middle Borlish < Italian < Latin
+\et noun from instançar "settle"
+\mn instançar
 
 \lx instauraçon
 \ps n
@@ -32627,6 +32749,45 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 
 \et Old Borlish < Latin
 
+\lx keuxeyant
+\ps adj
+
+\ge adulterous
+\ge cheating
+\ge two-timing
+\ge duplicitous
+\ge perfidious
+\ge double-crossing
+\ge polygamous
+\ge polygynous
+\ge polyandrous
+
+\xv Jo sucq de mell'yoc keuxeyant.
+\xe I'm fed up with my two-timing husband.
+
+\et present participle from keuxeyar "commit adultery, cheat". It is seen in zoological description from the early modern period rendering Scholastic Latin pēlicānus (from pēlex "concubine"); use for cats is attested once in 1917 and was popularised in the 1990s.
+\mn keuxeyar
+
+\lx keuxeyar
+\ps ar v
+
+\ge commit adultery
+\ge cheat
+\ge double-cross
+\ge betray
+\ge keep a mistress
+\ge keep a concubine
+
+\et verb from Old Borlish noun keux (also keus, kefs, and other forms, all obsolete) "concubine", from Germanic. Compare Old English cefes "concubine", Willem Dutch kéfskin "illegitimate child". The earliest sense is "(of a lord or other powerful figure) to keep a mistress or concubine"; "commit adultery, cheat" is later.
+
+\se keux
+\ps n
+
+\ue obsolete
+\ge concubine
+
+\et Old Borlish, from Germanic; also keus, kefs and other forms
+
 \lx kevlar
 \ps n
 
@@ -32820,6 +32981,33 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 
 \mn kisisc
 \mn fair
+
+\lx kissandr
+\ps n
+
+\ge pretzel
+\ge kringle
+\ge figure-eight knot
+\ge Flemish knot
+\ge figure-four
+\ge keylock
+\ge fail-safe
+\ge backstop
+\ge belt and braces
+
+\xv Noveð un kissandr con y strem dy cort hormejour.
+\xe Tie a figure-eight knot at the end of the hawser.
+
+\et originally in the first sense, from northern Borlish dialect. Folk etymology has long linked the biscuit's name to Cassandr "Cassandra", but it is now usually traced to dialect cossantr "cross-legged", probably from Borland Kelt cois hanter "half legs", after the biscuit's crossed loop. The knot sense is clipped from early modern nou a kissandr, literally "pretzel knot". The wrestling and figurative senses are both first attested in the early twentieth century.
+\mn nou
+
+\se nou a kissandr
+\ps n
+
+\ge figure-eight knot
+\ge pretzel knot
+
+\et early modern, literally "pretzel knot"; the source of the clipped knot sense of kissandr
 
 \lx kiveu
 \ps n
@@ -36788,12 +36976,14 @@ Old Borlish < Latin illa
 
 \et Latin < Ancient Greek
 
-\lx mathematurg
+\lx mathematicour
 \ps n
 
 \ge mathematician
 
 \et Middle Borlish < Scholastic Latin < Ancient Greek
+
+\mn mathematic
 
 \lx matier
 \ps n
@@ -37338,6 +37528,47 @@ Old Borlish < Latin illa
 \ge deserve
 
 \et Old Borlish < Latin
+
+\lx merm poll'auf
+\ps n
+
+\ge angels' share
+\ge evaporation
+\ge fairies' portion
+\ge ullage
+\ge outage
+\ge headspace
+\ge shrinkage
+\ge wastage
+\ge stock loss
+\ge five-finger discount
+\ge shoplifting
+\ge pilfering
+
+\xv Toð sy beller vienn ac par meyan de merm poll'auf.
+\xe He gets us all his sweets through the five-finger discount.
+
+\et Middle Borlish cellarmen's jargon, literally "a cut for the elves", from merm "reduction, leakage" and auf "elf, fairy" < Old English ælf. The word merm is a deverbal of mermar "reduce, shrink", borrowed from Vascon mermar < Vulgar Latin *minimāre "make smaller", and probably came in with the cask trade with Vascony. The Folk were the usual scapegoats for small, unexplained losses about the house. The commercial sense of shrinkage is early modern, and the shoplifting slang dates from the early twentieth century.
+\mn merm
+\mn auf
+
+\lx mermar
+\ps ar v
+
+\ge reduce
+\ge shrink
+\ge leak
+
+\et Middle Borlish, borrowed from Vascon mermar < Vulgar Latin *minimāre "make smaller", from Latin minimus "least"
+
+\se merm
+\ps n
+
+\ge reduction
+\ge shortfall
+\ge leakage
+
+\et deverbal noun from mermar
 
 \lx mersc
 \ps n
@@ -39400,6 +39631,29 @@ More tempting might be Arabic مَنْهُوك • (manhūk) "exhasuted, spent",
 \ge skittle
 
 \et Old Borlish < Old English
+
+\lx nagoval
+\ps n
+
+\ge Indian cobra
+\ge Naja naja
+\ge cobra
+\ge four-eyes
+\ge speccy
+
+\xv Y joun la nommaurn de nagoval nell'avoccoir.
+\xe The kids called her four-eyes in the rec centre.
+
+\et eighteenth century, borrowed from Mazārthe [~Marathi] नागगव्हाळ • nāggawhārl "Indian cobra". This is a pleonastic compound of two names for the Indian cobra, nāg and gawhārl, which originate respectively in Sanscrit nāga "snake" and gōdhūma "wheat" (after the snake's general colouring). In the slang sense the term is attested from the late nineteenth century, referencing the snake's markings; it was almost exclusively an insult until recent decades.
+
+\se nagovallart
+\ps n
+
+\ue slang
+\ge four-eyes
+\ge speccy
+
+\et derivative of nagoval with the suffix -art
 
 \lx najar
 \ps ar v
@@ -44268,6 +44522,35 @@ The final two sets of senses are sometimes held to be an unrelated compound, com
 
 \et Old Borlish < Old French < Latin
 
+\lx parvasongrmeyat
+\ps n
+
+\ge spectacle
+\ge pageantry
+\ge pomp
+\ge ostentation
+\ge razzmatazz
+\ge showmanship
+\ge panache
+\ge dash
+\ge flair
+\ge extravaganza
+\ge three-ring circus
+\ge jamboree
+\ge rigmarole
+\ge kerfuffle
+\ge palaver
+\ge pandemonium
+\ge hoopla
+\ge bedlam
+\ge havoc
+\ge brouhaha
+
+\xv Jo prefay noc ig l'oc hayen vel denir parvasongrmeyat.
+\xe I don't expect this errand to turn into a three-ring circus.
+
+\et nineteenth century in various forms, derived from the cant of people operating travelling funfairs and carnivals. The first element is likely from Borland Speck parvazon "duckling; barker (person who shouts to advertise)", from Hebrew ברווז • barváz "duck". The contention in Sigbourn—that the word reflects a supposed Speck barvazon grim met "the Hideous Duckling" which translates the name of a particular famous circus act—is not supported by any historical evidence of such an act.
+
 \lx parveg
 \ps adv
 
@@ -44617,15 +44900,6 @@ The final two sets of senses are sometimes held to be an unrelated compound, com
 \mn fair
 
 \lx paus
-\ps n
-
-\ge pause
-\ge stop
-\ge interruption
-
-\et Middle Borlish < Latin
-
-\lx paus
 \ps interj
 
 \ge hang on
@@ -44634,6 +44908,15 @@ The final two sets of senses are sometimes held to be an unrelated compound, com
 
 \et imperative of pausar "stop"
 \mn pausar
+
+\lx paus
+\ps n
+
+\ge pause
+\ge stop
+\ge interruption
+
+\et Middle Borlish < Latin
 
 \lx paus yembr
 \ps r v
@@ -57944,6 +58227,31 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 
 \et Old Borlish < Latin
 
+\lx spin d'ovranç
+\ps n
+
+\ge quirk
+\ge foible
+\ge idiosyncrasy
+\ge peculiarity
+\ge mannerism
+\ge verbal tic
+\ge pet phrase
+\ge vice
+\ge kink
+\ge appetite
+\ge peeve
+\ge pet hate
+\ge bugbear
+\ge bête noire
+
+\xv Un spin d'ovranç a mell'yam es ig le cant candon le cocin.
+\xe One of my uncle's quirks is that he sings whenever he cooks.
+
+\et early modern Borlish phrase, literally "thorn of behaviour", from spin "thorn; issue, bug" < Latin spīna and ovranç "conduct, behaviour", the noun of ovrar "function, behave" < Vulgar Latin operō "I work". The euphemistic senses are first attested in gossiping letters (and later magazines) of the early nineteenth century. Sometimes proscribed in the last senses, which arose in the twentieth century, referring to problems one has with others' behaviour, rather than problems with one's own behaviour.
+\mn spin
+\mn ovranç
+
 \lx spinglar
 \ps ar v
 
@@ -62566,6 +62874,12 @@ The transfer of the name from Egyptian mythology to general folktales is the fau
 
 \et Old Borlish < Latin
 
+\se trentein
+\ps n
+
+\ge period of thirty years
+\ge thirties
+
 \lx tresc
 \ps n
 
@@ -64332,13 +64646,39 @@ The word tarç "third" descends directly from synonymous Latin tertius and now e
 
 \et Latin veter
 
+\lx veðr crougl
+\ps n
+
+\ge rheumatism
+\ge arthritis
+\ge lumbago
+\ge old codger
+\ge geezer
+\ge weather-sense
+\ge savvy
+\ge know-how
+\ge experience
+\ge grizzledness
+\ge veteranness
+\ge hunch
+\ge sixth sense
+\ge intuition
+\ge gut feeling
+
+\xv My veðr crougl no son jamay voug.
+\xe My sixth sense is never wrong.
+
+\et Middle Borlish phrase, literally "old joints", from veðr "old, aged" < Latin vetus, veteris and crougl "knuckle, joint", probably from Old English cnucel "knuckle". The jocular sense for an older person and the dialect sense of joints that ache before rain are early modern. From the weather-sense grew the senses of hard-won experience and, by the twentieth century, of intuition in general.
+\mn veðr2
+\mn crougl
+
 \lx veðr illabond
 \ps n
 
 \ge refracting telescope
 \ge spyglass
 
-\mn veðr
+\mn veðr1
 \mn illabond
 
 \lx veðr zajadau
@@ -64346,7 +64686,7 @@ The word tarç "third" descends directly from synonymous Latin tertius and now e
 
 \ge jackdaw glass
 
-\mn veðr
+\mn veðr1
 \mn zajadau
 
 \lx veðrdon
@@ -64362,7 +64702,7 @@ The word tarç "third" descends directly from synonymous Latin tertius and now e
 \xe She held up her trophy and grinned.
 
 \et the descendant of Old Borlish veðerdon "payment, reward", which comes from synonymous widerdōnum in Medieval Latin. This is a borrowing from Germanic (cf. Old English wiþerlēan "recompense", literally "counter-reward"), which the second part calqued as Latin dōnum "gift". Compare the Old French cognate guerredon "payment; spoils, booty, loot", whose first element was also adjusted to guerre "war". Conflation with unrelated Borlish veðr < Latin vitrum "glass" may have influenced the traditional concept of a trophy as made of glass or crystal.
-\mn veðr
+\mn veðr1
 \mn don
 
 \lx veðrvent
@@ -66210,6 +66550,26 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \et descendant of Old Borlish vruȝeç "heath, moor", which is a nominal derivation of vruȝ "heather" (modern vrug) with the suffix -eç < Latin -itia. The word vruȝ is borrowed from Borland Kelt vrūg "heather", cognate with synonymous frágh in Irish.
 \mn vrug
 
+\lx vrugl
+\ps n
+
+\ge loincloth
+\ge thong
+\ge swimming trunks
+\ge trunks
+\ge fundoshi
+\ge involucre
+
+\et from Vulgar Latin vorūclum, a metathesis of Latin (in)volūcrum "wrapper, covering", from involvō "I wrap".
+
+\se vruglet
+\ps n
+
+\ge nappy
+\ge diaper
+
+\et diminutive from vrugl
+
 \lx vry
 \ps n
 
@@ -66790,6 +67150,16 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \ge arrive
 
 \et Old Borlish < Latin
+
+\se yembr sur
+\ps r v
+
+\ge chance upon
+\ge stumble upon
+\ge come across
+\ge come upon
+\ge walk in on
+\ge hit upon
 
 \lx yembr scið
 \ps r v
