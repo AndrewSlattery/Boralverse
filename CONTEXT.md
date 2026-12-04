@@ -144,53 +144,61 @@ Other nations have their own naming conventions consistent with their linguistic
 
 ## Project File Structure
 
-The repository root is `C:\Users\awsla\Documents\GitHub\Boralverse`.
+The repository root is `C:\Users\awsla\Documents\GitHub\Boralverse`. See [`README.md`](README.md) for the full directory guide and tool setup.
 
 ```
 Boralverse/
-├── Borlish/                          # Linguistic resources
-│   ├── BV - Boralverse Setting Overview.txt    # Foundational overview
-│   ├── BV - How to spell Borlish.txt           # Orthography guide
-│   ├── BV - Sound Changes from Vulgar Latin to Borlish.txt  # Diachronic phonology
-│   ├── WordFrequency 5000.txt                  # Frequency dictionary
-│   ├── Lexique Pro/                            # Lexicon database (Borlish-English etc.)
-│   └── Obsidian/Boralverse/                   # Main content vault (Obsidian)
-│       ├── Boralverse Setting Overview.md      # Master overview
-│       ├── Almanac/                            # Calendar, festivals
-│       ├── Artistic Movements/                 # Literary genres
-│       ├── Events/                             # Historical events, wars, periods
-│       ├── Ideologies/                         # Philosophical/social movements
-│       ├── Individuals/                        # Notable people (Nobles, Writers, etc.)
-│       ├── Mapbook/                            # Geography: regions, cities, polities
-│       ├── Mythology/
-│       ├── Objects/
-│       ├── Organisations/
-│       ├── Technology and Theory/              # Tech concepts and substances
-│       ├── Tongues/                            # Language documentation
-│       │   └── Borlish/                        # Phonology, Morphology, Orthography, Diachrony
-│       └── Works of Writing/                   # Literary works
-├── Data/output_directory/            # Processed/generated data
-│   ├── dictionary/                   # 700+ individual term files
-│   ├── excerpt/                      # 200+ worldbuilding passage excerpts
-│   └── notes/                        # 200+ thematic notes
-├── Scaunç.txt                        # Large Borlish linguistic compilation (~30k lines)
-├── borlish sentences with translations.txt  # Sentence corpus with English translations
-├── borlish words.txt                 # Vocabulary glossary
-└── all_claims_final.yaml             # YAML database of worldbuilding facts
+├── README.md                                 # Top-level layout and tooling guide
+├── CONTEXT.md                                # This document (lore, linguistics, AI onboarding)
+├── Vault/                                    # Main Obsidian encyclopaedia vault (268 notes)
+│   ├── Boralverse Setting Overview.md        # Master overview
+│   ├── Compendium.base                       # Obsidian Bases views (Timeline, People, Places, Works, etc.)
+│   ├── - Images/                             # Maps, ensigns, diagrams
+│   ├── Almanac/                              # Calendar, festivals
+│   ├── Art and Music/                        # Visual art, sculpture, music
+│   ├── Events/                               # Historical events, Periods/, War/
+│   ├── Ideologies/                           # Philosophical/social movements
+│   ├── Individuals/                          # Nobles and Rulers/, Scholars and Scientists/, Writers/
+│   ├── Mapbook/                              # Geography: Atlantic, Ceteromund/, Novomund/, Vetomund/
+│   ├── Mythology/                            # Folklore
+│   ├── Objects/                              # Notable artefacts
+│   ├── Organisations/                        # Universities, leagues, orders, publishers, sees
+│   ├── Technology and Theory/                # Tech concepts and Substances/
+│   ├── Tongues/                              # Language articles (Borlish/, Merch, Italian, Russian)
+│   └── Works of Writing/                     # Works index, non-fiction, Fiction/, Genres/, Scitations/
+├── Languages/                                # Linguistic resources grouped by language
+│   ├── Borlish/
+│   │   ├── Reference Grammar/                # XeLaTeX reference grammar (b-rg.tex, b-rg.pdf, chapters/, planning/)
+│   │   ├── Lexicon/                          # SIL Lexique Pro dictionary (Borlish.db, Borlish.lpConfig)
+│   │   └── Vocabulary/                       # borlish words.txt & WordFrequency 5000.txt
+│   ├── Merch/Lexicon/                        # SIL Lexique Pro dictionary for Merch (Merch.db, Merch.lpConfig)
+│   └── Cambresc/                             # Cambrick (Boralverse Welsh) relay materials (Branching Relay/, Nexus Relay/)
+├── Corpus/                                   # Primary blog/sentence corpus, claims & generated splits
+│   ├── Scaunç.txt                            # Master Borlish linguistic/blog compilation (~33k lines, posts 1–251)
+│   ├── borlish sentences with translations.txt  # Parallel Borlish–English sentence corpus
+│   ├── all_claims_final.yaml                 # Consolidated Phase-2 YAML database of worldbuilding claims (2,595)
+│   ├── scripts/update_output_directory.py    # Regenerates Corpus/output_directory/ from Corpus/Scaunç.txt
+│   ├── output_directory/                     # Generated splits: dictionary/ (789), excerpt/ (250), notes/ (250), manifest.tsv, summary.txt
+│   └── archive/pre-2022 notes.txt            # Frozen pre-2022 draft archive (unique early glosses)
+└── Workbench/                                # Active drafts, Lexember plans & research dossiers
+    ├── drafts.txt                            # Drafts for upcoming posts
+    ├── lexember 2026 plans.txt               # Lexember 2026 planning
+    └── Notes/                                # Atlantic Africa, World Map (2026 Canon Survey), Italy/Middlesea, Tech Research
 ```
 
-The Obsidian vault uses heavy wiki-style `[[internal links]]` between files. The `Data/output_directory/` tree is generated/processed content from the vault material.
+The Obsidian vault (`Vault/`) uses heavy wiki-style `[[internal links]]` between files and YAML frontmatter indexed by `Compendium.base`. `Corpus/output_directory/` is generated from `Corpus/Scaunç.txt` via `Corpus/scripts/update_output_directory.py`.
 
 ---
 
 ## Scope and Scale
 
-- ~235,000+ words of worldbuilding content in the Obsidian vault
-- 1,134 processed entries across the data directory
-- 400+ markdown files in the Obsidian vault
-- 700+ dictionary term files
+- 268 markdown articles in the Obsidian vault (`Vault/`)
+- 1,289 processed entries across 251 posts (~272,000 words) in `Corpus/output_directory/`
+- 789 dictionary term files, 250 excerpts, and 250 thematic notes
+- 2,595 consolidated canon fact claims in `Corpus/all_claims_final.yaml`
+- Full XeLaTeX Borlish Reference Grammar (`Languages/Borlish/Reference Grammar/`) and Lexique Pro dictionaries for Borlish and Merch
 - Historical timeline spanning ~8,000 years of fictional history
-- Global scope: Europe, Africa, Novomund (Americas), Asia
+- Global scope: Europe, Africa, Novomund (Americas), Asia, Ceteromund
 
 ---
 

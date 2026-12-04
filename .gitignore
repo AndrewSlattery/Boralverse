@@ -1,4 +1,36 @@
-Borlish/Obsidian/.claude/worktrees/exciting-ardinghelli/
-Borlish/Obsidian/.claude/worktrees/frosty-germain/
-Borlish/Obsidian/.claude/worktrees/romantic-kirch/
-.claude/worktrees/agitated-jepsen-7cf4e1/
+# LaTeX build artifacts (keep compiled PDFs)
+*.aux
+*.log
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.out
+*.glo
+*.gls
+*.glg
+*.ist
+*.lof
+*.lot
+
+# Lexique Pro generated caches, backups, and index files (auto-rebuilt on load)
+*.lpConfig.bak
+*.lpCache-*
+*.idx
+
+# Obsidian ephemeral workspace state
+Vault/.obsidian/workspace.json
+Vault/.obsidian/workspace-mobile.json
+
+# Local AI / Claude Code worktrees
+.claude/worktrees/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
