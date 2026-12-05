@@ -21558,7 +21558,7 @@ There are three bases for dime lengths: the inch, the foot (10 inches) and the l
 Several other traditional measures of length were given dime values. For instance, in dime measures the mile is equal to five thousand feet or half a league.
 Heft [mass]
 
-There are four bases for dime hefts: the scruple, the ounce (100 scruples), the tabre (100 ounces) and the ton (100 tabres). The third of these units takes its approximate value from the Persian mann and its name from the city of Tabris [Tabriz]. The ounce was originally defined to be the mass of a cube of water of side length one inch; this was later refined to specify that the water be at its triple point of pressure and temperature.
+There are four bases for dime hefts: the scruple, the ounce (100 scruples), the tabre (100 ounces) and the ton (100 tabres). The third of these units takes its approximate value from the Persian mann and its name from the city of Tabres [Tabriz]. Long before its standardisation, the tabre had been used across Borland as a merchants' weight, at first only for spices. The ounce was originally defined to be the mass of a cube of water of side length one inch; this was later refined to specify that the water be at its triple point of pressure and temperature.
 Derived units
 
 Many units are defined in terms of these base units of length and heft, as well as the second. For example, the shove measures the might [force] required to accelerate a heft of one tabre to a speed of one foot per second.
@@ -33828,4 +33828,23 @@ They've been on cloud nine since the baby was born.
 
 ##
 
-251.4: 
+251.4: Lexember 2026 - 10: pouvr an taber "ten a penny"
+
+pouvr an taber /puvr̩ an taˈbɛr/ [ˌpu.vɐ‿ʀan tɐˈbɛː]
+- ten a penny, a dime a dozen, dirt cheap, in such an abundance that they have next to no monetary value;
+- run-of-the-mill, garden-variety, common-or-garden, bog-standard, unremarkable due to frequency;
+- tinpot, two-bit, tuppenny-ha'penny, small-time, penny-ante, low-stakes, petty and of no real standing despite its pretensions;
+- common as muck, coarse, low-bred, rough-mannered, vulgar in birth or behaviour;
+- too cheap to meter, unmetered, free as air, so plentiful that charging by use would cost more than the supply
+
+Etymology: idiom literally meaning "dust at a tabre", thought to originate in the early modern period among grocers or spice-traders. The noun pouvr "dust, powder" descends from Latin pulvis, while the taber "tabre" is a unit of heft (once restricted to spices; now standardised to a hundred dime-ounces) named after the mann of Tabres. The early modern sense "commonplace" was turned on people and institutions in the political invective of the eighteenth and nineteenth centuries. The "common as muck" sense was probably reinforced by the homonym pouvr "folk", and the last sense dates from twentieth-century debates over public utilities.
+
+Cuidour son pouvr an taber, ma bon astuç son rar.
+/kajˈdur sɔn puvr̩ an taˈbɛr | ma bɔn aˈstɪts sɔn rar/
+[kɐjˈdʊː sɔn ˌpu.vɐ‿ʀan tɐˈbɛː | ma bɔ.nɐˈstɪts sɔn ʀɐː]
+think-agt be.3p dust at-indf tabre | but good tip be.3p rare
+Pundits are ten a penny, but good advice is rare.
+
+##
+
+251.5: 

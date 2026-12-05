@@ -21,7 +21,7 @@ There are three bases for dime lengths: the *inch*, the *foot* (10 inches) and t
 
 Several other traditional measures of length were given dime values. For instance, the dime *mile* is equal to five thousand feet or half a league.
 ## Heft
-There are four bases for dime hefts: the *scruple*, the *ounce* (100 scruples), the *tabre* (100 ounces) and the *ton* (100 tabres). The third of these units takes its approximate value from the Persian *mann* and its name from the city of Tabris. The ounce was originally defined to be the mass of a cube of water of side length one inch; this was later refined to specify that the water be at its triple point of pressure and temperature.
+There are four bases for dime hefts: the *scruple*, the *ounce* (100 scruples), the *tabre* (100 ounces) and the *ton* (100 tabres). The third of these units takes its approximate value from the Persian *mann* and its name from the city of Tabres. Long before its standardisation, the tabre had been used across Borland as a merchants' weight, at first only for spices. The ounce was originally defined to be the mass of a cube of water of side length one inch; this was later refined to specify that the water be at its triple point of pressure and temperature.
 ## Derived units
 Many units are defined in terms of these base units of length and heft, as well as the second. For example, the *shove* measures the might required to give a heft of one tabre an acceleration of 1 foot per second per second.
 

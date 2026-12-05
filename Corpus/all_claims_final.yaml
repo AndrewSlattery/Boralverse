@@ -20305,18 +20305,26 @@ claims:
 - entry: 132.5
   title: Dime measures
   category: terminology
-  claim: The tabre takes its approximate value from the Persian mann and its name from the city of Tabris.
+  claim: The tabre takes its approximate value from the Persian mann and its name from the city of Tabres.
   entities:
   - name: tabre
     type: concept
-  - name: Tabris
+  - name: Tabres
     type: place
 - entry: 132.5
   title: Dime measures
-  category: glossary
-  claim: Tabris is the Boralverse name for Tabriz.
+  category: economics
+  claim: Long before its standardisation, the tabre had been used across Borland as a merchants' weight, at first only for
+    spices.
   entities:
-  - name: Tabris
+  - name: tabre
+    type: concept
+- entry: 132.5
+  title: Dime measures
+  category: glossary
+  claim: Tabres is the Boralverse name for Tabriz.
+  entities:
+  - name: Tabres
     irl: Tabriz
     type: place
 - entry: 132.5

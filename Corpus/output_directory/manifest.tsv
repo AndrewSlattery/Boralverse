@@ -676,7 +676,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 132.2	dictionary	big "chariot"	big	chariot	True	5	185	1065	dictionary/132.2_big_chariot.md
 132.3	dictionary	run "symbol"	run	symbol	True	3	151	938	dictionary/132.3_run_symbol.md
 132.4	dictionary	sce "wheelhouse"	sce	wheelhouse	True	6	182	1126	dictionary/132.4_sce_wheelhouse.md
-132.5	notes	Dime measures			False	0	330	1920	notes/132.5_Dime_measures.md
+132.5	notes	Dime measures			False	0	350	2042	notes/132.5_Dime_measures.md
 133.1	excerpt	Nocturne			False	0	227	1351	excerpt/133.1_Nocturne.md
 133.2	dictionary	quiðeyar "exhaust"	quiðeyar	exhaust	True	2	108	758	dictionary/133.2_quiðeyar_exhaust.md
 133.3	dictionary	çottar "slam"	çottar	slam	True	2	124	680	dictionary/133.3_çottar_slam.md

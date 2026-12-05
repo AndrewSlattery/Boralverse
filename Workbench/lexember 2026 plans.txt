@@ -37,7 +37,6 @@ LEXEMBER 2026 — full month (no theme repeated from 2025; no item repeated with
  1. fuck, marry or kill
  2. live, laugh or love
  3. tall, dark or handsome
-  ---------------
  4. beg, borrow or steal
  5. game, set or match
  6. animal, vegetable or mineral
@@ -78,8 +77,8 @@ LEXEMBER 2026 — full month (no theme repeated from 2025; no item repeated with
  7. the Seven Sisters
  8. figure-eight knot
  9. on cloud nine
- ---------------
 10. ten a penny
+-----------------------------------
 11. eleventh hour
 12. twelve-tone
 13. ROT13 ← involution, order-2 element (jovanç ADJ)
