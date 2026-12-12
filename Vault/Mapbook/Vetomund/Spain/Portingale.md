@@ -11,7 +11,7 @@ Portingale is a polity in the western part of the Spanish peninsula, bordering [
 
 Portingale had been established as an independent Christian kingdom in the eleventh century, having previously been a subordinate county in Leon.
 
-Much of northern Portingale was conquered by Vascony during the [[Vascon Ascendancy]] under [[Ambrose II of Vascony|Ambrose II]], as far south as Braga and (nominally) Calès. The wealth that came to Vascony in the decades after the [[Novomundane Landfall]] of 1471 N accrued in particular to the coastal towns of conquered Portingale and to Leon.
+Much of northern Portingale was conquered by Vascony during the [[Vascon Ascendancy]] under [[Ambrose II of Vascony|Ambrose II]], as far south as Braga and (nominally) Calè. The wealth that came to Vascony in the decades after the [[Novomundane Landfall]] of 1471 N accrued in particular to the coastal towns of conquered Portingale and to Leon.
 
 The rump Portingale in the south (which had retained some meagre autonomy under Vascon stewardship) fell to [[Morrack]] in 1457 N as part of the expansionist campaigns of King [[Munir al-Hamdawi of Morrack|Munir al-Hamdawi]].
 
@@ -26,7 +26,7 @@ The [[Drengot Collusion]] eventually grew to count Portingale within its orbit d
 For a time, Drengot [[Astraphor|astraphor]] supplied (via undersea powerline) much of the barric needs of Portingale, thus relying on Vascon goodwill not to interfere. In response to this precarity, in the 1950s and 60s Portingale became a pioneer of threshold force, building enough mills that by 1970 it was exporting [[Astraphor|astraphor]] as far afield as [[Lombardy]].
 # Places
 - Braga, a town renowned for a continent-leading lineball team and their 82,000-seat stadium
-- Corunne, Portingale's northernmost city and home to the Roxa Comba, a weekly paper affiliated loosely with the Peujon Rous media guild
+- The Groin [A Coruña], Portingale's northernmost city and home to the Roxa Comba, a weekly paper affiliated loosely with the Peujon Rous media guild
 
 # People
 - Eustace II (fl. c12, crowned 1151), longest-ruling monarch of Portingale

@@ -2,56 +2,41 @@ abreu "the state of being waterlogged" < abrevar "irrigate, soak, drench" (236.1
 abrevar (rfl) "drink, booze, tipple" < abrevar "water, soak; provide alcohol" (new reflexive sense: Rudolf es … s'abrevant e puttaneyant; sense under abrevar)
 angol "angle (geometry)" < Latin angulus, learned (l'identað d'affixion d'angol "angle addition identities"; distinct from cogn "corner, angle")
 Antioch "Antioch" (place name; attested in the corpus but not in the .db) | Antiochan "Antiochine" (y papacy Roman eð Antiochan)
+bos de paum "pistol, handgun" < bos "gun" + de paum "of the palm" (cuscon porta bos de paum "whoever carried pistols")
 broucabr "attainable, that can be had or enjoyed" < broucar "enjoy, have" + -abr POT (un posson pres tan central com oç broucabr par cuscon)
 caðy "curry" < the Boralverse counterpart of Tamil கறி • kaṟi (still to work out why the Borlish has ð)
 Chrestantað "Christendom" < chrestan "Christian" + -tað (ag cour dy Chrestantað)
 coglerre "spoonful" < cogler "spoon" + -e "-ful" (cf. forcotte "forkful"; a subentry under cogler at most)
 commarcer "commercial, trade, mercantile" (adj) < commarç "trade, commerce" + -er (un empir commarcer "a trade empire")
 commodtað "convenience" < commod "comfortable, convenient" + -tað (249.1: a tug d'un commodtað maissem)
+comptant "consequential, someone who matters" (n) < PRS.PTCP of comptar "matter, be of consequence" (l'eç comptant "the consequentials")
 Constantinopr "Constantinople" (place name) < Latin Constantinopolis, learned
 Cret "Crete" (place name) < Latin Crēta (Psellos de Cret)
 des oy "just now, very recently" (idiomatic phrase) < des "out of" + oy "now" (pairs with 247.3 des jaçol)
+doblar "line (a garment)" (new sense, cf. French doubler; un jacquot doblað con hermion "a coat lined with ermine" — sense under doblar)
 empory "economy" < emporium
 Gourjat "Gurjat [Gujarat]" (place name) | Gourjatic "of Gurjat, Gurjat" (adj)
 Imamat "imamate" < Arabic imām | Ibadin "Ibadine, Ibadi" (adj) (y cug dell'Imamat Ibadin)
+Ivry "Ivry" (place name) (y Marchis d'Ivry "the Marquess of Ivry")
+lon cart "a quarter to (the hour)" < lon "without, less" + cart "quarter" (all'hour nouf lon cart "at a quarter to nine")
 lotug "lettuce" < Latin lactūca (initial vowel irregular: perhaps influenced by some semantically related word, which?)
 Marmeronist "Marmeronist" (adj; of the heresy) (y heresy Marmeronist)
 micr "loaf, bread roll" < mīccula < mīcca < mīca "crumb" | micrman "bakery" < -man "monger" (pan is already "bread, loaf")
 mogon "arsehole (slang)" < Swahili mkundu
 musicour "musician" (baðr and sofflour already gloss "musician")
+navagal "ballroom, central hall for galas" < naf a gal "nave for galas", naf "nave" + gal "gala" (ag navagal "than the ballroom"; cf. roum fruy)
+not "not yet, so far not" < L nē hauddum
+pistol d'amour "love letter" < pistol "letter" + d'amour (cuscon porta pistol d'amour "whoever carried love letters")
+plaçment "post, position (of employment)" (new sense; un plaçment ottem "a better post" — sense under plaçment)
 porc "pig, hog; pork" < Latin porcus (247.1; already in 149.3 porc errevour "pork redeemer", but not in the .db)
 puttaneyar "wench, whore around, womanise" < puttan "whore" + -eyar (249.1)
+quottabr "affordable" < quottar "be affordable, pull off" + -abr (all'oç seyon quottabr "than he could afford")
 refassar "change (a baby's nappy), reswaddle" < re- + fassar "swaddle" (247.1: un babe refassar con vruglet; subentry under fassar)
 scile "chilli" < same ultimate source as English chilli (Nawat chīlli), probably via Morrove Arabic
-senses and subentries (no slot of their own):
 solcquevr "sunflower" < ? Old English, something like sigel "sun" + hweorfan "turn" ?
 soumettr "argue, contend, put forward" (new sense, extending "propose, suggest"; com es recent soumis "as has recently been argued" — sense under soumettr; PP soumis)
 step de man "leg-up" < OE step, man "hand" (used in 229.1: recief y step de man "gets the leg-up")
+tarsc convoccour "invitation, invitation card" < tarsc "card" + convoccour "inviting", cf. tarsc annonç (lonc y tarsc convoccour "according to the invitations")
 terraçment "terrace" (used in 236.1; ðaugr, rif and scaðr placcou already gloss "terrace")
+vardroboir "cloakroom" < vardrob- "wardrobe" + -oir (ny vardroboir de Hostel Sauvanne "in the cloakroom of the Hostel Sauvanne")
 vintedos "vintedos, a form of verse (the mariner's octave)" < Doccian vintidós "twenty-two" (see 230.5)
-
-###
-
-
-fought, contested
-gone, missing, used up
-gotten
-had
-heard
-held
-kept
-laid
-led
-met, satisfied
-paid
-said
-sat, sitting, seated
-seen
-sent, ecstatic
-stood, standing, erect
-struck, taken aback
-taken
-told
-understood, roger, wilco
-woke
-won

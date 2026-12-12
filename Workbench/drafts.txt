@@ -456,3 +456,213 @@ OPEN / FOR YOUR RULING
 SMALL SLIPS NOTICED (no changes made)
 - 26.5 says "port town"; the vault Borland.md says "port city". Cosmetic.
 - People of Borland lists Brodus as "fl. 1828", but his letter is dated 1824. This was already left alone at the earlier 1824 ruling.
+
+###
+
+ALCHEMICAL EMBLEMS
+
+-.5: Marks of Matter
+    excerpt from the English edition of the catalogue for Marks of Matter: Alchemical Emblems in the Sobjan Collections, an exhibition held at the Library of Sobjan [Pécs] in 2013 and curated by the Library's keeper of manuscripts, Veszprémy Hajna.
+
+…which is why an exhibition about alchemy belongs in a library at all. An emblem is a piece of writing. Most of the objects in these cases are pages rather than instruments, and the marks on them were made to be read, copied and, quite often, misread. The emblems on today's corporal muster [periodic table] are the survivors of some two thousand years of that copying. The cases follow them roughly in order of age.
+
+1. The Seven. Table of the noble metals, Stamboul, tenth-century copy. Greek, ink on parchment.
+
+The pairing of seven metals with the seven moving lights of the sky is older than any emblem. It reached Stamboul from the astronomers of Egypt and Greece. The scribes of the early Second Roman Empire added a single shorthand sign for each pair, and those signs, worn down by a thousand years of copying, are still the ones in use.
+
+{noble metals image}
+
+Gold keeps the sun's disc with a single ray, the stroke now drawn like an accent. Silver is the half-moon, closed by its chord. Copper is the hand-mirror of Venus. Iron is the spear of Mars; copyists had dropped the shield that once hung from it before the eleventh century. The other three are harder to read. Quicksilver's loop is usually taken as the knot of the herald's staff, its two serpents reduced to a single twist. Tin's three bars have been read both as a sceptre and as a ladder. Lead's zigzag above a ground-line is most often explained as the path of the slowest planet, which doubles back on itself across the sky.
+
+The earliest Western alchemist known to have used the Seven, the Borlish Jan Curçon, was writing in the eleventh century, a century before this copy was made, and probably had them from Stamboul directly rather than by way of Andalus.
+
+2. Brimstone and the eye. Treatise on the generation of metals, Latin translation from Arabic, twelfth century. From the Library's founding collection.
+
+The books that King Jambor of Awry commissioned for this Library included a run of new Latin translations of Arabic learning, and alchemy came with the mathematics. This treatise teaches that every metal is a mixture of brimstone [sulphur] and quicksilver in different proportions, and so it needs an emblem for brimstone on almost every page. Its scribe used fire's triangle standing on a square. Andalusi writers drew any stone or mineral as a square, so the sign reads "fire on the stone": the burning stone, which is also what Borlish brunstan and Merch brimstone mean. Schoolchildren still call it "the house".
+
+The same pages carry the emblem for coholl of athimar [stibnite], the black powder used all around the Middlesea for darkening the eyes: an eye beneath the stick that applied it. Athimar itself was told apart from its ore only in the eighteenth century, but it kept the eye.
+
+The margins show why so few medieval emblems survived. At least three later readers added signs of their own that appear nowhere else, and one has scratched out the scribe's emblems and written his own over them. Many alchemists kept their notes in private signs so that no one else could repeat their work.
+
+3. The four roots. Engraved table of the elements and the Seven, Venise [Venice], 1652.
+
+By the seventeenth century the four classical elements had settled into triangles. Fire points up, as flame rises; water points down, as water falls. Air is fire's triangle with a bar across it, and earth is water's with the same bar. Engravers often cut the triangles small, at half the height of the planetary signs, so that they could stand beside the lower-case letters of the text.
+
+4. The flux sign. Assay book of the Naples mint, 1643. Ink on paper.
+
+The assayers of Naples called any substance that helped a metal melt a taglino [flux], from Arabic talyīn "softening". This book is the earliest dated source for the word, and for its sign: a crucible with one drop falling from it. When the corporal tagline [fluorine] was named after these fluxes in 1808, it took the assayers' sign with it (see case 7).
+
+5. Fire, air and water reassigned. Zaravcar, table of proportions, printed sheet, 1780s.
+
+The Long Peace gave the classical emblems new work. Noxal [nitrogen], first isolated in 1772, took air's barred triangle. Ignifer [oxygen] took fire's once the word had narrowed from "any air that feeds a flame" to a single corporal. When water was shown in 1776 to be made of aquiferous air and ignifer, aquifer [hydrogen] took water's own triangle, so water has been written with the emblems for fire and water ever since.
+
+Zaravcar, who also gave the word coholl [sulphide] its general sense, wrote each substance as a row of emblems with its proportion by weight written beneath: water was fire over 8 and water over 1. The heaviest share came first. Once theorists began to count atoms instead of weighing them, the counts took the weights' place beneath the emblems. Modern water, one ignifer and two aquifer, is still fire followed by water with a 2 beneath it, "fire and twice water" as generations of schoolchildren have been told.
+
+6. The vat at Contare. Abstract of the overseer's report from the saltpetre mills at Contare [Cần Thơ], Zampanagar, 1778. Latin copy, 1780s.
+
+The saltpetre mills of Zampanagar made use of sea wrack. In 1778 the overseer at Contare reported a purplish vapour rising from the vats where the waste was treated with vitriol, and a crystalline residue the colour of indigo. He called it tin-sow, "indigo element", and drew the vat with its vapour in the margin. Both the name and the drawing travelled west over the next decade. Writers in Latin settled on janthine [iodine] in 1791, but they kept the drawing, which makes janthine the only corporal whose emblem began as a sketch of a factory.
+
+7. The bowl. Table of the briny corporals, Napolitan, 1809. Printed sheet.
+
+Murine [chlorine], from brine, was isolated in 1805, and tagline in 1808. Both were quickly seen to be janthine's kin, and both were named and drawn to match it. Their names were given janthine's ending, and their emblems were built on janthine's vessel: murine's is a deep vat filled to a brine-line, and tagline's is the Napolitan flux sign of case 4. Later members of the column were given bowls of their own, and the bowl remains the mark of the column on every muster.
+
+8. Coke. Latin translation of a Cathayan treatise on furnaces, eighteenth century.
+
+The emblem for coke [carbon] is a six-armed star, and there are two accounts of it. The first, taught in schools, is that it shows three sticks of kindling crossed in a hearth, seen from above. The second derives it from the Cathayan character for "wood", one of the five phases of Cathayan philosophy, which appears in this treatise beside every furnace recipe that calls for charcoal. The treatise was translated in the decades before charcoal, soot and diamond were shown to be one corporal, and the translator copied the character as he found it. The two accounts need not compete. A Cathayan sign that looked like kindling to a Western reader had every reason to be copied.
+
+9. The square. Assay register of the mine at Machov, Poland, 1789; specimen of killdark ore, Killdara [Kildare], 1824.
+
+In the Long Peace "an earth" meant any solid that would neither burn nor melt in the furnace, and alchemists revived the square of the old stone signs (case 2) to write it. When new metals were won from earths and ores, they were written as the square with the initial of their place inside: machovine [strontium] from Machov in 1789, killdark [uranium] from Killdara in 1824, and others. The fashion lasted about half a century. It was the emblem-makers' answer to running out of pictures, and the square around a name owes something, knowingly or not, to the cartouches in which the Egyptians wrote the names of their kings.
+
+10. The crown of the sun. Letter of Stiláge Anna-Dorota to Hunnady, Vennike near Lengrod [Lviv], November 1816. Latin, ink on paper. Library archive.
+
+This letter has never left the building. Hunnady was then Second Lecturer here, and Stiláge had spent the summer of 1816 in Sobjan grinding lenses for his span-glass [spectroscope]. She wrote to him on the day of the overshadowing [eclipse], describing a golden spark in the iris [spectrum] of the sun's aureole, between the 39th and 40th points. It took a dozen years for the spark to be accepted as a new corporal. When it was named aureol [helium] in 1831 it was given gold's sun with a second ring around it, the overshadowed sun with its crown of light. It was the first corporal to be given an emblem before anyone had isolated it on Earth.
+
+11. The muster. Corporal enumeration [periodic table], Kiew [Kyiv], 1840s; schoolroom wall muster, Winchester Scholastic, 1934.
+
+Before the numbers beneath were settled, a substance with two atoms of one corporal was written with that emblem twice. Oil [organic] alchemy made this impossible. Palaquate [oxalic acid] needs two atoms of coke, maschale [propionic acid] a spine of three, and the oils that followed needed many more. Writing the count beneath became the rule with the first corporal enumerations of the 1840s. The old order of the proportion tables was kept as "heaviest first": aphlox [carbon dioxide] is ignifer with a 2 beneath, then coke, and coholl of athimar is athimar with a 2 beneath, then brimstone with a 3.
+
+The look of the muster was fixed by type-founders rather than alchemists. When the emblems were cast as type in the nineteenth century, every sign was cut to the same height and a little taller than wide, except the four that oil alchemy used most. Coke, aquifer, ignifer and noxal were cut at half height, like lower-case letters, so that the long formulae of oils could be set on a single line. Three of the four were triangles that engravers had long drawn small (case 3). The 1934 wall muster in this case was set entirely in that type, with empty places left for corporals not yet found…
+
+==================================================================
+CURATION NOTES (not for posting)
+==================================================================
+
+About 1,750 words of post text, deliberately overlong. The cases are independent, so any of them can be cut whole. The natural core is cases 1, 2, 5, 7, 9 and 10 (~900 words).
+
+CANON, by source (everything below is already published)
+- Library of Sobjan: commissioned by Jambor of Awry, 12C; Majoric Sobiani Cønvtár; holds Latin translations from Arabic (liber numerorum): 197.5, 54.5. Hunnady was Second Lecturer there; Stiláge spent summer 1816 in Sobjan grinding lenses; Latin letter to Hunnady on the eclipse day near Lengrod/Vennike; golden spark between the 39th and 40th points; published with Sobjan collaborators the next year: 217.5.
+- Emblem history: Egypt/Greece planets; early Second Roman Empire forms; via Morrack and Andalus by 1200; private and secret emblems; air → noxal, fire → ignifer; water = aquifer + ignifer, 1776; aureol iris 1816, recognised ~12 years later, first emblem before isolation: 221.5.
+- Jan Curçon, "medieval alchemist of the Tetrarchic period", fl. 11C: 26.5.
+- coholl of athimar, athimar told apart from its ore in the 18C, coholl < kuḥl "eye-black", generalised by Zaravcar in the late 18C: 133.5.
+- brunstan < OE brynstān "burn-stone": pre-post word list (Scaunç ~1186); brunstan in a gunpowder sentence: 224.4.
+- taglino, Napolitan, 1643, "fondant [flux]" < Arabic talyīn; tagline 1808; murine 1805, its ending made to match janthine and tagline: 140.5.
+- noxal isolated 1772; ignifer 1699 as "any air in which burning could occur", narrowed in the late 18C: 223.5.
+- Contare saltpetre mills, sea wrack, vitriol, purplish vapour, tin-sow "indigo element", travelled west over the next decade, Latin janthine: pre-post Westcamp excerpt (Scaunç ~7144), 179.5 Q5. janthine 1791: 126.5.
+- machovine 1789 at Machov: 133.5. killdark at Killdara, isolated 1824 by Yorreth ap Trahaen: 126.5, 239.5.
+- Corporal enumerations from the 1840s: 52.5. Palaquate 1834, maschale 1850: 167.5, 133.5.
+
+NEW: my proposals
+1. Your rulings, written into the draft: △ fire → ignifer, ▽ water → aquifer, air → noxal, square = solids (stones, then earths), bowl = halogens.
+2. Glyph readings for the Seven: the sun with one ray, the closed half-moon, Venus's mirror, Mars's spear without the shield, the herald's-staff knot, the sceptre/ladder, the slowest planet's looping path. These are your glyphs, so overrule freely.
+3. Jan Curçon took the Seven straight from Stamboul in the 11C, before the Andalus route.
+4. Brimstone ⌂ = fire on the square, with the square as the Andalusi sign for a stone; "the house".
+5. Athimar = an eye beneath the kohl stick.
+6. Half height for the four corporals of oil alchemy (coke, aquifer, ignifer, noxal = IRL C, H, O, N), cut that way by 19C type-founders so that oil formulae set compactly. The 17C engravers' small triangles (Venise 1652) are the precedent. Everything else is the same height and a little taller than wide.
+7. The 1643 Naples mint assay book as the first source for taglino and its crucible-and-drop sign.
+8. Zaravcar's proportion tables, 1780s: weights beneath, heaviest share first; counts later replaced the weights.
+9. The Contare overseer's margin drawing as the janthine emblem.
+10. A 1809 Napolitan "table of the briny corporals" grouping the three under bowls.
+11. Coke ✱: kindling vs the Cathayan 木 "wood", from an 18C Latin translation of a Cathayan furnace treatise.
+12. "An earth" in the Long Peace sense; lettered square emblems for about half a century from 1789. This finishes 221.5's "Corporals like killdark and…".
+13. Aureol emblem = gold's sun with a second ring, given with the name in 1831.
+14. A Kiew enumeration (Kiew, because Sarantylack and Ranhalov are Kievan) and a 1934 Winchester Scholastic wall muster.
+15. Invented names: the curator Veszprémy Hajna (surname first), and the 2013 date.
+
+OPEN / FOR YOUR RULING
+- The water example's weights (8 and 1) are the IRL mass ratio. Swap them for rounder in-world figures if you prefer.
+- Should Zaravcar get a first name, a country and a pronoun? The draft avoids all three.
+
+###
+
+STILÁGE ANNA-DOROTA
+
+-.5: A Little Moon
+    collected notes on the life and work of Stiláge Anna-Dorota (1788–1863), spectroscopist of Sobjan [Pécs].
+
+Stiláge Anna-Dorota was born in Sobjan in 1788, in the last decades of the Kingdom of the Danaw. Her father ground lenses for spectacles and spyglasses and supplied the instrument rooms of the Library of Sobjan. Her mother's family came from Lengrod [Lviv], on the kingdom's north-eastern frontier. She learned the grinding trade in her father's workshop and the mathematics behind it from the Library's lecturers.
+
+The alignment of light
+
+Her first papers, written between 1811 and 1815, were on the alignment [polarisation] of reflected light. Light glancing off glass or still water comes away partly aligned. Stiláge showed that at one particular angle it comes away aligned completely, and that this angle differs from one substance to another according to how strongly the substance bends light entering it. Lens-grinders already measured that bending for every glass they worked, so the rule also gave them a way to check a glass from its reflection alone. Opticians still call it Stiláge's angle.
+
+She read these papers to the Promethean club of Sobjan, one of the Danawan clubs where natural theory was argued alongside Anti-Paradise theology.
+
+Sobjan, 1816
+
+The span-glass [spectroscope] had been invented only a few years earlier, and in 1816 it was still mainly a workshop novelty. Hunnady, the Second Lecturer at the Library, had used one to make thorough observations of the sun. In April 1816 a dozen scholars, Stiláge among them, filled his demonstration hall to see the dark bands in the sun's iris [spectrum]. She stayed in Sobjan through the summer, grinding more lenses and helping to build a more portable model. She was also calculating the timings of coming celestial events for the Library's archives, and in the course of that work she noticed that an overshadowing [eclipse] of the sun would cross the kingdom's north-east in November.
+
+The marks of aquiferous air
+
+Hunnady's question that summer was whether any of the sun's dark bands could be matched to a substance on Earth. Flames were too cool to show anything useful, so the Library's workshop turned to the arc. A pile [battery] of three hundred pairs of jast [zinc] and copper plates drove a bridge of white fire between two rods of coke [carbon]. The rods sat inside a glass bell filled with aquiferous air [hydrogen], made by pouring vitriol onto iron filings. The air was left to run through the bell until a taper at its vent burned quietly, since any common air left inside would make the bell burst at the first spark.
+
+The arc gave enough heat but far too much glare. The white-hot rods gave out an unbroken iris thousands of times brighter than the faint glow of the air around them. Stiláge's answer was a disc of blackened brass on a fine wire, hung between the bell and the slit of the span-glass and moved until it exactly covered the rods. Only the glow around the rods then reached the slit, and it showed two bright marks, one red and one blue-green. They fell at the places of two of the sun's dark bands. Hunnady recorded the match without being able to explain it.
+
+Each run lasted a few minutes at most. Soot from the rods blackened the inside of the bell, and the heat cracked it; the workshop's accounts for August list eleven new bells. The air left in a spent bell had also changed. It smelled of garlic and burned with a fierce white flame, but no one at Sobjan followed it up.
+
+Stiláge called the disc her little moon. She had in effect staged an overshadowing on the workbench, hiding a blinding core in order to read the faint light around it. In November the moon would do the same to the sun.
+
+The overshadowing at Vennike
+
+Stiláge reached Lengrod on 2 November with three assistants. Lengrod was then on the kingdom's frontier, contested with Poland. The weather was finer there than in the west, where the Two-Years' Winter was ruining harvests and adding to political unrest. Through a cousin she hired a shepherd's hut in the hills of Vennike [Vynnyky], two leagues outside the city and on the projected path of the overshadowing.
+
+She dictated her observations while a maid watched a pendulum clock, and recorded an obscuration [totality] of 101 seconds. In the moment before the moon covered the last of the sun, the iris of the thin remaining edge turned from dark bands to bright marks, as the glow round the arc had done in Sobjan. Once the sun was covered, a wreath appeared around it, "drawn into rays as if combed". In its iris she saw the two marks of aquiferous air and, between the 39th and 40th points of her scale, "a golden spark nearly as bright". She wrote to Hunnady in Latin the same day that no air of her acquaintance blazed like it. The letter is still at the Library of Sobjan.
+
+Aureol
+
+Stiláge and her collaborators at Sobjan published the observations in Latin the following year. The Second German War (1815–23) and the collapse of the Kingdom of the Danaw meant they went largely unread for a decade. In the late 1820s alchemists in Kiew, who had failed to raise the golden mark from any air, salt or metal they could burn, accepted it as the mark of a corporal [element] not yet found on Earth. It was named aureol [helium] in 1831, from the word aureola that Stiláge's paper had used for the wreath: the crown of saints and of the overshadowed sun. It was the first corporal to be given an emblem before it had been isolated on Earth.
+
+Later work
+
+Stiláge spent the rest of her life in Sobjan. From 1829 she held Hunnady's former post of Second Lecturer at the Library.
+
+Timing celestial events remained one of her duties. From 1816 onward she timed the overshadowings of the jovial phares [Galilean moons] at Sobjan, and her four decades of timings were among the myriad that Coscatl bint Inám gathered from four continents for her 1855 value of the normal speed [speed of light].
+
+In 1847 she sent a beam of aligned light along the axis of a coil carrying astraphor [electricity], through a block of heavy lead glass inside the coil. The alignment of the light came out turned. The turn grew with the strength of the astraphor and reversed when the astraphor was reversed. This was the first demonstration that astraphor could act on light. She sent an account to Wexter Hathwall at Rotcham University [Rochdale], then thirty-one, and the two corresponded until her death.
+
+Hathwall's Astraphor and Light (1859) gathered the scattered laws of plenty [charge] and barric force into a single equation, the Hathwall relation, and showed light itself to be a disturbance in the corresponding aether [field]. The book drew on his correspondence with Stiláge and included her account of the twisted beam, printed in full as its fourth chapter. Hathwall wrote in the preface that the twisted beam had shown him where to look.
+
+During the Auroric Anomaly in the late summer of 1859, the aurora was seen as far south as Sobjan. Stiláge, then past seventy, turned the portable span-glass on it and found a bright green mark that matched no air she knew. She suspected a second aureol. The mark was explained only in the twentieth century, when it was traced to ignifer [oxygen] in a state too thin to produce on Earth.
+
+Stiláge died in Sobjan in 1863. Hathwall's memorial notice was read at Rotcham that summer. Her papers, her portable span-glass and the brass disc of 1816 passed to the Library.
+
+==================================================================
+CURATION NOTES (not for posting)
+==================================================================
+
+About 1,350 words of post text, deliberately overlong. The sections stand alone and can be cut whole. 217.5 already tells the 1816 story in full, so "Sobjan, 1816" and "The overshadowing at Vennike" restate the most and can be cut hardest; the letter is quoted only in fragments for the same reason. A natural core is the first paragraph, The alignment of light, The marks of aquiferous air, Aureol, the twisted beam and Hathwall paragraphs, and the death (~850 words).
+
+CANON, by source (everything below is already published)
+- Born 1788, died 1863: 217.5 ("1788–1863N"), 229.5.
+- Already known in 1816 for papers on the alignment [polarisation] of reflected light: 217.5.
+- The span-glass invented "a few years earlier", still a workshop novelty in 1816; Hunnady, Second Lecturer at the Library of Sobjan, made thorough solar observations; April 1816 demonstration of the dark bands in the sun's iris to a dozen scholars; she stayed the summer grinding lenses and building a more portable model; she noticed the overshadowing while calculating celestial timings for the Library's archives: 217.5.
+- Lengrod on 2 November with three assistants; frontier city of the Danaw contested with Poland; the Two-Years' Winter in the west; a cousin contact; the shepherd's hut at Vennike, two leagues out on the projected path; dictation, a maid and a pendulum clock; 101 seconds; the Latin letter to Hunnady ("Lector") that day; the wreath "drawn into rays as if combed"; the two marks of aquiferous air; the golden spark between the 39th and 40th points; "no air of my acquaintance blazes with such…": 217.5.
+- Published with Sobjan collaborators the next year; unread for a decade because of the Second German War and the collapse of the Danaw: 217.5, vault Kingdom of the Danaw. Second German War 1815–23: 35.5, 121.1.
+- Recognised as a new corporal "a dozen years" later; the first corporal given a symbol before it was isolated on Earth: 221.5. Aureol named 1831, from aureola, the crown of saints and of the overshadowed sun: 223.5, 217.5.
+- "Several other discoveries and close correspondence with Wexter Hathwall, whose magnum opus Astraphor and Light included her…": 217.5. Hathwall (1816–1888), Merch theorist at Rotcham; Astraphor and Light (1859); the laws of plenty and barric force; the Hathwall relation; light as a disturbance in the aether; the book drew on correspondence with "the spectroscopist Stiláge Anna-Dorota": 229.5.
+- Promethean clubs of Albion and the Danaw, Anti-Paradise theology; "defiance" better evidenced in the Danawan clubs: 31.5, 40.5, pre-post quiz, vault Kingdom of the Danaw.
+- bint Inám's 1855 value of the normal speed, from "more than a myriad timed transits from observatories on four continents": 242.5.
+- The Auroric Anomaly of 1859, with auroras, less than a month before Michael's Day: 98.5, 187.5.
+- Terms: jast = zinc (brass a jast alloy; igniac jast = calamine), pre-post; coke = carbon and ignifer = oxygen, per the emblem rulings; spyglass, 19.3.
+
+NEW: my proposals
+1. Born in Sobjan. Her father was a lens-grinder who supplied the Library, which explains her lens-grinding; her mother's family was from Lengrod, which explains the cousin.
+2. Stiláge's angle: the angle of complete alignment on reflection, fixed by how strongly the substance bends light (= IRL Brewster's law, 1815). Dated 1811–15.
+3. Her papers were read to the Promethean club of Sobjan. This is a cross-link to the Danawan clubs; cut it if the clubs should stay about dissent and theology.
+4. The marks of aquiferous air, from Tech Research.md (HYDROGEN SPECTRUM): a carbon arc in a purged hydrogen bell, powered by a pile of jast and copper plates. The blackened brass disc is an occulter, "her little moon". The red and blue-green marks (IRL H-alpha and H-beta) fall on two of the sun's dark bands (IRL Fraunhofer's C and F); Hunnady records the match but can't explain it. Soot, cracked bells, eleven bells in August.
+5. The garlic-smelling air with a fierce white flame is acetylene, which IRL Berthelot made exactly this way in 1862. It puts an unnamed substance into canon decades early; cut it if you'd rather not.
+6. The flash at the last moment before totality, when the dark bands turn bright (IRL the "flash spectrum", first seen in 1870). This is what makes her bench work pay off at Vennike.
+7. "The 39th and 40th points" read as the points of a scale in her span-glass.
+8. Alchemists in Kiew accept aureol in the late 1820s, and its name comes from the aureola of her paper. Kiew follows the emblems draft's Kiew enumeration.
+9. She was Second Lecturer from 1829.
+10. Her timings of the jovial phares feed bint Inám's 1855 speed of light. This is a cross-link to 242.5.
+11. The twisted beam (IRL the Faraday effect, 1845), dated 1847. It starts the Hathwall correspondence (Hathwall was then 31), fills one of 217.5's "several other discoveries", and gives Hathwall something concrete to draw on.
+12. Astraphor and Light "included her account of the twisted beam, printed in full as its fourth chapter". This finishes 217.5's broken-off sentence. The preface line is optional.
+13. The 1859 aurora's green mark (IRL the 557.7 nm oxygen line, unexplained until 1925).
+14. Death in Sobjan; Hathwall's memorial notice at Rotcham; her papers and instruments go to the Library.
+
+FROM TECH RESEARCH, NOT USED
+- The underwater arc ("water spark"), the exploding eudiometer and the lightning-rod methods. The notes themselves settle on the bell-and-disc method.
+- The balloon, airship and data-storage sections don't reach her period.
+
+OPEN / FOR YOUR RULING
+- Hunnady still has no given name or dates. The draft avoids both.
+- The overshadowing's exact day. IRL there was a total solar eclipse on 19 November 1816, but I haven't checked whether its path crossed Lviv, so the draft gives only the month.
+- Frame. 242.5 We Return to Him is already an obituary, so the 1863 obituary I pitched would repeat its format. This draft uses the "collected notes" format instead. An alternative is a continuation of Droppett's Light and Learning in the Long Peace (217.5's frame), picking up mid-sentence at "…included her", as 245.5 picked up from 238.5.
+- Overlap with Marks of Matter (the Sobjan exhibition, case 10). Both tell the 1816 letter, so whichever posts second should keep it short.
+- "A Little Moon" is a working title.
+
+SLIPS NOTICED (no changes made)
+- FIXED 2026-12-06: 229.5 said the speed of light was measured "a decade later" than Astraphor and Light (1859), against 242.5's bint Inám value of 1855. 229.5 now says bint Inám had measured it in 1855 but her figure did not reach Hathwall until shortly after the book was published (Scaunç, notes 229.5, manifest, summary).
+- 242.5 has "the eclipses of the jovial phares", where 217.5's in-world word is overshadowing [eclipse]. Cosmetic.
+- 221.5 puts 1816 "towards the end of" the Long Peace, which 114.2, 115.5 and 221.1 date 1770–1815. Cosmetic.

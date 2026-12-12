@@ -17,6 +17,7 @@ Instability in Denmark belying the [[Long Peace]] of the late eighteenth century
 The expansion of suffrage in Denmark took place through the latter half of the nineteenth century, parallel to similar movements in [[Saxony]] and the [[Latin republics]]. During this time Denmark was drawn into the orbit of the [[Drengot Collusion]], although it was never fully incorporated.
 
 ## People
+- [[Hemming Bulde]] (fl. 1530s), physician whose treatise *De Cambionibus* (1537) gave Europe its learned word for a changeling
 - [[Elisa Arnoutszen]] (fl. 1540), nurse in the household of Duke [[Roger Nassow, Duke d'Avosche|Roger d'Avosche]] and later a physician in her own right
 - [[Laurz Arnoutszen]] (fl. 1540), famed physician whose treatise on medical handiwork revolutionised European practice
 - [[Absolon Mortenszen]] (fl. 1560), playwright and commentator who lived in Alburgh and is remembered for his play [[High Society]]

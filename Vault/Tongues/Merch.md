@@ -108,8 +108,8 @@ There are plenty of digraphs representing vowels.
 /ə ˈdʒa.lɪ.kɪd knɛːv bɔft ə nəu ˈkwɪ.stə/
 *A guy in a tuxedo bought a new phone.*
 
-**Aquifex is the temendest corporal.**
-/ˈa.kwɪˌfɛks ɪz ðe ˈtiː.mən.dəs ˈkoː.pʊ.ɾəl/  
+**Aquifer is the temendest corporal.**
+/ˈa.kwɪ.fə ɪz ðe ˈtiː.mən.dəs ˈkoː.pʊ.ɾəl/  
 *Hydrogen is the most abundant element.*
 
 **Do thy breches of and put thysen abed!**

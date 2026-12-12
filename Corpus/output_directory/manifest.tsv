@@ -10,7 +10,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 2.5	notes	Children's Curriculum, part 2			False	12	310	1877	notes/2.5_Children's_Curriculum,_part_2.md
 3.1	excerpt	Agricultural Innovations			False	0	297	1872	excerpt/3.1_Agricultural_Innovations.md
 3.2	dictionary	smoutar "riot"	smoutar	riot	True	2	115	796	dictionary/3.2_smoutar_riot.md
-3.3	dictionary	sovemblar "to outline"	sovemblar	to outline	True	4	173	1203	dictionary/3.3_sovemblar_to_outline.md
+3.3	dictionary	sovemblar "to outline"	sovemblar	to outline	True	4	173	1205	dictionary/3.3_sovemblar_to_outline.md
 3.4	dictionary	zygom "valve"	zygom	valve	True	4	187	1148	dictionary/3.4_zygom_valve.md
 3.5	notes	Dane Settlements in the Isles			False	0	252	1685	notes/3.5_Dane_Settlements_in_the_Isles.md
 4.1	excerpt	Rise of the Stadbund			False	0	252	1587	excerpt/4.1_Rise_of_the_Stadbund.md
@@ -19,33 +19,33 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 4.4	dictionary	belem "scene"	belem	scene	True	4	168	1021	dictionary/4.4_belem_scene.md
 4.5	notes	Early Borlish Heresy			False	0	251	1711	notes/4.5_Early_Borlish_Heresy.md
 5.1	excerpt	Convoluted Schemes			False	0	299	1820	excerpt/5.1_Convoluted_Schemes.md
-5.2	dictionary	praxitel "sculptor"	praxitel	sculptor	True	5	236	1495	dictionary/5.2_praxitel_sculptor.md
+5.2	dictionary	praxitel "sculptor"	praxitel	sculptor	True	5	236	1497	dictionary/5.2_praxitel_sculptor.md
 5.3	dictionary	deðal "thimble"	deðal	thimble	True	3	150	913	dictionary/5.3_deðal_thimble.md
 5.4	dictionary	frigsar "to fry"	frigsar	to fry	True	2	135	801	dictionary/5.4_frigsar_to_fry.md
 5.5	notes	The Mysarnos Codex			False	0	281	1754	notes/5.5_The_Mysarnos_Codex.md
 6.1	excerpt	A Merch Castle			False	0	273	1638	excerpt/6.1_A_Merch_Castle.md
 6.2	dictionary	nacleu "slope"	nacleu	slope	True	9	264	1652	dictionary/6.2_nacleu_slope.md
-6.3	dictionary	voncir "wax"	voncir	wax	True	3	172	1190	dictionary/6.3_voncir_wax.md
+6.3	dictionary	voncir "wax"	voncir	wax	True	3	172	1191	dictionary/6.3_voncir_wax.md
 6.4	dictionary	zachet "glue"	zachet	glue	True	3	177	1082	dictionary/6.4_zachet_glue.md
 6.5	notes	The Mysarnos Codex, cont.			False	0	294	1854	notes/6.5_The_Mysarnos_Codex,_cont..md
 7.1	excerpt	Recipes in Review			False	0	272	1541	excerpt/7.1_Recipes_in_Review.md
-7.2	dictionary	yarç "grate"	yarç	grate	True	4	191	1259	dictionary/7.2_yarç_grate.md
+7.2	dictionary	yarç "grate"	yarç	grate	True	4	191	1261	dictionary/7.2_yarç_grate.md
 7.3	dictionary	vorpal "diced"	vorpal	diced	True	4	171	1063	dictionary/7.3_vorpal_diced.md
 7.4	dictionary	kyriel "gamut"	kyriel	gamut	True	5	153	992	dictionary/7.4_kyriel_gamut.md
 7.5	notes	The Terrene Tax			False	0	285	1792	notes/7.5_The_Terrene_Tax.md
 8.1	excerpt	Independent Provence			False	0	269	1702	excerpt/8.1_Independent_Provence.md
 8.2	dictionary	sviðour "fan"	sviðour	fan	True	3	185	1118	dictionary/8.2_sviðour_fan.md
-8.3	dictionary	goðamer "bigoted"	goðamer	bigoted	True	3	202	1440	dictionary/8.3_goðamer_bigoted.md
+8.3	dictionary	goðamer "bigoted"	goðamer	bigoted	True	3	202	1444	dictionary/8.3_goðamer_bigoted.md
 8.4	dictionary	quagl "quail, curds"	quagl	quail, curds	True	4	234	1413	dictionary/8.4_quagl_quail,_curds.md
 8.5	notes	Vikings in Dumnonia			False	0	313	1895	notes/8.5_Vikings_in_Dumnonia.md
 9.1	excerpt	A Complete Woman			False	0	240	1406	excerpt/9.1_A_Complete_Woman.md
-9.2	dictionary	fabr "tale"	fabr	tale	True	4	189	1169	dictionary/9.2_fabr_tale.md
-9.3	dictionary	vivirc "leeway"	vivirc	leeway	True	3	239	1514	dictionary/9.3_vivirc_leeway.md
+9.2	dictionary	fabr "tale"	fabr	tale	True	4	189	1170	dictionary/9.2_fabr_tale.md
+9.3	dictionary	vivirc "leeway"	vivirc	leeway	True	3	239	1516	dictionary/9.3_vivirc_leeway.md
 9.4	dictionary	vabian closnautr "ramshackle"	vabian closnautr	ramshackle	True	3	197	1313	dictionary/9.4_vabian_closnautr_ramshackle.md
 9.5	notes	Roman-Celtic Syncretism			False	0	267	1628	notes/9.5_Roman-Celtic_Syncretism.md
 10.1	excerpt	The Emeralds are a Red Herring			False	0	307	1731	excerpt/10.1_The_Emeralds_are_a_Red_Herring.md
 10.2	dictionary	sbolognment "burden"	sbolognment	burden	True	2	119	857	dictionary/10.2_sbolognment_burden.md
-10.3	dictionary	outrscac "brazen"	outrscac	brazen	True	3	155	1043	dictionary/10.3_outrscac_brazen.md
+10.3	dictionary	outrscac "brazen"	outrscac	brazen	True	3	155	1045	dictionary/10.3_outrscac_brazen.md
 10.4	dictionary	gam sgarant "wanderlust"	gam sgarant	wanderlust	True	2	132	861	dictionary/10.4_gam_sgarant_wanderlust.md
 10.5	notes	Middlesea Meals			False	6	301	1764	notes/10.5_Middlesea_Meals.md
 11.1	excerpt	Developments in Philosophy			False	0	250	1564	excerpt/11.1_Developments_in_Philosophy.md
@@ -62,12 +62,12 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 13.2	dictionary	hortumesc "filthy"	hortumesc	filthy	True	2	135	942	dictionary/13.2_hortumesc_filthy.md
 13.3	dictionary	groglon "brook"	groglon	brook	True	2	145	841	dictionary/13.3_groglon_brook.md
 13.4	dictionary	jolleistr "jaunt"	jolleistr	jaunt	True	2	138	881	dictionary/13.4_jolleistr_jaunt.md
-13.5	notes	Roxa Comba Newspaper			False	1	276	1764	notes/13.5_Roxa_Comba_Newspaper.md
+13.5	notes	Roxa Comba Newspaper			False	1	279	1777	notes/13.5_Roxa_Comba_Newspaper.md
 14.1	excerpt	Pennackit Dysentery			False	0	241	1458	excerpt/14.1_Pennackit_Dysentery.md
 14.2	dictionary	gimmoldr "toil"	gimmoldr	toil	True	4	176	1060	dictionary/14.2_gimmoldr_toil.md
 14.3	dictionary	vesson "outfit"	vesson	outfit	True	2	110	648	dictionary/14.3_vesson_outfit.md
 14.4	dictionary	ja galað "come to that"	ja galað	come to that	True	2	167	1018	dictionary/14.4_ja_galað_come_to_that.md
-14.5	notes	Ambrose III of Vascony			False	0	430	2615	notes/14.5_Ambrose_III_of_Vascony.md
+14.5	notes	Ambrose III of Vascony			False	0	430	2614	notes/14.5_Ambrose_III_of_Vascony.md
 15.1	excerpt	Apollo on Holiday			False	0	240	1387	excerpt/15.1_Apollo_on_Holiday.md
 15.2	dictionary	youdar "numb"	youdar	numb	True	3	136	835	dictionary/15.2_youdar_numb.md
 15.3	dictionary	ustolment "manners"	ustolment	manners	True	2	145	966	dictionary/15.3_ustolment_manners.md
@@ -265,7 +265,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 52.2	dictionary	27th Lexember			True	2	112	727	dictionary/52.2_27th_Lexember.md
 52.3	dictionary	28th Lexember			True	4	171	1133	dictionary/52.3_28th_Lexember.md
 52.4	dictionary	29th Lexember			True	11	214	1303	dictionary/52.4_29th_Lexember.md
-52.5	notes	30th Lexember			False	2	391	2655	notes/52.5_30th_Lexember.md
+52.5	notes	30th Lexember			False	2	391	2656	notes/52.5_30th_Lexember.md
 52.6	dictionary	31st Lexember			True	3	130	992	dictionary/52.6_31st_Lexember.md
 53.1	excerpt	Shady Dealings			False	0	250	1476	excerpt/53.1_Shady_Dealings.md
 53.2	dictionary	quesq "damson"	quesq	damson	True	4	148	915	dictionary/53.2_quesq_damson.md
@@ -281,7 +281,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 55.2	dictionary	cuidar "think"	cuidar	think	True	3	93	604	dictionary/55.2_cuidar_think.md
 55.3	dictionary	pluottar "fledge"	pluottar	fledge	True	4	147	848	dictionary/55.3_pluottar_fledge.md
 55.4	dictionary	vitagl "provisions"	vitagl	provisions	True	2	98	674	dictionary/55.4_vitagl_provisions.md
-55.5	notes	Portingale			False	0	459	2948	notes/55.5_Portingale.md
+55.5	notes	Portingale			False	0	462	2959	notes/55.5_Portingale.md
 56.1	excerpt	The Romantic Period			False	0	228	1406	excerpt/56.1_The_Romantic_Period.md
 56.2	dictionary	corrogar "build infrastructure"	corrogar	build infrastructure	True	1	98	738	dictionary/56.2_corrogar_build_infrastructure.md
 56.3	dictionary	reloðeç "finery"	reloðeç	finery	True	3	99	742	dictionary/56.3_reloðeç_finery.md
@@ -291,7 +291,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 57.2	dictionary	enonç "list"	enonç	list	True	2	88	523	dictionary/57.2_enonç_list.md
 57.3	dictionary	got ag mar fondr "tilt at windmills"	got ag mar fondr	tilt at windmills	True	3	149	793	dictionary/57.3_got_ag_mar_fondr_tilt_at_windmills.md
 57.4	dictionary	geoscopic "globe-trotting"	geoscopic	globe-trotting	True	4	112	791	dictionary/57.4_geoscopic_globe-trotting.md
-57.5	notes	Damvath			False	0	263	1603	notes/57.5_Damvath.md
+57.5	notes	Damvath			False	0	263	1602	notes/57.5_Damvath.md
 58.1	excerpt	The First Drengot Empire			False	0	269	1520	excerpt/58.1_The_First_Drengot_Empire.md
 58.2	dictionary	noncupað "so-called"	noncupað	so-called	True	4	117	861	dictionary/58.2_noncupað_so-called.md
 58.3	dictionary	dehir "split"	dehir	split	True	5	169	1033	dictionary/58.3_dehir_split.md
@@ -441,7 +441,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 87.2	dictionary	teurfiar "sully"	teurfiar	sully	True	3	129	855	dictionary/87.2_teurfiar_sully.md
 87.3	dictionary	amaçgat ðescant "breeding ground"	amaçgat ðescant	breeding ground	True	2	134	933	dictionary/87.3_amaçgat_ðescant_breeding_ground.md
 87.4	dictionary	moulous "hefty"	moulous	hefty	True	3	92	616	dictionary/87.4_moulous_hefty.md
-87.5	notes	Merch			False	8	873	5236	notes/87.5_Merch.md
+87.5	notes	Merch			False	8	873	5234	notes/87.5_Merch.md
 88.1	excerpt	Quiz Questions			False	0	251	1412	excerpt/88.1_Quiz_Questions.md
 88.2	dictionary	huyaç "organised crime"	huyaç	organised crime	True	2	110	728	dictionary/88.2_huyaç_organised_crime.md
 88.3	dictionary	vrugheç "moorland"	vrugheç	moorland	True	2	113	715	dictionary/88.3_vrugheç_moorland.md
@@ -646,7 +646,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 126.2	dictionary	scobr "bang"	scobr	bang	True	2	79	522	dictionary/126.2_scobr_bang.md
 126.3	dictionary	nastr "strap"	nastr	strap	True	3	118	639	dictionary/126.3_nastr_strap.md
 126.4	dictionary	soccos destr "red-handed"	soccos destr	red-handed	True	2	119	750	dictionary/126.4_soccos_destr_red-handed.md
-126.5	notes	Chemical Etymology			False	5	245	1562	notes/126.5_Chemical_Etymology.md
+126.5	notes	Chemical Etymology			False	5	245	1558	notes/126.5_Chemical_Etymology.md
 127.1	excerpt	Medieval Empire			False	0	261	1642	excerpt/127.1_Medieval_Empire.md
 127.2	dictionary	y cæros ovrir de "make possible"	y cæros ovrir de	make possible	True	1	134	840	dictionary/127.2_y_cæros_ovrir_de_make_possible.md
 127.3	dictionary	broncar "flinch"	broncar	flinch	True	3	139	898	dictionary/127.3_broncar_flinch.md
@@ -701,7 +701,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 137.2	dictionary	reunç dy blad "roll of the dice"	reunç dy blad	roll of the dice	True	2	160	917	dictionary/137.2_reunç_dy_blad_roll_of_the_dice.md
 137.3	dictionary	tourf "furore"	tourf	furore	True	2	107	656	dictionary/137.3_tourf_furore.md
 137.4	dictionary	borjonnar "impend"	borjonnar	impend	True	2	117	768	dictionary/137.4_borjonnar_impend.md
-137.5	notes	The Dangers of DHMO			False	0	325	1955	notes/137.5_The_Dangers_of_DHMO.md
+137.5	notes	The Dangers of DHMO			False	0	325	1954	notes/137.5_The_Dangers_of_DHMO.md
 138.1	excerpt	Avosche			False	0	247	1485	excerpt/138.1_Avosche.md
 138.2	dictionary	soupleyar "bestow"	soupleyar	bestow	True	2	116	760	dictionary/138.2_soupleyar_bestow.md
 138.3	dictionary	pre un cocoro "unexpectedly"	pre un cocoro	unexpectedly	True	2	115	760	dictionary/138.3_pre_un_cocoro_unexpectedly.md
@@ -1177,7 +1177,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 229.2	dictionary	souðurr "smoulder"	souðurr	smoulder	True	5	192	1247	dictionary/229.2_souðurr_smoulder.md
 229.3	dictionary	boðel "intestines"	boðel	intestines	True	4	157	933	dictionary/229.3_boðel_intestines.md
 229.4	dictionary	pedestr "assured"	pedestr	assured	True	5	171	1112	dictionary/229.4_pedestr_assured.md
-229.5	notes	Who's Who (1800s Edition)			False	0	369	2407	notes/229.5_Who's_Who_(1800s_Edition).md
+229.5	notes	Who's Who (1800s Edition)			False	0	387	2508	notes/229.5_Who's_Who_(1800s_Edition).md
 230.1	excerpt	Steeplepost Tapestry			False	0	266	1685	excerpt/230.1_Steeplepost_Tapestry.md
 230.2	dictionary	inaltour "elitist"	inaltour	elitist	True	3	123	786	dictionary/230.2_inaltour_elitist.md
 230.3	dictionary	canvaskel "league, conference"	canvaskel	league, conference	True	4	183	1162	dictionary/230.3_canvaskel_league,_conference.md

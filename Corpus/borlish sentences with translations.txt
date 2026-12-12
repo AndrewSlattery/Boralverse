@@ -29,7 +29,7 @@ Y preu osc borallesc dy Grant Morenç a 1519 fis loy ne Damvað a mesur dy neyan
 Jo dorme prell'hour un; nos ayau tout stif jacent dy Fest Reveglon.|I was asleep before one; we were all sleepily stuffed from the Christmas meal.
 Nos som jeunant y jorn, ma colluïsc mey a masquet pos occas vars un grant quelt.|We're fasting during the day, but come with me to mosque after sunset for a big dinner.
 Y kenonaut vil casc meis volar retrasiscent entr y Tar eð y Lun.|The spaceship will fly back and forth between the Earth and the Moon each month.
-Nos s'usareu l'ignifex posc y kenonaut arra dou gyr may complið.|We will run out of oxygen when the ship has completed two more orbits.
+Nos s'usareu l'ignifer posc y kenonaut arra dou gyr may complið.|We will run out of oxygen when the ship has completed two more orbits.
 A tu lorry derran disq a CMM oïð: "Soll'Autr Stel"?|Have you heard their latest record "Beneath New Stars"?
 Jo soccos my jacquot avant y foyer ne spien lo sechisceus un pog.|I shook my coat in front of the fire so that it might dry out a bit.
 Le vos menara an japot ny mur oyon j'ay un livr scos.|He will take you to a gap in the wall where I have hidden a book.
@@ -58,7 +58,7 @@ Y lagç onyx con saus a kes er collüið de bou aromað.|The scallop pasta in c
 L'eç annað seyon fait sur mar, le fruya soul parmy toð y cordamn.|While he was away at sea, he would dance around in the rigging.
 Y fugnt posc y rouvaç valois fort ig un hom parmy connois parolar ne teudesc.|The getaway after the heist would have gone better, had any of them spoken Dutch.
 Fal jo t'instroy l'enter fondamen, pre tu attent uncos novel.|I must teach you the basics before you try something new.
-Y fondamen corpore n'aug son aquifex eð ignifex.|The elements found in water are hydrogen and oxygen.
+Y fondamen corpore n'aug son aquifer eð ignifer.|The elements found in water are hydrogen and oxygen.
 Y roum enter au fler a cendr eð acier e cogr.|The whole space smelt of ash and steel and leather.
 Nos eum tras y camp, genoil dessou parmy sauð e lorrell'agnel.|We crossed the field, knee-deep in ewes and their lambs.
 Nossy nuçal ant regnbou doblað ny ciel sta un cainç a ney d'aost.|Our wedding having a double rainbow in the sky was a happy coincidence.
@@ -441,7 +441,7 @@ Y posson d'Anscon com aðelent ag joun heriter apporta magn advantaç.|Anscon's 
 Y rey Eustasc meðes pris martel posc y quagment 1755 a Lisbon.|King Eustace himself stepped up after the 1755 Lisbon earthquake.
 Jo fo yent tost demay eð y varous cociner no sta ovart.|I had arrived too early and the kitchen store wasn't open.
 Y Reyaum Vascon a Navarr eð Aquitain asseyeu ag commet dy regn d'Ambrosc III un eðegl moneter vital.|The Vascon Kingdom of Navarre and Aquitaine at the start of Ambrose III's reign inhabited a key economic position.
-Y païs sta l'onc entrell'eç gran magl trocant republican ny Miterran (particuler posc Port Calè redugnt a mesur dy fenç 1449)|It was the link between the great republican trade networks of the Middlesea (especially since taking Port Calè in the 1449 partition)
+Y païs sta l'onc entrell'eç gran magl trocant republican ny Miterran (particuler posc Calè redugnt a mesur dy fenç 1449)|It was the link between the great republican trade networks of the Middlesea (especially since taking Calè in the 1449 partition)
 eð y colanç marcer accelerandessem des Albion goineð e des, aust ancour, y citað colluïsc teudesc e bautesc.|and the accelerating flow of goods from Welsh Albion and, further east, the Dutch and Graven guild cities.
 Cant Andalus abattoy insorgenç politic—dou cris a succession e l'abansanc 1457 ne Lisbon, com ec primer—|While Andalus struggled with political unrest—two consecutive succession crises and the 1457 Lisbon Massacre, to start with—
 Ambrosc careu influyenç vascon spandr de star un mojol dy magl trocant vars denir un font de recoglenç meyan per se.|Ambrose sought to extend Vascon influence from being a trade-mesh hub to becoming a seat of resource production in itself.
@@ -652,7 +652,7 @@ Yeðrot zajadau scanoirn y mur ne bric.|Variegated ivy grew up the brick walls.
 Ða gent oc saun, y sar marcer dourra mal.|If people find out about this, the trade network will be affected badly.
 Ðe aurn cogmað fait ag manneç mauser mivocan.|They had gone on holiday in the sun belt of Mivock.
 Hour alcot son ty cosvour disceint?|How long have your cousins been missing?
-Comburnç no's for detaxion con ignifex magn hastous.|Burning is just a very fast reaction with oxygen.
+Comburnç no's for detaxion con ignifer magn hastous.|Burning is just a very fast reaction with oxygen.
 Y sodal all'oc roncaf mortal harmonen noc.|The pieces of this murder mystery didn't fit together.
 Loy paregl ny cour es ajoutað de bon romanç kevlar.|The same part of the heart delights in a good heist story.
 Nos n'eu sgart for mozað sull'enigma l'ig y smaraut sperisceurn.|Our understanding of the mystery of the vanishing emeralds is fragmentary.
@@ -1547,9 +1547,9 @@ Lorry haubrojoranç fo speut bannið.|Their advertisement was swiftly banned.
 Salað y vec ag hal sdroy.|Get off the bus at the depot.
 Posc je Pasq sta jo nacleu n'oc ort.|After Easter things were looking up.
 Des posc y preu enombranç corporal d'an 1840 er venuð all'idea oc orn dar a corporal cos naðeu lonc pondranç mena vars coglenç fatuous ða volir nis prestar a lorry natur alchemic|Since the first periodic tables in the 1840s it had been realised that naively ordering elements by atomic weight led to inelegant groupings when chemical properties were taken into account
-(y celeberrem ig stove de raçon starc janthin inquillir parmy sy confraðr detaxional com muria),|(most notably the strong motivation to place iodine with similarly-reacting substances like chlorine),
+(y celeberrem ig stove de raçon starc janthin inquillir parmy sy confraðr detaxional com murin),|(most notably the strong motivation to place iodine with similarly-reacting substances like chlorine),
 eð alcun motivaçon theoretic por ec tal per de corporal trocar nell'orn nole soumission cavir pre dezein.|and no scientific basis for swapping such pairs of elements in the order would be proposed for decades.
-A veg temporane, l'occorrenç pariscent lon conjogntur yonoscon ig lonc mesuranç y corporal y legeressem teyen tout pondranç atomic monfiað pres exact com l'oç a aquifex,|At the same time, the apparently-unrelated phenomenon wherein the lightest elements had all been measured to have atomic weights almost exact multiples of that of hydrogen,
+A veg temporane, l'occorrenç pariscent lon conjogntur yonoscon ig lonc mesuranç y corporal y legeressem teyen tout pondranç atomic monfiað pres exact com l'oç a aquifer,|At the same time, the apparently-unrelated phenomenon wherein the lightest elements had all been measured to have atomic weights almost exact multiples of that of hydrogen,
 cant oc se mantene bogr cas l'eç lordessem (corporal tal cojan meðes com es cuivr!), flagita exposson cavir.|while this was not true at all of heavier ones (even such prosaic substances as copper!), demanded explanation.
 Ðe aun heu equal cos stoniscent, ða meðes jammel.|They look astonishingly similar, even for twins.
 Toll'aucoum ediculat ern tijon svingant.|The whole ediculate set were up in arms.
@@ -3059,3 +3059,13 @@ Trocour Gourjatic intermanen un bon part dell'eç marcant ablegað des Moscat d'
 Noveð un kissandr con y strem dy cort hormejour.|Tie a figure-eight knot at the end of the hawser.
 Des y nascenç de lorrell'ivan son ðe ny big noun.|They've been on cloud nine since the baby was born.
 Cuidour son pouvr an taber, ma bon astuç son rar.|Pundits are ten a penny, but good advice is rare.
+Y concort frail fo sauvað ag quïsc de foyer.|The fragile deal was saved at the eleventh hour.
+Sy caum peregrin de samfoin vogdau jug l'oç hal.|Her twelve-tone bagpipe piece emptied the hall at once.
+Nos enscifraum y soluçon dy kivougl ne palindrom.|We encoded the answer to the puzzle in ROT13.
+Y regest de cambion mostrau l'eld poll'ossatur.|Carbon-14 dating revealed the age of the skeleton.
+L'hour ogt, lonc y tarsc convoccour. Se poðe recuidar den ig l'eç comptant nolen alandar prell'hour nouf; sceye un hour ben may yon Odil Varenne no sta bogr alcun hom.|Eight o'clock, according to the invitations. That meant the consequentials wouldn't be arriving until nine; Odile Varenne had at least an hour to be nobody at all.
+L'er offiçað ny vardroboir de Hostel Sauvanne por mantel e dorangot pendr. L'oc surcaye un plaçment ottem ag navagal.|She was hanging up mantles and dorangotes in the cloakroom of the Hostel Sauvanne. It was a better post than the ballroom.
+Prell'hour ogt e demeg la save cuscon entrell'eç host porta bos de paum (dou), cuscon porta pistol d'amour (tre receut e carið, l'un not accaçað), e cuscon aye toll'intim migrað cos prudent an jalicq ben mantasc.|By half past eight she knew who among the guests carried pistols (two), who carried love letters (three treasured receipts, one not yet sent), and who had carefully transferred anything personal to a jalick or a purse.
+L'advocat dy Marchis d'Ivry alandau soul all'hour nouf lon cart e luy dau un jacquot doblað con hermion maissem par dou all'oç seyon quottabr.|The Marquess of Ivry's lawyer arrived alone at a quarter to nine and handed her a coat lined with twice as much ermine as he could afford.
+Je Naðal la vis ig sell'heir ayen y zeucr Michælin ja caut.|At Christmas she saw her sons had put on the freshman fifteen.
+No me sceye for l'argent por ediçon com firvold.|I could only afford to publish at sixteenmo size.

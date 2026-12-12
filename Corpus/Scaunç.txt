@@ -69,8 +69,8 @@ The judges found my grandmother innocent of blasphemy.
 
 Nos eu l'oc annað dou tort dell'ivan apportað; stoven torrir ag casc aldr!
 We've brought two Christmas pies this year - both my parents wanted to bake!
-/no‿ˈzaw lɔk aˈnaθ du ˌtɔʀt deliˈvan apɔʀˈtaθ | faˈlɛn toˈʀɪʀ ɛj kax aldʀ̩/
-[nʊ‿ˈzaw lɔgɐˈnaː du ˌtɔːdɪlɪˈvaŋ apʊːˈtaː | fɐˌlɛn tʊˈʀɪː‿ʀɛj kɐx ˈaldɐ]
+/nɔz‿ˈaw lɔk aˈnaθ du ˌtɔʀt deliˈvan apɔʀˈtaθ | faˈlɛn toˈʀɪʀ ɛj kax aldʀ̩/
+[nɔz‿ˈaw lɔgɐˈnaθ du ˌtɔːdɪlɪˈvaŋ apʊːˈtaθ | fɐˌlɛn tʊˈʀɪː‿ʀɛj kɐx ˈaldɐ]
 
 ##
 
@@ -125,8 +125,8 @@ trocar entr /tʀoˈkaʀ ɛntʀ̩/ [tʀʊˈkɐː‿ʀɛntɐ] to reciprocate, to r
 
 Ða meðes nos poðau lou fornir d'aïðanç, ðe trocausn noc entr tardessem. 
 Even if we provided them with aid, they would not reciprocate later.
-/ða meˈðɛz no poˈðo lu fɔʀˈnɪʀ dɛjiˈðants | ðe tʀoˈkosn̩ nɔk ɛntʀ̩ taʀˈdɛsɛm/
-[ða mɪˈðɛz no pʊˈðo lu fʊːˈnɪː dɛjˈðants | ðe tʀʊˈkosn̩ nɔ‿gɛntɐ tɐːˈdɛsm̩]
+/ða meˈðɛz nɔz poˈðo lu fɔʀˈnɪʀ dɛjiˈðants | ðe tʀoˈkosn̩ nɔk ɛntʀ̩ taʀˈdɛsɛm/
+[ða mɪˈðɛz nɔz pʊˈðo lu fʊːˈnɪː dɛjˈðants | ðe tʀʊˈkosn̩ nɔ‿gɛntɐ tɐːˈdɛsm̩]
 
 ##
 
@@ -155,8 +155,8 @@ banfoy quïr /kwaˈjɪʀ/ [kwɐˈjɪː] to pack up camp, to prepare for a trip
 
 Nos voum partir je Maucr, donc toð je Mart faldra banfoy quïr.
 We'll leave on Wednesday, so we need all Tuesday to pack.
-/no ˈvum paʀˈtɪʀ ʒe ˈmokʀ | dɔnk tɔθ ʒe maʀt falˈdʀa banˈfɔj kwaˈjɪʀ/
-[nʊ ˈvʊm pɐːˈtɪː ʒɪ ˈmokɐ | dɔŋk ˈtɔː ʒɪ ˈmɐːt fɐlˈdʀa bɐɱˈfɔj kwɐˈjɪː] 
+/nɔz ˈvum paʀˈtɪʀ ʒe ˈmokʀ | dɔnk tɔθ ʒe maʀt falˈdʀa banˈfɔj kwaˈjɪʀ/
+[nɔz ˈvʊm pɐːˈtɪː ʒɪ ˈmokɐ | dɔŋk ˈtɔθ ʒɪ ˈmɐːt fɐlˈdʀa bɐɱˈfɔj kwɐˈjɪː] 
 
 ##
 
@@ -179,7 +179,7 @@ There's no point asking him for a wedding present, he's so miserly!
 
 11th Lexember
 
-scadom pisað /xiˈtɔm piˈzaθ/ [çɪˈtɔm pɪˈzaː] tomato sauce, purée
+scadom pisað /xiˈtɔm piˈzaθ/ [çɪˈtɔm pɪˈzaθ] tomato sauce, purée
 
 First word from Moorish Arabic (arab moresc) شطم <sheit·om> “tomato”, itself from the Classical Nahuatl (nawat normal) for “tomato”, scitomatl. Second word the past participle of pisar “crush, grind”, from Latin pīnsō “I beat, pound”.
 
@@ -189,7 +189,7 @@ In Portingale there was a new recipe, with spiced meat in a tomato sauce.
 
 /a ˌlɪsˈtɛjn fo ɪn meˈθɔd noˈvɛl | ant ˈkaʀn ˌaʀoˈmaθ ne ˈsoz de xiˈtɔm piˈzaθ/
 
-[ɐ ˌlɪsˈtɛjn fo m̩ mɪˈθɔd nʊˈvɛl | ɐŋ ˈkɐːn ˌaʀʊˈmaː nɪ ˈsoz dɪ çɪˈtɔm pɪˈzaː]
+[ɐ ˌlɪsˈtɛjn fo m̩ mɪˈθɔd nʊˈvɛl | ɐŋ ˈkɐːn ˌaʀʊˈmaθ nɪ ˈsoz dɪ çɪˈtɔm pɪˈzaθ]
 
 ##
 
@@ -215,7 +215,7 @@ scurvog /xɪʀˈvɔj/ [çɪːˈvɔj] scurvy, pathological lack of sandrine*
 Rey Ambrosc commandau casc vascel port frugt sandrin, ma faloy moneð demay.
 King Ambrose required each ship to carry citrus fruits, but the cost was too high.
 /ʀi amˈbʀox komanˈdo kax vaˈxɛl pɔʀt ˈfʀajt sanˈdʀɪn | ma faˈlɔj moˈnɛθ deˈme/
-[ʀi‿jɐmˈbʀɔx komɐnˈdo kax vɐˈxɛl pɔːt ˈfʀajt sɐnˈdʀɪn | ma fɐˈlɔj mʊˈnɛː dɪˈme]
+[ʀi‿jɐmˈbʀɔx komɐnˈdo kax vɐˈxɛl pɔːt ˈfʀajt sɐnˈdʀɪn | ma fɐˈlɔj mʊˈnɛθ dɪˈme]
 
 -
 
@@ -227,14 +227,14 @@ King Ambrose required each ship to carry citrus fruits, but the cost was too hig
 
 14th Lexember
 
-boleð /boˈlɛθ/ [bʊˈlɛh] mushroom, porcini
+boleð /boˈlɛθ/ [bʊˈlɛθ] mushroom, porcini
 
 < Latin bōlētus “mushroom”. Can refer by extension to other objects with a similar shape.
 
 Infeliç, my sour poð noc boleð pascr, dec la lou support noc.
 Unfortunately, my sister cannot eat mushrooms as she is intolerant.
 /ˌɪnfeˈlɪts | mi ˈsuʀ pɔθ ˌnɔk boˈlɛθ paxʀ̩ | dɛk ˈla lu siˈpɔʀt nɔk/
-[ˌɪɱfɪˈlɪts | mi ˈsʊː pɔh ˈnɔg bʊˈlɛh paxɐ | dɛk ˈla lu sɪˈpɔːt nɔk]
+[ˌɪɱfɪˈlɪts | mi ˈsʊː pɔθ ˈnɔg bʊˈlɛθ paxɐ | dɛk ˈla lu sɪˈpɔːt nɔk]
 
 ##
 
@@ -247,7 +247,7 @@ formig se cavir /fɔʀˈmaj se kaˈvɪʀ/ [fɔːˈmaj se kɐˈvɪː] to have pin
 Ah, j'ay formig me caut – jo seray dormið sull'oc braç!
 Ow, I've got pins and needles – I must have slept on my arm!
 /ˈa | ʒe fɔʀˈmaj me ˈkot | ʒo seˈʀe dɔʀˈmɪθ silɔk ˈbʀats/
-[ˈa: | ʒe fɔːˈmaj mɪ ˈkɔt | ʒo sɪˈʀe dɔːˈmɪh silʊ ˈbʀats]
+[ˈa: | ʒe fɔːˈmaj mɪ ˈkɔt | ʒo sɪˈʀe dɔːˈmɪθ silʊ ˈbʀats]
 
 ##
 
@@ -271,31 +271,31 @@ nohas /noˈhaz/ [nʊˈxaz] (of economics) right-wing, conservative
 Stou y Duc coy l'eç nohas parmy sull'administraçon d'autortað may accarr.
 The Duke must stop the right-wing in his regime gaining more influence.
 /stu i ˈdɪk cɔj ˌlɛts noˈhaz paʀˈmi siladˌministʀaˈtsɔn ˌdotɔʀˈtaθ me aˈkaʀ/
-[stu i ˈdɪk cɔj ˌlɛs nʊˈxaz pɐːˈmi silɐdˌministʀɐˈtsɔn ˌdotɔːˈtah me ɐˈkɐː] 
+[stu i ˈdɪk cɔj ˌlɛs nʊˈxaz pɐːˈmi silɐdˌministʀɐˈtsɔn ˌdotɔːˈtaθ me ɐˈkɐː] 
 
 ##
 
-siemprað /sjɛmˈpʀaθ/ [sɪmˈpʀah] cheerful, content, in a good mood
+siemprað /sjɛmˈpʀaθ/ [sɪmˈpʀaθ] cheerful, content, in a good mood
 
 < past participle of siemprar “to be cheerful, to celebrate” (now only in certain dialects), from some variant of the salutation siempr! “always!”, traditionally said at feasts and other get-togethers.
 
 Ðe parmisrn nos entraum siemprað.
 They cheerfully let us come in.
-/ðe paʀˈmɪzrn noz enˈtʀom sjɛmˈpʀaθ/
-[ðe pɐːˈmɪzɐn noz ɪnˈtʀom sɪmˈpʀah]
+/ðe paʀˈmɪzrn nɔz enˈtʀom sjɛmˈpʀaθ/
+[ðe pɐːˈmɪzɐn nɔz ɪnˈtʀom sɪmˈpʀaθ]
 
 ##
 
 19th Lexember
 
-corrovað /ˌkoʀoˈvaθ/ [ˌkoʀʊˈvah] amateur, recruit, enthusiast, novice
+corrovað /ˌkoʀoˈvaθ/ [ˌkoʀʊˈvaθ] amateur, recruit, enthusiast, novice
 
 < from Middle Borlish corrouað “invitee, recruit”, past participle of corrouar “to invite, to recruit”, itself from Old Borlish coroar “to invite”, from Latin corrogō “I bring together”. Sense of “amateur, enthusiast” from 16C.
 
 Jo vel for un corrovað me nommar, mathem partenent.
 I'd only consider myself an amateur when it comes to maths.
 /ʒo ˈvɛl fɔʀ ɪn ˌkoʀoˈvaθ me noˈmaʀ | maˈθɛm ˌpaʀteˈnɛnt/
-[ʒʊ ˈvɛl fɔː‿ʀɪŋ ˌkoʀʊˈvah me nʊˈmɐː | mɐˈθɛm ˌpɐːtɪˈnɛn(t)]
+[ʒʊ ˈvɛl fɔː‿ʀɪŋ ˌkoʀʊˈvaθ me nʊˈmɐː | mɐˈθɛm ˌpɐːtɪˈnɛn(t)]
 
 ##
 
@@ -321,7 +321,7 @@ desir escapat /deˈzɪʀ ˌɛskaˈpat/ [dɪˈzɪː‿ˌʀɛskɐˈpat] desire for
 Sy maðr creye l'ig sy desir escapat sceus la coïr d'un marið trovar.
 Her mother believed her wanderlust might stop her finding a husband.
 /si ˈmaðʀ̩ kʀiˈje laj ˌsi deˈzɪʀ ˌɛskaˈpat ˈxawz la koˈjɪʀ dɪn maˈʀɪθ tʀoˈvaʀ/
-[sɪ ˈmaðɐ kʀɪˈje laj ˌsi dɪˈzɪː‿ˌʀɛskɐˈpat ˈxawz la kʊˈjɪː dɪm mɐˈʀɪh tʀʊˈvɐː]
+[sɪ ˈmaðɐ kʀɪˈje laj ˌsi dɪˈzɪː‿ˌʀɛskɐˈpat ˈxawz la kʊˈjɪː dɪm mɐˈʀɪθ tʀʊˈvɐː]
 
 ##
 
@@ -334,7 +334,7 @@ Caresm /kaˈʀɛzm̩/ [kɐˈʀɛzɐm] Lent, Lententide
 Jusc oy, Rom foy prohibið ig taisson sein paut durant Caresm.
 Hitherto, Rome had banned badger from being eaten in Lent.
 /ʒiˈxɔj | ˈʀɔm fɔj ˌpʀohiˈbɪθ aj teˈsɔn sin ˈpot diˈʀant kaˈʀɛzm̩/
-[ʒɪˈxɔj | ˈʀɔm fɔj ˌpʀohɪˈbɪh aj tɪˈsɔn sɪm ˈpot dɪˈʀaŋ kɐˈʀɛzɐm]
+[ʒɪˈxɔj | ˈʀɔm fɔj ˌpʀohɪˈbɪθ aj tɪˈsɔn sɪm ˈpot dɪˈʀaŋ kɐˈʀɛzɐm]
 
 ##
 
@@ -350,8 +350,8 @@ Featured  in the opera Ale in Fiamme “Wings Afire” (a retelling of the story
 
 Vos orreð viol cemtir moutessem, com dit, all'hour pre y lugnt.
 They say you will most often hear the graveyard fiddles the hour before dawn.
-/vo‿zoˈʀɛθ vjɔl tsɛmˈtɪʀ muˈtɛsɛm | kɔm ˈdɪt | aˈluʀ pʀe i ˈlajnt/
-[vo‿zʊˈʀɛh vɪˈjɔl tsɪnˈtɪː mʊˈtɛsɐm | kʊnˈdɪt | ɐˈlʊː pʀɛj ˈlajn(t)]
+/vɔz‿oˈʀɛθ vjɔl tsɛmˈtɪʀ muˈtɛsɛm | kɔm ˈdɪt | aˈluʀ pʀe i ˈlajnt/
+[vɔz‿ʊˈʀɛθ vɪˈjɔl tsɪnˈtɪː mʊˈtɛsɐm | kʊnˈdɪt | ɐˈlʊː pʀɛj ˈlajn(t)]
 
 ##
 
@@ -364,13 +364,13 @@ trevold /tʀeˈvɔld/ [tʀɪˈvɔld] novel, book, story
 Jo te pieð, dig mey nien den – jo n'ay deja y cart trevold leit dell'oc cougl.
 Please don't tell me anything – I've not yet read the fourth book in the series.
 /ˌʒo te ˈpjɛθ | ˈdaj mi ˈnjɛn dɛn | ʒo ˌne deˈʒa i ˌkaʀt tʀeˈvɔld ˈlit delɔk ˈkɔjl/
-[ʒʊtˈpjɛh | ˌdaj mi ˈnjɛn dɛn | ʒʊˈne dɪˈʒa ɪˈkɐːt tʀɪˈvɔld lɪt ˌdelʊˈkɔjl] 
+[ʒʊtˈpjɛθ | ˌdaj mi ˈnjɛn dɛn | ʒʊˈne dɪˈʒa ɪˈkɐːt tʀɪˈvɔld lɪt ˌdelʊˈkɔjl] 
 
 ##
 
 25th Lexember
 
-jonnovar zucarrað /ˌʒonoˈvaʀ zikaˈʀaθ/ [ˌʒonʊˈvɐː ˌzikɐˈʀah] candied butterflies
+jonnovar zucarrað /ˌʒonoˈvaʀ zikaˈʀaθ/ [ˌʒonʊˈvɐː ˌzikɐˈʀaθ] candied butterflies
 
 < first word from Old Borlish ȝenhovar and similar forms, from Old Welsh gwenhwyfar “white spirit”, possibly via an Old English form *ġenovare, though this is disputed. Equivalent to English names Guinevere, Jennifer. Second word the past participle of zucarrar “to sugar, to sweeten”, from zucar “sugar”, coming via Old Italian zuccharo from Arabic سُكَّر‎ (sukkar).
 
@@ -378,8 +378,8 @@ A type of sweet, shaped pastry spiced with cinnamon or nutmeg, traditionally in 
 
 Scan noc y jonnovar zucarrað ancour – nos despardreu ec fam.
 Don't bring out the candied butterflies yet – we'll ruin our appetites.
-/ˈxan nɔk i ˌʒonoˈvaʀ zikaˈʀaθ anˈkuʀ ‖ no ˌdɛspaʀˈdʀaw ɛk ˈfam/
-[ˈxan nɔk i ˌʒonʊˈvɐː ˌzikɐˈʀah ɐŋˈkʊː ‖ no ˌdɛspɐːˈdʀaw ɛg ˈfam]
+/ˈxan nɔk i ˌʒonoˈvaʀ zikaˈʀaθ anˈkuʀ ‖ nɔz ˌdɛspaʀˈdʀaw ɛk ˈfam/
+[ˈxan nɔk i ˌʒonʊˈvɐː ˌzikɐˈʀaθ ɐŋˈkʊː ‖ nɔz ˌdɛspɐːˈdʀaw ɛg ˈfam]
 
 ##
 
@@ -394,7 +394,7 @@ Refers to the first snowfall of the year (that is, on or after the first of Marc
 Y preu osc borallesc dy Gran Morenç a 1519 fis loy ne Damvað a mesur dy neyanç vert.
 The first Borlish victim of the 1519 Great Dying was in Damvað during the green snowfall.
 /i pʀaw ˈɔx ˌboʀaˈlɛx di ˈgʀan moˈʀɛnts a ˈmɪl tsɪnkˈtsɛnt noˈvɛts fɪz ˈlɔj ne damˈvaθ a meˈzɪʀ di niˈjants vɛʀt/
-[i pʀaw ˈʔɔx ˌboʀɐˈlɛh dɪ ˌgʀamːʊˈʀɛnts ɐ ˈmɪl tsɪŋˈksɛn nʊˈvɛts fɪz ˈlɔj ne dɐɱˈvah a mɪˈzɪː di nɪˈjants vɛːt]
+[i pʀaw ˈʔɔx ˌboʀɐˈlɛθ dɪ ˌgʀamːʊˈʀɛnts ɐ ˈmɪl tsɪŋˈksɛn nʊˈvɛts fɪz ˈlɔj ne dɐɱˈvaθ a mɪˈzɪː di nɪˈjants vɛːt]
 
 ##
 
@@ -408,8 +408,8 @@ Refers to the sleepy state one enters when one has eaten perhaps too much food.
 
 Jo dorme prell'hour un ; nos ayau tout stif jacent dy Fest Reveglon.
 I was asleep before one; we were all sleepily stuffed from the Christmas meal.
-/ˌʒo dɔʁˈme ˌpʁe luʀ ˈɪn | ˌno‿zɛˈjo tut ˈstɪf ʒaˈtsɛnt di ˈfɛst ˌʀeviˈlɔn/
-[ˌʒo dʊːˈme ˌpʀe lʊː‿ˈʀɪn | ˌno‿zɪˈjo tʊt ˈstɪf ʒɐˈtsɛn dɪ ˈfɛst ˌʀevɪˈlɔn]
+/ˌʒo dɔʁˈme ˌpʁe luʀ ˈɪn | ˌnɔz‿ɛˈjo tut ˈstɪf ʒaˈtsɛnt di ˈfɛst ˌʀeviˈlɔn/
+[ˌʒo dʊːˈme ˌpʀe lʊː‿ˈʀɪn | ˌnɔz‿ɪˈjo tʊt ˈstɪf ʒɐˈtsɛn dɪ ˈfɛst ˌʀevɪˈlɔn]
 
 ##
 
@@ -421,8 +421,8 @@ jeunar /ʒawˈnaʀ/ [ʒɐwˈnɐː] to fast, to not eat
 
 Nos som jeunant y jorn, ma colluïsc mey a masquet pos occas vars un grant quelt.
 We're fasting during the day, but come with me to mosque after sunset for a big dinner.
-/no ˈsɔm ʒawˈnant i ˈʒɔʀn | ma ˌkɔlaˈjɪx mi a masˈkwɛt pɔz oˈkaz vaʀz ɪn ˌgʀant ˈkwɛlt/
-[nʊ ˈsɔm ʒɐwˈnan‿tɪ ˈʒɔːn | ma ˌkɔlɐˈjɪç mi a mɐsˈkwɛt pɔz ʊˈkaz vɐːz ɪŋ ˌgʀant ˈkwɛlt]
+/nɔz ˈsɔm ʒawˈnant i ˈʒɔʀn | ma ˌkɔlaˈjɪx mi a masˈkwɛt pɔz oˈkaz vaʀz ɪn ˌgʀant ˈkwɛlt/
+[nɔz ˈsɔm ʒɐwˈnan‿tɪ ˈʒɔːn | ma ˌkɔlɐˈjɪç mi a mɐsˈkwɛt pɔz ʊˈkaz vɐːz ɪŋ ˌgʀant ˈkwɛlt]
 
 ##
 
@@ -445,10 +445,10 @@ gyr /ʒɪʀ/ [ʒɪː] orbit, circular motion
 
 < 16C, from Latin gȳrus “circle, circuit”, probably via French gyre; from Greek γῦρος (gûros) “circle, ring”. Predominantly in technical contexts and in translations of astronomical texts until the success of Elsebeth Sneider's Durgh'nen Shorzen Shouer (Through a Black Mirror) in 1795, and the ensuing decades-long fashion for voidtales*.
 
-Nos s'usareu l'ignifex posc y kenonaut arra dou gyr may complið.
+Nos s'usareu l'ignifer posc y kenonaut arra dou gyr may complið.
 We will run out of oxygen when the ship has completed two more orbits.
-/no no‿ˌzizaˈʀaw ˌlajniˈfɛks pɔx i ˌkenoˈnot aˈʀa du ˈʒɪʀ me kɔmˈplɪθ/
-[no nʊ‿ˌzizɐˈʀaw ˌlajnɪˈfɛks pɔx ɪ ˌkenʊˈnɔt ɐˈʀa du ˈʒɪː me kʊmˈplɪh]
+/nɔz nɔz‿ˌizaˈʀaw ˌlajniˈfɛʀ pɔx i ˌkenoˈnot aˈʀa du ˈʒɪʀ me kɔmˈplɪθ/
+[nɔz nɔz‿ˌizɐˈʀaw ˌlajnɪˈfɛː pɔx ɪ ˌkenʊˈnɔt ɐˈʀa du ˈʒɪː me kʊmˈplɪθ]
 
 *fiction set in space.
 
@@ -465,7 +465,7 @@ disq a CMM /ˈdɪsk a ˌtse ɛm ˈɛm/ [ˈdɪsk ɐ ˌtseʔɪˈmɛm] record, viny
 A tu lorry derran disq a CMM oïð : “Soll'Autr Stel” ?
 Have you heard their latest record “Beneath New Stars”?
 /ˌa ti lɔˈʀi deˈʀan ˈdɪsk a ˌtse ɛm ˈɛm oˈjɪθ | soˈlotʀ̩ ˈstɛl/
-[ˌati lʊˈʀi dɪˈʀan ˈdɪsk ɐ ˌtseʔɪˈmɛm ʊˈjɪh | sʊˈlotɐ ˈstɛl]
+[ˌati lʊˈʀi dɪˈʀan ˈdɪsk ɐ ˌtseʔɪˈmɛm ʊˈjɪθ | sʊˈlotɐ ˈstɛl]
 
 *polyvinyl chloride (PVC).
 **ethene.
@@ -488,7 +488,7 @@ I shook my coat in front of the fire so that it might dry out a bit.
 
 Mondifex 2020 - 2m Janver
 
-Ambrose¹ III (17 March 1435 - 29 February 1518) was king of Vascony from 1456 until his death, making him the longest ruler in Vascon history. He rose to the throne with the country at its greatest extent during his reign: from Bordew in the north to Port Calè in the south, although in practice Vascon rule barely reached as far as Braga.
+Ambrose¹ III (17 March 1435 - 29 February 1518) was king of Vascony from 1456 until his death, making him the longest ruler in Vascon history. He rose to the throne with the country at its greatest extent during his reign: from Bordew in the north to Calè in the south, although in practice Vascon rule barely reached as far as Braga.
 
 King Ambrose III pushed for naval development, establishing the New Navarre Enterprise in 1458. He aimed to capitalise on Vascon supremacy in the fishing trade, trading cod from Dunclothe and Valland throughout the Middlesea. And of course, it was just such a ship that landed on Mendevan² shores in 1471 and introduced Eurasia to the Novomund.
 
@@ -510,7 +510,7 @@ japot /ʒaˈpɔt/ gap, break, opening
 
 Le vos menara an japot ny mur oyon j'ay un livr scos.
 He will take you to a gap in the wall where I have hidden a book.
-/le vo ˌmenaˈʀa an ʒaˈpɔt ni ˈmɪʀ oˈjɔn ʒe ɪn ˈlivʀ̩ xɔz/
+/le vɔz ˌmenaˈʀa an ʒaˈpɔt ni ˈmɪʀ oˈjɔn ʒe ɪn ˈlivʀ̩ xɔz/
 
 ##
 
@@ -551,7 +551,7 @@ vain /ven/ wrist, cuff; (in a book) binding
 
 Y vain ag scuir stan sancant posc nos laiscaurn y traf n'eramn.
 The boy's wrists were bloody when we took off his handcuffs.
-/i ˈven ɛj ˈxajʀ̩ stan sanˈkant pɔx no leˈxoʀn̩ i ˈtʀaf neˈʀamn̩/
+/i ˈven ɛj ˈxajʀ̩ stan sanˈkant pɔx nɔz leˈxoʀn̩ i ˈtʀaf neˈʀamn̩/
 
 ##
 
@@ -660,7 +660,7 @@ also apart gournanç out of control, broken down, out of order
 
 Com instroið vos l'ec studiant n'alcun gournanç ayent nell'oc schol ?
 How can you teach these students if the school has no control over them?
-/ˈkɔm ɪnˈstʀɔjθ vo ˌlɛk stiˈdjant nalˈkɪn guʀˈnants ɛˈjɛnt ˌnelɔk ˈskɔl/
+/ˈkɔm ɪnˈstʀɔjθ vɔz ˌlɛk stiˈdjant nalˈkɪn guʀˈnants ɛˈjɛnt ˌnelɔk ˈskɔl/
 
 ##
 
@@ -711,7 +711,7 @@ ___
 
 18th Sep: Did not make port at Bournmouth. Cannonfire and conflagration even in the harbour. Will resupply instead at Honeflower.
 
-- logbook 1492 for the myton [4] “San Tomé”, en route from Cale to Damvath.
+- logbook 1492 for the myton [4] “San Tomé”, en route from Calè to Damvath.
 
 ___
 
@@ -837,7 +837,7 @@ clojon /kloˈʒɔn/ hedge, hedgerow, shrubbery
 
 Nos fayau l'ec jognt entr y clojon, apart vijon dy majon.
 We would meet betwen the hedgerows, out of sight of the house.
-/no fɛˈjo lɛk ˈʒɔjnt ˈɛntʀ i kloˈʒɔn | aˈpaʀt viˈʒɔn di maˈʒon/
+/nɔz fɛˈjo lɛk ˈʒɔjnt ˈɛntʀ i kloˈʒɔn | aˈpaʀt viˈʒɔn di maˈʒon/
 
 ##
 
@@ -936,7 +936,7 @@ visar /viˈzaʀ/ to aim at, to target, to point a weapon at
 
 “Jo vos ableg dell'oc païs,” dis y duc, me visant con sull'arbalest.
 “I banish you from these lands,” said the duke, aiming his crossbow at me.
-/ˌʒo vo‿zaˈblɛg deˌlɔk pɛˈjɪz | dɪz i ˈdɪk | me viˈzant kɔn siˌlaʁbaˈlɛst/
+/ˌʒo vɔz‿aˈblɛg deˌlɔk pɛˈjɪz | dɪz i ˈdɪk | me viˈzant kɔn siˌlaʁbaˈlɛst/
 
 ##
 
@@ -1040,7 +1040,7 @@ Jo pieð ig vossell'ivan foln noc mell'ongr a pie.
 I ask that your children don't step on my toes.
 /ʒo ˈpjɛθ aj vɔˌstʀeliˈvan ˈfoln̩ ˌnɔk meˈlɔngʀ̩ a ˌpje/
 
-ongulað /ˌɔngiˈlaθ/ [ˌɔŋgɪˈlah] hooved animal, ungulate
+ongulað /ˌɔngiˈlaθ/ [ˌɔŋgɪˈlaθ] hooved animal, ungulate
 
 < late 17C, borrowed from Latin ungulātus “having hooves or claws” with influence from ongr “hoof”, or perhaps via French ongulé with the same meaning and influenced by French ongle. The Latin from ungula “claw, hoof” plus the adjectival derivation -ātus. First used as a noun in Borlish in Jan Prestr's 1780 work Classifaction of the Child-bearing Beasts.
 
@@ -1054,7 +1054,7 @@ nagl /nɛjl/ [ˈnɛjl] peg, dowel
 
 Un ellips es y form traçað n'un cort boucr a dou nagl vardið tis.
 An ellipse is the shape made by a pen in a taut loop attached to two pegs.
-/ɪn elɪps ɛz y fɔʀm tʀatsaθ nɪn kɔʀt bucʀ̩ a du nɛjl vaʀdið tɪz/
+/ɪn elɪps ɛz y fɔʀm tʀatsaθ nɪn kɔʀt bucʀ̩ a du nɛjl vaʀdiθ tɪz/
 
 onyx /oˈnɪks/ [ʊˈniks] onyx (gemstone), scallop (species of mussel), variety of pasta in the shape of a shell
 
@@ -1147,9 +1147,9 @@ Fal jo t'instroy l'enter fondamen, pre tu attent uncos novel.
 I must teach you the basics before you try something new.
 /ˈfal ʒo tɪnˈstʀɔj lɛnˈtɛʀ ˌfɔndaˈmɛn | ˈpʀe tu aˈtɛnt ɪnˈkɔz noˈvɛl/
 
-Y fondamen corpore n'aug son aquifex eð ignifex.
+Y fondamen corpore n'aug son aquifer eð ignifer.
 The elements found in water are hydrogen and oxygen.
-/i ˌfɔndaˈmɛn ˌkɔʀpoˈʀe ˈnoj sɔn ˌakwiˈfɛks eθ ˌajniˈfɛks/
+/i ˌfɔndaˈmɛn ˌkɔʀpoˈʀe ˈnoj sɔn ˌakwiˈfɛʀ eθ ˌajniˈfɛʀ/
 
 ##
 
@@ -1165,9 +1165,9 @@ Fal jo t'instroy l'enter fondamen, pre tu attent uncos novel.
 I must teach you the basics before you try something new.
 /ˈfal ʒo tɪnˈstʀɔj lɛnˈtɛʀ ˌfɔndaˈmɛn | ˈpʀe tu aˈtɛnt ɪnˈkɔz noˈvɛl/
 
-Y fondamen corpore n'aug son aquifex eð ignifex.
+Y fondamen corpore n'aug son aquifer eð ignifer.
 The elements found in water are hydrogen and oxygen.
-/i ˌfɔndaˈmɛn ˌkɔʀpoˈʀe ˈnoj sɔn ˌakwiˈfɛks eθ ˌajniˈfɛks/
+/i ˌfɔndaˈmɛn ˌkɔʀpoˈʀe ˈnoj sɔn ˌakwiˈfɛʀ eθ ˌajniˈfɛʀ/
 
 generally-proven
 
@@ -1188,12 +1188,12 @@ brunstan - brimstone [1] (from Old English brynstān “sulfur, lit. burn-stone�
 
 Aer: / Airs: [2]
 
-aquifex - aquifex [3], from Scholastic Latin aquifex “water-maker”.
+aquifer - aquifer [3], from Scholastic Latin aquifer “water-bearer”.
 coronal - coronal [4], from Latin corōnālis “of the crown”, referring to the corona of the Sun, where it was first detected.
 
-ignifex - ignifex [5], from S. Latin īgnifex “fire-maker”.
+ignifer - ignifer [5], from S. Latin īgnifer “fire-bearer”.
 
-muria - muria [6], from Latin muria “brine, salt liquor”, via muriatic acid.
+murin - murine [6], from S. Latin murīnus “briny”, from muria “brine, salt liquor”.
 
 xanthal - xanthal [7], from Ancient Greek ξᾰνθός (xanthós) “yellow, golden”, with ending by analogy with coronal.
 
@@ -1241,15 +1241,15 @@ Vin ty reyaum, advin ty grað
 cossy ne tar e ne ciel.
 /koˈsi ne ˈtaʀ e ne ˈtsjɛl/
 Don nos l'oc jorn nossy pan cottidian
-/ˈdɔn no lɔk ˈʒɔʀn ˈnɔstʀ‿i ˈpan ˌkotiˈdjan/
+/ˈdɔn nɔz lɔk ˈʒɔʀn ˈnɔstʀ‿i ˈpan ˌkotiˈdjan/
 e pardon nos nossy deut*
-/a paʀˈdɔn no ˈnɔstʀ‿i ˈdawt/
+/a paʀˈdɔn nɔz ˈnɔstʀ‿i ˈdawt/
 com nos lou pardau nos deyent.
-/kɔm ˈno lu paʀˈdo no diˈjɛnt/
+/kɔm ˈnɔz lu paʀˈdo nɔz diˈjɛnt/
 E dug nos noc vars tentaçon
-/e ˈdaj no ˈnɔk vaʀz ˌtɛntaˈtsɔn/
+/e ˈdaj nɔz ˈnɔk vaʀz ˌtɛntaˈtsɔn/
 ma descaðen nos de mal.
-/pi ˌdɛskaˈðɛn no de ˈmal/
+/pi ˌdɛskaˈðɛn nɔz de ˈmal/
 
 The doxology appears in most mainstream Borland churches:
 
@@ -1275,7 +1275,7 @@ see also kes de sauð goat's cheese
 
 Nos eum tras y camp, genoil dessou parmy sauð e lorrell'agnel.
 We crossed the field, knee-deep in ewes and their lambs.
-/no‿ˈzaum ˌtʀaz i ˈkamp | ʒeˈnɔjl deˈsu ˌpaʀmi ˈsoθ e ˌlɔ.ʀɛ.lɛjˈnɛl/
+/nɔz‿ˈaum ˌtʀaz i ˈkamp | ʒeˈnɔjl deˈsu ˌpaʀmi ˈsoθ e ˌlɔ.ʀɛ.lɛjˈnɛl/
 
 ##
 
@@ -1488,7 +1488,7 @@ affis /aˈfɪz/ tip, gratuity, service fee
 
 Nos parsoloim y quelt e laiscaum un affis munfiant.
 We paid for our dinner and left a generous tip.
-/no ˌpaʀsoˈlɔjm i ˈkwɛlt ˌe leˈxom ˌɪn aˈfɪz mɪnˈfjant/
+/nɔz ˌpaʀsoˈlɔjm i ˈkwɛlt ˌe leˈxom ˌɪn aˈfɪz mɪnˈfjant/
 
 ##
 
@@ -1584,7 +1584,7 @@ also fast, rapid, energetic
 < 10C, partly from past participle of verb ravir “to want intensely, to charm, to snare”, itself (with a conjugation shift) from Latin rapiō, raptus “I abduct, I rape”. Other senses originally from Latin rapidus “quick, swift” (which in fact is also from rapiō with the adjectival ending -idus), via a postulated Late Latin form *rabdus.
 
 Vusceu y quen sey raudessem com vos ayað ig declarað.
-/vɪˈxaw i ˈkwɛn si ʀoˈdɛsɛm ˈkɔm vo‿ˈzɛθ aj ˌdeklaˈʀaθ/
+/vɪˈxaw i ˈkwɛn si ʀoˈdɛsɛm ˈkɔm vɔz‿ˈɛθ aj ˌdeklaˈʀaθ/
 Let's hope the queen is as delighted as you said she'd be.
 
 ##
@@ -1653,7 +1653,7 @@ condensar /ˌkɔn.dɛnˈsaʀ/ [ˌkɔn.dɪnˈzɐː] to concentrate, to press toge
 < 1610s, borrowed from French condenser, from Latin condēnsō “I make dense, I compress”. Also “to consolidate, to bring close together” from 1640s, and more generally “to strengthen, to intensify” from early 18C.
 
 Nos faldra y soldart condensar vars l'oc haut forcul.
-/no falˈdʀa i solˈdaʀt ˌkɔn.dɛnˈsaʀ vaʀz lɔk ˈhot fɔʀˈkɪl/
+/nɔz falˈdʀa i solˈdaʀt ˌkɔn.dɛnˈsaʀ vaʀz lɔk ˈhot fɔʀˈkɪl/
 We will need to concentrate our forces at this mountain pass.
 
 ##
@@ -1755,7 +1755,7 @@ communeyar /koˌminiˈjaʀ/ [ˌkomɪˈnjɐː] to communicate, to impart
 < 13C, a semi-learned borrowing from Latin commūnicō “I share, I participate”, modelled after other words in -eyar such as despleyar < displicō “I scatter”. Meaning “to pass on, to transmit” from 17C; also for long-distance transmission since 1809.
 
 Attendr a y perigl ac vos communeyar es enter inutr.
-/aˈtɛndʀ‿a i peˈʀajl ak vo koˌminiˈjaʀ ɛz ɛnˈtɛʀ iˈnitʀ̩/
+/aˈtɛndʀ‿a i peˈʀajl ak vɔz koˌminiˈjaʀ ɛz ɛnˈtɛʀ iˈnitʀ̩/
 It's useless to try and get you to see how dangerous this is. 
 
 ##
@@ -1818,7 +1818,7 @@ Sevent vos posseð vayar lontan aðief por plu savir repaðrir.
 
 Next time you might wander so far that you can't get back.
 
-/seˈvɛnt vo poˈsɛθ vɛˈjaʀ lɔnˈtan pɔʁ ˌnɔk saˈvɪʀ ˌʀe.paðˈʀiʀ/
+/seˈvɛnt vɔz poˈsɛθ vɛˈjaʀ lɔnˈtan pɔʁ ˌnɔk saˈvɪʀ ˌʀe.paðˈʀiʀ/
 
 ##
 
@@ -1868,7 +1868,7 @@ Nos entraum ne Rhodos najant, y grant pigl eramn nos parlocant.
 
 We sailed into Rhodes, the great bronze legs on either side of us.
 
-/no‿ɛnˈtʀom ne ʀoˈdoz naˈʒant | i gʀant ˈpajl eˈʀamn̩ no ˌpaʀloˈkant/
+/nɔz‿ɛnˈtʀom ne ʀoˈdoz naˈʒant | i gʀant ˈpajl eˈʀamn̩ nɔz ˌpaʀloˈkant/
 
 ##
 
@@ -2086,7 +2086,7 @@ Se pos vos souprendr ig vray j'occis noc.
 
 It may surprise you to learn that I'm not dead.
 
-/se ˈpɔz vo suˈpʀɛn.dʀ‿aj vʀe ʒɔkˈtsɪz nɔk/
+/se ˈpɔz vɔz suˈpʀɛn.dʀ‿aj vʀe ʒɔkˈtsɪz nɔk/
 
 ##
 
@@ -2140,7 +2140,7 @@ s'eurar /sawˈʀaʀ/ [sɐwˈʀaː] to get drunk, to indulge
 
     The parents were out so we all got a bit drunk, I suppose.
 
-    /lɛts ˈaldʀ‿ɛ.ʀn̩ paʀˈtɪθ | dɔnk ˈno sawˈʀom in ˈpɔj | ˌʒo fiˈgɪʀ/
+    /lɛts ˈaldʀ‿ɛ.ʀn̩ paʀˈtɪθ | dɔnk ˈnɔz sawˈʀom in ˈpɔj | ˌʒo fiˈgɪʀ/
 
 ##
 
@@ -2174,8 +2174,8 @@ The above map approximates the conditions in Spain shortly after the Aragonese c
         other mpcs Carcasso, Mount Peller
     Kingdom of Portingale
         ruled by Eustace II (Eustaquio), crowned 1151 N
-        court held in Port Cale
-        other mpcs Lisbon, Corunna
+        court held in Calè
+        other mpcs Lisbon, the Groin
     Kingdom of Barcelon
         ruled by Martha II (Marta), crowned 1186 N
         court held in Barcelon
@@ -2213,7 +2213,7 @@ also noðriçar /ˌnɔð.ʀiˈtsaʀ/ [ˌnɔ.ʀɪˈtsɐː] to babysit, to nurse, 
 
     Manuel will need a nanny while we spend the season in Cordin.
 
-    /falˈdʀa nɔðˈʀits a maˈnjɛl tanˈdɪk no ˈfem meˈle a kɔʀˈdɪn/
+    /falˈdʀa nɔðˈʀits a maˈnjɛl tanˈdɪk nɔz ˈfem meˈle a kɔʀˈdɪn/
 
 ##
 
@@ -2502,7 +2502,7 @@ also as a noun: proxy, steward
 
     You know you'll have to steward the whole house from Monday.
 
-    /ˌvo saˈvɛθ diˈjɪʀ viˈkɛʀ pɔn.dʀ̩ a toˈlɔk maˈʒɔn dɛz ʒe ˈlɪn/
+    /ˌvɔz saˈvɛθ diˈjɪʀ viˈkɛʀ pɔn.dʀ̩ a toˈlɔk maˈʒɔn dɛz ʒe ˈlɪn/
 
 ##
 
@@ -2556,7 +2556,7 @@ Salt the strips of fish and push them into the sauce. Cover the pan and leave fo
 
 23m Avril
 
-slognað /slɔjˈnaθ/ [zlʊjˈnah] remote, unlikely, distant
+slognað /slɔjˈnaθ/ [zlʊjˈnaθ] remote, unlikely, distant
 
 < past participle of slognar “to recede, to distance, to move away”, via Old Borlish isloȝnar from Vulgar Latin exlongō, with the same meaning. The Latin is a late derivation from longē “far off”. Nowadays usually either meaning “distant in time” (the spatial sense mostly reserved by lontan) or else the metaphorical “unlikely”, which is first attested 18C.
 
@@ -2564,7 +2564,7 @@ slognað /slɔjˈnaθ/ [zlʊjˈnah] remote, unlikely, distant
 
     I will stay by your side, no matter how unlikely it is that we'll get our happy ending.
 
-    /slɔjˈnaθ ˌko.moˈxɔn aj no ˌpaʀ.vɛnˈdʀaw aˈlɛ.jʀ̩ veˈxo.jʀ.nɪl | ʒo ˈvɪl te ˌko.laˈjɪʀ/
+    /slɔjˈnaθ ˌko.moˈxɔn aj nɔz ˌpaʀ.vɛnˈdʀaw aˈlɛ.jʀ̩ veˈxo.jʀ.nɪl | ʒo ˈvɪl te ˌko.laˈjɪʀ/
 
 ##
 
@@ -2580,7 +2580,7 @@ also to collide (without bouncing)
 
     We could hear footsteps thumping up the stairs outside.
 
-    /no‿zoˈjaw aj paz kwiˈnan e xaˈnen y ˈxɛjl tʀaz ˈpɔʀt/
+    /nɔz‿oˈjaw aj paz kwiˈnan e xaˈnen y ˈxɛjl tʀaz ˈpɔʀt/
 
 ##
 
@@ -2650,7 +2650,7 @@ Novomondan /ˌno.vo.mɔnˈdan/ Novomundane, of the New World
 
 Oy veim nos par spegl n'oscurtað ; la cossy verreu nos visaç a visaç. Oy connosc jo ne part ; la cossy lo connoscray jo com so jo connuð.
 
-/ɔj ˈvim no paʀ ˈspil no.xɪʀˈtaθ | la koˈsi veˌʀaw no viˈzats a viˈzats ‖ ɔj koˈnɔx ʒo ne ˈpaʀt | la koˈsi lo ˌko.noˈxʀe ʒo kɔm ˈso ʒo koˈnɪθ/
+/ɔj ˈvim nɔz paʀ ˈspil no.xɪʀˈtaθ | la koˈsi veˌʀaw nɔz viˈzats a viˈzats ‖ ɔj koˈnɔx ʒo ne ˈpaʀt | la koˈsi lo ˌko.noˈxʀe ʒo kɔm ˈso ʒo koˈnɪθ/
 
 Thogh seeth we now as by a black mirre, yet shalth we ben in sight yathre. Thogh know I now but by deals, yet shall I know all as am I knoun to God.
 
@@ -2680,7 +2680,7 @@ in essence, antonym of exuberant, loud, indulgent
 
     If you're too shy to dance, at least talk to somebody!
 
-    /ða vo seˈʀɛθ ozˈnats deˈme pɔʀ fʀaˈjaʀ | faˈtsaθ koˈlɔk/
+    /ða vɔz seˈʀɛθ ozˈnats deˈme pɔʀ fʀaˈjaʀ | faˈtsaθ koˈlɔk/
 
 ##
 
@@ -2748,7 +2748,7 @@ also beautiful person
 
     Did you find the hole through which those foxes were breaking in?
 
-    /ɛθ ˈvo i ʒaˈpɔt tʀoˈvaθ la ˌi.tsi vɔʀˈpi ˌi.ʀoˈmɛn aˈpaʀ/
+    /ɛθ ˈvɔz i ʒaˈpɔt tʀoˈvaθ la ˌi.tsi vɔʀˈpi ˌi.ʀoˈmɛn aˈpaʀ/
 
 ##
 
@@ -2814,7 +2814,7 @@ cortisment /ˌkɔʀ.tɪsˈmɛnt/ [ˌkɔː.tɪzˈmɛn(t)] courtship, dating
 
     You need six months, or even a year, for an entirely proper courtship.
 
-    /vo ˈfal sij ˈmɔnθ | bɛn ɪn aˈnaθ meˈðɛz | pɔʀ ˌkoʀ.tɪsˈmɛnt i.doˈne/ 
+    /vɔz ˈfal sij ˈmɔnθ | bɛn ɪn aˈnaθ meˈðɛz | pɔʀ ˌkoʀ.tɪsˈmɛnt i.doˈne/ 
 
 ##
 
@@ -2864,7 +2864,7 @@ mesveir /mɛsˈviʀ/ [mɪzˈvi.jɐ] to miss, to ignore, to not see, to be incorr
 
     Wear a big hat or we won't see you in the crowd.
 
-    /ˈpɔʀt ɪn ˈgʀant kaˈpɛl bɛn ˈno te ˌmɛs.veˈʀaw ne.loˈkum/
+    /ˈpɔʀt ɪn ˈgʀant kaˈpɛl bɛn ˈnɔz te ˌmɛs.veˈʀaw ne.loˈkum/
 
 ##
 
@@ -2964,7 +2964,7 @@ apprestment /ˌa.pʀɛstˈmɛnt/ [ˌa.pʀɪsˈmɛn(t)] preparation, planning, ar
 
     Perhaps it is better you not know how billrod is prepared.
 
-    /paʀˈkants ˈɔ.tɛm seˈʀa vo‿ˌzaj.noˈʀɛθ ˌla.pʀɛstˈmɛnt de bɪlˈʀɔd/
+    /paʀˈkants ˈɔ.tɛm seˈʀa vɔz‿ˌaj.noˈʀɛθ ˌla.pʀɛstˈmɛnt de bɪlˈʀɔd/
 
 ##
 
@@ -3211,7 +3211,7 @@ porrujon /ˌpo.ʀiˈʒɔn/ balcony, mezzanine
 
     For one with an east-facing balcony, you'll need to spend more.
 
-    /poˈlɪn ant ˌpoʀiˈʒɔn vaʀz ˈost vo falˈdʀa moˈnɛθ me ˈspɛn.dʀ̩/
+    /poˈlɪn ant ˌpoʀiˈʒɔn vaʀz ˈost vɔz falˈdʀa moˈnɛθ me ˈspɛn.dʀ̩/
 
 ##
 
@@ -3295,7 +3295,7 @@ Good evening, brother! My husband is hosting a evening sorty this weekend; are y
 
 1r Jugn
 
-febiltað /ˌfe.bɪlˈtaθ/ [ˌfe.bɪlˈtah] weakness, feebleness, infirmity
+febiltað /ˌfe.bɪlˈtaθ/ [ˌfe.bɪlˈtaθ] weakness, feebleness, infirmity
 
 < 10C, nominal derivation from Old Borlish feble “weak” (modern Boral febr), itself from Vulgar Latin fēbilis “lamentable, fearful”, a dissimilated form of Latin flēbilis which has the same meaning. Possibly directly from a Latin nominal *flēbilitās, but this is unattested.
 
@@ -3463,7 +3463,7 @@ surcair /sɪʀˈkɛʀ/ [sɪːˈkɛː] to end up, to turn out, to transpire
 
     Keep up this reckless behaviour and you'll end up dead.
 
-    /ne lɔk ˈvɪθ ˌte.meˈʀɛʀ ˌpaʀ.maˈnɛnt vo ˌsɪʀ.kaˈʀɛθ mɔʀt/
+    /ne lɔk ˈvɪθ ˌte.meˈʀɛʀ ˌpaʀ.maˈnɛnt vɔz ˌsɪʀ.kaˈʀɛθ mɔʀt/
 
 ##
 
@@ -3579,7 +3579,7 @@ in formal writing to shun, to not acknowledge
 
     Are you scared they'll fire you if you refuse?
 
-    /hoˈʀɛθ vo ðe ˈvɛ.ln̩ ˌvo dɛsˈmɛ.tʀ̩  ða ˈvo lu ˌʀe.fiˈzaθ/
+    /hoˈʀɛθ vɔz ðe ˈvɛ.ln̩ ˌvɔz dɛsˈmɛ.tʀ̩  ða ˈvɔz lu ˌʀe.fiˈzaθ/
 
 ##
 
@@ -3623,7 +3623,7 @@ also massoir /maˈsɔjʀ/ [mɐˈsɔjɐ] jawbone, jawline
 
     We sat on a mat and watched the cows chewing grass.
 
-    /no‿ˌza.siˈjawm sɪʀ taˈpɛts e sgaʀˈdom lɛts ˈbu ˌaʀp maˈsant/
+    /nɔz‿ˌa.siˈjawm sɪʀ taˈpɛts e sgaʀˈdom lɛts ˈbu ˌaʀp maˈsant/
 
 -
 
@@ -3701,7 +3701,7 @@ loitar /lɔjˈtɑʀ/ [lʊjˈtɐː] to rent out, to let, to lease
 
     Before you decide, you can rent out the pub to me.
 
-    /pʀe deˈtsi.dʀ̩ | vo ˈpuθ i ˈtaʀn me lɔjˈtaʀ/
+    /pʀe deˈtsi.dʀ̩ | vɔz ˈpuθ i ˈtaʀn me lɔjˈtaʀ/
 
 ##
 
@@ -3739,7 +3739,7 @@ mettr a regest /ˈmɛt.tʀ‿a ʀeˈʒɛst/ to document, to register, to record
 
     We must document everything we see.
 
-    /no diˈjaw ˈtut no.xɔn ˈvɪz ˈmɛt.tʀ‿a ʀeˈʒɛst/ 
+    /nɔz diˈjaw ˈtut no.xɔn ˈvɪz ˈmɛt.tʀ‿a ʀeˈʒɛst/ 
 
 ##
 
@@ -3795,7 +3795,7 @@ stikettar /ˌsti.keˈtaʀ/ [ˌsti.kɪˈtɐː] to label, to tag, to annotate
 
     Label this tree diagram with the correct chemical elements.
 
-    /ˌsti.keˈtɛð lɔk fiˈgɪʀ ʀanˈxɛl kɔn i ˈbɔn ˌfɔn.daˈmɛn ˌkɔʀ.poˈʀe/
+    /ˌsti.keˈtɛθ lɔk fiˈgɪʀ ʀanˈxɛl kɔn i ˈbɔn ˌfɔn.daˈmɛn ˌkɔʀ.poˈʀe/
 
 ##
 
@@ -3811,7 +3811,7 @@ largeç /laʀˈgɛts/ a large quantity, much, plenty
 
     There is plenty of room in this bed for us both to sleep in it.
 
-    /lɔk ˈkwɪl a laʀˈgɛts de ˈʀum la poˈʀaw no ˈdu dɔʀˈmɪʀ aˈfɔnt/
+    /lɔk ˈkwɪl a laʀˈgɛts de ˈʀum la poˈʀaw nɔz ˈdu dɔʀˈmɪʀ aˈfɔnt/
 
 ##
 
@@ -3850,7 +3850,7 @@ and par surcresc in addition, moreover, furthermore (from 16C, probably influenc
 
     Moreover, on Saturday we can eat all the leftovers.
 
-    /ˌpaʀ sɪʀˈkʀɛx | ʒe ˈsam.bɐθ ˌno poˈʀaw toˌð‿i sɪʀˈkʀɛ.xɛnt ˈpa.xʀ̩/
+    /ˌpaʀ sɪʀˈkʀɛx | ʒe ˈsam.bɐθ ˌnɔz poˈʀaw toˌð‿i sɪʀˈkʀɛ.xɛnt ˈpa.xʀ̩/
 
 ##
 
@@ -3922,7 +3922,7 @@ interrogment /ɪnˌte.ʀɔgˈmɛnt/ research, consultation, self-education
 
     The Department of Computing will give you a four-year research grant.
 
-    /i ˌmi.niˈstɛʀ a deˈfaz ˌa.ʀɪθˈmat vo daˈʀa bɔʀz ɪnˌte.ʀɔgˈmɛnt lɛk ˌkatʀ‿aˈnaθ/
+    /i ˌmi.niˈstɛʀ a deˈfaz ˌa.ʀɪθˈmat vɔz daˈʀa bɔʀz ɪnˌte.ʀɔgˈmɛnt lɛk ˌkatʀ‿aˈnaθ/
 
 ##
 
@@ -3946,7 +3946,7 @@ also simply tellard, esp since late 19C
 
     You must remember, the Map is not the Territory.
 
-    /vo diˈjɛθ teˈnɪʀ aˌli.deˈa | i ˈtaʀ nɛz i teˈlaʀd/
+    /vɔz diˈjɛθ teˈnɪʀ aˌli.deˈa | i ˈtaʀ nɛz i teˈlaʀd/
 
 ##
 
@@ -3998,13 +3998,13 @@ relicquat /ˌʀe.liˈkwat/ museum, antiquary, collection of old things
 
     You mustn't run inside the museum!
 
-    /vo diˈjɛθ nɔk koˈʀɪʀ ni ˌʀe.liˈkwat/
+    /vɔz diˈjɛθ nɔk koˈʀɪʀ ni ˌʀe.liˈkwat/
 
 ##
 
 11m Juglot
 
-camin cadarað /kaˈmɪn ˌka.daˈʀaθ/ [kɐˈmɪn ˌka.dɐˈʀah] primrose path, easy life, life of hedonism, the road to hell
+camin cadarað /kaˈmɪn ˌka.daˈʀaθ/ [kɐˈmɪn ˌka.dɐˈʀaθ] primrose path, easy life, life of hedonism, the road to hell
 
 that is, a deceptively easy or appealing decision of series of decisions, which however lead one astray or to damnation—especially choices offered by a malevolent actor
 
@@ -4207,7 +4207,7 @@ com balanç /ˈkɔm baˈlants/ [ˌkɔm.bɐˈlãs] in return, as recompense, in 
 
     You cannot ask that I grant you land for nothing in return.
 
-    /vo puθ ˈnɔk peˈðɪʀ ʒo vo‿zaˈðil lɔn ˈʀjɛn kɔm baˈlants/
+    /vɔz puθ ˈnɔk peˈðɪʀ ʒo vɔz‿aˈðil lɔn ˈʀjɛn kɔm baˈlants/
 
 ##
 
@@ -4315,7 +4315,7 @@ pommat /poˈmat/ [pʊˈmat] ointment, unction, salve
 
     Val nos landreu y ferið e soulor mettreu un pommat contr zoia dessur.
 
-    /ˈval no lanˈdʀaw i feˈʀɪθ e suˈlɔʀ meˈtʀaw ɪn poˈmat ˈkɔn.tʀ zoˈja deˈsɪʀ/
+    /ˈval nɔz lanˈdʀaw i feˈʀɪθ e suˈlɔʀ meˈtʀaw ɪn poˈmat ˈkɔn.tʀ zoˈja deˈsɪʀ/
 
     We should wash the wound and then apply an anti-bacterial salve to it.
 
@@ -4363,7 +4363,7 @@ svoccar /svoˈkaʀ/ [zvʊˈkɐː] bring up, mention, remind (sb) of
 
     Why did he get angry when you brought it up?
 
-    /ˌka.ʀaˈtsɔn kaˈvaw le ˈʀoj kant ˈvo lo svoˈko/
+    /ˌka.ʀaˈtsɔn kaˈvaw le ˈʀoj kant ˈvɔz lo svoˈko/
 
 ##
 
@@ -4379,7 +4379,7 @@ in particular, y vertað suraðoir to exaggerate the truth
 
     We cannot overstate the importance of this battle.
 
-    /no ˈpum nɔk y ˈgʀa ˌsi.ʀaˈðɔjʀ deˈlɔk kɔmˈbat/
+    /nɔz ˈpum nɔk y ˈgʀa ˌsi.ʀaˈðɔjʀ deˈlɔk kɔmˈbat/
 
 ##
 
@@ -4409,7 +4409,7 @@ davarn /daˈvaʀn/ [dɐˈvɐːn] resort, grand hotel
 
     Nos n'eu redon aðief por semman passar n'untal davarn.
 
-    /no ˈnaw ʀeˈdɔn aˈðjɛf pɔʀ seˈman paˈsaʀ nɪnˈtal daˈvaʀn/
+    /nɔz ˈnaw ʀeˈdɔn aˈðjɛf pɔʀ seˈman paˈsaʀ nɪnˈtal daˈvaʀn/
 
     We don't have enough money on hand to stay in a hotel like that.
 
@@ -4815,7 +4815,7 @@ coul tar /kul taʀ/ [kuː tɐː] landslide, rockslide, avalanche (both literally
 
 28m Aost
 
-cim forgað /ˈtsɪm fɔʀˈgaθ/ [ˌtsɪɱ.fʊːˈgah] seasoned expert, person well-versed in their field
+cim forgað /ˈtsɪm fɔʀˈgaθ/ [ˌtsɪɱ.fʊːˈgaθ] seasoned expert, person well-versed in their field
 
 > 18C, literally “forged top”, where here cim “top, point, cap” uses an archaic sense of “expert, authority”, the word coming from Latin cȳma “sprout (as of cabbage), hollow sphere”, from Greek. The adjective is the past participle of forgar “to make, to forge”, from Latin fabricō “I build” (presumably via dialect forms in Old Borlish, or perhaps early Norman French? See attested foircare).
 
@@ -4874,7 +4874,7 @@ dissuadir /ˌdi.sjaˈdɪʀ/ [ˌdi.sjɐˈdɪː] to dissuade, to discourage, to op
 
     We must advise you not to anger the Gulfhaven monks.
 
-    /no diˈjaw vo ˌdi.sjaˈdɪʀ de lɛk ˈmɔnk a gɔlfˈhon faˈxaʀ/ 
+    /nɔz diˈjaw vɔz ˌdi.sjaˈdɪʀ de lɛk ˈmɔnk a gɔlfˈhon faˈxaʀ/ 
 
 ##
 
@@ -4918,7 +4918,7 @@ cosvour /koˈsvuʀ/ [kʊzˈvʊː] cousin, relative, in general similar thing
 
     You will have to pose as distant cousins when you are introduced to the duke.
 
-    /vo deˈʀɛθ soˈna lajˈiʀ de koˈsvuʀ ˈfɛ.bʀ̩ ni ˈdɪk ˌa.koˈnɔ.xɛnt/
+    /vɔz deˈʀɛθ soˈna lajˈiʀ de koˈsvuʀ ˈfɛ.bʀ̩ ni ˈdɪk ˌa.koˈnɔ.xɛnt/
 
 ##
 
@@ -5037,8 +5037,8 @@ varous /vaˈʀuz/ shop, store, warehouse, stock, especially for non-food items
 Y Reyaum Vascon a Navarr eð Aquitain asseyeu ag commet dy regn d'Ambrosc III un eðegl moneter vital.
 The Vascon Kingdom of Navarre and Aquitaine at the start of Ambrose [Ambròix] III's reign inhabitated a key economic position.
 
-Y païs sta l'onc entrell'eç gran magl trocant republican ny Miterran (particuler posc Port Calè redugnt a mesur dy fenç 1449)
-It was the link between the great republican trade networks of the Middlesea (especially since taking Port Calè in the 1449 partition)
+Y païs sta l'onc entrell'eç gran magl trocant republican ny Miterran (particuler posc Calè redugnt a mesur dy fenç 1449)
+It was the link between the great republican trade networks of the Middlesea (especially since taking Calè in the 1449 partition)
 
 eð y colanç marcer accelerandessem des Albion goineð e des, aust ancour, y citað colluïsc Theudesc e bautesc.
 and the accelerating flow of goods from Welsh Albion and, further east, the Dutch and Graven guild cities.
@@ -5193,7 +5193,7 @@ fenç /fɛnts/ split, division, breakup; cleft, rift, crack
 
     You can't just paint over a crack in the wall.
 
-    /vo ˈpuθ nɔk fɔr pinˈtar sɪr ɪn ˈfɛnts ni ˈmɪr/
+    /vɔz ˈpuθ nɔk fɔr pinˈtar sɪr ɪn ˈfɛnts ni ˈmɪr/
 
 ##
 
@@ -5253,7 +5253,7 @@ variant in -s of -r conjugation (past participle spas)
 
     Do you know why water expands when it freezes?
 
-    /saˈvɛθ vo kaˈxɪf oj ˈspan ne ʒeˈlant/
+    /saˈvɛθ vɔz kaˈxɪf oj ˈspan ne ʒeˈlant/
 
 ##
 
@@ -5337,7 +5337,7 @@ prepondrar /ˌpre.pɔnˈdrar/ [ˌpʀe.pʊnˈdʀɐː] to preponderate, be in the 
 
     Then we had to retreat as the enemy outnumbered us.
 
-    /aˈlɔr dawm no ˌra.kiˈlar | dɛk lɛnˈmaj no ˌpre.pɔnˈdra/
+    /aˈlɔr dawm nɔz ˌra.kiˈlar | dɛk lɛnˈmaj nɔz ˌpre.pɔnˈdra/
 
 ##
 
@@ -5566,7 +5566,7 @@ por gra de /pɔr ˈgra de/ for the sake, benefit of, on behalf of
 
     As you will act thus regardless, act in the name of the Lord.
 
-    /ke ɔk faˈrɛθ vo tɔθ ˈkaz | faˈtsaθ ɔk por ˈgra di ˈsi.jr̩/
+    /ke ɔk faˈrɛθ vɔz tɔθ ˈkaz | faˈtsaθ ɔk por ˈgra di ˈsi.jr̩/
 
 ##
 
@@ -5580,7 +5580,7 @@ demorar /ˌde.moˈrar/ [ˌde.mʊˈʀɐː] to demur, delay, put off, postpone
 
     I see no reason we should delay.
 
-    /ʒo ˈvi aˈgɪn raˈtsɔn pɔr no ˌde.moˈraw/
+    /ʒo ˈvi aˈgɪn raˈtsɔn pɔr nɔz ˌde.moˈraw/
 
 ##
 
@@ -5753,7 +5753,7 @@ dereðr /deˈre.ðr̩/ [dɪˈʀɛ.ðɐ] in the back, on the other side, opposite
 
     We saw two men enter the shop across the road.
 
-    /no ˈvɪ.zm̩ du ˈsijr ɛnˈtrar nivaˈruz deˈrɛ.ðr̩/
+    /nɔz ˈvɪ.zm̩ du ˈsijr ɛnˈtrar nivaˈruz deˈrɛ.ðr̩/
 
 ##
 
@@ -5802,7 +5802,7 @@ detaglar /ˌde.tɛjˈlar/ [ˌde.tɪˈlɐː] to (express in) detail, to specify, 
 
     You haven't specified which city you're talking about.
 
-    /vo ˈnɛθ ɔk ˌde.tɛjˈlaθ i tsiˈtaθ voˈxɔn ˌpa.roˈlaθ dɛn/
+    /vɔz ˈnɛθ ɔk ˌde.tɛjˈlaθ i tsiˈtaθ voˈxɔn ˌpa.roˈlaθ dɛn/
 
 ##
 
@@ -5992,7 +5992,7 @@ zoia /zoˈja/ [zʊjˈja] microbe, microorganism; any of the one-celled forms of 
 
     Do you remember which bacteria cause cholera?
 
-    /ˌme.moˈraθ vo i zoˈja ˌko.leˈra proˈdajnt/
+    /ˌme.moˈraθ vɔz i zoˈja ˌko.leˈra proˈdajnt/
 
 ##
 
@@ -6233,7 +6233,7 @@ laçploy /latsˈplɔj/ rain shelter, gazebo
 
     We stood at the shelter, waiting for the bus to arrive.
 
-    /no zeˈro aˈzjant su latsˈplɔj | ˈljɛnts ɛj ˈvɛk aˈtɛn.dɛnt/
+    /nɔz zeˈro aˈzjant su latsˈplɔj | ˈljɛnts ɛj ˈvɛk aˈtɛn.dɛnt/
 
 ##
 
@@ -6253,7 +6253,7 @@ However interesting his childhood—by eighteen Simon could play the clavier and
 
 25m Novembr
 
-stivað /stiˈvaθ/ [stɪˈvah] crowded, stuffed; fed up, frustrated
+stivað /stiˈvaθ/ [stɪˈvaθ] crowded, stuffed; fed up, frustrated
 
 < attested almost continuously, at least in its literal sense of “stuffed, packed, crammed in”; see Old Borlish istivaða in the eighth-century Halvuy chronicle, for example. The word is transparently the past participle of stivar “to stuff, pack, crowd”, from Latin stīpō “I compress, cram, surround”. Its metaphorical use for “frustrated, fed up, having had enough” is seen in writing only from 15C but is suspected to be an old usage.
 
@@ -6329,7 +6329,7 @@ also concreuçon /ˌkɔn.krawˈtsɔn/ instantiation, model, example, prototype
 
     You'll have to prototype these designs before you show them to the council.
 
-    /vo‿zeˈrɛθ lɛk moˈdɛl kɔnˈkrɛ.xr̩ pre lu mɔsˈtrar ɛj kɔnˈtsijl/
+    /vɔz‿eˈrɛθ lɛk moˈdɛl kɔnˈkrɛ.xr̩ pre lu mɔsˈtrar ɛj kɔnˈtsijl/
 
 ##
 
@@ -6659,7 +6659,7 @@ mamour /maˈmur/ [mɐˈmʊː] marble, (proscribed) chalk, gypsum; off-white, sli
 
     Have you seen the great marble sculpture, the one Lorenzo made?
 
-    /ˈɛθ vo i ˈgrant ˈu.vr̩ ne maˈmur vɪz | ɔk ˈfet de ˌlo.rɛnˈtso/
+    /ˈɛθ vɔz i ˈgrant ˈu.vr̩ ne maˈmur vɪz | ɔk ˈfet de ˌlo.rɛnˈtso/
 
 ##
 
@@ -6752,7 +6752,7 @@ We do not need to suppose an intentional subversion of the Revillon by the Churc
 
 25m Decembr
 
-amigtað colleger /ˌa.majˈtað ˌko.leˈgɛr/ [ˌa.mɐjˈtah ˌko.lɪˈgɛː] workplace banter, camaraderie; often used somewhat derisively to refer metonymically to externally-imposed socialisation in the workplace
+amigtað colleger /ˌa.majˈtaθ ˌko.leˈgɛr/ [ˌa.mɐjˈtaθ ˌko.lɪˈgɛː] workplace banter, camaraderie; often used somewhat derisively to refer metonymically to externally-imposed socialisation in the workplace
 
 < phrase coined in 1859 as amité collégiale by the Dijon Ministry for Work as the Global Workshop period took over the French polities and the nascent Drengot Collusion. The phrase appears in Boral shortly after Borland's entry into the Collusion and the abdication of Natalia II on Revillon [Christmas Eve] 1894. It was likely used ironically in speech almost as soon as it appeared in official memoranda; the earliest attestation in writing is from one of Bellamy's romances.
 
@@ -6862,7 +6862,7 @@ also period between the official end of an event and the time everyone has left 
 
     We await the year's conclusion with such eagerness.
 
-    /no‿zaˈtenm̩ i ˌras.gaˈto ˌde.la.naθ ant ɪnˈtal ˌa.vɪdˈtaθ/
+    /nɔz‿aˈtenm̩ i ˌras.gaˈto ˌde.la.naθ ant ɪnˈtal ˌa.vɪdˈtaθ/
 
 ##
 
@@ -6994,8 +6994,8 @@ coroncr /koˈrɔnk/ [kʊˈʀɔŋk] pretender, claimant to a throne; impostor, fr
 Etymology: uncertain, but old—the first meaning of "claimant" is attested from the ninth century during the ascendancy of Dane Borland. One theory proposes a connection with coroun "crown, kingship" < Latin corōna "garland, wreath, crown", perhaps via a diminutive *corōnucula, although the accent being on the second syllable is hard to explain (we would expect coronoil). Another links it to the Dane rule and suggests dissimilation from earlier *conong < Norrish konungr "king".
 
 Cascif parmist vos coroncr remainn e lou blasmaust noc?
-/kaˈxɪf parˈmɪst vo koˈrɔnk reˈme.nn̩ e lu blaˈsmost nɔk/
-[kɐˈçɪf pɐːˈmɪst vo kʊˈʀɔŋk ʀɪˈme.nɐn e lu blɐˈzmost nɔk]
+/kaˈxɪf parˈmɪst vɔz koˈrɔnk reˈme.nn̩ e lu blaˈsmost nɔk/
+[kɐˈçɪf pɐːˈmɪst vɔz kʊˈʀɔŋk ʀɪˈme.nɐn e lu blɐˈzmost nɔk]
 why allow.pst-2p 2p pretender stay-3p and 3p condemn neg
 Why did you permit pretenders to remain without censure?
 
@@ -7127,9 +7127,9 @@ detaxion /ˌde.takˈsjɔn/ synthesis, amalgamation, combination, creation of som
 
 Etymology: borrowed into Boral in the late sixteenth century from Scholastic Latin dētaxiō "chemical reaction", popular variant of dētactiō by analogy with nouns such as connexiō "junction". This dētactiō is a nominalisation of verb dētingō "I affect, cause to undergo a transformation or reaction", from tangō "I touch, arrive at, affect". The alchemical sense is original; extension to other contexts is in evidence by the time of the Long Peace.
 
-Comburnç no's for detaxion con ignifex magn hastous.
-/kɔmˈbɪ.rn̩ts noz fɔr ˌde.takˈsjɔn kɔn ˌaj.niˈfɛks mɛjn hasˈtuz/
-[kʊmˈbɪːnts noz fɔː ˌde.tɐkˈsjɔn kɔn ˌaj.nɪˈfɛks mɛjn hɐˈstuz]
+Comburnç no's for detaxion con ignifer magn hastous.
+/kɔmˈbɪ.rn̩ts nɔz fɔr ˌde.takˈsjɔn kɔn ˌaj.niˈfɛr mɛjn hasˈtuz/
+[kʊmˈbɪːnts nɔz fɔː ˌde.tɐkˈsjɔn kɔn ˌaj.nɪˈfɛː mɛjn hɐˈstuz]
 burn-nmlz neg=be.3s only synthesis with oxygen very fast
 Burning is just a very fast reaction with oxygen.
 
@@ -7193,7 +7193,7 @@ Unfortunately, the other options are just as easily discarded. Backslang—the p
 
 Loy paregl ny cour es ajoutað de bon romanç kevlar.
 /lɔj paˈrijl ni kur ɛz ˌa.ʒuˈtaθ de bɔn roˈmants keˈvlar/
-[lɔj pɐˈʀi.jl ni ˈkʊː‿ʀɪz ˌa.ʒʊˈtah dɪ ˈbɔn ʀʊˈmans kɪˈvlɐː]
+[lɔj pɐˈʀi.jl ni ˈkʊː‿ʀɪz ˌa.ʒʊˈtaθ dɪ ˈbɔn ʀʊˈmans kɪˈvlɐː]
 place same in=def heart be.3s gratify-ptcp.pst from good story heist
 The same part of the heart delights in a good heist story.
 
@@ -7224,7 +7224,7 @@ Though the geometrical meaning is oldest, the extension to perspective is early,
 
 Nos n'eu sgart for mozað sull'enigma l'ig y smaraut sperisceurn.
 /nɔz naw sgart fɔr moˈzaθ si.le.najˈma laj i smaˈrot ˌspe.riˈxaw.rn̩/
-[nɔz naw zgɐːt fɔː mʊˈzah sɪˌle.nɐjˈma la.i zmɐˈʀot ˌspe.ʀɪˈxa.wɐn]
+[nɔz naw zgɐːt fɔː mʊˈzaθ sɪˌle.nɐjˈma la.i zmɐˈʀot ˌspe.ʀɪˈxa.wɐn]
 1p neg=have.1p view only fragmentary on.def=enigma comp def emerald disappear-pst-3p
 Our understanding of the mystery of the vanishing emeralds is fragmentary.
 
@@ -7256,7 +7256,7 @@ Etymology: from the seventeenth century in Boral as keilar, cuilar etc "to misfi
 
 Dur sta savir ða l'au y festeul kiglað ben scap fait den.
 /dɪr sta saˈvɪr ða lo i feˈstawl kajˈlaθ bɛn xap fet dɛn/
-[dɪː sta sɐˈvɪː ða lo i fɪˈstaw kɐjˈlah bɛn xap fet dɛn]
+[dɪː sta sɐˈvɪː ða lo i fɪˈstaw kɐjˈlaθ bɛn xap fet dɛn]
 hard be.imp know if 3s.m=have.pst def soirée or escape do-ptcp.pst from.it
 It was hard to say if he'd missed the party or escaped it.
 
@@ -7409,13 +7409,13 @@ Marin put his hand on top of Vanna's, spreading his slim fingers over the harden
 
 18m Lexembr
 
-brogmoð /brɔjˈmɔθ/ [bʀʊjˈmɔh] mead, alcoholic beverage made from fermented honey and spices
+brogmoð /brɔjˈmɔθ/ [bʀʊjˈmɔθ] mead, alcoholic beverage made from fermented honey and spices
 
 Etymology: attested from the late ninth century in northern Old Borlish bromiod et al. "bragget, mixture of mead and malt ale". The second half of the name is clearly a borrowing from Old Norrish mjóðr "mead", while the first suggests a Latin *brocis (malt?). This could come from Gaulish bracis "malt" or perhaps a Borland Celtic *brax (?); either way it is almost cerainly of Celtic origin. The semantic shift to meaning just "mead" is hard to date, but is complete no later than the fifteenth century.
 
 Nos sereu tout brogmoð beint e tort dell'ivan pascent.
-/no seˈraw tut brɔjˈmɔθ bint e tɔrt ˌde.liˈvan ˈpa.xɛnt/
-[no sɪˈʀaw tut bʀʊjˈmɔh bint e tɔːt ˌde.lɪˈvan ˈpa.xɐnt]
+/nɔz seˈraw tut brɔjˈmɔθ bint e tɔrt ˌde.liˈvan ˈpa.xɛnt/
+[nɔz sɪˈʀaw tut bʀʊjˈmɔθ bint e tɔːt ˌde.lɪˈvan ˈpa.xɐnt]
 1p be-fut.1p all mead drink-ptcp.prs and pie of.the=child eat-ptcp.prs
 We'll all be drinking mead and eating Christmas pie.
 
@@ -7476,7 +7476,7 @@ Etymology: attested in various European languages from the thirteenth century, a
 
 Vitriol scencað sur calamin nastisc copros a jast.
 /ˌvi.triˈɔl xɛnˈkaθ sɪr ˌka.laˈmɪn naˈstɪx koˈprɔz a ʒast/
-[ˌvi.tʀɪˈjɔl çɪŋˈkah sɪː ˌka.lɐˈmɪn nɐˈstɪç kʊˈpʀɔz ɐ ˈʒast]
+[ˌvi.tʀɪˈjɔl çɪŋˈkaθ sɪː ˌka.lɐˈmɪn nɐˈstɪç kʊˈpʀɔz ɐ ˈʒast]
 vitriol pour-ptcp.pst on calamine bear-s.prs sulphate to zinc
 Pouring vitriol on calamine produces jast's cuprose.
 (Sulphuric acid and zinc oxide make zinc sulphate.)
@@ -7508,8 +7508,8 @@ mephit /meˈfit/ [mɪˈfɪt] ague, chills, periods of intermittent fever; shiver
 Etymology: from Middle Borlish mefit "fever, malaria", later reclassicised after its etymon mephītis "a poisonous or pestilential gas emitted from the ground, as from swamps or volcanoes". This is a genericised form of the name Mephītis, the name of a Samnite goddess who personified these gases.
 
     Reuvað entarn neðan vos caivað tout mephit!
-    /rawˈvaθ ɛnˈtarn neˈðan vo keˈvaθ tut meˈfɪt/
-    [ʀɐwˈva‿ðɪnˈtɐːn nɪˈðan vo kɪˈvah tut mɪˈfɪt]
+    /rawˈvaθ ɛnˈtarn neˈðan vɔz keˈvaθ tut meˈfɪt/
+    [ʀɐwˈva‿ðɪnˈtɐːn nɪˈðan vɔz kɪˈvaθ tut mɪˈfɪt]
     return-sbj.2p inside lest 2p get-sbj.2p all ague
     Come back inside so you don't all catch a chill!
 
@@ -7611,8 +7611,8 @@ The second word is attested from the sixteenth century, borrowed from Suahile da
 The word dalassin displaces older competing terms for the spice extant at the time, including zimom < Latin cinnamōmum and cannel "little reed".
 
 No se poð ig vos affighað scorç dalassin demay.
-/no se pɔθ aj vo‿ˌza.fajˈaθ xɔrts ˌda.laˈsɪn deˈme/
-[no sɪ ˈpɔ‿ðaj vʊ‿ˌza.fɐˈjah xɔːts ˌda.lɐˈsɪn dɪˈme]
+/no se pɔθ aj vɔz‿ˌa.fajˈaθ xɔrts ˌda.laˈsɪn deˈme/
+[no sɪ ˈpɔ‿ðaj vɔz‿ˌa.fɐˈjaθ xɔːts ˌda.lɐˈsɪn dɪˈme]
 neg refl can comp 2p append-2p.sbj bark cinnamon too.much
 You cannot have added too much cinnamon.
 
@@ -7756,7 +7756,7 @@ Both these prepositions may take an infinitive or a subjunctive clause, usually 
 
 A fin ig tu caif y livr teyon rovað, jo calmau ag varous fin all'augtanç.
 /a fɪn aj ti kef i ˈli.vr̩ tiˈjɔn roˈvaθ | ʒo kalˈmo ɛj vaˈruz fɪn ˌa.lojˈtants/
-[ɐˈfɪn aj ti kef i ˈli.vɐ t(j)ɔŋ ʀʊˈvah | ʒo kɐlˈmo ɛj vɐˈʀuz fɪˌna.lʊjˈtans]
+[ɐˈfɪn aj ti kef i ˈli.vɐ t(j)ɔŋ ʀʊˈvaθ | ʒo kɐlˈmo ɛj vɐˈʀuz fɪˌna.lʊjˈtans]
 to end comp 2s get-2s.sbj def book 2s.dem ask.for-ptcp.pst | 1s not.move-pst at.def shop end at.def=delivery
 So you'd get the book you wanted, I stayed at the shop until it arrived.
 
@@ -7868,7 +7868,7 @@ What follows is an enumeration of the "also-rans", primarily all the vocab I cre
 
 - ensignment /ˌɛn.sajnˈmɛnt/ [ˌɛn.sɐjmˈmɛn(t)] engraving, etching, an illustration made by carving into wood, stone or metal; nominal derivation in the Middle Borlish period from verb ensignar "to engrave, carve".
 
-- yembr scið /ˈjɛm.br̩ ˈxɪθ/ [ˈʝɛm.bɐ ˈçɪh] to realise, come to know, to become aware of a reality that has been true for some time; literally "to get known", with verb yembr "to obtain, arrive" < Latin emō "I buy, acquire" and adjective scið "known, possible" < Latin scītum "learnt, approved".
+- yembr scið /ˈjɛm.br̩ ˈxɪθ/ [ˈʝɛm.bɐ ˈçɪθ] to realise, come to know, to become aware of a reality that has been true for some time; literally "to get known", with verb yembr "to obtain, arrive" < Latin emō "I buy, acquire" and adjective scið "known, possible" < Latin scītum "learnt, approved".
 
 - niacer /njaˈtsɛr/ [njɐˈtsɛː] (of birds) nesting, building nests; (metaphorical, colloquial) domestic, pertaining to the household; regular adjectival derivation of niaç "nest", which is itself an extension of earlier ni < Latin nīdus "nest".
 
@@ -8064,8 +8064,8 @@ Etymology: from Old Borlish istancre "whitesmith", later remodelled by analogy w
 The extension to generic "repairman" and eventually "meddler" is ill-attested in the literature but likely around (especially in Damvath and its environs) by the seventeenth century, given the role of the recurring character Olaur in Kisneð's satirical plays.
 
 Façað plu stancour a my nuçal!
-/faˈtsað pli stanˈkur a mi niˈtsal/
-[fɐˈtsah pli stɐŋˈkʊː a mi nɪˈtsal]
+/faˈtsaθ pli stanˈkur a mi niˈtsal/
+[fɐˈtsaθ pli stɐŋˈkʊː a mi nɪˈtsal]
 do-imp.p no.longer tinker tp 1s.gen wedding
 Stop meddling in my wedding!
 
@@ -8140,8 +8140,8 @@ also deverbal sovembr /soˈvɛm.br̩/ [sʊˈvɛm.bɐ] sketch, outline; forgery, 
 Etymology: from Middle Borlish sowemblar "to imitate, copy (especially badly)", originally from Latin subæmulor "I emulate secretly". Whether the word is a later reborrowing or descends through Old Borlish is unclear, as is whether the prefix sou- "under" is retained or a later addition. The use in the context of drawing starts to predominate from the eighteenth century onward, possibly influenced by phonetic similarity to emblem "logo, symbol" < Latin emblēma "mosaic, emblem".
 
 Sell'amig er l'œcumen sovemblant cant nos pascau.
-/ˌse.laˈmaj ɛr ˌle.kiˈmɛn ˌso.vɛmˈblant kant no paˈxo/
-[ˌse.lɐˈma.jɐ ˌle.kɪˈmɛn so.vɪmˈban(t) kan(t) no pɐˈxo]
+/ˌse.laˈmaj ɛr ˌle.kiˈmɛn ˌso.vɛmˈblant kant nɔz paˈxo/
+[ˌse.lɐˈma.jɐ ˌle.kɪˈmɛn so.vɪmˈban(t) kan(t) nɔz pɐˈxo]
 3s.gen.def=friend cop.imp def=landscape sketch-ptcp.prs as 1p eat-imp.1p
 His friend was sketching the surroundings as we ate.
 
@@ -8161,7 +8161,7 @@ Etymology: first attested in Boral from the seventeenth century, a borrowing fro
 
 Alcun hom n'au y lamp fornið con zygom.
 /alˈkɪn ɔm no i lamp fɔrˈnɪθ kɔn ziˈgɔm/
-[ˌa.gɪˈnɔm no i lamp fʊːˈnɪh kɔn zɪˈgɔm]
+[ˌa.gɪˈnɔm no i lamp fʊːˈnɪθ kɔn zɪˈgɔm]
 no person neg=have-pst def light provide with switch
 No-one had installed a switch for the light.
 
@@ -8230,7 +8230,7 @@ Etymology: borrowed into Boral and other languages in the late eighteenth centur
 
 Gent ern autoschedon faint a dou lonc y torg clojonnað.
 /ʒɛnt ɛrn̩ ˌo.to.skeˈdɔn fent a du lɔnk i tɔrg ˌklo.ʒɔnˈnaθ/
-[ʒɛnt ɛːn ˌo.tʊ.skɪˈdɔn fent ɐˈdu lɔŋk i tɔːg ˌklo.ʒʊˈnah]
+[ʒɛnt ɛːn ˌo.tʊ.skɪˈdɔn fent ɐˈdu lɔŋk i tɔːg ˌklo.ʒʊˈnaθ]
 people be.imp-3p sparring do-ptcp.pts at two along def square enclose-ptcp.pst
 People were sparring in pairs around the private square.
 
@@ -8296,8 +8296,8 @@ Etymology: in the first sense attested from the fourteenth century, a genericisa
 Meaning "ski" it is a clipping of earlier sci praxitel "sculptor's ski", originally referring to a specific type of ski shaped so as to experience less friction in turns. Finally, the sculptor Praxiteles' work on the nude female body inspired the late eighteenth-century varsity slang term, which spread into more widespread use in the following decades and survives in the language mostly as a self-consciously old-fashioned term.
 
 Saveð vos cal praxitel gravau y Macchine di Helio?
-/saˈvɛθ vo kal ˌprak.siˈtɛl graˈvo i ˌma.kiˈne di heˈljo/
-[sɐˈvɛh vo kal ˌpʀak.sɪˈtɛl gʀɐˈvo i ˌma.kɪˈne di hɪˈljo]
+/saˈvɛθ vɔz kal ˌprak.siˈtɛl graˈvo i ˌma.kiˈne di heˈljo/
+[sɐˈvɛθ vɔz kal ˌpʀak.sɪˈtɛl gʀɐˈvo i ˌma.kɪˈne di hɪˈljo]
 know-2p 2p which sculptor carve-pst def Macchine di Helio
 Do you know which sculptor carved the Machines of Helios?
 
@@ -8410,8 +8410,8 @@ Etymology: the word appears in various forms in Old Borlish—voncer, vounceir "
 Most accepted (though rather ad-hoc) is the theory that the first syllable derives from Old Engish bēon "bees", possibly influenced in its first consonant by Old Borlish aveȝle "bee" < Latin apicula "little bee". Less likely is compounding with a hypothetical Old Borlish word *awon /awˈvɔn/ "beehive", which could descend regularly from a Latin *alvō, alvōnis, an unattested declension variant of alvus/alveus "hollow, cavity, beehive".
 
 L'ec bojay ne voncir acataust vos ou?
-/lɛk boˈʒe ne vɔnˈtsɪr ˌa.kaˈtost vo u/
-[lɛg bʊˈʒi ne vʊnˈtsɪː‿ˌʁa.kɐˈtos(t) vo ʔu]
+/lɛk boˈʒe ne vɔnˈtsɪr ˌa.kaˈtost vɔz u/
+[lɛg bʊˈʒi ne vʊnˈtsɪː‿ˌʁa.kɐˈtos(t) vɔz u]
 def=p.px candle in beeswax buy-pst.2p 2p q
 Was it you who bought these beeswax candles?
 
@@ -8481,8 +8481,8 @@ Etymology: from Old Borlish yarce, yerce "harrow, portcullis" (among other attes
 Use for portcullises is very early, while extension to gardening and more general usage is only attested from the fifteenth century, particularly with reference to gratings used to catch specific types of fish.
 
 Nos flannaum pall'yarç colloir ant yeðrot parlocant.
-/no flaˈnom paˈljarts koˈlɔjr ant jɛðˈrɔt ˌpar.loˈkant/
-[no flɐˈnom pɐˈljɐː(t)s kʊˈlɔ.jɐ‿ʀant jɪˈʀɔt ˌpɐː.lʊˈkant]
+/nɔz flaˈnom paˈljarts koˈlɔjr ant jɛðˈrɔt ˌpar.loˈkant/
+[nɔz flɐˈnom pɐˈljɐː(t)s kʊˈlɔ.jɐ‿ʀant jɪˈʀɔt ˌpɐː.lʊˈkant]
 1p amble-pst.1p through.def=grate corridor with ivy flank-ptcp.prs
 We ambled down the pergola with ivy all around us.
 
@@ -8502,7 +8502,7 @@ To refer to housing it is attested since the nineteenth century, at around the s
 
 Cu a l'oc ugnlac vorpal laiscað jos ty panner?
 /ki a lɔk ajnˈlak vɔrˈpal leˈxaθ ʒɔjz ti paˈnɛr/
-[kja lɔg ɐjnˈlak vʊːˈpal lɪˈxah ʒɔjz ti pɐˈnɛː]
+[kja lɔg ɐjnˈlak vʊːˈpal lɪˈxaθ ʒɔjz ti pɐˈnɛː]
 who have.sg def=sg.prx onion diced leave-ptcp.pdt next.to 2s.gen breadbin
 Who's left this diced onion next to the breadbin?
 
@@ -8587,8 +8587,8 @@ Etymology: adjectival derivation from goðam "sectarian person, dogmatist, chauv
 This comes from thirteenth-century French (likely Norman) godame, which was first used to refer to the Kentish and other English people in a derogatory manner, and is an adaptation of oath "God damn (thee)". Some commentators have suggested a source in various crusader bands of mixed Kentish and Norman soldiers, although there was sufficient contact ordinarily that such a supposition is not particularly necessary.
 
 Nos creim vos desfayað y morrig goðamer acconnoscr.
-/no krim vo ˌdɛs.fɛˈjaθ i moˈraj ˌgo.ðaˈmɛr ˌa.koˈnɔ.xr̩/
-[no kʀim vo dɛs.fɪˈja‿ði mʊˈʀaj ˌgo.ðɐˈmɛː‿ˌʀa.kʊˈnɔ.xɐ]
+/nɔz krim vɔz ˌdɛs.fɛˈjaθ i moˈraj ˌgo.ðaˈmɛr ˌa.koˈnɔ.xr̩/
+[nɔz kʀim vɔz dɛs.fɪˈja‿ði mʊˈʀaj ˌgo.ðɐˈmɛː‿ˌʀa.kʊˈnɔ.xɐ]
 1p believe-1p 2p disprefer-2p.sbj def aunt bigoted meet-inf
 We believe you'd prefer not to meet our bigoted aunt.
 
@@ -8660,7 +8660,7 @@ fabr /ˈfa.br̩/ [ˈfa.bɐ]
 Etymology: from Old Borlish fable "fable, tale" a semi-learned borrowing (possibly via Old French) from Latin fabula "narrative, story". Seen in the sense of "play" from the thirteenth century, which may be an independent development or perhaps influenced by Classical usage of fabula to mean "poem, dramatic narration". The philosophical sense, first seen in the nineteenth century, is definitely a learned use from the Classical word, which could be used in that way.
 
 Nos vail tout un picq pog de fabr a nossy jorn.
-/no vel tut ɪn pɪk pɔj de ˈfa.br‿a ˈnɔ.str‿i ʒɔrn/
+/nɔz vel tut ɪn pɪk pɔj de ˈfa.br‿a ˈnɔ.str‿i ʒɔrn/
 nʊˈvew tut ɪmˈpɪk pɔj de ˈfa.bʀ‿a ˈnɔ.stʀ‿i ʒɔːn/
 1p worth.sbj all indef little less of drama to 1p.poss def day
 We could all do with a bit less excitement in our lives.
@@ -8681,8 +8681,8 @@ The first syllable is somewhat problematic; ideophonic reduplication is possible
 Metaphoric extension to leeway in general and downtime in particular is seen with certainty from the latter half of the seventeenth century, although the development is likely earlier (as the new senses appear in texts from different areas almost simultaneously, implying that they were well-established in the lexicon).
 
 Nos n'arreu magn vivirc neðan y scon vec kiglar.
-/no naˈraw mɛjn viˈvirk neˈðan i xɔn vɛk kajˈlar/
-[no nɐˈʀaw mɛjɱ vɪˈvɪːk nɪˈðan i xɔɱ vɛk kɐjˈlɐː]
+/nɔz naˈraw mɛjn viˈvirk neˈðan i xɔn vɛk kajˈlar/
+[nɔz nɐˈʀaw mɛjɱ vɪˈvɪːk nɪˈðan i xɔɱ vɛk kɐjˈlɐː]
 1p neg=have.fut-1p big leeway lest def second bus miss-inf
 We won't have much leeway to catch the second bus.
 
@@ -8701,7 +8701,7 @@ The shift from referring to people towards referring to buildings or vehicles (a
 
 L'oc majon dien vabian closnauterrem casc annað.
 /lɔk maˈʒɔn djɛn vaˈbjan klo.snoˈtɛ.rɛm kax aˈnaθ/
-[lɔ(g) mɐˈʒɔn djɛn vɐˈbjan klo.znʊˈtɛ.ʀɐm kax ɐˈnah]
+[lɔ(g) mɐˈʒɔn djɛn vɐˈbjan klo.znʊˈtɛ.ʀɐm kax ɐˈnaθ]
 def=s.prx house become dilapidated-comp each year
 This house gets more run-down every year.
 
@@ -8771,8 +8771,8 @@ Etymology: from early Middle Borlish expression outre scac "(in chess) not capab
 The preposition, which in modern Boral has shifted to outr "complete, total, absolute", descends from Latin ultra "beyond". The noun scac "chess; check" descends from Medieval Latin scaccus "check", originally from Persian شاه‎ (šâh, “king”).
 
 Nos voum noc sy volary outrscac venjar ou?
-/no vum nɔk si ˌvo.laˈri ˌu.tr̩ˈxak vɛnˈʒar u/
-[no vun nɔ(k) si ˌvo.lɐˈʀi ˌu.tɐˈxak vɪɲˈʒɐː u]
+/nɔz vum nɔk si ˌvo.laˈri ˌu.tr̩ˈxak vɛnˈʒar u/
+[nɔz vun nɔ(k) si ˌvo.lɐˈʀi ˌu.tɐˈxak vɪɲˈʒɐː u]
 1p fut-1p neg 3s.gen theft-coll brazen punish q
 Are we just going to ignore his brazen thievery?
 
@@ -9053,7 +9053,7 @@ Etymology: from Middle Borlish jolveisr "Revillon", itself from Old Borlish iolv
 
 Nos coum tout eurað par un grand jolleistr.
 /nɔz kum tut awˈraθ par ɪn grant ʒoˈlistr̩/
-[nɔz kum tut ɐwˈʀɑh pɐːn gʀan(t) ʒʊˈli.stɐ]
+[nɔz kum tut ɐwˈʀɑθ pɐːn gʀan(t) ʒʊˈli.stɐ]
 1s get.pst-1p all drunk by indef big jaunt
 We all got drunk during a big night out.
 
@@ -9061,14 +9061,14 @@ We all got drunk during a big night out.
 
 13.5: Roxa Comba Newspaper
 
-cutting in translation from the pages of the 14th October 1950 edition of Roxa Comba, weekly paper from Corunne affiliated loosely (Portingale's peripheral position in the orbit of the Drengot Collusion prevented any more formal ownership) with the Peujon Rous writing guild.
+cutting in translation from the pages of the 14th October 1950 edition of Roxa Comba, weekly paper from the Groin [A Coruña] affiliated loosely (Portingale's peripheral position in the orbit of the Drengot Collusion prevented any more formal ownership) with the Peujon Rous writing guild.
 
 …that political theorist and regular contributor to our pages Maya Tavares of the de Sarumptice Diplomatic Edifice will be giving a talk on the lasting impact of the Prodigal Faiths for the centenary celebrations in Belgrade.
 
 Feature: The Numeric Week
 - by Victor Fidalgo
 
-1500: The length in leagues of Japetos III, the new Atlantic link laid down between Morrack and Ambrosia which conveyed its first messages this last Wednesday. Originally conceived by the two administrations in concert in 1943, the endeavour was delayed several times due both to budgetary concerns and, of course, the outbreak of war. The cable connects the cities of Gadire on the river Soux [Agadir, Morocca] and Paratzon in eastern Brasil [St John's, Newfoundland].
+1500: The length in leagues of Japetos III, the new Atlantic link laid down between Morrack and Ambrosia which conveyed its first messages this last Wednesday. Originally conceived by the two administrations in concert in 1943, the endeavour was delayed several times due both to budgetary concerns and, of course, the outbreak of war. The cable connects the cities of Gadire on the river Soux [Agadir, Morocco] and Paratzon in eastern Brasil [St John's, Newfoundland].
 
 3: The number of votes by which the Mortar coalition's proposal to fund effectivity research into threshold force mills [nuclear power plants] passed in the Yansieve chamber yesterday, after a surprising volte-face from the Ministry for Farming advisory board. Proponents have (depending on their sympathies or lack thereof regarding the Collusion) pointed variously to the benefits of relying less on Drengot astraphor [electricity] and of elevating Lisbon's Faculty of Alchemy to a hub on the world stage.
 
@@ -9138,7 +9138,7 @@ Take off your clothes and get in bed!
 
 14.4: ja galað "come to that"
 
-ja galað /ʒa gaˈlaθ/ [ʝa gɐˈlah]
+ja galað /ʒa gaˈlaθ/ [ʝa gɐˈlaθ]
 - come to that, for that matter, as far as the current topic is concerned;
 - speaking of, relatedly, on a topic related to the one currently under discussion
 
@@ -9148,7 +9148,7 @@ The past participle galað from verb galar "to escort, accompany, take with one"
 
 Jo n'ay tag beut par monð, ja galað.
 /ʒo ne tɛj bawt par mɔnθ | ʒa gaˈlaθ/
-[ʝo ne tɛj bawt pɐː mɔnθ | ʝa gɐˈlah]
+[ʝo ne tɛj bawt pɐː mɔnθ | ʝa gɐˈlaθ]
 1s neg=have.1s tea brink.ptcp.pst through month | yet escort-ptcp.pst
 I haven't had tea in months, come to that.
 
@@ -9160,7 +9160,7 @@ collation of all the information I have written elsewhere about King Ambrose III
 
 Ambrose III (17 March 1435–28 February 1518), also called Ambrose the Ascendant, ruled the Vascon Kingdom of Navar and Aquitain (Vascony) from 1456 until his death at the age of 83. His father, Prince Mark of Tolose, predeceased him in 1453 when he was 18 years old, and so he ascended to the throne upon the death of his grandfather Ambrose II (after the brief and swiftly-resolved Avalot Planzo) three years later.
 
-At the start of Ambrose III's reign, the country was at its territorial maximum, having conquered northern Portingale (all of Galice and as far south as Braga and—nominally—Calès) and southern Burgundy (which is to say, enough of Provence to share a border with the Italian states of Jeans and Lombardy) during the reign of his grandfather Ambrose II.
+At the start of Ambrose III's reign, the country was at its territorial maximum, having conquered northern Portingale (all of Galice and as far south as Braga and—nominally—Calè) and southern Burgundy (which is to say, enough of Provence to share a border with the Italian states of Jeans and Lombardy) during the reign of his grandfather Ambrose II.
 
 Ambrose III is most remembered for ruling through the European discovery of the Novomund in 1471 by ships of the New Navarre Enterprise, a guild established by royal decree in 1458 which aimed primarily to solidify Vascon supremacy in the trade of North Atlantic fish through the Middlesea. British dominion over the Atlantic had long frustrated Vask fishing families, members of which still predominated in the aristocracy and held significant political power in Ambrose's court.
 
@@ -9227,7 +9227,7 @@ The noun us "customs, mores, traditions" descends from Latin ūsus "use, practic
 
 Deut es ustolment por y femn voluð.
 /dawt ɛz ˌi.stɔlˈmɛnt pɔr i fɛmn voˈlɪθ/
-[dawt ɪz ˌi.stʊlˈmɛnt pɔː‿ʀi fɛmn vʊˈlɪh]
+[dawt ɪz ˌi.stʊlˈmɛnt pɔː‿ʀi fɛmn vʊˈlɪθ]
 due be.3s manners for def wife intended
 Manners are essential for the aspiring wife.
 
@@ -9319,7 +9319,7 @@ Etymology: nineteenth-century derivation coined during the voidtale craze sparke
 
 De lou's y spien de kenopleus ja vescuð.
 /de luz i spjɛn de ˌke.noˈplawz ʒa veˈxɪθ/
-[dɪ ˈluz ɪ ˈspjɛn dɪ ˌke.nʊˈplawz ʝa vɪˈçɪh]
+[dɪ ˈluz ɪ ˈspjɛn dɪ ˌke.nʊˈplawz ʝa vɪˈçɪθ]
 of 3p.dsj be.3s def hope of space.travel still live-ptcp.pst
 They kept the dream of space travel alive.
 
@@ -9335,7 +9335,7 @@ Etymology: from fifteenth century jubon "doublet", borrowed via Vascon from syno
 
 Jo sente magn voluð ne jubon de cogr.
 /ʒo sɛnˈte mɛjn voˈlɪθ ne ʒiˈbɔn de kɔjr̩/
-[ʒo sɪnˈte mɛjn vʊˈlɪh ne ʝɪˈbɔn dɪ ˈkɔ.jɐ]
+[ʒo sɪnˈte mɛjn vʊˈlɪθ ne ʝɪˈbɔn dɪ ˈkɔ.jɐ]
 1s fell-ipf very sexy in doublet of leather
 I felt very sexy wearing a leather doublet.
 
@@ -9433,7 +9433,7 @@ Etymology: from Old Borlish orbeutar "to sneak up on, surprise", formed by metat
 
 J'ay me caut orbeutað d'un coroncr ovart.
 /ʒe me kot ˌor.bawˈtaθ dɪn koˈrɔnk oˈvart/
-[ʝe mɪ ˈkot ˌɔː.bɐwˈtah dɪŋ kʊˈʀɔŋk ʊˈvɐːt]
+[ʝe mɪ ˈkot ˌɔː.bɐwˈtaθ dɪŋ kʊˈʀɔŋk ʊˈvɐːt]
 1s=have.1s 1s.obl get-ptcp.pst con-ptcp.pst of=indef pretender open
 I've been swindled by a blatant impostor.
 
@@ -9500,7 +9500,7 @@ Etymology: early Modern Borlish borrowing from Welsh kigmow /kɪɣmɔw/ "pork" (
 
 "Inacavabr es soup a kigmau pascr con digntað, donc nel attendr," avars la, l'oc Laum forniscent de pudour dec le no'r ja *stað* attenent.
 /iˌna.kaˈvabr̩ ɛz sup a kajˈmo ˈpaxr̩ kɔn dajnˈtaθ | dɔŋk nɛl aˈtɛndr̩ | aˈvarz la | lɔk lom ˌfɔr.niˈxɛnt de puˈdur dɛk le nɔr ʒa staθ aˈte.nɛnt/
-[ɪˌna.kɐˈva.bʀ‿ɪz sup a kɐjˈmo pa.xɐ kɔn dɐjnˈtah | dɔŋk nɛl ɐˈtɛn.dɐ | ɐˈvɐːz la | lɔk lom ˌfɔː.nɪˈçɛn de pɪˈdʊː dɛk le nɔː ʝa sta‿ðɐˈtɛ.nɐn(t)]
+[ɪˌna.kɐˈva.bʀ‿ɪz sup a kɐjˈmo pa.xɐ kɔn dɐjnˈtaθ | dɔŋk nɛl ɐˈtɛn.dɐ | ɐˈvɐːz la | lɔk lom ˌfɔː.nɪˈçɛn de pɪˈdʊː dɛk le nɔː ʝa sta‿ðɐˈtɛ.nɐn(t)]
 impossible be.3s soup at lardon eat-inf with dignity | so neg.fut.sbj try-inf | remark.pst 3s.f | def=s.prx Will provide-ptcp.prs of embarrassment because 3s.m neg=cop.ipf  yet be-ptcp.pst try-ptcp.prs
 "It's impossible to eat lardon soup with dignity, so please don't try," she remarked, which was embarrassing because Will hadn't *been* trying.
 
@@ -9516,7 +9516,7 @@ Etymology: from Middle Borlish yevot (also yef) "measure, size, length", a nomin
 
 Nos parsisceum sull'yevot d'œculux.
 /nɔz ˌparziˈxawm ˌsɪ.ljeˈvɔt ˌde.kiˈlɪks/
-[nʊz ˌpɐː.zɪˈçawm ˌsɪ.ljɪˈvɔt ˌde.kɪˈlɪks]
+[nɔz ˌpɐː.zɪˈçawm ˌsɪ.ljɪˈvɔt ˌde.kɪˈlɪks]
 1p learn-pst.1p on.def=range of=EM
 We learnt about the electromagnetic spectrum.
 
@@ -10020,8 +10020,8 @@ annexar /ˌa.nɛkˈsar/ [ˌa.nɪgˈzɐː]
 Etymology: first used in Borlish in the post-Revitalist era, a borrowing from Scholastic Latin annexō "I adjoin, attach". This is a verbal derivation from Classical annexus "tied, fastened, attached", past participle of annectō "I bind, connect".
 
 Nos annexaum y parform con funambr follour.
-/no‿ˌza.nɛkˈsom i parˈfɔrm kɔn fiˈnam.br̩ foˈlur/
-[nʊ‿ˌza.nɪgˈzom i pɐːˈfɔːm kɔn fɪˈnam.bɐ fʊˈlʊː]
+/nɔz‿ˌa.nɛkˈsom i parˈfɔrm kɔn fiˈnam.br̩ foˈlur/
+[nɔz‿ˌa.nɪgˈzom i pɐːˈfɔːm kɔn fɪˈnam.bɐ fʊˈlʊː]
 1p boost-pst.1p def play with tightrope step-agt
 We enhanced the performance with tightrope walkers.
 
@@ -10203,7 +10203,7 @@ Etymology: potential adjectival derivation from verb kerellar "to argue, debate,
 
 Kerellabr es ou l'oç imascry fos vray meðes volað.
 /ˌke.rɛˈla.br‿ɛz oðr̩ lɔts ˌi.maxˈri fɔz vre meˈðɛz voˈlaθ/
-[ˌke.ʀɪˈla.b‿ɪz ˈo.ðɐ lɔs ˌi.mɐxˈʀi fɔz vʀe mɪˈðɛz vʊˈlah]
+[ˌke.ʀɪˈla.b‿ɪz ˈo.ðɐ lɔs ˌi.mɐxˈʀi fɔz vʀe mɪˈðɛz vʊˈlaθ]
 arguable be.3s if def=s.dt sculpture be.sbj.ipf true even steal-ptcp.pst
 It's debatable whether that sculpture was even really stolen.
 
@@ -10221,7 +10221,7 @@ The word sceint is the present participle of sceir "for there to be", used in ex
 
 Y scavour cossy sceint poð noc hand dar all'hom poið.
 /i xaˈvur koˈsi xint pɔθ nɔk hand dar aˈlɔm pɔjθ/
-[i xɐˈvʊː kʊˈsi çint pɔ nɔk hand dɐː‿ʀɐˈlɔm pɔjh]
+[i xɐˈvʊː kʊˈsi çint pɔ nɔk hand dɐː‿ʀɐˈlɔm pɔjθ]
 def journalist thus there.be-ptcp.prs can neg sex give-inf to.def=person well
 As a journalist, they cannot have sex with their source.
 
@@ -10283,7 +10283,7 @@ Etymology: in its current sense formed in the early twentieth century by metonym
 
 Taçað neðan y madarc avartr!
 /ta.tsaθ neˈðan i maˈdark aˈvar.tr̩/
-[tɐˈtsah nɪˈðan i mɐˈdɐːk ɐˈvɐː.tɐ]
+[tɐˈtsaθ nɪˈðan i mɐˈdɐːk ɐˈvɐː.tɐ]
 be.quiet-2p lest def cop warn-inf
 Shut up or you'll alert the cops!
 
@@ -10636,7 +10636,7 @@ The noun niaç "nest" is an extension of Old Borlish ni, which directly reflects
 
 Ðe aun niaç a fuyo pall'ec dou annað.
 /ðe on njats a faˈjo paˈlɛk du aˈnaθ/
-[ðe ˈon nɪˈʝats a fɐˈʝo ˌpa.lɪg ˈdu ɐˈnah]
+[ðe ˈon nɪˈʝats a fɐˈʝo ˌpa.lɪg ˈdu ɐˈnaθ]
 3p have.3p nest to robin by-def=p.px two year
 They've been living in sin for two years.
 
@@ -10713,7 +10713,7 @@ Etymology: from Old Borlish jamir "to bemoan, deplore", a northern dialect form 
 
 Jamiscað plu, casc hom!
 /ˌʒa.miˈxaθ pli | kax ɔm/
-[ˌʝa.mɪˈxah pli | kɐˈxɔm]
+[ˌʝa.mɪˈxaθ pli | kɐˈxɔm]
 complain-sbj.2p no.more | each person
 Stop complaining, everyone!
 
@@ -10949,7 +10949,7 @@ Etymology: from Old Borlish bauri, baari et al. "panic, alarm", borrowed from th
 
 N'y tarsc nascenç recevent fo jo emplið con baury.
 /ni tarx naˈxɛnts ˌre.tseˈvɛnt fo ʒo ɛmˈplɪθ kɔn boˈri/
-[ni ˈtɐːx nɐˈçɛnts ˌʀe.tsɪˈvɛnt fo ʝo ɪmˈplih kɔm bʊˈʀi]
+[ni ˈtɐːx nɐˈçɛnts ˌʀe.tsɪˈvɛnt fo ʝo ɪmˈpliθ kɔm bʊˈʀi]
 in=def card birth get-pt.prs be.pst 1s fill-pt.pst with panic
 I was filled with panic when I got the birthday card.
 
@@ -11122,7 +11122,7 @@ Etymology: inherited via Old Borlish from Latin sūtēla "a sewing together, a c
 
     Com suðel eu nos y fenestr zachettað ne closið.
     /kɔm siˈðɛl aw nɔz i feˈnɛstr̩ ˌza.kɛˈtaθ ne kloˈzɪθ/
-    [kɔm sɪˈðɛw ɐˈnɔz i fɪˈnɛs.tɐ ˌza.kɪˈtah ne klʊˈzɪh]
+    [kɔm sɪˈðɛw ɐˈnɔz i fɪˈnɛs.tɐ ˌza.kɪˈtaθ ne klʊˈzɪθ]
     as patch have.1p 1p def window glue-p.pst in close-p.pst
     As a hack we've glued the windows shut.
 
@@ -11204,7 +11204,7 @@ Etymology: descending from Old Borlish cea(r)vel, cerbel "brain", and reflecting
 
 Y çavel de ty sour es parnommað.
 /i tsaˈvɛl de ti sur ɛz ˌpar.nɔˈmaθ/
-[i tsɐˈvɛl de tɪˈsʊː‿ʀɪz ˌpɐː.nʊˈmah]
+[i tsɐˈvɛl de tɪˈsʊː‿ʀɪz ˌpɐː.nʊˈmaθ]
 def brain of 3s.ps sister be.3s celebrate-p.pst
 Your sister's intellect is renowned.
 
@@ -11223,7 +11223,7 @@ Etymology: borrowed in the Middle Borlish period via French and Italian from Med
 
 Sceye combat a spað ny zantr dy lasc.
 /xiˈje kɔmˈbat a spaθ ni ˈzan.tr̩ di lax/
-[çje kʊmˈbat ɐ ˈspah nɪ ˈzan.tɐ dɪ ˈlax]
+[çje kʊmˈbat ɐ ˈspaθ nɪ ˈzan.tɐ dɪ ˈlax]
 there.be-imp combat at sword in-def zenith of-def film
 There was swordfighting at the climax of the film.
 
@@ -11525,7 +11525,7 @@ Etymology: originally in the second sense, verbal derivative of muy "crumb, gran
 
 Y tas smuïsceu pront la y paið quinar.
 /i taz ˌsma.jiˈxaw prɔnt la i peθ kwiˈnar/
-/ɪ ˈtaz ˌzma.jɪˈxaw pʀʊnˈla ɪ ˈpeh kwɪˈnɐː/
+/ɪ ˈtaz ˌzma.jɪˈxaw pʀʊnˈla ɪ ˈpeθ kwɪˈnɐː/
 def saucer shatter-pst immediate there def floor collide-inf
 The saucer shattered as soon as it hit the floor.
 
@@ -11588,7 +11588,7 @@ Etymology: from Old Borlish seucque, siuke "track, path", from Borland Latin sil
 
 Nos trovaum un seucq forgað de laprot.
 /nɔz troˈvom ɪn sawk fɔrˈgaθ de laˈprɔt/
-[nɔz tʀʊˈvom ɪn ˈsawk fʊːˈgah de lɐˈpʀɔt]
+[nɔz tʀʊˈvom ɪn ˈsawk fʊːˈgaθ de lɐˈpʀɔt]
 1s find-pst.1p indef path create-p.pst from rabbit
 We found a path made by rabbits.
 
@@ -11776,7 +11776,7 @@ Etymology: direct descendant from Latin subligāculum "loincloth, kilt" exhibiti
 
 Y sovragl seyon me dað sta adornað con flour.
 /i soˈvrɛjl siˈjɔn me daθ sta ˌa.dɔrˈnaθ kɔn flur/
-[i sʊˈvʀɛjl ˌsjɔm.mɪˈdah sta ˌa.dʊːˈnah kɔn fluː]
+[i sʊˈvʀɛjl ˌsjɔm.mɪˈdaθ sta ˌa.dʊːˈnaθ kɔn fluː]
 def belt 3s.ins 1s.obl give-p.pst be.ipfv decorate-p.pst with flower
 The belt she gave me was decorated with flowers.
 
@@ -11794,7 +11794,7 @@ Etymology: Idiom in use since the Middle Borlish period, literally "to put work 
 
 Ða vos nouð l'occeir jo met laur coll'un man!
 /ða vɔz nuθ lɔkˈsir ʒo mɛt lor koˈlɪn man/
-/ða vʊzˈnuh lʊkˈsɪː ʝo mɛt loː kʊˈlɪmˌman/
+/ða vʊzˈnuθ lʊkˈsɪː ʝo mɛt loː kʊˈlɪmˌman/
 if 2p won't-2p 3s.m.acc=kill.inf 1s put work with.def=one hand
 If you won't kill him then I'll do it myself!
 
@@ -11901,14 +11901,14 @@ Etymology: Middle Borlish borrowing from contemporary Vascon ox (de) buy /ɔʃ d
 
 40.4: nell'eutað "trendy"
 
-nell'eutað /ˌnɛ.lawˈtaθ/ [ˌnɛ.lɐwˈtah]
+nell'eutað /ˌnɛ.lawˈtaθ/ [ˌnɛ.lɐwˈtaθ]
 - fashionable, trendy, à la mode, in, up to date with the latest fashions and allowing one to display having good taste, a refined aesthetic sense or simply ample wealth
 
 Etymology: adpositional phrase literally meaning "in the current fashion", attested since the late eighteenth century originally among the aristocratic melle of Borland's major cities. The noun eutað "mode, fashion, vibe, zeitgeist, style" is a nominal derivation from the verb eir "to go" (compare the past participle eut "gone"), which descends directly from Latin eō "I go".
 
 Y cambr ayen pieðry nuaç nell'eutað.
 /i ˈkam.br̩ ɛˈjɛn pjɛðˈri njats ˌnɛ.lawˈtaθ/
-[i ˈkam.bʀ‿ɪˈʝɛm pjɪˈʀi njas ˌnɛ.lɐwˈtah]
+[i ˈkam.bʀ‿ɪˈʝɛm pjɪˈʀi njas ˌnɛ.lɐwˈtaθ]
 def bedroom have-ipf-3p stonework nude in-def-mode
 The bedrooms had fashionable exposed stonework.
 
@@ -12095,7 +12095,7 @@ Etymology: first attested 1902 as a univerbation of phrase lon lembic "without a
 
 Cascif eð vos un lon-lembic convoccað ac?
 /kaˈxɪf ɛθ vɔz ɪn ˌlɔn.lɛmˈbɪk ˌkɔn.vɔˈkaθ ak/
-[kɐˈçɪf ɛ vɔz ɪn ˌlɔn.lɪmˈbɪk ˌkɔɱ.vʊˈkah ak]
+[kɐˈçɪf ɛ vɔz ɪn ˌlɔn.lɪmˈbɪk ˌkɔɱ.vʊˈkaθ ak]
 Why have.2p 2p indef teetotaller invite-p.pst here
 Why did you invite a teetotaller here?
 
@@ -12180,7 +12180,7 @@ At its height in the sixteenth century Mysarnos was a hub for the Revitalist mov
 
 43.2: janualtað "hindsight"
 
-janualtað /ˌʒa.njalˈtaθ/ [ˌʝa.njɐlˈtah]
+janualtað /ˌʒa.njalˈtaθ/ [ˌʝa.njɐlˈtaθ]
 - hindsight, retrospection, an understanding of the significance and nature of events after they have occurred;
 - perspective, unblinkeredness, the ability to see a situation from a sufficiently uninvolved position that one can understand it without distraction or bias
 
@@ -12671,7 +12671,7 @@ Etymology: originally in the first sense only in Old Borlish flotisc, deverbal n
 
 Jo no poð lou affaçar pre vienn y flottisc.
 /ʒo no pɔθ lu ˌa.faˈtsar pre ˈvjɛnn̩ i flɔˈtɪx/
-[ʝo nʊ ˈpɔh lu ˌa.fɐˈtsɐː pʀe ˈvjɛnː i flʊˈtɪç]
+[ʝo nʊ ˈpɔθ lu ˌa.fɐˈtsɐː pʀe ˈvjɛnː i flʊˈtɪç]
 1s neg can 3p.acc face-inf before come-3p def fleet
 I can't confront them until reinforcements arrive.
 
@@ -12700,7 +12700,7 @@ She picked the lock with nimble fingers.
 
 coðelostað "caution"
 
-coðelostað /koˌðe.lɔˈstaθ/ [kʊˌðɛ.lʊˈstah]
+coðelostað /koˌðe.lɔˈstaθ/ [kʊˌðɛ.lʊˈstaθ]
 - caution, wariness, vigilance, watchfulness, the state of begin alert to potential dangers or mistakes;
 - anxiety, alarm, pessimism, an unpleasant condition of mental unease or concern about the uncertain future
 
@@ -12755,7 +12755,7 @@ Along with the area's distinctive hodgel-cakes [in this case, blini], farama enj
 
 gallaið "galaxy"
 
-gallaið /gaˈleθ/ [gɐˈleh]
+gallaið /gaˈleθ/ [gɐˈleθ]
 - galaxy, collection of stars all orbiting a common centre;
 - seemingly-uncountable collection of people of things conceptualised as comprising a vast variety;
 - (dated) the Milky Way, the galaxy in which the Sun and Earth are found and which is most readily visible in the night sky
@@ -12766,7 +12766,7 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 Postulað es l'oc roc vien d'un autr gallaið.
 /ˌpɔ.stiˈlaθ ɛz lɔk ˈrɔk vjɛn dɪn ˈotr̩ gaˈleθ/
-[ˌpɔ.stɪˈlað‿ɪz lʊ ˈʀɔk ˈvjɛn dɪn ˈo.tɐ gɐˈleh]
+[ˌpɔ.stɪˈlað‿ɪz lʊ ˈʀɔk ˈvjɛn dɪn ˈo.tɐ gɐˈleθ]
 suppose-p.pst be.3s def-s.px rock come of-indf other galaxy
 There's speculation that this rock comes from another galaxy.
 
@@ -12784,7 +12784,7 @@ Etymology: via Old Borlish orin, oriȝn "breeding, heritage" from Latin orīgō,
 
 Jo kigla reuvr a mell'orin pre oc annað.
 /ʒo kajˈla ˈraw.vr̩ a ˌmɛ.loˈrɪn pre ɔk aˈnaθ/
-[ʝo kɐjˈla ˈʀaw.vʀ‿a ˌmɛ.lʊˈʀɪn pʀe ˌɔg ɐˈnah]
+[ʝo kɐjˈla ˈʀaw.vʀ‿a ˌmɛ.lʊˈʀɪn pʀe ˌɔg ɐˈnaθ]
 1s fail-ipf go.home-inf to 1s.gen-def=homeland before s.px year
 I hadn't been back home until this year.
 
@@ -12803,7 +12803,7 @@ Etymology: from Old Borlish pisar, pesar "to weigh, consider", the combination o
 
 Y lan a filar se coun pisað cos inequal.
 /i lan a fiˈlar se kun piˈzaθ kɔz ˌi.neˈkwal/
-[i ˈlan a fɪˈlɐː se ˈkun pɪˈzah kɔz ˌi.nɪˈkwal]
+[i ˈlan a fɪˈlɐː se ˈkun pɪˈzaθ kɔz ˌi.nɪˈkwal]
 def wood to spin-inf rfl get-pst-3p weigh-p.pst adv unfair
 The wool to spin was unfairly distributed.
 
@@ -12902,7 +12902,7 @@ Cognate with Boral speut "free, unfettered, clear", the word épu reflects Old F
 
 Jo n'ay scið l'ec scoclet epu plu pascr.
 /ʒo ne xɪθ lɛk xoˈklɛt eˈpi pli ˈpa.xr̩/
-[ʝo ne ˈçɪh lɛk xʊˈklɛt ɪˈpi pli ˈpa.xɐ]
+[ʝo ne ˈçɪθ lɛk xʊˈklɛt ɪˈpi pli ˈpa.xɐ]
 1s neg-have.1s can.p.pst def-p.px chocolate mini no.more eat-inf
 I can't stop eating these mini chocolates.
 
@@ -12948,7 +12948,7 @@ Etymology: originally in the first senses and later weakened substantially, from
 
 Seyað clar con ig voscon desirað svellar.
 /siˈjaθ klar kɔn aj voˈxɔn ˌde.ziˈaθ svɛˈlar/
-[sjah klɐː kɔn aj vʊˈxɔn tsɪˈʀah zvɪˈlɐː]
+[sjaθ klɐː kɔn aj vʊˈxɔn tsɪˈʀaθ zvɪˈlɐː]
 be.sbj-2p clear with s.dt 2p-ins want-p.pst say-inf
 Be clear in what you want to express.
 
@@ -13032,7 +13032,7 @@ Etymology: originally in the first sense, borrowed along with the noun javig "tr
 
 vabiantað "misery"
 
-vabiantað /ˌva.bjanˈtaθ/ [ˌva.bjɐnˈtah]
+vabiantað /ˌva.bjanˈtaθ/ [ˌva.bjɐnˈtaθ]
 - misery, woe, distress, wretchedness, a state of great unhappiness characterised by physical or mental affliction;
 - ruin, decrepitude, disrepair, the condition of being utterly worn out or destroyed from long use or disuse;
 - (archaic or legal) bankruptcy, insolvency, inability to meet one's financial obligations
@@ -13041,7 +13041,7 @@ Etymology: Middle Borlish-era nominalisation of now-obsolete vabian "woeful, dis
 
     Luy sceye un min a vabiantað bogr mesveibr.
     /laj xiˈje ɪn mɪn a ˌva.bjanˈtaθ bɔ.jr̩ mɛsˈvi.br̩/
-    [laj çje ɪn mɪn a ˌva.bjɐnˈtah ˈbɔ.jɐ mɪˈzvi.bɐ]
+    [laj çje ɪn mɪn a ˌva.bjɐnˈtaθ ˈbɔ.jɐ mɪˈzvi.bɐ]
     3s.obl there.be-ipf indef look at misery not.at.all missee-pot
     He wore an unmistakable look of misery.
 
@@ -13078,7 +13078,7 @@ Etymology: from Old Borlish bavȝl (probably /bawʎ/) "tent, campsite", cognate 
 
 Indigneð mey noc dell'oc baugl van.
 /ˌɪn.dajˈnɛθ mi nɔk dɛˈlɔk bojl van/
-[ˌɪn.dɐjˈnɛh mi nɔ ˌdɛ.lʊ ˈbo.jl van]
+[ˌɪn.dɐjˈnɛθ mi nɔ ˌdɛ.lʊ ˈbo.jl van]
 begrudge-sbj.2p 1s neg of-def-s.px camp vain
 Don't hold this bad set-up against me.
 
@@ -13196,7 +13196,7 @@ I hoped tomorrow was warm so it wouldn't hail.
 
 livað "weary"
 
-livað /liˈvaθ/ [lɪˈvah]
+livað /liˈvaθ/ [lɪˈvaθ]
 - weather-beaten, scuffed, having a damaged or discoloured surface due to exposure to the elements;
 - weary, frustrated, fed up, having one's reserves of patience or contentment entirely exhausted
 
@@ -13204,7 +13204,7 @@ Etymology: past participle of livar "tan, darken, make leather from rawhide", it
 
 Sco livað den!
 /xo liˈvaθ dɛn/
-[xo lɪˈvah dɛn]
+[xo lɪˈvaθ dɛn]
 cop.1s weary thereof
 I'm fed up of it!
 
@@ -13224,7 +13224,7 @@ Etymology: from Old Borlish, a verbal derivative of bouð (also boðour) "messen
 
 Bouð y viker ða le no's ac yent pre haçol.
 /buθ i viˈkɛr ða le nɔz ak jɛnt pre haˈtsɔl/
-[buh i vɪˈkɛː ða le nɔz ak jɛnt pʀe hɐˈtsɔl]
+[buθ i vɪˈkɛː ða le nɔz ak jɛnt pʀe hɐˈtsɔl]
 text def deputy if 3s.m neg-be here arrive.p.pst before noon
 Text the deputy if he's not here by noon.
 
@@ -13243,7 +13243,7 @@ Etymology: from Old Borlish taus "tax, price", deverbal of taussar "to impose a 
 
 Taus gran alcot es y molin rouð faint la?
 /toz gran alˈkɔt ɛz i moˈlɪn ruθ fent la/
-[toz gʀan ɐˈgɔt ɪz i mʊˈlɪn ʀuh fen la]
+[toz gʀan ɐˈgɔt ɪz i mʊˈlɪn ʀuθ fen la]
 rate big how.much be.3s 3s mill wheel make-p.prs there
 At what rate does the factory make wheels?
 
@@ -13281,7 +13281,7 @@ Etymology: originally in the latter sense to denote combustion products such as 
 
 Con tersur psolic poð l'yeustanç de vin lejar.
 /kɔn tɛrˈsɪr psoˈlɪk pɔθ ljawˈstants de vɪn leˈʒar/
-[kɔn tɪːˈsɪː psʊˈlɪk pɔh ljɐwˈstans de vɪn lɪˈʝɐː]
+[kɔn tɪːˈsɪː psʊˈlɪk pɔθ ljɐwˈstans de vɪn lɪˈʝɐː]
 with sulphate deoxygenated can def-fermentation of wine halt-inf
 Sulphites can arrest the fermentation of wine.
 
@@ -13371,7 +13371,7 @@ Etymology: from the late fifteenth century and originally in the first sense, bo
 
 Sy benjamin a cedr sta imminuð sad.
 /si ˌbɛn.ʒaˈmɪn a ˈtsɛdr̩ sta ˌɪ.mɪˈnɪθ sad/
-[si ˌbɛɲ.ʝɐˈmɪn ɐ ˈtsɛ.dɐ sta ˌɪ.mɪˈnɪh sad]
+[si ˌbɛɲ.ʝɐˈmɪn ɐ ˈtsɛ.dɐ sta ˌɪ.mɪˈnɪθ sad]
 3s.gen perfume at cedar be.ipf unmitigated badly
 He'd overdone the cedarwood perfume.
 
@@ -13426,9 +13426,9 @@ excerpt from Lux Æterna: The First Century of Threshold Force, written in 2002 
 
 …has since 1996 produced more killdark [uranium]—predominantly processed immediately into tarmarette [yellowcake] form—than the combined output of all Angelica [Australia].
 
-Hints at the discrete nature of the composition of atoms (a phrase which itself would not have sat well with either side of the Atomicity Rift; atomicists were yet wedded to the intrinsic Leucippic model, while their opposition regarded the entire scheme as a merely useful fiction) had been encroaching into the understanding of matter for decades. Since the first corporal enumerations [periodic tables] in the 1840s it had been realised that naïvely ordering corporals by weight led to inelegant groupings when alchemical properties were taken into account (most notably the strong motivation to place janthine [iodine] among its detaxional brethren like muria [chlorine]), and no theoretical basis for these transpositions would be proposed for decades.
+Hints at the discrete nature of the composition of atoms (a phrase which itself would not have sat well with either side of the Atomicity Rift; atomicists were yet wedded to the intrinsic Leucippic model, while their opposition regarded the entire scheme as a merely useful fiction) had been encroaching into the understanding of matter for decades. Since the first corporal enumerations [periodic tables] in the 1840s it had been realised that naïvely ordering corporals by weight led to inelegant groupings when alchemical properties were taken into account (most notably the strong motivation to place janthine [iodine] among its detaxional brethren like murine [chlorine]), and no theoretical basis for these transpositions would be proposed for decades.
 
-At the same time, the apparently-unrelated phenomenon where the lightest corporals had all been measured to have weights almost exact multiples of that of aquifex [hydrogen], while this was not true at all of heavier ones (even such prosaic substances as copper!), demanded explanation. In 1881—a dozen years before the invention of a device that could even test her theory—Kievan theorist Nike Sarantylack proposed to resolve both questions at once. Her "mulberry" model (so-called by her detractors) supposed each atom to comprise a number of each of two different…
+At the same time, the apparently-unrelated phenomenon where the lightest corporals had all been measured to have weights almost exact multiples of that of aquifer [hydrogen], while this was not true at all of heavier ones (even such prosaic substances as copper!), demanded explanation. In 1881—a dozen years before the invention of a device that could even test her theory—Kievan theorist Nike Sarantylack proposed to resolve both questions at once. Her "mulberry" model (so-called by her detractors) supposed each atom to comprise a number of each of two different…
 
 ##
 
@@ -13436,7 +13436,7 @@ At the same time, the apparently-unrelated phenomenon where the lightest corpora
 
 ubictað "ubiquity"
 
-ubictað /ˌi.bɪkˈtaθ/ [ˌi.bɪkˈtah]
+ubictað /ˌi.bɪkˈtaθ/ [ˌi.bɪkˈtaθ]
 - ubiquity, omnipresence, the quality of being everywhere;
 - totalism, universalism, ideology characterised by the application of principles uniformly in all contexts;
 - Ubiquity, a particular ideology which rose to prominence in the late nineteenth century and defined one pole of global power through the twentieth
@@ -13445,7 +13445,7 @@ Etymology: late medieval borrowing from non-classical Latin ubīquitās "ubiquit
 
 Ubictað ablegau mell'yam deur Ommad.
 /ˌi.bɪkˈtaθ ˌa.bleˈgo mɛˈljam ˈdawr ɔˈmad/
-[ˌi.bɪkˈtah ˌa.blɪˈgo mɪˈljam ˈda.wɐʀ‿ʊˈmad]
+[ˌi.bɪkˈtaθ ˌa.blɪˈgo mɪˈljam ˈda.wɐʀ‿ʊˈmad]
 ubiquity expel-pst 3s.gen-uncle out.of Ommad
 Ubiquity drove my uncle from Ommad.
 
@@ -13501,7 +13501,7 @@ Etymology: adjectival derivation from mandr "almond" (from the presence of cyani
 
 Tag enverimmað con mandrin occeyeu ty quanga.
 /tɛj ɛnˌve.rɪˈmaθ kɔn manˈdrɪn ˌok.siˈjaw ti kwanˈga/
-[tɛj ɪɱˌve.ʀɪˈmah kɔm mɐnˈdʀɪn ˌʊkˈsjaw ti kwɐŋˈga]
+[tɛj ɪɱˌve.ʀɪˈmaθ kɔm mɐnˈdʀɪn ˌʊkˈsjaw ti kwɐŋˈga]
 tea poison-p.pst with cyanide kill-pst 2s.gen secretary
 Your secretary was poisoned with cyanide-laced tea.
 
@@ -13678,7 +13678,7 @@ Etymology: from Old Borlish, borrowed from Old French cuidier "to consider, pres
 
 Yon erað vos cuidant cas quelt?
 /jɔn eˈraθ vɔz kajˈdant kaz kwɛlt/
-[ʝon ɪˈʀah vɔz kɐjˈdan kaz kwɛlt]
+[ʝon ɪˈʀaθ vɔz kɐjˈdan kaz kwɛlt]
 where cop.imp-2p 2p think-p.prs wrt dinner
 Where were you thinking for dinner?
 
@@ -13696,7 +13696,7 @@ Etymology: originally only in the first sense, a verbal derivative from Old Borl
 
 Jo le stim magn pluottað cos nuvr.
 /ʒo le stɪm mɛjn ˌpli.ɔˈtaθ kɔz ˈni.vr̩/
-[ʝo lɪˈstɪm mɛjn ˌpli.jʊˈtɑh kɔz ˈni.vɐ]
+[ʝo lɪˈstɪm mɛjn ˌpli.jʊˈtɑθ kɔz ˈni.vɐ]
 1s 3s.m.acc deem much fledge-p.pst adv recent
 I think he's really matured recently.
 
@@ -13725,7 +13725,7 @@ Portingale is a polity in the western part of the Spanish peninsula, bordering V
 History
 Portingale was established as an independent Christian kingdom in the eleventh century, having previously been a subordinate county in Leon.
 
-Much of northern Portingale was conquered by Vascony during the Vascon Ascendancy under Ambrose III, as far south as Braga and (nominally) Calès. The wealth that came to Vascony in the decades after the Novomundane Landfall of 1471 N accrued in particular to the coastal towns of conquered Portingale and to Leon.
+Much of northern Portingale was conquered by Vascony during the Vascon Ascendancy under Ambrose II, as far south as Braga and (nominally) Calè. The wealth that came to Vascony in the decades after the Novomundane Landfall of 1471 N accrued in particular to the coastal towns of conquered Portingale and to Leon.
 
 The rump Portingale in the south (which had retained some meagre autonomy under Vascon stewardship) fell to Morrack in 1457 N as part of the expansionist campaigns of King Munir al-Hamdawi.
 
@@ -13741,7 +13741,7 @@ For a time, Drengot astraphor supplied (via undersea powerline) much of the barr
 
 Places
 Braga, a town renowned for a continent-leading lineball team and their 82,000-seat stadium
-Corunne, Portingale's northernmost city and home to the Roxa Comba, a weekly paper affiliated loosely with the Peujon Rous writing guild
+The Groin [A Coruña], Portingale's northernmost city and home to the Roxa Comba, a weekly paper affiliated loosely with the Peujon Rous writing guild
 People
 Eustace II (fl. c12, crowned 1151), longest-ruling monarch of Portingale
 Ezio Carvallo (fl. 1860), author credited with the invention of the genre of masquira romance
@@ -13778,7 +13778,7 @@ Etymology: Backformation from noun corrogation "infrastructure, public works", f
 
 Nos corrogau alcheðr l'oc treborth.
 /nɔz ˌko.roˈgo alˈkɛ.ðr̩ lɔk treˈbɔrθ/
-[nɔz ˌko.ʀʊˈgo ɐˈgɛ.ðɐ lɔ tʀɪˈbɔːh]
+[nɔz ˌko.ʀʊˈgo ɐˈgɛ.ðɐ lɔ tʀɪˈbɔːθ]
 1p develop-1p anew def-s.px seaport
 We're redeveloping this seaside resort.
 
@@ -13949,7 +13949,7 @@ In the late fifteenth century, Damvath became the most-trafficked port city in E
 
 14th Sep: Arrived at Brest. Storm inland delayed delivery of beef so departed several hours behind schedule.
 18th Sep: Did not make port at Bournemouth. Cannonfire and conflagration even in the harbour. Will resupply instead at Honeflower.
-— logbook 1492 for the myton “San Tomé”, en route from Calès to Damvath.
+— logbook 1492 for the myton “San Tomé”, en route from Calè to Damvath.
 
 The first Borlish victim of the Second Great Dying was in the docks of Damvath in 1519.
 
@@ -13982,7 +13982,7 @@ In particular, the construction of a new Great Castle at Vesonçon had been comp
 
 58.2: noncupað "so-called"
 
-noncupað /ˌnɔn.kiˈpaθ/ [ˌnɔŋ.kɪˈpah]
+noncupað /ˌnɔn.kiˈpaθ/ [ˌnɔŋ.kɪˈpaθ]
 - so-called, nominal, commonly referred to by said name;
 - self-styled, self-proclaimed, soi-disant, claimed as a title by the recipient;
 - wannabe, tryhard, would-be, attempting or desiring to be worthy of some label or title;
@@ -13992,7 +13992,7 @@ Etymology: Middle Borlish borrowing from contemporary legal Latin nuncupātus "n
 
 Jo vis y fabr all'Auspeç Impareïbr noncupað.
 /ʒo vɪz i ˈfabr̩ ˌa.loˈspɛts ɪmˌpa.riˈjibr̩ ˌnɔn.kiˈpaθ/
-[ʝo vɪz i ˈfa.bʀ‿a.lʊˈspɛs ɪmˌpa.ʀɪˈji.bɐ ˌnɔŋ.kɪˈpah]
+[ʝo vɪz i ˈfa.bʀ‿a.lʊˈspɛs ɪmˌpa.ʀɪˈji.bɐ ˌnɔŋ.kɪˈpaθ]
 1s see.pst def drama at.def=prophet un-make.equal-pot nominal
 I saw the self-styled Peerless Seer's stage show.
 
@@ -14084,7 +14084,7 @@ travodar /ˌtra.voˈdar/ [ˌtʀa.vʊˈdaː]
 Etymology: backformation from Middle Borlish travodað "negotiation, discussion, barter (n.)" as if a past participle. In fact the noun comes from Welsh travodaeth "discussion, commerce", from travoda "I handle, discuss, deal with".
 
 Nos som travodant posc je semman ados!
-/noz sɔm ˌtra.voˈdant pɔx ʒe sɛˈman aˈdɔz/
+/nɔz sɔm ˌtra.voˈdant pɔx ʒe sɛˈman aˈdɔz/
 [nʊˈsɔm ˌtʀa.vʊˈdan pɔx ʝe sɪˈman ɐˈdɔz]
 1p be.1p negotiate-p.prs after day.of week behind
 We've been in negotations since last week!
@@ -14117,7 +14117,7 @@ Etymology: from Middle Borlish validar, a borrowing from Scholastic Latin valid�
 
 Se poð jo nolois cavir validað ag reu.
 /se pɔθ ʒo noˈlɔjz kaˈvɪr ˌva.liˈdaθ ɛj raw/
-[spɔh ʝo nʊˈlɔjz kɐˈvɪː ˌva.lɪˈda‿ðɛj ʀaw]
+[spɔθ ʝo nʊˈlɔjz kɐˈvɪː ˌva.lɪˈda‿ðɛj ʀaw]
 rfl can 1s neg.fut-ipf.sbj get-inf qualify-p.pst to.def stream
 I might lack the prereqs for the course.
 
@@ -14175,7 +14175,7 @@ Etymology: originally in the first sense and descending from Old Borlish los "fl
 
 Jo me cou battuð d'un hom raðant ag los.
 /ʒo me ku baˈtɪθ dɪn ɔm raˈðant ɛj lɔz/
-[ʝo me ku bɐˈtɪh dɪˈnɔm ʀɐˈðan‿tɛj lɔz]
+[ʝo me ku bɐˈtɪθ dɪˈnɔm ʀɐˈðan‿tɛj lɔz]
 1s 1s.acc get.pst beat-p.pst of-indf person cycle-p.prs slab
 I got hit by someone cycling on the pavement.
 
@@ -14280,7 +14280,7 @@ Etymology: verbal derivation in the Old Borlish period from grivle "sieve" (mode
 
 La rob y parol bogr grivlað.
 /la rɔb i paˈrɔl bɔjr̩ griˈvlaθ/
-[la ʀob i pɐˈʀɔl ˈbɔ.jɐ gʀɪˈvlah]
+[la ʀob i pɐˈʀɔl ˈbɔ.jɐ gʀɪˈvlaθ]
 3s.f dress def word not.at.all sieve-p.pst
 She doesn't mince words.
 
@@ -14370,7 +14370,7 @@ Etymology: seventeenth-century verbal derivative of inquit "quote, citation, exc
 
 Jo dis noc l'oç meyon inquittað con!
 /ʒo dɪz nɔk lɔts miˈjɔn ˌin.kwɪˈtaθ kɔn/
-[ʝo dɪz ˈnɔk lɔts mʊn ˌɪŋ.kwɪˈtah kɔn]
+[ʝo dɪz ˈnɔk lɔts mʊn ˌɪŋ.kwɪˈtaθ kɔn]
 1s say.pst neg def=s.dt 1s.ins quote-p.pst with
 I didn't say what I've been quoted as saying!
 
@@ -14392,7 +14392,7 @@ The idiom dates to the eighteenth century, literally "jam to convention".
 
 J'am çamoc sciftar ag tostuð.
 /ʒam tsaˈmɔk xɪfˈtar ɛj tɔˈstɪθ/
-[ʝam tsɐˈmɔk çɪfˈtɐː‿ʀɛj tʊˈstɪh]
+[ʝam tsɐˈmɔk çɪfˈtɐː‿ʀɛj tʊˈstɪθ]
 1s-like jam spread-inf at.def toast
 I like to have jam on toast.
 
@@ -14595,7 +14595,7 @@ Etymology: Middle Borlish, verbal derivation from motif "plan, project, grounds,
 
 Comoscon vouð vos l'oc delit motivar?
 /ˌko.moˈxɔn vuθ vɔz lɔk deˈlɪt ˌmo.tiˈvar/
-[ˌko.mʊˈxɔn vʊh vɔz lɔ dɪˈlɪt ˌmo.tɪˈvɐː]
+[ˌko.mʊˈxɔn vʊθ vɔz lɔ dɪˈlɪt ˌmo.tɪˈvɐː]
 how will.2p 2p def-s.px crim justify-inf
 How are you going to justify this crime?
 
@@ -14692,7 +14692,7 @@ Etymology: Middle Borlish learned borrowing from Latin pilleus "made of felt; fe
 
 Jo socquau ne my caðer pille cos ajoutað.
 /ʒo sɔˈkwo ne mi kaˈðɛr pɪˈle kɔz ˌa.juˈtaθ/
-[ʝʊ sʊˈkwo ne mi kɐˈðɛː pɪˈle kɔz ˌa.ʝʊˈtah]
+[ʝʊ sʊˈkwo ne mi kɐˈðɛː pɪˈle kɔz ˌa.ʝʊˈtaθ]
 1s sag-pst in 1s.gen chair felted adv gratify-p.pst
 I sank gratefully into my padded chair.
 
@@ -14794,7 +14794,7 @@ Etymology: hybrid form attested from the thirteenth century, combining rosað < 
 
 J'er nuvr sortið cant cou roçon.
 /ʒɛr ˈni.vr̩ sɔrˈtɪθ kant ku roˈtsɔn/
-[ʝɛː ˈni.vɐ sʊːˈθɪh kaŋ ku ʀʊˈtsɔn]
+[ʝɛː ˈni.vɐ sʊːˈθɪθ kaŋ ku ʀʊˈtsɔn]
 1s-cop.imp recently go.out-p.pst as fall.pst drizzle
 I'd just left when it started drizzling.
 
@@ -15064,7 +15064,7 @@ Etymology: from Old Borlish afteç "possession, ownership", used predominated in
 
 Y malvaç cof auteç ag vanc nell'askouð!
 /i malˈvats kɔf oˈtɛts ɛj vank ˌnɛ.laˈskuθ/
-[i mɐlˈvas kɔf ʊˈtɛs ɛj vaŋk ˌnɛ.lɐˈskuh]
+[i mɐlˈvas kɔf ʊˈtɛs ɛj vaŋk ˌnɛ.lɐˈskuθ]
 def evil get.pst ownership to.def haul in-def=vault
 The bad guy got hold of the vault's treasure!
 
@@ -15143,7 +15143,7 @@ Etymology: seventeenth-century coinage from verb haubrjorar "to announce, to her
 
 Lorry haubrjoranç fo speut bannið.
 /lɔˈri ˌho.br̩.ʒoˈrants fo spawt baˈnɪθ/
-[lʊˈʀi ˌho.bɐ.ʝʊˈʀans fo spawt bɐˈnɪh]
+[lʊˈʀi ˌho.bɐ.ʝʊˈʀans fo spawt bɐˈnɪθ]
 3s.gen advert be.pst express ban-p.pst
 Their advertisement was swiftly banned.
 
@@ -15210,13 +15210,13 @@ excerpt in translation from Lux Æterna: The First Century of Threshold Force, w
 Des posc y preu enombranç corporal d'an 1840 er venuð all'idea oc orn dar a corporal cos naðeu lonc pondranç mena vars coglenç fatuous ða volir nis prestar a lorry natur alchemic
 Since the first periodic tables in the 1840s it had been realised that naively ordering elements by atomic weight led to inelegant groupings when chemical properties were taken into account
 
-(y celeberrem ig stove de raçon starc janthin inquillir parmy sy confraðr detaxional com muria),
+(y celeberrem ig stove de raçon starc janthin inquillir parmy sy confraðr detaxional com murin),
 (most notably the strong motivation to place iodine with similarly-reacting substances like chlorine),
 
 eð alcun motivaçon theoretic por ec tal per de corporal trocar nell'orn nole soumission cavir pre dezein.
 and no scientific basis for swapping such pairs of elements in the order would be proposed for decades.
 
-A veg temporane, l'occorrenç pariscent lon conjogntur yonoscon ig lonc mesuranç y corporal y legeressem teyen tout pondranç atomic monfiað pres exact com l'oç a aquifex,
+A veg temporane, l'occorrenç pariscent lon conjogntur yonoscon ig lonc mesuranç y corporal y legeressem teyen tout pondranç atomic monfiað pres exact com l'oç a aquifer,
 At the same time, the apparently-unrelated phenomenon wherein the lightest elements had all been measured to have atomic weights almost exact multiples of that of hydrogen,
 
 cant oc se mantene bogr cas l'eç lordessem (corporal tal cojan meðes com es cuivr!), flagita exposson cavir.
@@ -15469,7 +15469,7 @@ Another hour and we can take a break.
 
 73.3: ronç cadarað "distillate"
 
-ronç cadarað /rɔnts ˌka.daˈraθ/ [ʀɔns ˌka.dɐˈʀah]
+ronç cadarað /rɔnts ˌka.daˈraθ/ [ʀɔns ˌka.dɐˈʀaθ]
 - distillate, the liquid that has been condensed from a vapour during distillation and thereby purified;
 - essence, extract, the concentrated extract of a plant obtained via distillation;
 - (generally) essence, gist, crux, the basic or central feature of something;
@@ -15479,7 +15479,7 @@ Etymology: phrase meaning "distilled portion", first attested in the sixteenth c
 
 Cay un ronç cadarað d'ougl tascban.
 /ke ɪn rɔnts ˌka.daˈraθ dujl taxˈban/
-[ke ɪn ʀɔns ˌka.dɐˈʀah dwɪl tɐxˈban]
+[ke ɪn ʀɔns ˌka.dɐˈʀaθ dwɪl tɐxˈban]
 fall indf fraction distil-p.pst of=oil vanilla
 It's an extract of vanilla flavouring.
 
@@ -15846,7 +15846,7 @@ Etymology: Middle Borlish borrowing from Latin ēgredior "I step out, disembark,
 
 Dighað: neleð me gemir / Ciel seraun yonoscon egreir.
 /daˈjaθ neˈlɛθ me ʒeˈmɪr | tsjɛl seˈron ˌjo.noˈxɔn eˈgrir/
-[dɐjah nɪˈlɛh me ʝɪˈmiː | tsjɛl sɪˈʀon ˌʝo.nʊˈxɔn ɪˈgʀɪː]
+[dɐjaθ nɪˈlɛθ me ʝɪˈmiː | tsjɛl sɪˈʀon ˌʝo.nʊˈxɔn ɪˈgʀɪː]
 say-sbj.2p won't-sbj.2p 1s.obl mourn-inf | Heaven be.fut-3p wherever pass.away-inf
 Tell them not to cry at all / Heaven is wherever I fall.
 
@@ -15979,7 +15979,7 @@ Etymology: adjectival derivation from dijarr "to bear, cope with, deal with, sto
 
 Servið son quelt dijarbr all'oç tarn.
 /sɛrˈvɪθ sɔn kwɛlt diˈʒar.br̩ aˈlɔts tarn/
-[sɪːˈvɪh sɔŋ kwɛlt dɪˈʝɐːb‿ʀɐˈlɔs tɐːn]
+[sɪːˈvɪθ sɔŋ kwɛlt dɪˈʝɐːb‿ʀɐˈlɔs tɐːn]
 serve-p.pst be.3p dinner decent at-def=s.dt inn
 They do a decent dinner at that inn.
 
@@ -16020,7 +16020,7 @@ excerpt in translation from scitation questions in the January 2014 Tremonnow Op
 
 79.2: jagottað "jagged"
 
-jagottað /ˌʒa.gɔˈtaθ/ [ˌʝa.gʊˈtah]
+jagottað /ˌʒa.gɔˈtaθ/ [ˌʝa.gʊˈtaθ]
 - jagged, notched, serrated, rough, being unevenly cut or having a similar texture to something so cut;
 - craggy, rugged, (of landscape) characterised by unpredictable changes in elevation;
 - abrasive, harsh, disagreeable, being overly agressive in one's manner and causing irritation
@@ -16029,7 +16029,7 @@ Etymology: past participle of jagottar "to notch, serrate", from noun jagot "not
 
 Orruð l'occijon commettr con pujoncr jagottað.
 /ɔˈrɪθ ˌlɔk.siˈʒɔn kɔˈmɛ.tr̩ kɔn piˈʒɔn.kr̩ ˌʒa.gɔˈtaθ/
-[ʊˈʀɪh ˌlɔk.sɪˈʝɔn kʊˈmɛ.tɐ kɔm pɪˈʝɔŋ.kɐ ˌʝa.gʊˈtah]
+[ʊˈʀɪθ ˌlɔk.sɪˈʝɔn kʊˈmɛ.tɐ kɔm pɪˈʝɔŋ.kɐ ˌʝa.gʊˈtaθ]
 seem def=murder commit-inf with dagger jagged
 It seems the murderer used a serrated dagger.
 
@@ -16134,7 +16134,7 @@ Etymology: from the sixteenth century, taken from the Latin stage direction in t
 
 Ðe aun ig rekestað jo faç exeunt lon massant.
 /ðe on aj ˌre.kɛˈstaθ ʒo fats ɛkˈsawnt lɔn maˈsant/
-[ðe ˈon aj ˌʀe.kɪˈstaħ ʝo fats ɪgˈzawnt lɔm mɐˈsant]
+[ðe ˈon aj ˌʀe.kɪˈstaθ ʝo fats ɪgˈzawnt lɔm mɐˈsant]
 3p have.3p s.dst request-p.pst 1s do.sbj exit without chew-p.prs
 They asked me to bow out without a fuss.
 
@@ -16273,7 +16273,7 @@ Etymology: eighteenth-century verbal derivation from ajoutaç "gratification, en
 
     Y fabr nou scenað t'ajoutaç ou?
     /i ˈfabr̩ nu xeˈnaθ ˌta.ʒuˈtats u/
-    [i ˈfa.bɐ nu çɪˈnah ˌta.ʝʊˈtas u]
+    [i ˈfa.bɐ nu çɪˈnaθ ˌta.ʝʊˈtas u]
     def play new stage-p.pst 2s=be.fun q
     Do you think the new play's fun?
 
@@ -16399,7 +16399,7 @@ Etymology: Middle Borlish verbal derivation from scen "(theatre) stage; platform
 
 Y tissour aun un exeunt scenað.
 /i tɪˈsur on ɪn ɛkˈsawnt xeˈnaθ/
-[i tɪˈsʊː‿ʀon ɪn ɪgˈzawn çɪˈnah]
+[i tɪˈsʊː‿ʀon ɪn ɪgˈzawn çɪˈnaθ]
 def weaver have.3p indf exit stage-p.pst
 The weavers have staged a walkout.
 
@@ -16497,8 +16497,8 @@ linaç /liˈnats/ [lɪˈnas]
 Etymology: from Old Borlish linaç "lineage, parentage", probably borrowed from Old French but in any case related to lign "line; line of descent". In the sense "house, dynasty", attested from the twelfth century.
 
 Y segr possey linaç aðief por vos dou.
-/i sijr̩ pɔˈsi liˈnats aˈðjɛf pɔr vuz du/
-[i ˈsɪ.jɐ pʊˈsi lɪˈnas ɐˈðjɛf pɔː vuz du]
+/i sijr̩ pɔˈsi liˈnats aˈðjɛf pɔr vɔz du/
+[i ˈsɪ.jɐ pʊˈsi lɪˈnas ɐˈðjɛf pɔː vɔz du]
 def man possess lineage enough for 2p two
 The man has enough parentage for you both.
 
@@ -16645,7 +16645,7 @@ Etymology: Middle Borlish coinage from sur- "over" (< Latin super-) and plomb "l
 
 Nossy bevy surplom y rif par un porrujon annexað.
 /nɔˈsi beˈvi sɪrˈplɔm i rɪf par ɪn ˌpɔ.riˈʒɔn ˌa.nɛkˈsaθ/
-[nʊˈsi bɪˈvi sɪːˈplɔm i ʀif pɐː‿ʀɪm ˌpɔ.ʀɪˈʝɔn ˌa.nɪkˈsah]
+[nʊˈsi bɪˈvi sɪːˈplɔm i ʀif pɐː‿ʀɪm ˌpɔ.ʀɪˈʝɔn ˌa.nɪkˈsaθ]
 1p.gen suite overlook def bank by indf balcony append-p.pst
 The balcony in our suite overlooks the beachfront.
 
@@ -16676,7 +16676,7 @@ Etymology: from Old Borlish ȝeost manc/ç "beer seller", from the stem of ȝeos
 
 Surcay l'oç marið de lorry dottr laur un yeustman.
 /sɪrˈke lɔts maˈrɪθ de lɔˈri ˈdɔtr̩ lor ɪn jawstˈman/
-[sɪːˈke lɔs mɐˈʀɪh de lʊˈʀi ˈdɔ.tɐ loː‿ʀin ʝɐwsˈman]
+[sɪːˈke lɔs mɐˈʀɪθ de lʊˈʀi ˈdɔ.tɐ loː‿ʀin ʝɐwsˈman]
 turn.out def-s.dt husband of 3p.gen daughter work indf brewer
 It turns out their daughter's married to a brewer.
 
@@ -16733,7 +16733,7 @@ Etymology: backformation from improbation "criticism, critique, condemnation, ce
 
 Y maðr improbau sell'heir posc l'oç fo reuluð.
 /i ˈmaðr̩ ˌɪm.proˈbo sɛˈlir pɔx lɔts fo rawˈlɪθ/
-[i ˈmað‿ˌʀɪm.pʀʊˈbo sɪˈli.jɐ pɔx lɔs fo ʀɐwˈlɪh]
+[i ˈmað‿ˌʀɪm.pʀʊˈbo sɪˈli.jɐ pɔx lɔs fo ʀɐwˈlɪθ]
 def mother scold-pst 3s.gen=son after def-s.dt be.pst come.back-p.pst
 The mother scolded her son when he got back.
 
@@ -16840,7 +16840,7 @@ Etymology: Middle Borlish derivation from noun teur "tar" with the suffix -fiar 
 
 Follastr ne vrugheç a mell'accostur teurfiað.
 /fɔˈlastr̩ ne vrajˈɛts a mɛˌla.kɔˈstɪr tawrˈfjaθ/
-[fʊˈla.stɐ ne vʀɐˈʝɛs a mɪˌla.kʊˈstɪː ˌta.wɐˈfjah]
+[fʊˈla.stɐ ne vʀɐˈʝɛs a mɪˌla.kʊˈstɪː ˌta.wɐˈfjaθ]
 frolic in moorland have 1s.gen=clothes sully-p.pst
 A moorland frolic has got my clothes dirty.
 
@@ -16991,8 +16991,8 @@ A jalicked knave bought a new quistre.
 /ə ˈdʒa.lɪ.kəd knɛːv bɔft ə nəu ˈkwɪ.stə/
 A guy in a tuxedo bought a new phone.
 
-Aquifex is the temendest corporal.
-/ˈa.kwɪˌfɛks ɪz ðe ˈtiː.mən.dəs ˈkoː.pʊ.ɾəl/
+Aquifer is the temendest corporal.
+/ˈa.kwɪ.fə ɪz ðe ˈtiː.mən.dəs ˈkoː.pʊ.ɾəl/
 Hydrogen is the most abundant element.
 
 Do thy breches of and put thysen abed!
@@ -17056,7 +17056,7 @@ Etymology: descendant of Old Borlish vruȝeç "heath, moor", which is a nominal 
 
 Nos miraum y horam d'un vrugheç lað.
 /nɔz miˈrom i hoˈram dɪn vraˈjɛts laθ/
-[noz mɪˈʀom i hʊˈʀam dɪɱ vʀɐˈʝɛs laθ]
+[nɔz mɪˈʀom i hʊˈʀam dɪɱ vʀɐˈʝɛs laθ]
 1p look.at-pst.1p def panorama of=indf moor broad
 We looked at the wide shot of broad moorland.
 
@@ -17316,7 +17316,7 @@ The boarding house had over eighty lodgers.
 
 91.3: arreloðeçað "in one's Sunday best"
 
-arreloðeçað /aˌre.lo.ðeˈtsaθ/ [ɐˌʀe.lʊ.ðɪˈtsah]
+arreloðeçað /aˌre.lo.ðeˈtsaθ/ [ɐˌʀe.lʊ.ðɪˈtsaθ]
 - in one's Sunday best, dressed to impress, wearing particularly formal or fashionable clothes;
 - gussied up, tricked out, having many customisations or special features
 
@@ -17513,14 +17513,14 @@ Christmas is just round the corner.
 
 93.3: Eden soluð "a lost Eden"
 
-Eden soluð /eˈdɛn soˈlɪθ/ [ɪˈdɛn sʊˈlɪh]
+Eden soluð /eˈdɛn soˈlɪθ/ [ɪˈdɛn sʊˈlɪθ]
 - lost Eden, Arcadia, Shangri-la, utopia, an imagined paradise of complete bliss and peace conceived of as being located in a distant past
 
 Etymology: literally "an Eden that has been let go", an idiom first attested in Kigman's fifteenth-century poetry. The adjective soluð is the past participle of souvr "solve, let go, release, launch", which descends directly from the mostly synonymous solvō in Latin.
 
 pog cossirn lorry liesc scholer la un Eden soluð.
 /pɔj kɔˈsɪrn̩ lɔˈri ljɛx skoˈlɛr la ɪn eˈdɛn soˈlɪθ/
-[pɔj kʊˈsɪːn lʊˈʀi ljɛç skʊˈlɛː la ɪn ɪˈdɛn sʊˈlɪh]
+[pɔj kʊˈsɪːn lʊˈʀi ljɛç skʊˈlɛː la ɪn ɪˈdɛn sʊˈlɪθ]
 few consider-3p 3p.gen term school-adj there indf Eden let.go-p.pst
 Few remember their time at that school fondly.
 
@@ -17723,7 +17723,7 @@ Publications
 
 ---
 
-Southbar (Borlish Sothbar /sɔθˈbar/ [sʊhˈbɐː]) is a region of Borland in the southwest of the island. Its largest population centre is the city of Axbane.
+Southbar (Borlish Sothbar /sɔθˈbar/ [sʊθˈbɐː]) is a region of Borland in the southwest of the island. Its largest population centre is the city of Axbane.
 History
 
 The petty kingdom of Southbar was founded by Anglian immigrants in the fifth century, along with Angland and several more minor kingdoms. It quickly established itself in opposition to Angland and to the rump sub-Roman Borlish state. At the turn of the ninth century it saw an influx of immigration from East Anglia after it was subjugated by Markland.
@@ -17826,7 +17826,7 @@ Etymology: Middle Borlish borrowing from Latin subsonō "I express secretly".
 
 Jo poðe noc discernir cal seyon sousonnað.
 /ʒo poˈðe nɔk ˌdi.xɛrˈnɪr kal siˈjɔn ˌsu.zɔˈnaθ/
-[ʝo pʊˈðe nɔ ˌdi.çɪːˈnɪː kal sjɔn ˌsu.zʊˈnah]sousonnar
+[ʝo pʊˈðe nɔ ˌdi.çɪːˈnɪː kal sjɔn ˌsu.zʊˈnaθ]sousonnar
 1s can-ipf neg discern-inf what 3s.ins imply-p.pst
 I couldn't tell what she was implying.
 
@@ -17933,7 +17933,7 @@ Etymology: borrowed from Latin sōns "guilty, criminal" in the early Middle Borl
 
 Y costoscment aun l'hom sont vecinað.
 /i ˌkɔ.stoxˈmɛnt on lɔm sɔnt ˌve.tsiˈnaθ/
-[i ˌkɔ.stʊxˈmɛn‿ton lɔm sɔnt ˌve.tsɪˈnah]
+[i ˌkɔ.stʊxˈmɛn‿ton lɔm sɔnt ˌve.tsɪˈnaθ]
 df law.enforcement have.3p df-person guilty locate-p.pst
 The police have found the guilty party.
 
@@ -18079,7 +18079,7 @@ The set cost less than a bunch of bananas.
 
 97.1: tenguð "bauble"
 
-tenguð /tɛnˈgɪθ/ [tɪŋˈgɪh]
+tenguð /tɛnˈgɪθ/ [tɪŋˈgɪθ]
 - bauble, gaud, ornament, something showy used to decorate;
 - trinket, trifle, tat, something small and inexpensive
 
@@ -18087,7 +18087,7 @@ Etymology: 18C Borlish, clipped from Sant Enguð "Saint Angith", a canonised med
 
 Tenguð lousc jaint penoirn dell'eç ranscel.
 /tɛnˈgɪθ lux ʒent peˈnɔirn̩ dɛˈlɛts ranˈxɛl/
-[tɪŋˈgɪh lux ˈʝen pɪˈnɔ.jɐn dɪˈlɛs ʀɐɲˈçɛl]
+[tɪŋˈgɪθ lux ˈʝen pɪˈnɔ.jɐn dɪˈlɛs ʀɐɲˈçɛl]
 bauble gleam cast-p.prs hang-pst-3p from-df=p.dt branch
 Glittering baubles hung from the branches.
 
@@ -18122,7 +18122,7 @@ Etymology: Middle Borlish borrowing from Latin ignōscō "forgive, pardon", perh
 
 My sour ignoy vondrous alcot sta y pegl meyon luy teissuð.
 /mi sur ajˈnɔj vɔnˈdruz alˈkɔt sta i pijl miˈjɔn laj tiˈsɪθ/
-[mi sʊː‿ʀɐjˈnɔj vʊnˈdʀuz ɐˈkɔt sta i pijl mɪˈʝɔn laj tɪˈsɪh]
+[mi sʊː‿ʀɐjˈnɔj vʊnˈdʀuz ɐˈkɔt sta i pijl mɪˈʝɔn laj tɪˈsɪθ]
 1s.gn sister forgive.pst ugly how.much be.ipf df hat 1s.ins 3s.obl weave-p.pst
 My sister kindly overlooked how ugly the hat I knitted her was.
 
@@ -18173,7 +18173,7 @@ Etymology: 19th-century coinage from entr- "between, among" and collocq "convers
 
 L'entrcollocq indiglað se cou evolgað.
 /ˌlɛn.tr̩.kɔˈlɔk ˌɪn.dajˈlaθ se ku ˌe.vɔlˈgaθ/
-[ˌlɛn.tɐ.kʊˈlɔk ˌɪn.dɐjˈlah se ku ˌe.vʊlˈgah]
+[ˌlɛn.tɐ.kʊˈlɔk ˌɪn.dɐjˈlaθ se ku ˌe.vʊlˈgaθ]
 df=interview n-erase-p.pst rfl get.pst promulgate-p.pst
 The unredacted interview got leaked.
 
@@ -18558,7 +18558,7 @@ was subsumed by—or took control of, depending on one's personal biases—the n
 
 101.2: raussið "backwards"
 
-raussið /roˈsɪθ/ [ʀʊˈsɪh]
+raussið /roˈsɪθ/ [ʀʊˈsɪθ]
 - backwards, backward, reversed, inverted, rotated or reflected so as to be in the opposite direction;
 - unwilling, averse, reluctant, loath, not inclined or eager to do something;
 - shy, timid, retiring, disinclined to social interaction;
@@ -18567,7 +18567,7 @@ Etymology: past participle of raussir "reverse, invert, flip". This is a motion 
 
 Jo sta raussið d'y vec vabian closnautr montar.
 /ʒo sta roˈsɪθ di vɛk vaˈbjan klɔˈzno.tr̩ mɔnˈtar/
-[ʝo sta ʀʊˈʃɪh di vɛk vɐˈbjan klʊˈzno.tɐ mʊnˈtɐː]
+[ʝo sta ʀʊˈʃɪθ di vɛk vɐˈbjan klʊˈzno.tɐ mʊnˈtɐː]
 1s be.ipf backward of-df bus woebegone beset go.up-inf
 I was loath to board the rickety bus.
 
@@ -18750,7 +18750,7 @@ Etymology: via Middle Borlish yelað "farewell, goodbye" from Old Borlish vos ie
 
 Le dis "Yela!" pre bouð souvr.
 /le dɪz jeˈla pre buθ ˈsu.vr̩/
-[le dɪz jɪˈla pʀe buh ˈsu.bɐ]
+[le dɪz jɪˈla pʀe buθ ˈsu.bɐ]
 3s.m say.pst bye before call let.go-inf
 He said "Bye!" then hung up.
 
@@ -18815,14 +18815,14 @@ Centuries later, one of the Library's manuscripts was instrumental in decoding t
 
 104.2: cougt droccað "CD"
 
-cougt droccað /kujt droˈkaθ/ [kujt dʀʊˈkah]
+cougt droccað /kujt droˈkaθ/ [kujt dʀʊˈkaθ]
 - CD, compact disc, an disc-shaped form of data storage read by laser
 
 Etymology: literally "notched disc", attested from the late twentieth century as a calque of Cambrick coetan dolkiada "disc with indentations" (partly chosen so as to preserve the abbreviation CD). The noun cougt "disc, discus; annulus, quoit" is a Middle Borlish borrowing from French couite "discus, quoit, flat stone", of unknown further origin. The adjective is related to droc "notch, indentation", from Germanic.
 
 Jo no's un cougt droccað benoçant posc un dezein.
 /ʒo nɔz ɪn kujt drɔˈkaθ ˌbe.noˈtsant pɔx ɪn deˈzin/
-[ʝo nɔz ɪŋ kujt dʀʊˈkah ˌbe.nʊˈtsan pɔx ɪn dɪˈzin]
+[ʝo nɔz ɪŋ kujt dʀʊˈkaθ ˌbe.nʊˈtsan pɔx ɪn dɪˈzin]
 1s ng-be indf disc notch-p.pst use-p.pst after one decade
 I haven't used a compact disc in ten years.
 
@@ -19662,7 +19662,7 @@ Etymology: twelfth-century borrowing from Old French rasper "scratch, grate", it
 
 J'yemoy scið aïr kes raspað demay sad.
 /ʒjeˈmɔj xɪθ eˈjɪr kɛz raˈspaθ deˈme sad/
-[ʝɪˈmɔj çɪ‿ðɪˈʝɪː kɛz ʀɐˈspɐh dɪˈme sad]
+[ʝɪˈmɔj çɪ‿ðɪˈʝɪː kɛz ʀɐˈspɐθ dɪˈme sad]
 1s=get-pst known have-inf cheese scrape-p.pst too.much gravely
 I realised I'd grated far too much cheese.
 
@@ -20206,7 +20206,7 @@ Etymology: an uncomplicated descendant from Latin rōstrum "bill, beak, snout, m
 
 Y rostr a my creðon es coroccað.
 /i ˈrɔ.str̩ a mi kreˈðɔn ɛz ˌko.rɔˈkaθ/
-[i ˈʀɔ.stʀ‿a mi kʀɪˈðɔn ɪz ˌko.ʀʊˈkah]
+[i ˈʀɔ.stʀ‿a mi kʀɪˈðɔn ɪz ˌko.ʀʊˈkaθ]
 df nib at 1s.gn pencil be crack-p.pst
 The tip of my pencil has snapped. 
 
@@ -20402,7 +20402,7 @@ I gave him some cash so he wouldn't be flat broke.
 
 120.3: inoïð "silent"
 
-inoïð /ˌɪ.nɔjˈɪθ/ [ˌɪ.nʊˈjɪh]
+inoïð /ˌɪ.nɔjˈɪθ/ [ˌɪ.nʊˈjɪθ]
 - silent, soundless, noiseless, without any sound;
 - unheard, unnoticed, ignored, forgotten, unrecognised, not acknowledged;
 - unheard-of, unprecedented, never before having been done or otherwise experienced
@@ -20411,7 +20411,7 @@ Etymology: negated past participle of oïr "to hear", seen in usage extended fro
 
 Com soð vos tout dijarnt a mesur dell'ec asc inoïð?
 /kɔm sɔθ vɔz tut diˈʒa.rn̩t a meˈzɪr dɛˈlɛk ax ˌɪ.nɔjˈɪθ/
-[kɔm ˈsɔ.vʊz tut dɪˈʝɐːnt a mɪˈzɪː ˌdɛ.lɪˈgax ˌɪ.nʊˈjɪh]
+[kɔm ˈsɔ.vʊz tut dɪˈʝɐːnt a mɪˈzɪː ˌdɛ.lɪˈgax ˌɪ.nʊˈjɪθ]
 how be.2p 2p all cope-p.prs at course of-df=p.px time unheard
 How are you faring in these unprecedented times?
 
@@ -20481,7 +20481,7 @@ Etymology: first mentioned in the eighteenth century as a new piece of fashionab
 
 L'aye min baðaspat de my vestið vabian closnautr.
 /lɛˈje mɪn ˌba.ðaˈspat de mi vɛˈstɪθ vaˈbjan klɔˈsnotr̩/
-[lɪˈje mɪn ˌba.ðɐˈspat de mi vɪˈstɪh vɐˈbjaŋ klʊˈzno.tɐ]
+[lɪˈje mɪn ˌba.ðɐˈspat de mi vɪˈstɪθ vɐˈbjaŋ klʊˈzno.tɐ]
 3s.m=have-imp nonplussed of 1s.gn clothing disrepair beset
 He looked nonplussed at my bedraggled appearance.
 
@@ -20592,7 +20592,7 @@ Etymology: fifteenth century, adjectival derivation from noun lastumn "exhaustio
 
 Ðe ayen heu lastumnesc, com ig ðe no'rn for pog dormið.
 /ðe ɛˈjɛn haw ˌla.stɪmˈnɛx | kɔm aj ðe nɔrn fɔr pɔj dɔrˈmɪθ/
-[ðe ɪˈʝɛn haw ˌla.stɪmˈnɛç | kɔm aj ðe nɔːn fɔː pɔj dʊːˈmɪh]
+[ðe ɪˈʝɛn haw ˌla.stɪmˈnɛç | kɔm aj ðe nɔːn fɔː pɔj dʊːˈmɪθ]
 3p have-ipf-3p look weary | as cmp 3p ng=cop.ipf-3p only few sleep-p.pst
 They looked haggard, as though they hadn't slept much.
 
@@ -20978,7 +20978,7 @@ Etymology: past participle of soccoðr des "to shake out of; to unmask". The ver
 
 Nos eum enfugr pront la nos fom soccos destr.
 /nɔz awm ɛnˈfajr̩ prɔnt la nɔz fɔm sɔˈkɔz ˈdɛstr̩/
-[nʊˈzawm ɪɱˈfa.jɐ pʀɔnt la nʊz ˈfɔm sʊˈkɔz ˈdɛ.stɐ]
+[nʊˈzawm ɪɱˈfa.jɐ pʀɔnt la nɔz ˈfɔm sʊˈkɔz ˈdɛ.stɐ]
 1p go.pst-1p flee-inf immediate there 1p be.pst-1p shake.p.pst out.of.it
 We had to run as soon as we were rumbled.
 
@@ -20994,7 +20994,7 @@ excerpts from the Veriloquace Glossary of Alchemy, a reference quire compiled by
 
 - killdark n. /ˈkɪl.daːk/ [uranium] the corporal [element] whose atoms have 92 mora, a lucifer [radioactive] grey metal. 1820s < Welsh kildárc "killdark" (1824) < the Irish shire of Killdara, where the corporal was first isolated. Plausibly respelt after "dark"; the Wessern English form darick /ˈda.ɾək/ "dark" may also have played a role.
 
-- lix n. /lɪks/ [potassium] the corporal whose atoms have 19 mora, a soft grey metal acted on by air and water and thus never found in tesquo [in nature] as a metal. 1797 < Latin lixa "lye", which is the caustic of lix [potassium hydroxide].
+- lix n. /lɪks/ [potassium] the corporal whose atoms have 19 mora, a soft grey metal acted on by air and water and thus never found in tesquo [in nature] as a metal. 1797 < Latin lixa "lye", which is the lye of lix [potassium hydroxide].
 
 - janthine n. /ˈdʒan.θəin/ [iodine] the corporal whose atoms have 53 mora, found as a grey solid, a purple-black liquid and a purple gas. 1791 < Scholastic Latin janthīnus < Ancient Greek ἰάνθῐνος "violet-coloured".
 
@@ -21148,7 +21148,7 @@ Etymology: early nineteenth century idiom literally meaning "leagues before wher
 
 128.4: increiltað "disbelief"
 
-increiltað /ˌɪn.krilˈtaθ/ [ˌɪŋ.kʀɪlˈtah]
+increiltað /ˌɪn.krilˈtaθ/ [ˌɪŋ.kʀɪlˈtaθ]
 - doubt, disbelief, incredulity, the inability to believe something;
 - doubt, suspicion, mistrust, the inability to trust someone
 
@@ -21647,7 +21647,7 @@ athimar /ˈa.θɪˌmaː/ [antimony] the corporal [element] whose atoms have 51 m
 
 coholl /kʊˈhɔl/ [sulphide] any substance formed of brimstone [sulphur] and a metal—for example, fool's gold is a coholl of iron. 1610 < Vascon cohol "coholl of athimar [stibnite]" < Arabic كُحْل • kuḥl "eye-black", after the use of this substance as make-up. The term was generalised to all such metal compounds by Zaravcar in the late eighteenth century.
 
-machovine /ˈma.kʊˈvəin/ [strontium] the corporal whose atoms have 38 mora, a yellow-grey metal. 1789 < Scholastic Latin machovīnus "machovine" < Machov, the town in Poland where the corporal was first isolated from the nearby mine's ore. The ash [carbonate] of machovine has seen use as a catalyst for the production of sugar from the braxoch beet.
+machovine /ˈma.kʊˈvəin/ [strontium] the corporal whose atoms have 38 mora, a yellow-grey metal. 1789 < Scholastic Latin machovīnus "machovine" < Machov, the town in Poland where the corporal was first isolated from the nearby mine's ore. The lye [hydroxide] of machovine has seen use as a catalyst for the production of sugar from the braxoch beet.
 
 maschale /məˈskɛːl/ [propionic acid] the acid oil [carboxylic acid] with a spine [carbon chain] of length three, a malodorous clear liquid. 1850 < Scholastic Latin maschāle < Ancient Greek μᾰσχᾰ́λη "armpit", after the substance's presence in human sweat as produced by skin zoia [microorganisms].
 
@@ -21728,7 +21728,7 @@ Etymology: Middle Borlish borrowing via Vascon gaheç "lockbox" from Arabic قَ
 
 J'ay gaheç vleutað calun my vestið contenent.
 /ʒe gaˈhɛts vlawˈtaθ kaˈlɪn mi vɛsˈtɪθ ˌkɔn.teˈnɛnt/
-[ʝe gɐˈhɛs vlɐwˈtah kɐˈlɪn mi vɪsˈtih ˌkɔn.tɪˈnɛnt]
+[ʝe gɐˈhɛs vlɐwˈtaθ kɐˈlɪn mi vɪsˈtiθ ˌkɔn.tɪˈnɛnt]
 1s=have.1s locker forget-p.pst which 1s.gn clothing contain-p.prs
 I've forgotten which locker my clothes are in.
 
@@ -21976,7 +21976,7 @@ reunç dy blad /raunts di blad/ [ʀauns di blad]
 Etymology: idiom attested from the eighteenth century, literally "flip of the card" and taken from gambling jargon. The word reunç "flip, inversion, return" is a noun from reuvr "come back, turn over", which descends directly from Latin revolvō "I roll over, I repeat". The word blad "playing card" is a borrowing from Saxon blad "leaf, page; playing card", cognate with blade in English.
 
 M'orruð ig l'oc vellisqment sey un reunç dy blad.
-/mɔˈrɪð aj lɔk ˌvɛ.lɪskˈmɛnt si ɪn raunts di blad/
+/mɔˈrɪθ aj lɔk ˌvɛ.lɪskˈmɛnt si ɪn raunts di blad/
 [mʊˈʀɪ‿ðaj lɔg ˌvɛ.lɪskˈmɛnt si ɪn ʀauns di blad]
 1s.obl=seem cmp df=s.px ploy be.sbj indf flip of-df card
 I think that this gambit is a real shot in the dark.
@@ -21993,7 +21993,7 @@ Etymology: early modern borrowing from Welsh twrf "disturbance; crowd, mob", its
 
 Jo fo sveilað je aubon posc par y tourf.
 /ʒo fo sviˈlaθ ʒe oˈbɔn pɔx par i turf/
-[ʝo fo zvɪˈlah ʝe ʊˈbɔn pɔx pa‿ʀi tʊːf]
+[ʝo fo zvɪˈlaθ ʝe ʊˈbɔn pɔx pa‿ʀi tʊːf]
 1s be.pst wake-p.pst day.of morning after by df furore
 I was woken in the morning by the riot.
 
@@ -22019,12 +22019,12 @@ Don't walk to the station if it looks like rain.
 
 An illustration of the language Merch (the most widely-spoken language in the polity of Markland) through close analysis of the following example sentence.
 
-Al as drink the leigh of aquifex ar sicker to dy.
-/al əz dɾɪŋk ðə leːʃ ə‿ˌva.kwɪˈfɛks aː ˈsɪkə tə dəi/
+Al as drink the leigh of aquifer ar sicker to dy.
+/al əz dɾɪŋk ðə leːʃ ə‿ˈva.kwɪ.fə aː ˈsɪkə tə dəi/
 
 Translated to IRL English with Boralverse jargon:
 
-Everyone who drinks aquifex's lye will surely die.
+Everyone who drinks aquifer's lye will surely die.
 
 Something which seems minor but which actually affects the aesthetic of Merch greatly is the lack of the "three-letter rule". In IRL English, almost all function words (nouns, adjectives, verbs) are at least three letters long. This rule is why we have such pairs as "inn - in" and "bee - be", as well as the redundant double letters in words like "ebb" and "egg". By contrast, Merch never did anything analogous, as can be seen here in the words al, ar and dy (cf "all", "are" and "die").
 
@@ -22032,7 +22032,7 @@ Merch also has somewhat less French influence than IRL English (while Kentish ha
 
 Grammatical differences on display here are: (1) the use of "as" in relative clauses, e.g. "the man as I love", "the man as loves me"; (2) more colloquial use of "be to VERB" with (non-volitional) future meaning, e.g. "the boats ar to sink!".
 
-Finally, the scientific jargon in this alternate history is of course entirely different. The word leigh < OE lēag is cognate with IRL "lye; potassium/sodium hydroxide", and has been generalised to refer to any hydroxide substance. The word aquifex is a Scholastic Latin coinage (meaning "water-maker") for "hydrogen".
+Finally, the scientific jargon in this alternate history is of course entirely different. The word leigh < OE lēag is cognate with IRL "lye; potassium/sodium hydroxide", and has been generalised to refer to any hydroxide substance. The word aquifer is a Scholastic Latin coinage (meaning "water-bearer") for "hydrogen".
 
 Thus we could informally convey the Merch sentence in IRL English as:
 > Drinking hydrogen hydroxide has a 100% mortality rate.
@@ -22088,7 +22088,7 @@ Etymology: idiom attested from the 16th century, literally "before a cockcrow". 
 
 Ðe se courn mariðað pre un cocoro.
 /ðe se ˈku.rn̩ ˌma.riˈðaθ pre ɪn ˌko.koˈro/
-[ðe sɪˈkʊːn ˌma.ʀɪˈðah pʀe ɪŋˌko.kʊˈʀo]
+[ðe sɪˈkʊːn ˌma.ʀɪˈðaθ pʀe ɪŋˌko.kʊˈʀo]
 3p rfl get.pst-3p marry-p.pst before indf cockcrow
 They got married unexpectedly.
 
@@ -22105,7 +22105,7 @@ Etymology: via Old Borlish sui, suicle "soot" from synonymous sūdia, sūdicula 
 
 Y mur ne Damvað Veðerrem son pegntað con suicr.
 /i mɪr ne damˈvaθ veˈðɛ.ʀɛm sɔn pijnˈtaθ kɔn ˈsai.kr̩/
-[i mɪː ne dɐɱˈvah vɪˈðɛ.ʀɐm sɔn pɪjnˈtah kɔn ˈsai.kɐ]
+[i mɪː ne dɐɱˈvaθ vɪˈðɛ.ʀɐm sɔn pɪjnˈtaθ kɔn ˈsai.kɐ]
 df wall in Damvath elder be.3p paint-p.pst with soot
 The walls of Old Damvath are coated with soot.
 
@@ -22422,7 +22422,7 @@ Etymology: Middle Borlish, derivative of run "magic spell, talisman" with the pe
 
 Ja ou vos ignorað comoscon y runastr l'acavau?
 /ʒa u vɔz ˌai.noˈraθ ˌko.moˈxɔn i riˈnastr̩ ˌla.kaˈvo/
-[ʝa u vɔz ˌai.nʊˈʀah ˌko.mʊˈxɔn i ʀɪˈna.stɐ ˌla.kɐˈvo]
+[ʝa u vɔz ˌai.nʊˈʀaθ ˌko.mʊˈxɔn i ʀɪˈna.stɐ ˌla.kɐˈvo]
 yet q 2p ignore-2p how df wizard 3s.n.obl=manage-pst
 Do you still not know how the magician did it?
 
@@ -22542,7 +22542,7 @@ Etymology: from Old Borlish (v)ounrar, oundar "wound, injure", a conflation of t
 
 M'orruð un hom ay my bos oundrað.
 /mɔˈrɪθ ɪn ɔm e mi bɔz unˈdraθ/
-[mʊˈʀɪ‿ðɪˈnɔm e mi bɔz ʊnˈdʀah]
+[mʊˈʀɪ‿ðɪˈnɔm e mi bɔz ʊnˈdʀaθ]
 1s.obj=seem indf perosn have.sbj 1s.gn gun wound-p.pst
 I think someone's broken my gun.
 
@@ -22740,7 +22740,7 @@ Etymology: from Scholastic Latin congenēscō "I bring into being", a regularise
 
 Y parol 'sauð' e 'veð' son congenið de Veðr Norresc.
 /i paˈrɔl soθ e vɛθ sɔn ˌkɔn.ʒeˈnɪθ de vɛðr̩ nɔˈrɛx/
-[i pɐˈʀɔl so‿ðe vɛh sɔŋ ˌkɔɲ.ʝɪˈnɪh de ˈvɛ.ðɐ nʊˈʀɛç]
+[i pɐˈʀɔl so‿ðe vɛθ sɔŋ ˌkɔɲ.ʝɪˈnɪθ de ˈvɛ.ðɐ nʊˈʀɛç]
 df word ewe and ram be.3p beget-p.pst of old Norrish
 The words 'ewe' and 'ram' descend from Old Norrish.
 
@@ -22812,7 +22812,7 @@ The man utterly charmed me.
 
 145.3: reu de við "MO"
 
-reu de við /rau de vɪθ/ [ʀau dɪˈvɪh]
+reu de við /rau de vɪθ/ [ʀau dɪˈvɪθ]
 - lifestyle, way of life, a style of living (especially when reflective of one's culture);
 - career, calling, occupation, profession, the field in which one works;
 - MO, modus operandi, the things one typically does (and which enable people to predict one's actions)
@@ -22821,7 +22821,7 @@ Etymology: idiom attested in Borlish since the fifteenth century, adapted from s
 
 L'oc baðrment a hoissar es my reu de við.
 /lɔk baðr̩ˈmɛnt a hɔiˈsar ɛz mi rau de vɪθ/
-[lɔg ˌba.ðɐˈmɛnt a hʊiˈsɐː‿ʀɪz mi ʀau de vɪh]
+[lɔg ˌba.ðɐˈmɛnt a hʊiˈsɐː‿ʀɪz mi ʀau de vɪθ]
 df=s.px ensemble at blow-inf be 1s.gn stream of life
 This wind ensemble is my calling.
 
@@ -23278,7 +23278,7 @@ Etymology: originally a term of art, borrowed from Saxon ersteigon "rise, climb,
 
 Y trevold de Docquerl es l'ersteigon dy commouð Futurist.
 /i treˈvɔld de dɔˈkwɛrl ɛz ˌlɛr.stiˈgɔn di kɔˈmuθ ˌfi.tiˈrɪst/
-[i tʀɪˈvɔld de dʊˈkwɛːl ɪz ˌlɛː.stɪˈgɔn di kʊˈmuh ˌfi.tɪˈʀɪst]
+[i tʀɪˈvɔld de dʊˈkwɛːl ɪz ˌlɛː.stɪˈgɔn di kʊˈmuθ ˌfi.tɪˈʀɪst]
 df novel of Docquerl be df=peak of-df movement Futurist
 Docquerl's novel is the pinnacle of the Futurist movement. 
 
@@ -23487,7 +23487,7 @@ Now restricted to northern dialects, the term orrel "penis" is…
 
 149.6: 28th Lexember - sontiçtað "linchpin"
 
-sontiçtað /ˌsɔn.tɪtsˈtaθ/ [ˌsɔn.tɪˈstah]
+sontiçtað /ˌsɔn.tɪtsˈtaθ/ [ˌsɔn.tɪˈstaθ]
 - criticality, necessity, exigency, requirement, the state of needing something (especially when there are significant negative consequences for lacking it);
 - linchpin, mainstay, backbone, keystone, sine qua non, a person or thing that is critical to a system working or even existing`
 
@@ -23495,7 +23495,7 @@ Etymology: borrowed from Scholastic Latin sonticitās "urgency, exigency" or a d
 
 Desmettað noc y sontiçtað de nossell'entrpris!
 /ˌdɛ.zmɛˈtaθ nɔk i ˌsɔn.tɪtsˈtaθ de ˌnɔ.sɛˌlɛntr̩ˈprɪz/
-[ˌdɛ.zmɪˈtah nɔg i ˌsɔn.tɪˈstah de ˌnɔ.sɪˈlɛn.tɐˈpʀɪz]
+[ˌdɛ.zmɪˈtaθ nɔg i ˌsɔn.tɪˈstaθ de ˌnɔ.sɪˈlɛn.tɐˈpʀɪz]
 fire-imp.2p ng df necessity of 1p.gn-df=business
 Don't fire the backbone of our company!
 
@@ -23593,7 +23593,7 @@ Etymology: Middle Borlish, a backformation from earlier adjective bucolic "idyll
 
 Jo kiglau l'oç seyon rovað dec j'er bucol hamtant.
 /ʒo kaiˈlo lɔts siˈjɔn roˈvaθ dɛk ʒɛr biˈkɔl hamˈtant/
-[ʝo kɐiˈlo lɔts ˈsjɔn ʀʊˈvah dɛk ʝɛː bɪˈkɔl hɐmˈtant]
+[ʝo kɐiˈlo lɔts ˈsjɔn ʀʊˈvaθ dɛk ʝɛː bɪˈkɔl hɐmˈtant]
 1s miss-pst df=s.dt 3s.agt ask-p.pst because 1s=cop.ipf idyll dwell-p.prs
 I missed what he asked because I was daydreaming.
 
@@ -24030,7 +24030,7 @@ Etymology: via Old Borlish marȝr, mauȝr "margin, edge" from Latin margō "bord
 
 Nos som livað d'ableganç vars y maugr.
 /nɔz sɔm liˈvaθ ˌda.bleˈgants varz i ˈmojr̩/
-[nɔz sɔm lɪˈvah ˌda.blɪˈgans vɐːz i ˈmo.jɐ]
+[nɔz sɔm lɪˈvaθ ˌda.blɪˈgans vɐːz i ˈmo.jɐ]
 1p be-1p fed.up of=send.away-nz towards df margin
 We're fed up of being on the sidelines.
 
@@ -24390,7 +24390,7 @@ Etymology: adjectival derivation from occajon "opportunity, the right moment", w
 
 Caye un homily magn occajonal sur cartað.
 /keˈje ɪn ˌho.miˈli mɛin ɔˌka.ʒoˈnal sɪr karˈtaθ/
-[kɪˈʝɛ ɪn ˌho.mɪˈli mɛin ʊˌka.ʝʊˈnal sɪː kɐːˈtah]
+[kɪˈʝɛ ɪn ˌho.mɪˈli mɛin ʊˌka.ʝʊˈnal sɪː kɐːˈtaθ]
 fall-ipf indf sermon very opportune on charity
 It was a very seasonal sermon on charity.
 
@@ -24481,7 +24481,7 @@ Etymology: mid-twentieth century, genericised from Drengot military jargon but o
 
 Soldart vessonnað descenoirn des y camul.
 /sɔlˈdart ˌvɛ.sɔˈnaθ ˌdɛ.xeˈnɔirn̩ dɛz i kaˈmɪl/
-[sʊlˈdɐːt ˌvɛ.sʊˈnah ˌdɛ.çɪˈnɔ.jɐn dɛz i kɐˈmɪl]
+[sʊlˈdɐːt ˌvɛ.sʊˈnaθ ˌdɛ.çɪˈnɔ.jɐn dɛz i kɐˈmɪl]
 soldier outfit-p.pst go.down-pst-3p out df jeep
 Soldiers in uniform spilled out of the jeep.
 
@@ -24516,7 +24516,7 @@ Etymology: from Old Borlish mot "lump, mound" and thought to be of Germanic orig
 
 Le vendra tart dec caut flaccið ne mot routoir.
 /le vɛnˈdra tart dɛk kot flakˈsɪθ ne mɔt ruˈtɔir/
-[le vɪnˈdʀa tɐːt dɛk kot flɐkˈsɪh ne mɔt ʀʊˈtɔ.jɐ]
+[le vɪnˈdʀa tɐːt dɛk kot flɐkˈsɪθ ne mɔt ʀʊˈtɔ.jɐ]
 3s.m come-fut-3s late because get-p.pst becalmed in wad road-adj
 He'll be late since he's stuck in a traffic jam.
 
@@ -24810,7 +24810,7 @@ That mentor keeps turning up in the movie.
 
 collected notes on two unrelated topics.
 
-Psolic aphlox (Merch /ˈsɔ.lɪk ˈa.flɔks/) [carbon monoxide] is a colourless, odourless and toxic air formed by burning organic material without enough ignifex [oxygen].
+Psolic aphlox (Merch /ˈsɔ.lɪk ˈa.flɔks/) [carbon monoxide] is a colourless, odourless and toxic air formed by burning organic material without enough ignifer [oxygen].
 
 Though the noxious effects of breathing the air in closed spaces where a coal fire is burning have been known since antiquity (and likely since prehistory), truly theoretical investigation did not begin until the seventeenth century, and the air was not isolated from the acid oil palaquate [oxalic acid] until the Long Peace period at the turn of the nineteenth century. Its modern name, first used in 1854, comprises the adjective psolic [deoxygenated, with a lower oxidation number] from Greek ψόλος • psólos "soot, smoke" and the noun aphlox [carbon dioxide] from Greek ᾰ̓φλόξ  • ăphlóx "without flame".
 
@@ -24903,7 +24903,7 @@ ahoy /aˈhɔi/ [ɐˈhɔi]
 Etymology: originally in the first sense, used as an exclamation to attract attention or hail another ship. The extended uses are seen from the nineteenth century, initially restricted to colloquial or humorous contexts.
 
 Orruð ig alcun hom parceveus y catastroph ahoy.
-/ɔˈrɪð ai al.kɪn ɔm ˌpar.tseˈvauz i ˌka.taˈstrɔf aˈhɔi/
+/ɔˈrɪθ ai al.kɪn ɔm ˌpar.tseˈvauz i ˌka.taˈstrɔf aˈhɔi/
 [ʊˈʀɪ‿ðai ˌa.gɪˈnɔm ˌpɐːˈtsɪˈvauz i ˌka.taˈstʀɔf ɐˈhɔi]
 seem cmp no person perceive-ipf.sbj df calamity ahoy
 No-one seemed to notice the imminent disaster.
@@ -25048,7 +25048,7 @@ Etymology: originally in the first sense, via Old Borlish directly from Latin fr
 
 J'ay hougr y fren de my rað sein inovrant.
 /ʒe hɔir i frɛn de mi raθ sin ˌi.nɔ.vrant/
-[ʝe hɔ.jæ‿ʀi fʀɛn de mi ʀah sin ˌi.nʊˈvʀant]
+[ʝe hɔ.jæ‿ʀi fʀɛn de mi ʀaθ sin ˌi.nʊˈvʀant]
 1s=have.1s fear df brake of 1s.gn bike be.sbj-3p out.of.order
 I'm worried my bike's brakes are broken.
 
@@ -25083,7 +25083,7 @@ Etymology: from Middle Borlish ouger "landlord/lady", altered from louger via re
 
 Le's un ouger sobottal cay set annað.
 /lɛz ɪn uˈʒɛr ˌso.bɔˈtal ke sɛt aˈnaθ/
-[lɛz ɪn ʊˈʝɛː ˌso.bʊˈtal ke sɛt ɐˈnah]
+[lɛz ɪn ʊˈʝɛː ˌso.bʊˈtal ke sɛt ɐˈnaθ]
 3s.m=be indf host radio fall seven year
 He's been a radio host for seven years.
 
@@ -25225,7 +25225,7 @@ Etymology: from Old Borlish peȝr "unintelligent; idle; lazy", a semi-learned de
 
 168.3: paramontað "supremacy"
 
-paramontað /ˌpa.ra.mɔnˈtað/ [ˌpa.ʀɐ.mʊnˈtah]
+paramontað /ˌpa.ra.mɔnˈtaθ/ [ˌpa.ʀɐ.mʊnˈtaθ]
 - supremacy, dominance, primacy, precedence, the quality of having power or priority;
 - liegedom, suzerainty, the political arrangement inverse to vassalage in which one polity has legal control over the governance of another
 
@@ -25233,7 +25233,7 @@ Etymology: nominal derivation from paramont "supreme, primary". This is a borrow
 
 Ðe affirmn y paramontað de rigteç sur ley.
 /ðe aˈfɪrmn̩ i ˌpa.ra.mɔnˈtaθ de raiˈtɛts sɪr li/
-[ðe ɐˈfɪː.mɐn i ˌpa.ʀɐ.mʊnˈtah de ʀɐiˈtɛts sɪː li]
+[ðe ɐˈfɪː.mɐn i ˌpa.ʀɐ.mʊnˈtaθ de ʀɐiˈtɛts sɪː li]
 3p affirm-3p df supremacy of justive on law
 They assert the primacy of ethics over law.
 
@@ -25241,7 +25241,7 @@ They assert the primacy of ethics over law.
 
 168.4: pereð "bulkhead"
 
-pereð /peˈrɛθ/ [pɪˈʀɛh]
+pereð /peˈrɛθ/ [pɪˈʀɛθ]
 - bulkhead, a vertical separator dividing the hull of a ship into separate compartment, often made watertight;
 - an inner wall in a building;
 - partition, any structure that divides an area into sections;
@@ -25251,7 +25251,7 @@ Etymology: via Old Borlish pereð, paired "bulkhead" from Latin pariēs "wall". 
 
 L'ec voç de nossy felau echovan tras y pereð.
 /lɛk vɔts de nɔˈsi feˈlo ˌe.koˈvan traz i peˈrɛθ/
-[lɛg vɔs de ˌnɔ.sɪ fɪˈlo ˌe.kʊˈvan tʀaz i pɪˈʀɛh]
+[lɛg vɔs de ˌnɔ.sɪ fɪˈlo ˌe.kʊˈvan tʀaz i pɪˈʀɛθ]
 df=p.px voice of 1p.gn mate resound-ipf.3p across df bulkhead
 Our mates' voices carried through the partition.
 
@@ -25518,7 +25518,7 @@ Etymology: fourteenth century in legal Latin as nē minēminī "do not threaten,
 
 Nos orruð stou la fornir con ne minemini.
 /nɔz ɔˈrɪθ stu la fɔrˈnɪr kɔn ne miˌne.miˈni/
-[nɔz ʊˈʀɪh stu la fʊːˈnɪː kɔn ˌne.mɪˌne.mɪˈni]
+[nɔz ʊˈʀɪθ stu la fʊːˈnɪː kɔn ˌne.mɪˌne.mɪˈni]
 1p seem must 3s.f.acc furnish-inf with presumption.of.innocence
 She seems worth the benefit of the doubt.
 
@@ -25600,7 +25600,7 @@ Etymology: early Modern Borlish, a borrowing (probably via a French or Italian l
 
 Ðe n'aun nien ostendað tras dou meis.
 /ðe non niɛn ˌɔ.stɛnˈdaθ traz du miz/
-[ðe non njɛn ˌɔ.stɪnˈdah traz du miz]
+[ðe non njɛn ˌɔ.stɪnˈdaθ traz du miz]
 3p n=have.3p nothing post-p.pst across 2 month
 They've posted nothing in two months.
 
@@ -25855,7 +25855,7 @@ Etymology: Middle Borlish, a borrowing from Latin blandus "pleasant, agreeable; 
 
 Racont mey dy domn bland voscon encontrað.
 /raˈkɔnt mi di ˈdɔmn̩ bland voˈxɔn ˌɛn.kɔnˈtraθ/
-[ʀɐˈkɔnt mi di ˈdɔ.mɐn bland vʊˈxɔn ˌɛŋ.kʊnˈtʀah]
+[ʀɐˈkɔnt mi di ˈdɔ.mɐn bland vʊˈxɔn ˌɛŋ.kʊnˈtʀaθ]
 tell 1s.dj of-df woman suave 2p.ins meet-p.pst
 Tell me about the interesting woman you met.
 
@@ -26009,7 +26009,7 @@ Etymology: 1812, coined along with the noun impisantour "weightlessness" during 
 
 Vos s'arreð n'impisantour tras catr minut.
 /vɔz saˈrɛθ nɪmˌpi.zanˈtur traz katr̩ miˈnɪt/
-[vɔz sɐˈʀɛh nɪmˌpi.zɐnˈtʊː tʀaz ˈka.tɐ mɪˈnɪt]
+[vɔz sɐˈʀɛθ nɪmˌpi.zɐnˈtʊː tʀaz ˈka.tɐ mɪˈnɪt]
 2p rf=have.fut-2p in=weightlessness across four minute
 You will feel weightless for four minutes.
 
@@ -26042,7 +26042,7 @@ Etymology: derivation with the gestalt suffix -ment < Latin -mentum from the nou
 
 Din noc divertið par gevrment.
 /dɪn nɔk ˌdi.vɛrˈtɪθ par ˌgɛvr̩ˈmɛnt/
-[dɪn nɔk ˌdi.vɪːˈtɪh pɐː ˌgɛ.vɐˈmɛnt]
+[dɪn nɔk ˌdi.vɪːˈtɪθ pɐː ˌgɛ.vɐˈmɛnt]
 become.sbj ng distract-p.pst by wiring
 Don't be distracted by minutiae.
 
@@ -26126,7 +26126,7 @@ Etymology: early modern Borlish derivation from the root tourm "troop; barracks"
 
 Jo me cou destourmað n'Avril d'an 1909.
 /ʒo me ku ˌdɛ.sturˈmaθ naˈvrɪl dan mɪl nuf tsɛnt nuf/
-/ʝo me ku ˌdɛ.stʊːˈmah nɐˈvʀɪl dan mɪl nuf tsɛn nuf/
+/ʝo me ku ˌdɛ.stʊːˈmaθ nɐˈvʀɪl dan mɪl nuf tsɛn nuf/
 1s rfl get.pst demob-p.pst in=April of=year 1909
 I was demobbed in April 1909.
 
@@ -26272,7 +26272,7 @@ Etymology: noun derivation from martellar "hammer, pound; emphasise, accentuate"
 
 J'ama y martelment sur huyaç nell'oraçon.
 /ʒaˈma i ˌmar.tɛlˈmɛnt sɪr haˈjats nɛˌlo.raˈtsɔn/
-[ʝɐˈma i ˌmɐː.tɪlˈmɛnt sɪː hɐˈʝats nɪˌlo.ʀɐˈðzɔn]
+[ʝɐˈma i ˌmɐː.tɪlˈmɛnt sɪː hɐˈʝats nɪˌlo.ʀɐˈtsɔn]
 1s=like-ipf df focus on graft in-df=speech
 I liked the speech's focus on corruption.
 
@@ -27197,7 +27197,7 @@ notes on various names ordered chronologically.
 
 Damian VI "the Wise" (r. 1199–1208; Damianus Sagāx) was a Pope in Rome during the tail end of the period known as the Medieval Imperia or the Second Tetrarchy. He was the first Roman Pope elected from the membership of the Brethin religious order, a Kelt monastic organisation dedicated among other things to record-keeping. Like others of his papal name, he honoured the twin saints Cosmas and Damian, third-century martyrs. Damain VI is remembered well, mostly in comparison to his successor Pope Just's numerous catastrophes.
 
-The San Tomé (Portingale /sãw tuˈmɛ/ "Saint Thomas") was a myton [a type of merchant ship] of the Vascon trade fleet; as with many such ships, it was nominally the personal property of one of the powerful Vask noble families enirched by Atlantic fishing. Logs of its voyages have by happenstance been well-preserved. During one of its regular routes, from Cale [Oporto] to Damvath in September of 1492, the log records being unable to make port at Bournemouth due to battle in the city and harbour (part of the Wars of Fealty).
+The San Tomé (Portingale /sãw tuˈmɛ/ "Saint Thomas") was a myton [a type of merchant ship] of the Vascon trade fleet; as with many such ships, it was nominally the personal property of one of the powerful Vask noble families enirched by Atlantic fishing. Logs of its voyages have by happenstance been well-preserved. During one of its regular routes, from Calè [Oporto] to Damvath in September of 1492, the log records being unable to make port at Bournemouth due to battle in the city and harbour (part of the Wars of Fealty).
 
 Gudmund and Rebecca Scradder (fl. 1677) were a married couple of Dane astronomers. In the 1670s they undertook a voyage to Seldiva [Sri Lanka] as part of a global scientific effort to observe a predicted transit of Mercury. Their observations helped to compute the mean distance from the Earth to the Sun.
 
@@ -27432,7 +27432,7 @@ gentagl /ʒɛnˈtɛjl/ [ʝɪnˈtɛjl]
 Etymology: Middle Borlish derivative of gent "people, nation" and -agl, an unproductive instrumental or collective suffix. The noun descends straightforwardly from Latin gēns "clan, tribe, people"; the affix from Latin thematic vowel -ā- and suffix -cula "tool, instrument". Attestatations of gentācula (with a first-declension variant of the suffix) "common people" in Scholastic Latin are likely modelled after the vernacular Romance forms.
 
 Nuvr soð vos melle faint con y gentagl.
-/ˈnɪv.r̩ sɔð vɔz mɛˈle fent kɔn i ʒɛnˈtɛjl/
+/ˈnɪv.r̩ sɔθ vɔz mɛˈle fent kɔn i ʒɛnˈtɛjl/
 [ˈnɪ.vɐ sɔ vɔz mɪˈle fent kɔn i ʝɪnˈtajl]
 new be.2p 2p ton do-p.prs with df demos
 You've been mixing with riffraff recently.
@@ -29269,7 +29269,7 @@ The League grew from collaboration between working-class groups of minority fait
 L'Alleyanç denoy primer prominent ag taug de polity a mesur dy Var Teudesc Dovem ny dezein 1820 e par y souc den.
 The League first rose to prominence on the scale of polities during the Second German War of the 1820s and in its aftermath.
 
-Com bustr, Hilgart e Michel Bervisson broucan influyenç nell'Alleyanç Borrhatic n'Istr Boral lor, cos particuler cas hortaminanç vars soffrisc religious.
+Com bustr, Hilgart e Michæ	l Bervisson broucan influyenç nell'Alleyanç Borrhatic n'Istr Boral lor, cos particuler cas hortaminanç vars soffrisc religious.
 For instance, Hilgart and Michael Bervisson were influential in Borland's Borrhatic League at this time, especially with regards to calls for religious tolerance.
 
 Malgrað ig l'Alleyanç Borrhatic eð y commouð a Desveyanç contemporane son discrepað (cos occajonal conflagrant), reconnuð es y dou aun parol contriboit ny Declaraçon Laïc d'an 1850 ne Belgrad.
@@ -29700,7 +29700,7 @@ notes on various aspects of the Boralverse alternate history setting which begin
 
 Jaibos Breweries (Borlish: Yeustman Jaibos) is a beer-making guild based in the southwestern Borlish city of Axbane operating under the ownership of the Jacobin Fraternity. The Fraternity was founded in tenth-century Flanders under the patronage of Amelia of Bruges, but was forced to flee to Borland in 1067 N after being implicated in a popular uprising against Drengot Emperor Geoffrey II; it thereafter established its principal seat at the Peninsular Monastery on a promontory overlooking Axbane.
 
-Japetos III is an barric steeplepost line [telegraph cable] running undersea between the port of Gadire [Agadir] in Morrack and the city of Paratzon [Saint John] in Brasil [Newfoundland], a distance of some 1,500 leagues. It is the third cable to bear the name Iapetos, a Titan who as the father of Atlas has supplied a ready name for successive endeavours to span the Atlantic by wire. The project was jointly conceived in 1943 N by the Morrack and Ambrosian governments, but was set back first by protracted disagreements over funding between the two administrations and then by the outbreak of war, before the cable at last conveyed its first messages in October 1950 N.
+Japetos III is an barric steeplepost line [telegraph cable] running undersea between the port of Gadire [Agadir] in Morrack and the city of Paratzon [St John's] in Brasil [Newfoundland], a distance of some 1,500 leagues. It is the third cable to bear the name Iapetos, a Titan who as the father of Atlas has supplied a ready name for successive endeavours to span the Atlantic by wire. The project was jointly conceived in 1943 N by the Morrack and Ambrosian governments, but was set back first by protracted disagreements over funding between the two administrations and then by the outbreak of war, before the cable at last conveyed its first messages in October 1950 N.
 
 Josforo Sant'Angelo was a traveller and writer from Tuscany, and the youngest son of the last Marksman of Cremuna—a title that lapsed when the Lombard marquisates were abolished in the 1860s. Sant'Angelo recorded one of his travels in Pasti Mezziterreni (Middlesea Meals, 1880 N), a mealbook documenting a single sunward journey along the full arc of the Middlesea [Mediterranean] coast, from Tarifa in Andalus to the Atlantic-facing port of X̀r l Joas [Ksar es-Seghir] in Morrack.
 
@@ -31489,7 +31489,7 @@ collected notes on various figures active during the nineteenth century.
 
 Poshack Nerwaman (1814–1893) was a Mashick [Mexican] traveller and writer, the most celebrated lady explorer of her generation and a sister of the composer Mollam Bushta. Born in Anawack [Mexico City] to a merchant family, she came early under the spell of Anti-Paradise theology, also called the Deviance movement. She rose to fame during and after the long journeys she made through Cappatia [South America] in the 1840s and '50s: up the great rivers from the Arcabil [Caribbean] coast, over the Anticone Mountains [the Andes], and down to the smoke-coast of Dovachine [Tierra del Fuego]. The accounts she wrote were part natural history, part ethnography of the Cappatian nations, part unrepentant philosophical musings. They stayed in print across the Vetomund [Old World] well into the twentieth century. When she wrote that she preferred 'the company of rivers with four names', some have suggested that she was making an oblique reference to her maid and companion Ignavi.
 
-Wexter Hathwall (1816–1888) was a Merch theorist at Rotcham University [Rochdale]. His magnum opus was the book Astraphor and Light (1859), which gathered the scattered laws of plenty [charge] and barric force which had been described over the previous decades and presented them all as consequences of a single equation—the 'Hathwall relation'. He furthermore showed light itself to be a disturbance in the corresponding aether [field]. The equation predicted the speed of such a disturbance; a decade later, astronomers timing the transits of the jovial phares [Galilean moons] measured the speed of light and found it matched, confirming that light and astraphor were one thing. Hathwall's book drew on correspondence with the spectroscopist Stiláge Anna-Dorota (1788–1863).
+Wexter Hathwall (1816–1888) was a Merch theorist at Rotcham University [Rochdale]. His magnum opus was the book Astraphor and Light (1859), which gathered the scattered laws of plenty [charge] and barric force which had been described over the previous decades and presented them all as consequences of a single equation—the 'Hathwall relation'. He furthermore showed light itself to be a disturbance in the corresponding aether [field]. The equation predicted the speed of such a disturbance. Coscatl bint Inám had already measured the speed of light in 1855 by timing the transits of the jovial phares [Galilean moons], but her figure did not reach Hathwall until shortly after the book was published. It matched his prediction, confirming that light and astraphor were one thing. Hathwall's book drew on correspondence with the spectroscopist Stiláge Anna-Dorota (1788–1863).
 
 Beatreu Marsac (1828–1902) was a Borlish philologist and lexicographer, and she was the guiding hand behind the spelling reform of 1870. A lector at the Noccair Lyceum, Borland's oldest university, she spent the 1860s compiling a dictionary to settle which spellings should win, in tandem with the expansion of mass schooling. Against a vocal and phonetically-minded minority faction, her committee chose to keep various idiosyncratic features of the Borlish orthography [such as coda ‹g› sounded as /j/], while it deprecated etymological polygraphs such as ‹eig› and ‹sç›.
 
@@ -33124,7 +33124,7 @@ Etymology: idiom first attested in seventeenth-century merchants' correspondence
 
 Y varous pas roug cay tre annað.
 /i vaˈruz paz ruj ke tre aˈnaθ/
-[i vɐˈʀuz paz ʀuj ke tʀe ɐˈnah]
+[i vɐˈʀuz paz ʀuj ke tʀe ɐˈnaθ]
 df shop pass red fall three year
 The shop has lost money for three years.
 
@@ -33424,8 +33424,8 @@ entrposson /ˌɛntr̩.poˈsɔn/ [ˌɛn.tɐ.pʊˈsɔn]
 Etymology: early modern Borlish, a reshaping of Scholastic Latin interpositiō "a putting between" after native descendants entr- "between" and posson "position". Earliest uses are in logic and philosophy; the musical sense arises in the late seventeenth century, while the disparaging and political senses show up together two centuries later. See also the derived verb entrposson fair "to lead (towards)", literally "to serve as a stepping stone".
 
 L'oc empley no's for entrposson poll'agathin.
-/lɔk ɛmˈpli noz fɔr ˌɛntr̩.poˈsɔn pɔˌla.gaˈθɪn/
-[lʊ.gɪmˈpli noz fɔː‿ˌʀɛn.tɐ.pʊˈsɔn pʊˌla.gɐˈθɪn]
+/lɔk ɛmˈpli nɔz fɔr ˌɛntr̩.poˈsɔn pɔˌla.gaˈθɪn/
+[lʊ.gɪmˈpli nɔz fɔː‿ˌʀɛn.tɐ.pʊˈsɔn pʊˌla.gɐˈθɪn]
 df=s.px job neg=be.3s only intermediate.step for-df=minister
 This job is only a stepping stone for the minister.
 
@@ -33444,7 +33444,7 @@ Etymology: nineteenth century, noun from pantachual "universal, context-independ
 
 Y novel quarvol fo improbað desig sy pantachualtað.
 /i noˈvɛl kwarˈvɔl fo ˌɪm.proˈbaθ deˈzaj si panˌta.kjalˈtaθ/
-[i nʊˈvɛl kwɐːˈvɔl fo ˌɪm.pʀʊˈbah dɪˈzaj si pɐnˌta.kjɐlˈtaθ]
+[i nʊˈvɛl kwɐːˈvɔl fo ˌɪm.pʀʊˈbaθ dɪˈzaj si pɐnˌta.kjɐlˈtaθ]
 df new airport be.pst criticise-p.pst because.of 3s.gn placelessness
 The new airport was criticised for its placelessness.
 
@@ -33847,4 +33847,165 @@ Pundits are ten a penny, but good advice is rare.
 
 ##
 
-251.5: 
+251.5: Lexember 2026 - 11: quïsc de foyer "eleventh hour"
+
+quïsc de foyer /kwaˈjix de foˈjɛr/ [kwɐˈʝɪç de fʊˈʝɛː]
+- closing time, last orders, lights out, the hour at which an inn, shop or household shuts down for the night;
+- eleventh hour, last minute, the latest moment at which something can still be done or put right;
+- crunch time, cramming, all-nighter, a frantic burst of work or study in the run-up to a deadline or examination;
+- Torschlusspanik, the dread that time is running out to e.g. start a family or make one's mark;
+- (politics) lame duck, lame-duck session, the tail end of a term of office once a successor has been chosen;
+- standby fare, on-the-day discount, something sold off cheaply as the time to book it runs out
+
+Etymology: idiom literally meaning "putting-out of the hearth", originally the evening bell telling households and inns to cover their fires. The noun quïsc is a deverbal from quïr "put out, turn off", from Latin quiēscō "I rest, fall quiet", while foyer "hearth" descends from Vulgar Latin focārium. The sense "last moment" is probably early modern, and the sense of cramming dates from the nineteenth century. The emotional, political and travel-trade senses are all twentieth-century jargon which have entered wider use.
+
+Y concort frail fo sauvað ag quïsc de foyer.
+/i kɔnˈkɔrt frel fo soˈvaθ ɛj kwaˈjix de foˈjɛr/
+[i kɔŋˈkɔːt fʀel fo sʊˈva‿ðɛj kwɐˈʝɪç de fʊˈʝɛː]
+df agreement delicate be.pst save-p.pst to.df putting.out of hearth
+The fragile deal was saved at the eleventh hour.
+
+[---]
+
+The Little Moon
+
+collected notes on the life and work of Stiláge Anna-Dorota (1788–1863), a spectroscopist of Sobjan [Pécs].
+
+Stiláge Anna-Dorota was born in Sobjan in 1788, in the last decades of the Kingdom of the Danaw [Danube]. Her parents were glassblowers and lensgrinders who supplied the instrument rooms of the Library of Sobjan. Her mother's family came from Lengrod [Lviv], on the kingdom's north-eastern frontier.
+
+Early experiments
+
+Her first papers, written between 1811 and 1815, were on the alignment [polarisation] of reflected light. Stiláge showed that at one particular angle, reflected light is completely aligned, the angle depending on the reflective subtance.
+
+In 1816, Stiláge was shown the dark bands in the sun's iris [spectrum] by the lecturer Hunnady; the span-glass [spectroscope] was a recent invention which remained a workshop novelty. Endeavouring to identify the source of the bands, Stiláge made use of the also-new device which cast barric force [an electric arc] through air [gas] in a glass bell. Filling the bell with aquifer [hydrogen] and occluding the glare between the rods with what she called her "little moon" (perhaps already looking forward to the Lengrod overshadowing [eclipse] later that year), she was able to observe the glow of the air itself and two bright marks through the span-glass, one red and one azure. It is unclear whether she, Hunnady or another of their colleagues first deduced that the Sun consisted primarily of aquifer.
+
+The overshadowing at Vennike
+
+Stiláge performed a similar experiment with the Sun itself in November, when it was overshadowed [eclipsed] in Vennike [Vynnyky]. She recorded an obscuration [totality] of 101 seconds; she saw the two marks of aquiferous air and, between the 39th and 40th points of her scale, "a golden spark nearly as bright". In the late 1820s alchemists in Kiew [Kyiv], who had failed to raise the golden mark from any air, salt or metal they could burn, accepted it as the mark of a corporal [element] not yet found on Earth. It was named aureol [helium] in 1831, from the word aureola that Stiláge's paper had used for the wreath. It was the first corporal to be given an emblem before it had been isolated on Earth.
+
+Later work
+
+Stiláge spent the rest of her life in Sobjan. From 1829 she held Hunnady's former post of Second Lecturer at the Library. From 1816 onward she timed the overshadowings of the jovial phares [Galilean moons], which contributed to bint Inám's later calculation of the normal speed [speed of light].
+
+In 1847 she measured an effect of a coiled barric flow, which twisted on the plane of aligned light sent through it. She sent an account to Wexter Hathwall at Rotcham University [Rochdale], then thirty-one, and the two corresponded until her death.
+
+During the Auroric Anomaly [Carrington Event] in the late summer of 1859, the auroric glade [northern lights] was seen as far south as Sobjan. Stiláge, then past seventy, suspected the bright green mark in the glade's iris was a new corporal. Only in the twentieth century was it traced to sparse ignifer [oxygen].
+
+##
+
+251.6: Lexember 2026 - 12: peregrin "twelve-tone"
+
+peregrin /ˌpe.reˈgrɪn/ [ˌpe.ʀɪˈgʀɪn]
+- alien, non-citizen, a free resident without the rights of a citizen;
+- (of a planet) peregrine, appearing in a region of the sky to whose zodiac sign it has no particular astrological connection;
+- foreign word, unassimilated loan, Fremdwort, a borrowing still marked as foreign by its spelling or sound;
+- vagrant, accidental, stray, (of an animal or plant) turning up far outside its usual range;
+- (music) twelve-tone, dodecaphonic, atonal, having no home key so that each of the twelve pitches has equal standing
+
+Etymology: a learned borrowing from Latin peregrīnus "foreign; foreigner", from peregrē "abroad". The word is a doublet of inherited parrin "pilgrim". The legal sense comes from medieval study of Roman law, and the astrological sense from twelfth-century translations, probably rendering Arabic غَرِيب • gharīb "stranger". The linguistic and natural-history senses are nineteenth-century, while the musical sense is twentieth-century, borrowed from the astrological one via equating the twelve signs of the zodiac with the twelve tones of an octave.
+
+Sy caum peregrin de samfoin vogdau jug l'oç hal.
+/si kom ˌpe.reˈgrɪn de samˈfɔin vɔjˈdo ʒaj lɔts hal/
+[si kom ˌpe.ʀɪˈgʀɪn de sɐɱˈfɔin vʊjˈdo ʝaj lɔs hal]
+3s.gn piece twelve.tone of bagpipe empty-pst ever df-s.dt hall
+Her twelve-tone bagpipe piece emptied the hall at once.
+
+##
+
+251.7: Lexember 2026 - 13: palindrom "ROT13"
+
+palindrom /ˌpa.lɪnˈdrɔm/ [ˌpa.lɪnˈdʀɔm]
+- half turn, one-eighty, a rotation through two right angles;
+- reversible, a garment made to be worn either way out;
+- return ticket, a fare valid for both directions of a journey;
+- (mathematics) involution, self-inverse, element of order two, an operation that undoes itself when performed twice;
+- rocker switch, toggle switch, bistable, flip-flop, any device with exactly two states for which working it twice returns to the first;
+- (cryptography) ROT13, Atbash, reciprocal cipher, a cipher that restores the plaintext when applied a second time
+
+Etymology: a learned borrowing via Scholastic Latin palindromus from Greek παλίνδρομος • palíndromos "running back again", from πάλιν • pálin "back, again" and δρόμος • drómos "running, course". The senses of a half turn and a reversible garment are early modern. The ticket sense is nineteenth-century railway jargon, as is the mathematical sense, while the switch and cryptographic senses come from the early twentieth-century electrical trade.
+
+Nos enscifraum y soluçon dy kivougl ne palindrom.
+/nɔz ˌɛn.xiˈfrom i ˌso.liˈtsɔn di kiˈvujl ne ˌpa.lɪnˈdrɔm/
+[nɔz ɛn.çɪˈfʀom i ˌso.lɪˈtsɔn di kɪˈvwɪl ne ˌpa.lɪnˈdʀɔm]
+1p encipher-pst-1p df solution of-df puzzle in half-turn
+We encoded the answer to the puzzle in ROT13.
+
+##
+
+252.1: Lexember 2026 - 14: cambion "carbon-14"
+
+cambion /kamˈbjɔn/ [kɐmˈbjɔn]
+- (folklore) changeling, a child believed to have been taken by the Folk and replaced with one of their own;
+- odd duck, oddball, misfit, someone conspicuously unlike the people around them;
+- (colloquial, derogatory) weirdo, freak, creep, someone whose oddness is felt as off-putting or unsettling;
+- (physics) radioisotope, radionuclide, an unstable isotope that in time decays into another element;
+- radiocarbon, carbon-14, the radioisotope of carbon as used to date organic remains
+
+Etymology: a learned borrowing from Scholastic Latin cambiō, cambiōnis "one exchanged", a noun derived from cambiō "I exchange", the same root as inherited cambir "exchange, swap". The word is first attested in the Danish physician Hemming Bulde's De Cambionibus [1], from where it entered general use, supplanting several dialect terms for changelings. The sense of an oddball is probably early modern, and has ever since been used in affectionate, patronising and insulting ways. The physical sense arose after the discovery in 1911 that radioactive decay transmutes one element into another. The final sense is clipped from cambion de hougl "changeling of carbon", which was popularised along with radiocarbon dating (compare Merch cambion o'coke).
+
+Y regest de cambion mostrau l'eld poll'ossatur.
+/i reˈʒɛst de kamˈbjɔn mɔsˈtro lɛld pɔˌlɔ.saˈtur/
+[i ʀɪˈʝɛst de kɐmˈbjɔn mʊsˈtʀo lɛld pʊˌlɔ.sɐˈtʊː]
+df record of radiocarbon show-pst df=age for-df=skeleton
+Carbon-14 dating revealed the age of the skeleton.
+
+[1] Hemming Bulde was a colleague of Laurz Arnoutszen, and his treatise De Cambionibus et Infantibus Languidis (1537) "On Changelings and Sickly Children" in fact argued for a naturalistic understanding of childhood illness and against the lay idea of changelings.
+
+[---]
+
+One Evening
+
+excerpt in translation from the opening chapter of One Evening Will Have to Be Enough, the 1913 masquira trevold by Roun author Josephène Foilliers. It is the first book on record to sell more than a million copies in its first year.
+
+L'hour ogt, lonc y tarsc convoccour. Se poðe recuidar den ig l'eç comptant nolen alandar prell'hour nouf; sceye un hour ben may yon Odil Varenne no sta bogr alcun hom.
+Eight o'clock, according to the invitations. That meant the consequentials wouldn't be arriving until nine; Odile Varenne had at least an hour to be nobody at all.
+
+L'er offiçað ny vardroboir de Hostel Sauvanne por mantel e dorangot pendr. L'oc surcaye un plaçment ottem ag navagal.
+She was hanging up mantles and dorangotes in the cloakroom of the Hostel Sauvanne. It was a better post than the ballroom.
+
+Prell'hour ogt e demeg la save cuscon entrell'eç host porta bos de paum (dou), cuscon porta pistol d'amour (tre receut e carið, l'un not accaçað), e cuscon aye toll'intim migrað cos prudent an jalicq ben mantasc.
+By half past eight she knew who among the guests carried pistols (two), who carried love letters (three treasured receipts, one not yet sent), and who had carefully transferred anything personal to a jalick or a purse.
+
+L'advocat dy Marchis d'Ivry alandau soul all'hour nouf lon cart e luy dau un jacquot doblað con hermion maissem par dou all'oç seyon quottabr.
+The Marquess of Ivry's lawyer arrived alone at a quarter to nine and handed her a coat lined with twice as much ermine as he could afford.
+
+##
+
+252.2: Lexember 2026 - 15: zeucr Michælin "freshman fifteen"
+
+zeucr Michælin /ˈzau.kr̩ ˌmi.keˈlɪn/ [ˈzau.kɐ ˌmi.kɪˈlɪn]
+- Michaelmas goose, stubble goose, a goose fattened on harvest stubble for the feast of St Michael;
+- (student slang) fresher, first-year, a student in their first autumn at university;
+- freshman fifteen, the weight a student is supposed to put on during the first year away from home;
+- puppy fat, baby fat, a plumpness seen as an endearing mark of youth or inexperience
+
+Etymology: idiom literally meaning "Michaelmas goose", the feast of St Michael (29th of September) being a day on which rent was sometimes traditionally paid in geese. The noun zeucr descends from Old Borlish (a)zircle, from Latin ānserculus “small goose”, while Michælin is an adjectival derivative from the name Michæl. The student sense arose as university slang among Vithor students in the eighteenth century. The weight senses were inspired and reinforced by zeucr's extended senses of "goose fat, lard; flab".
+
+Je Naðal la vis ig sell'heir ayen y zeucr Michælin ja caut.
+/ʒe naˈðal la vɪz aj sɛˈlir ɛˈjɛn i ˈzau.kr̩ ˌmi.keˈlɪn ʒa kot/
+[ʝe nɐˈðal la vɪz aj sɪˈli.jɐ‿ʀɪˈʝɛn i ˈzau.kɐ ˌmi.kɪˈlɪn ʝa kot]
+day.of Christmas 3s.f see.pst cmp 3s.gn=son have-ipf-3p df goose Michael's yet get-p.pst
+At Christmas she saw her sons had put on the freshman fifteen.
+
+##
+
+252.3: Lexember 2026 - 16: firvold "sixteenmo"
+
+firvold /fɪrˈvɔld/ [fɪːˈvɔld]
+- sixteenmo, sextodecimo, a book size in which each printed sheet is folded four times to make sixteen leaves;
+- (historical) chapbook, almanac, a small and cheap booklet of e.g. ballads or important days of the kind once hawked by pedlars;
+- prayer book, book of hours, a book containing e.g. prayers and hymns for everyday use;
+- pocket notebook, jotter, commonplace book, a small blank book carried about for notes and sketches;
+- postcard, a card for sending a short message by post without an envelope and usually with a picture on one side
+
+Etymology: from Dench [Danish] bog firvold "sixteenmo book", literally "four-fold". It is parallel to trevold "novel", which entered Borlish with the same seventeenth-century book trade. The chapbook and prayer-book senses date from the seventeenth and eighteenth centuries, when cheap popular printing was often in sixteenmo or smaller. Stationers sold blank books of the same size, which gave the notebook sense in the eighteenth or nineteenth century. The postcard sense is from the late nineteenth century, because early picture cards were printed sixteen to a sheet and cut down.
+
+No me sceye for l'argent por ediçon com firvold.
+/no me xiˈje fɔr larˈʒɛnt pɔr ˌe.diˈtsɔn kɔm fɪrˈvɔld/
+[no me çje fɔː lɐːˈʝɛnt pɔː‿ˌʀe.dɪˈtsɔn kɔɱ fɪːˈvɔld]
+ng 1s.obl there.be-ipf only df=money for publication as 16mo
+I could only afford to publish at sixteenmo size.
+
+##
+
+252.4:

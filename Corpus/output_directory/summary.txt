@@ -12,8 +12,8 @@ By type:
 Word count by type:
   excerpt        68,621 words
   dictionary    110,361 words
-  notes          92,996 words
-  total         271,978 words
+  notes          93,020 words
+  total         272,002 words
 
 Post range:         1 – 251
 

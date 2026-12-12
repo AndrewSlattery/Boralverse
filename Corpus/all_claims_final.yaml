@@ -2241,11 +2241,11 @@ claims:
   title: Roxa Comba Newspaper
   source_work: Roxa Comba
   category: work
-  claim: Roxa Comba is a weekly paper from Corunne.
+  claim: Roxa Comba is a weekly paper from the Groin.
   entities:
   - name: Roxa Comba
     type: work
-  - name: Corunne
+  - name: Groin
     type: place
 - entry: '13.5'
   title: Roxa Comba Newspaper
@@ -12004,10 +12004,10 @@ claims:
 - entry: 55.5
   title: Portingale
   category: place
-  claim: Corunne is Portingale's northernmost city and home to the Roxa Comba, a weekly paper affiliated with the Peujon Rous
+  claim: The Groin is Portingale's northernmost city and home to the Roxa Comba, a weekly paper affiliated with the Peujon Rous
     media guild.
   entities:
-  - name: Corunne
+  - name: Groin
     type: place
   - name: Roxa Comba
     type: organisation
@@ -12449,14 +12449,14 @@ claims:
 - entry: 57.5
   title: Damvath
   category: technology
-  claim: A logbook from 1492 N records the myton 'San Tomé' travelling from Calès to Damvath, with a stop at Honeflower after
+  claim: A logbook from 1492 N records the myton 'San Tomé' travelling from Calè to Damvath, with a stop at Honeflower after
     Bournemouth was inaccessible due to conflict.
   entities:
   - name: San Tomé
     type: technology
   - name: Damvath
     type: place
-  - name: Calès
+  - name: Calè
     type: place
   dates: 1492 N
 - entry: 58.5
@@ -15938,9 +15938,9 @@ claims:
 - entry: 87.5
   title: Merch
   category: glossary
-  claim: Aquifex is the Boralverse term for hydrogen (the chemical element).
+  claim: Aquifer is the Boralverse term for hydrogen (the chemical element).
   entities:
-  - name: aquifex
+  - name: aquifer
     irl: hydrogen
     type: concept
 - entry: 87.5
@@ -19782,7 +19782,7 @@ claims:
   title: Chemical Etymology
   source_work: Veriloquace Glossary of Alchemy (Rotcham University Primers)
   category: language
-  claim: The word lix was coined in 1797 from Latin lixa 'lye,' which is the caustic of lix (potassium hydroxide).
+  claim: The word lix was coined in 1797 from Latin lixa 'lye,' which is the lye of lix (potassium hydroxide).
   entities:
   - name: lix
     type: concept
@@ -20982,17 +20982,17 @@ claims:
 - entry: 137.5
   title: The Dangers of DHMO
   category: glossary
-  claim: Aquifex is the Boralverse term for hydrogen.
+  claim: Aquifer is the Boralverse term for hydrogen.
   entities:
-  - name: aquifex
+  - name: aquifer
     irl: hydrogen
     type: concept
 - entry: 137.5
   title: The Dangers of DHMO
   category: language
-  claim: Aquifex is a Scholastic Latin coinage meaning 'water-maker' used as the Boralverse term for hydrogen.
+  claim: Aquifer is a Scholastic Latin coinage meaning 'water-bearer' used as the Boralverse term for hydrogen.
   entities:
-  - name: aquifex
+  - name: aquifer
     type: concept
 - entry: 138.5
   title: Steeplepost Tapestry
@@ -23183,9 +23183,9 @@ claims:
 - entry: 163.5
   title: Like Oil and Water
   category: glossary
-  claim: Ignifex is the Boralverse term for oxygen.
+  claim: Ignifer is the Boralverse term for oxygen.
   entities:
-  - name: ignifex
+  - name: ignifer
     irl: oxygen
     type: concept
 - entry: 163.5
@@ -25005,7 +25005,7 @@ claims:
   title: The Second Millennium
   category: event
   claim: In September 1492, the Vascon myton San Tomé was unable to make port at Bournemouth due to battle there as part of
-    the Wars of Fealty, while on a regular route from Cale to Damvath.
+    the Wars of Fealty, while on a regular route from Calè to Damvath.
   entities:
   - name: San Tomé
     type: concept
@@ -25015,9 +25015,9 @@ claims:
 - entry: 188.5
   title: The Second Millennium
   category: glossary
-  claim: Cale is the Boralverse name for Oporto.
+  claim: Calè is the Boralverse name for Oporto.
   entities:
-  - name: Cale
+  - name: Calè
     irl: Oporto
     type: place
 - entry: 188.5
@@ -25580,7 +25580,7 @@ claims:
     date (late eighth century). Together they form one complete claim.
 - category: event
   claim: 'Much of northern Portingale, including all of Galice, was conquered by Vascony during the Vascon Ascendancy under
-    Ambrose III, extending as far south as Braga and nominally Calès.
+    Ambrose II, extending as far south as Braga and nominally Calè.
 
     '
   entities:
@@ -25588,21 +25588,21 @@ claims:
     type: polity
   - name: Vascony
     type: polity
-  - name: Ambrose III
+  - name: Ambrose II
     type: person
   - name: Galice
     type: place
   - name: Braga
     type: place
-  - name: Calès
+  - name: Calè
     type: place
   _merged_from_entries:
   - '14.5'
   - '14.5'
   - '14.5'
   - '55.5'
-  _merge_reason: 'The three 14.5 claims together state the same territorial facts (Galice, Braga, Calès) that 55.5 consolidates
-    into one claim, with the added detail of the Vascon Ascendancy and Ambrose III. The 55.5 version is more complete but
+  _merge_reason: 'The three 14.5 claims together state the same territorial facts (Galice, Braga, Calè) that 55.5 consolidates
+    into one claim, with the added detail of the Vascon Ascendancy and Ambrose II. The 55.5 version is more complete but
     omits explicit mention that northern Portingale included all of Galice; a merged claim should fold that in.
 
     '
