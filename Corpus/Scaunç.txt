@@ -14228,7 +14228,7 @@ Santrafew was founded in 1564 as a trading post for Provincial merchant guilds. 
 
 Early imports into Santrafew included horse stocks and metal tools, traded in exchange for furs and new foodstuffs.
 
-In 1590 Derek Nassow, the heir apparent to the Duchy d'Avosche in Willemy, fled overseas to Santrafew for unclear reasons. This led to an incendiary scandal that rocked courts across Western Europe and especially that of King David of France.
+In 1590 Derek Nassow, the heir apparent to the Duchy d'Avosche in Willemy, arrived in Santrafew, having fled his family's court the previous year for unclear reasons. His flight caused an incendiary scandal that rocked courts across Western Europe and especially that of King David of France.
 
 The 1621 Becouin Treaty outlined the legal relationship of Santrafew to the Mendevan peoples of the region for some generations. Following the British Sack of Santrafew, in which the Mastoisèt in particular were alleged to have collaborated, the treaty was broken by Mayor Alexandre fi Marco's embargo and ten-league exile of the Mastoisèt in particular (and other Mendevan groups in practice).
 
@@ -19447,11 +19447,11 @@ notes in translation on the subject of the New Provincial city of Santrafew [~Bo
 Innascment primal vars Santrafeu abrangen stemn a coval e hopr metal, ec vençað com troc contr pelur e vigt insuet.
 Early imports into Santrafew included horse stocks and metal tools, traded in exchange for furs and new foodstuffs.
 
-D'an 1590 Derek Nassow, y heriter imminent por y Ducað a Avosc ne Willemy, enfugheu tras mar vars Santrafeu deut a raçon inconnuð. 
-In 1590 Derek Nassow, the heir apparent to the Duchy d'Avosche in Willemy, fled overseas to Santrafew for unclear reasons.
+D'an 1590 Derek Nassow, y heriter imminent por y Ducað a Avosc ne Willemy, alandau a Santrafeu posc enfugr l'an amont deut a raçon inconnuð. 
+In 1590 Derek Nassow, the heir apparent to the Duchy d'Avosche in Willemy, arrived in Santrafew, having fled the year before for unclear reasons.
 
-L'oc menau vars un scandal incendier cort soccoðent tras Europ vester e cos particuler l'oç un de Rey David a Franç.
-This led to an incendiary scandal that rocked courts across Western Europe and especially that of King David of France.
+Sy fugnt menau vars un scandal incendier cort soccoðent tras Europ vester e cos particuler l'oç un de Rey David a Franç.
+His flight led to an incendiary scandal that rocked courts across Western Europe and especially that of King David of France.
 
 Y Travodað Becouin d'an 1621 motivau y comport cas ley entr Santrafeu eð y gent Mendevan ny region fin a pieç generaçon apres.
 The 1621 Becouin Treaty outlined the legal relationship of Santrafew to the Mendevan peoples of the region for some generations.
@@ -34008,4 +34008,23 @@ I could only afford to publish at sixteenmo size.
 
 ##
 
-252.4:
+252.4: Lexember 2026 - 17: mathematicorret "seventeen-year cicada"
+
+mathematicorret /ˌma.θeˌma.ti.kɔˈrɛt/ [ˌma.θɪˌma.tɪ.kʊˈʀɛt]
+- (with capital) the Little Mathematician, the popular epithet of Tecla Savournin [1], a mathematical prodigy of the late eighteenth century;
+- whiz kid, prodigy, wunderkind, a child of startling ability especially in a field that usually takes long study;
+- seventeen-year cicada, periodical cicada, an insect of eastern Mendeva that spends seventeen years underground before emerging in vast numbers for a few weeks
+
+Etymology: diminutive of mathematicour "mathematician", originally as the epithet of Tecla Savournin. It was soon applied to other precocious children, at first in joking comparison. The cicada sense dates from the nineteenth century, after Savournin's correct prediction of the insects' return in 1817.
+
+L'oç stað smargoirn y mathematicorret.
+/lɔs staθ smarˈgɔjrn̩ i ˌma.θeˌma.ti.kɔˈrɛt/
+[lɔs staθ zmɐːˈgɔ.jɐn i ˌma.θɪˌma.tɪ.kʊˈʀɛt]
+def=s.dt summer emerge-pst.3p def mathematician-dim
+The seventeen-year cicadas emerged that summer.
+
+[1] Tecla Savournin (b. ca. 1766) was exhibited as a calculating child at fairs around Marsella before being taken up by the Duke of Aragon, at whose court she was examined by Raymond al Mustafa. She published a treatise on acoustics and coincident cycles at fifteen. Her disappearance in 1783 was widely taken as proof of fraud. In 1802 Raymond's grandson Fabian Mostàf recognised her notation in a note on the cicadas of the Esquanna [Susquehanna] valley, signed "Tecla fi Raimon", which correctly predicted their next emergence in 1817. She never gave a reason for leaving.
+
+##
+
+252.5: 

@@ -15,7 +15,7 @@ Santrafew was founded in 1564 as a trading post for [[Provence|Provincial]] merc
 
 Early imports into Santrafew included horse stocks and metal tools, traded in exchange for furs and new foodstuffs.
 
-In 1590 Derek Nassow, the heir apparent to the Duchy d'[[Avosche]] in [[Willemy]], fled overseas to Santrafew for unclear reasons. This led to an incendiary scandal that rocked courts across Western Europe and especially that of King [[David of France]].
+In 1590 Derek Nassow, the heir apparent to the Duchy d'[[Avosche]] in [[Willemy]], arrived in Santrafew, having fled his family's court the previous year for unclear reasons. His flight caused an incendiary scandal that rocked courts across Western Europe and especially that of King [[David of France]].
 
 The 1621 Becouin Treaty outlined the legal relationship of Santrafew to the Mendevan peoples of the region for some generations. Following the British Sack of Santrafew, in which the Mastoisèt in particular were alleged to have collaborated, the treaty was broken by Mayor Alexandre fi Marco's embargo and ten-league exile of the Mastoisèt in particular (and other Mendevan groups in practice).
 

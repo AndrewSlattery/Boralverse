@@ -25,3 +25,4 @@ Although by the 20th century the polity was politically independent from Provenc
 
 ### Other
 - Nadalla fi Carol (fl. 1590), daughter of Carol Zancoud remembered for her preserved diaries illustrating daily life in early Santrafew
+- [[Tecla Savournin]] (b. c. 1766), mathematical prodigy who resurfaced in the Esquanna valley, where she predicted the cicada emergence of 1817

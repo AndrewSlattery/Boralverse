@@ -12713,8 +12713,9 @@ claims:
 - entry: 60.5
   title: Santrafew
   category: event
-  claim: In 1590 N, Derek Nassow (heir apparent to the Duchy d'Avosche in Willemy) fled overseas to Santrafew, causing an
-    incendiary scandal across Western European courts and especially the court of King David of France.
+  claim: In 1590 N, Derek Nassow (heir apparent to the Duchy d'Avosche in Willemy) arrived in Santrafew, having fled his
+    family's court the previous year; his flight caused an incendiary scandal across Western European courts and especially
+    the court of King David of France.
   entities:
   - name: Derek Nassow
     type: person

@@ -37,7 +37,7 @@ Paris has been a seat of power since at least the tenth century, when the West F
 - Robert I, king of the West Franks, crowned 923
 - [[Marc V of France|Marc V]] (fl. 1497), who backed the independence of Provence
 - [[David of France|David]] (fl. 1590), who centralised royal power
-- [[Rachel Desselut]] (fl. 1743), philosopher, author of *[[The Parable of the Mute Bookbinder]]*
+- [[Rachel Desselut]] (1715–82), philosopher, author of *[[The Parable of the Mute Bookbinder]]*
 - Mickel Cráyenshot (fl. nineteenth century), physician and early supporter of the Deviance movement
 - [[Honorine Maignard]] (fl. 1890–1940), author and veteran of the [[Millstone War]]
 - Agathe Bisset (died 2025), born in Blois, who held positions in the parliaments of France after the Collusion's dissolution and wrote *[[Men in Black]]*

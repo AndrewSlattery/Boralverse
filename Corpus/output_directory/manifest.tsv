@@ -306,7 +306,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 60.2	dictionary	los "flagstone"	los	flagstone	True	7	205	1178	dictionary/60.2_los_flagstone.md
 60.3	dictionary	reu "stream"	reu	stream	True	4	159	909	dictionary/60.3_reu_stream.md
 60.4	dictionary	nis "effort"	nis	effort	True	5	142	924	dictionary/60.4_nis_effort.md
-60.5	notes	Santrafew			False	0	393	2531	notes/60.5_Santrafew.md
+60.5	notes	Santrafew			False	0	400	2581	notes/60.5_Santrafew.md
 61.1	excerpt	Viking Raids			False	0	262	1611	excerpt/61.1_Viking_Raids.md
 61.2	dictionary	grivlar "sift"	grivlar	sift	True	4	112	717	dictionary/61.2_grivlar_sift.md
 61.3	dictionary	glonscel "tangle"	glonscel	tangle	True	2	94	603	dictionary/61.3_glonscel_tangle.md
@@ -567,7 +567,7 @@ entry_id	type	title	headword	gloss	has_etymology	sense_count	word_count	char_cou
 110.3	dictionary	massour "jaw"	massour	jaw	True	3	115	689	dictionary/110.3_massour_jaw.md
 110.4	dictionary	n'oc hour "for a while"	n'oc hour	for a while	True	3	141	860	dictionary/110.4_n'oc_hour_for_a_while.md
 110.5	notes	Redstone Chair			False	0	263	1608	notes/110.5_Redstone_Chair.md
-111.1	excerpt	Early Santrafew			False	0	266	1605	excerpt/111.1_Early_Santrafew.md
+111.1	excerpt	Early Santrafew			False	0	274	1648	excerpt/111.1_Early_Santrafew.md
 111.2	dictionary	guy "guinea pig"	guy	guinea pig	True	4	148	952	dictionary/111.2_guy_guinea_pig.md
 111.3	dictionary	bonaventur "happenstance"	bonaventur	happenstance	True	1	72	615	dictionary/111.3_bonaventur_happenstance.md
 111.4	dictionary	a gest "de facto"	a gest	de facto	True	2	110	654	dictionary/111.4_a_gest_de_facto.md

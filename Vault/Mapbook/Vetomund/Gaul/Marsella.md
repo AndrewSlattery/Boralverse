@@ -21,3 +21,6 @@ By the turn of the seventeenth century there were multiple weekly newspapers ope
 During the [[Millstone War]] in the early twentieth century, Marsella suffered heavy air-bombing as part of the world's first such use of aircraft in wartime.
 
 Today Marsella is famed for its midsummer celebrations which also commemorate the anniversary of its independence from Burgundy.
+
+# People
+- [[Tecla Savournin]] (b. c. 1766), mathematical prodigy exhibited at fairs around the city as a child
