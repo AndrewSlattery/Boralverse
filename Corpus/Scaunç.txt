@@ -34027,4 +34027,27 @@ The seventeen-year cicadas emerged that summer.
 
 ##
 
-252.5: 
+252.5: Lexember 2026 - 18: scolopendr "eighteen-wheeler"
+
+scolopendr /ˌxo.loˈpɛn.dr̩/ [ˌxo.lʊˈpɛn.dɐ]
+- (mythology) scolopendra, a monstrous sea beast said to row itself along with its many oar-like feet;
+- centipede, any of various long-bodied arthropods with a pair of legs to each segment;
+- galley, longship, a slender ship propelled primarily by oars (especially the centipede ships of the Chinese navy);
+- periodic sentence, run-on sentence, a long sentence strung together from many clauses;
+- column of twos, double file, a marching formation two abreast;
+- artic, big rig, eighteen-wheeler, a long articulated lorry with many axles
+
+Etymology: Middle Borlish, borrowed via Latin scolopendra from Greek σκολόπενδρα • skolópendra, which already referred to both the centipede and a sea creature, and is potentially Pre-Greek. The mythological sense was popularised by bestiaries, while the zoological one comes from early modern natural histories. The galley sense began in travel writing as a translation of Chinese 蜈蚣船 • úgōng sruán "centipede ship". The literary sense is eighteenth-century, and the military sense began shortly afterwards as soldiers' slang. The sense of an articulated lorry is twentieth-century, probably by way of military convoys.
+
+Scey un scolopendr cogntið sou y pont.
+/xi ɪn ˌxo.loˈpɛn.dr̩ kɔjnˈtɪθ su i pɔnt/
+[çi ɪŋ ˌxo.lʊˈpɛn.dɐ kʊjnˈtɪθ su i pɔnt]
+there.be indf centipede wedge-p.pst under df bridge
+There's an eighteen-wheeler wedged under the bridge.
+
+[---]
+
+*conworld althist entry
+
+##
+
