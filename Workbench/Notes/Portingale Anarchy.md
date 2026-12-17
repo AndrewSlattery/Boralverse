@@ -1,650 +1,265 @@
-# The Portingale Anarchy: canon and brainstorm
+# The Portingale Anarchy (1925–c. 1935)
 
-Compiled 2026-12-05 from `Corpus/Scaunç.txt` (all 110 Portingale lines, plus the pre-post notes), the vault, the lexicon and the Canon Survey. Part 1 is canon only, and every line has a source. Parts 3–5 are brainstorm (Part 5 is the political setup, round two), and nothing in them is canon until you rule on it.
+Full outside-POV working history and design dossier, rewritten 2026-12-16 to embed the Anarchy properly within twentieth-century Boralverse geopolitics, ideology, and Iberian history.
 
----
-
-## 1. What canon fixes
-
-### 1.1 The Anarchy itself
-
-- **Dates.** It is "the Portingale Anarchy of the 1920s and 30s" (55.5) and "decade-long" (156.5). It began with "the government whose collapse in 1925" (146.5 Q3, 182.1).
-- **Cause.** The Drengot Collusion "grew to count Portingale within its orbit during the first decades of the twentieth century (and **perhaps held some responsibility** for the Portingale Anarchy…), although the polity was never a full member" (55.5).
-- **Mechanism.** The quiz asks: "Which **legal developments of the prior years** were **abruptly reversed** as a result of the **breakdown of state control**?" (103.5 Q4, 213.1). So the state lost control, and recent laws lapsed as a result.
-- **Culture during it:**
-  - **Marcio Dourao**, "author and **rabblerouser**", wrote *Galatheo, jait'O Sciença do Ben e do Mao* (*Galatheus, or the Knowledge of Good and Evil*) in **1930**, "during the Portingale Anarchy" (pre-post, 156.5).
-  - It is a parachthon lovetale, or a collection of short stories pastiching Greek myth, and its title refers to Galatea and Pygmalion.
-  - Vascony and Morrack banned it for its "background politics" and, unofficially, for its "throughline of **gender exploration**". Both "had not quite forgotten their roles in the Modest Arrangement".
-  - It was "nonetheless popular elsewhere, and was published in over twenty languages".
-  - The excerpt (pre-post, 15 Nov) gives us Driquo, "Faraje's library", "the Prophet", and "golden phantoms with a title and a name… calling him home towards a place he doesn't know".
-- **A film is set during it.** Its title is not given (201.3, *jagatteyar*).
-- **Open questions** (all asked, none answered):
-  1. Who led the government that collapsed in 1925? (146.5, 182.1)
-  2. Which decades did the Anarchy cover? Which laws were reversed? (103.5, 213.1)
-  3. Related: what was legalised by laws passed simultaneously in over a dozen polities in 1970, at the Laic Declarations' 120th anniversary? (146.5 Q8)
-
-### 1.2 Portingale through time
-
-- **11th century.** It became an independent Christian kingdom, having been a subordinate county of Leon (55.5).
-- **1151.** **Eustace II (Eustaquio)** was crowned. He is the longest-ruling monarch, with his court at **Calè**; the other major centres were **Lisbon** and **the Groin** (pre-post map list; vault Spain.md).
-- **15th century, the Vascon Ascendancy.**
-  - **Ambrose II** (crowned 1410) took "all of Galice and even down to Braga" (122.5, 14.5).
-  - Vascony took **Calè** "in the **1449 partition**" (pre-post).
-  - The rump south kept "meagre autonomy under Vascon stewardship" (55.5).
-  - Ambrose III ruled "from Bordew… to Calè, although in practice Vascon rule barely reached as far as Braga" (pre-post).
-- **1457.** The rump south fell to **Morrack** under Munir al-Hamdawi (55.5, 29.5, 18.5). In the same year came the **Lisbon Massacre**, during Andalus's unrest under Morrack control (39.5).
-- **After 1471.** Novomundane wealth "accrued in particular to the coastal towns of conquered Portingale and to Leon". Vascon Portingale was Vascony's "economic heart" (55.5, 122.5). The myton *San Tomé* sailed Calè [Oporto]–Damvath in 1492 (188.5).
-- **1519 onward.** The **Second Great Dying** "ravaged [it] early and mercilessly", and one fifth of the population died within the decade (55.5, 234.1, 15.5).
-- **Mid-17th century, the Romantic Wars.** Vascony ceded Portingale to **Andalus**, which Morrack then controlled (55.5, 39.5, 67.5).
-- **[Gap: independence regained somewhere between c. 1650 and 1755.]**
-- **18th century, the Democratic Wars.**
-  - Portingale tried neutrality and took in many refugees. Rachel Desselut passed through it and wrote from **St Ives [Setúbal]** (11.1, 224.5).
-  - The **All-Saints' earthquake of 1755** weakened it. "**King Eustace** himself stepped up after the 1755 Lisbon earthquake" (pre-post *martel prendr* example).
-  - Its warring neighbours invaded soon after (55.5, 234.1).
-- **19th century.**
-  - The rock theorist **Maria Lourinnan** wrote from 1826 (240.5).
-  - **Ezio Carvallo** wrote *Tejan de Masquira ou Jalico* in 1860, which founded the masquira genre (42.5, 30.5).
-  - The Modest Arrangement resurged "in Gaul and Spain" (47.5).
-  - Portingale is not among the named non-signatories of the 1850 Laic Declarations, who were New Provence and Persia (85.5).
-- **1923.** Agochino's film ***I am Ambrose*** (*Sou Ambroxo*), "a character study of King Ambrose the Ascendant through his long life", was made in Portingale (122.5).
-- **1925 to the 1930s.** The Anarchy (above).
-- **Before the 1950s,** "for a time", Drengot **astraphor** supplied much of Portingale's barric needs "via **undersea powerline**, thus relying on Vascon goodwill not to interfere" (55.5, 34.5). The Collusion "was always a net exporter of astraphor; Bavarn and Portingale were two of its many customers" (222.5).
-- **1950** (*Roxa Comba*, 14 Oct, 13.5 and 115.1; 220.5):
-  - The **Mortar coalition**'s threshold-force bill passed the **Yansieve chamber** by **3 votes**, after a volte-face by the **Ministry for Farming** advisory board, which had opposed it.
-  - Supporters argued variously for "relying less on Drengot astraphor" and for "elevating **Lisbon's Faculty of Alchemy**".
-  - An **82,000-seat lineball arena** in **Braga** was proposed. Braga has a "continent-leading" team (55.5).
-  - **Victor Fidalgo** wrote the column The Numeric Week.
-  - **Maya Tavares** of the de Sarumptice Diplomatic Edifice, who also wrote for *Fiellas Dimenja*, spoke in Belgrade at the Laic centenary on the **Prodigal Faiths**.
-  - *Roxa Comba* is affiliated "loosely… (Portingale's peripheral position in the orbit of the Drengot Collusion prevented any more formal ownership)" with the **Peujon Rous** (Red/Russet Dove) writing guild. That guild began as the 1819 *Vithor Red Dove*, a weekly with "antigovernmental leanings" (pre-post).
-- **1950s–1971.** Portingale became a pioneer of threshold mills, one of them at **the Groin** (155.5). It was exporting astraphor to **Lombardy** by 1970 and became a net exporter in 1971 (105.5, 71.5).
-- **1986.** The film ***Atan Aldebaran*** ("Up to Aldebaran"), a touchstone of the voidtale genre (163.1).
-- **Borlish borrowings from Portingale in the 20th century:**
-  - ***madrugoir*** "nightclub, nightlife, a night out" (early 20C), from Portingale ***madrugar*** "stay up all night". It has been used in extended senses since the 1940s (214.2).
-  - ***creu*** "an oath", from Portingale ***créu*** "idiot, git" (128.4).
-
-**Places:**
-- **Lisbon:** one of the major centres in 1151 (pre-post), and home to the Faculty of Alchemy in 1950.
-- **Calè** [Oporto]: Eustace II's court city from 1151; taken by Vascony in the 1449 partition.
-- **Braga.**
-- **The Groin** [A Coruña]: Portingale's northernmost city; home of *Roxa Comba*; threshold mill.
-- **St. Ives** [Setúbal] (spelled with the full stop in 224.5).
-- **Galice.**
-- **The Tanga** river [Tagus] (57.5).
-
-**Orthography of names:**
-- No tildes: Dourao, Sou Ambroxo, Lourinnan (with nh written nn).
-- ç and x are used, as in Sciença and Ambroxo.
-- Examples of names: Ezio, Marcio, Victor, Maya, Eustaquio, Agochino (a single name).
-
-### 1.3 The world around 1925 (the constraints)
-
-- **After the Millstone War (1897–1908),** the settlements were inadequate. "Relations between [the] Drengot Collusion and their southern neighbours of Vascony and Provence quickly soured" and were "particularly tense in the two decades following" (91.5, vault Drengot Collusion). **Vascony lies between the Collusion and Portingale.** Vascony and Provence shared "enmity towards the Drengot Collusion" (vault Vascony).
-- **Ubiquity and Vicinity** were the twin ideologies that "defined many of the greatest conflicts of the twentieth century" (176.5).
-  - Ubiquity stands for "equality, universalism and homogeneity". Vicinity stands for "liberty, localism and diversity".
-  - Vicinity is "linked to the flourishing of regional languages and to the freedom to pursue nontraditional familial structures"; it has also justified ghettos.
-  - *Averjon* "opposition" is used especially of "**Collusion-supported movements**… in regions dominated by Ubiquitous administration" (53.4).
-  - Borland's geopolitical rivals were Ubiquitous (177.2). Mashick had its Ubiquitous revolution in 1936.
-- **The Collusion.**
-  - Its **Red House** (Ministry for Information, Roun) had a reputation for espionage, inherited from the Mesh and the Good Game.
-  - Its "anthracite government in the 1930s" created the **Ministry for Consequences** in **1932** under Runcibal Sawyer-Boon. Its remit was to "monitor the impact of policies… (e.g. Family, Farming or Wealth) and to publish reports on their effects", with editorial autonomy (215.5).
-- **Political labels:**
-  - **Tinplate** and **copperplate** come from Bensaíd's *The Three Cities* (119.5, 28.5). Darchild led a tinplate government in 1961.
-  - There were **anthracite** governments in the Collusion (1930s) and in Borland (1981).
-  - Portingale had the **Mortar** coalition in 1950. So factions are named after materials.
-- **The Modest Arrangement.**
-  - Vascony was "at the vanguard" of it.
-  - Vascony, (New) Provence and Morrack "would retain some hallmarks… well into the twentieth century" (47.5).
-  - Morrack was "still in the habit of banning books… in the early twentieth century" (vault Morrack).
-- **The Household Renovation** (late 19th century) loosened marriage and family norms (77.5, 168.5).
-  - Its early adopters were Britain, the Riverine Cities and New Leudong. Mashick had caught up by the early 20th century, while New Provence stayed regressive.
-  - **Portingale's adoption is not stated.**
-  - The masquira genre, which is Portingale's own via Carvallo, "is widely understood to have contributed to" it (30.5).
-- **The Blue Marian Society** (founded in Lepzi in the 19th century) campaigned for inheritance and suffrage reform. Its forerunner was the Vascon writer **Diana Theodora Queiroz** (fl. 1810) (28.5, 83.5, 160.5).
-- **Elsewhere at the same time:**
-  - **Lovac Wars** in Mendeva (1920s–30s); the **Sava Compact** (1932); the **Veldsvindung** global collapse (1937); "the outbreak of war" in the 1940s.
-  - *Fiellas Dimenja*, published in Marsella, sent digests by tachygraph in the 1920s, and by 1934 was republished in Vascony and New Provence (58.5).
-  - The **Carpenters**, a revolutionary sect, plotted against Honorine Maignard's state funeral in London in 1940 (222.5). Their origin is unstated.
-
-### 1.4 Slips (all resolved 2026-12-05)
-
-1. **Ambrose II.** 55.5 said the north was conquered "under Ambrose III". It now says Ambrose II in Scaunç, output 55.5 and the merged claim. The vault already had it right.
-2. **The Groin** replaces Corunne and Corunna for A Coruña: 13.5, 55.5, the 1151 map notes, vault Portingale.md and Spain.md, and two claims. 13.5 and 55.5 now gloss it as "the Groin [A Coruña]".
-3. **Calè** replaces Port Cale, Port Calè, Calès and Cale for Oporto:
-   - the pre-post notes, including the Borlish sentence, now *posc Calè redugnt*;
-   - 14.5, 55.5, 57.5 and 188.5;
-   - the vault, the claims and the corpus.
-   "Dover to Cales" (105.5) is Calais and was left alone.
-4. **The Canon Survey** now has St. Ives, Calè and the Groin. It drops "Corunne" as a separate centre and moves Lisbon from Andalus to Portingale. Its Portingale row is rewritten from canon.
+**Status discipline:** Section 1 summarises what is already published canon (with sources). Sections 2–6 are the proposed historical narrative from an outside-POV creator's perspective — nothing in them is canon until adopted into published posts and vault entries. Section 7 lists open knobs to rule on, and Section 8 lays out options for presenting a 300–700 word slice as an in-universe `.5` blog post.
 
 ---
 
-## 2. The shape the story has to fit
+## 1. Canon Baseline and Fixed Constraints
 
-To be consistent with the above, the story has to:
+Everything below is already established in `Corpus/Scaunç.txt`, `Corpus/output_directory/`, and `Vault/`.
 
-1. Name a **government** that **collapsed in 1925**. Portingale has ministries and a **Yansieve chamber**. Whether it still had a king is open; the last attested king is Eustace in 1755.
-2. Give the Collusion a role that historians can still argue over: **"perhaps"** responsible.
-3. Explain **why the state lost control** and **which recent laws lapsed** as a result.
-4. Leave room for a **rabblerouser** to publish gender-bending myth pastiches in **1930**, in a country without working state control. Vascony and Morrack, by contrast, still had censors who could ban the book.
-5. **End around 1935**, so that by 1950 the Yansieve chamber, the ministries and coalition politics have resumed.
-6. Feed the **1950 motive**: Portingale must never again depend on a powerline that Vascony could interfere with.
+### 1.1 Direct canon on the Anarchy
+- **Dates & name:** "the Portingale Anarchy of the 1920s and 30s" (55.5), "decade-long" (156.5), "the so-called Portingale Anarchy" (146.5 Q3).
+- **Trigger:** Began with the collapse of a Portingale government in **1925** (146.5 Q3, 182.1: *"Who led the government whose collapse in 1925 was the beginning of the so-called Portingale Anarchy?"*).
+- **Legal reversal:** Recent reforms were undone by state collapse (103.5 Q4, 213.1 *Making History*: *"Which legal developments of the prior years were abruptly reversed as a result of the breakdown of state control?"*).
+- **External role:** The Drengot Collusion counted Portingale in its orbit during the early 20th century *"(and perhaps held some responsibility for the Portingale Anarchy…)"*, though Portingale was never a full member; this strained relations with Vascony, which lies between them (55.5, 34.5).
+- **Culture:**
+  - **Marcio Dourao**, "author and rabblerouser", wrote *Galatheo, jait'O Sciença do Ben e do Mao* (*Galatheus, or the Knowledge of Good and Evil*) in **1930** during the Anarchy — a parachthon lovetale / collection of short stories pastiching Greek myth. Banned in **Vascony** and **Morrack** for its "background politics" and unofficially for its "throughline of gender exploration" (both polities still retained hallmarks of the Modest Arrangement), yet published in over twenty languages elsewhere (156.5, pre-post 15 Nov).
+  - A **film** (untitled in canon) is set during the Portingale Anarchy (201.3 *jagatteyar*).
+  - Early-20th-century Borlish loans from Portingale: ***madrugoir*** "nightclub, nightlife, a night out" (< Portingale *madrugar* "stay up all night", extended senses from the 1940s; 214.2) and ***creu*** "oath" (< Portingale *créu* "idiot, git"; 128.4).
 
----
+### 1.2 Surrounding Portingale & European canon that constrains the story
+- **Historical partition & invasions:** Independent kingdom from the 11th century (ex-county of Leon; Eustace II crowned 1151, court at **Calè** [Oporto], major centres **Lisbon** and **the Groin** [A Coruña]). Northern Portingale (Galice, Braga, Calè) conquered by **Vascony** under Ambrose II in the 15th century (1449 partition) and enriched by post-1471 Novomundane trade; rump south conquered by **Morrack** in **1457** (Lisbon Massacre). Coastal population decimated by the Second Great Dying (1519–25; one-fifth dead). Vascony ceded Portingale to **Andalus** (then Morrack-controlled) in the mid-17th-century Romantic Wars. Independent again by 1755 (King Eustace stepped up after the All-Saints' earthquake), then invaded by warring neighbours during the Democratic Wars (55.5, 14.5, 39.5, 122.5, pre-post).
+- **19th-century cultural seam:** **Modest Arrangement** resurged in Gaul and Spain (47.5); Vascony produced Modest polemicist **Diana Theodora Queiroz** (fl. 1810), precursor to the **Blue Marian** movement (which advanced women's inheritance and suffrage *within a highly religious and stratified framework*; 83.5, 160.5, 24529). Portingale itself produced rock theorist **Maria Lourinnan** (fl. 1826) and **Ezio Carvallo** (*Tejan de Masquira ou Jalico*, 1860), founder of the **masquira** genre that helped drive the **Household Renovation** and tovaric subcultures (30.5, 77.5). Portingale is *not* listed among the non-signatories of the 1850 **Laic Declarations** (only New Provence and Persia are named; 85.5).
+- **1908–1937 European context:**
+  - **Millstone War (1897–1908):** Eleven years of trench warfare and the first city bombings; ended in inadequate settlements and sharp Collusion vs. Vascony–Provence tensions (91.5, 34.5, 58.5).
+  - **Ubiquity vs. Vicinity:** The defining 20th-century ideological divide (176.5). ***Averjon*** specifically names *"Collusion-supported movements through the twentieth century in regions dominated by Ubiquitous administration"* (53.4).
+  - **Political metal labels:** *Copperplate* (*nohas*, economically right-wing/commercial) and *tinplate* (*casdir*, economically left-wing) via David Bensaíd's *The Three Cities* (1751); *anthracite* (governing alignment of the Collusion in the 1930s, Borland in 1981, Markland in 1994).
+  - **1923:** Portingale director **Agochino** releases ***I am Ambrose*** (*Sou Ambroxo*), a character study of Vascony's King Ambrose III (122.5).
+  - **1925:** Borland adopts the *gemma* (⍚) as its base currency unit (pre-post / 30338).
+  - **1932:** The Collusion's **anthracite** government establishes the editorially autonomous **Ministry for Consequences** under Runcibal Sawyer-Boon (215.5). Downriver Europe signs the **Sava Compact** (231.5).
+  - **1937:** **The Veldsvindung**, a global economic collapse and general impoverishment (49.5, 58.5).
+- **1950 snapshot (*Roxa Comba*, 14 Oct 1950; 13.5, 220.5):**
+  - Portingale has a **Yansieve chamber**, a **Mortar coalition**, a **Ministry for Farming** (with an advisory board whose volte-face swings the threshold-force bill by **3 votes**), and **Lisbon's Faculty of Alchemy**.
+  - **Drengot astraphor** via undersea powerline supplies much of Portingale's barric needs "for a time", relying on Vascon goodwill not to interfere — motivating the 1950s–60s threshold-mill programme (one mill at the Groin; exporting astraphor to Lombardy by 1970, net exporter 1971; 55.5, 105.5, 155.5).
+  - **Braga** has a continent-leading lineball team planning an 82,000-seat arena.
+  - **The Groin** publishes *Roxa Comba* (Victor Fidalgo's *The Numeric Week*), loosely affiliated with the Borlish-founded **Peujon Rous** writing guild.
+  - **Maya Tavares** (de Sarumptice Diplomatic Edifice; also writes for Marsella's *Fiellas Dimenja*) speaks at Belgrade's Laic centenary on the **Prodigal Faiths** (Novomundane religious movements seeking Vetomundane influence).
+- **1960–61:** The **Darchild memorandum** exposes the clandestine operations of Roun's **Red House** (Ministry for Information), triggering the **Furore of 1961** and collapsing the Drengot Collusion (34.5).
 
-## 3. Brainstorm: a spine, with options at each joint
-
-The default spine first, then the alternatives. Every name and date here is a proposal.
-
-### 3.1 Before 1925: a country wired to the north
-
-- **The powerline.** After the Millstone War, the Collusion offers Portingale cheap astraphor by **undersea powerline**, laid around the coast of Vascony. That makes it the arrangement canon calls "relying on Vascon goodwill". Lisbon and the northern ports electrify on Drengot power. (Possible date: the line goes live around 1912–14.)
-- **The reforms (the "legal developments of the prior years").** A reforming government in Lisbon, from about 1910 to 1925, brings Portingale's law in line with the Household Renovation. Choose one or more:
-  - **(a) Family law (my default).** Civil marriage, divorce, and recognition of children born outside marriage. These are Household Renovation norms, and they fit Galatheus's gender theme and Vascony and Morrack's Modest disapproval.
-  - **(b) Equal inheritance and the suffrage.** These are the Blue Marian causes, and a Vascon forerunner (Queiroz) makes a nice irony.
-  - **(c) Completing laic separation.** A **civil registry** and state schools take births, marriages, deaths and schooling away from the parishes, as the 1850 Laic Declarations intended.
-- **The north–south seam.** Canon gives Portingale a historical split. The **north** (Galice, Braga, Calè, the Groin) was Vascon from the 1400s to the 1600s. The **south** (Lisbon) was Morrack's and then Andalus's. The 1923 film *I am Ambrose*, a sympathetic portrait of the Vascon king who ruled the north, could be a flashpoint: loved in Braga, booed in Lisbon. It signals that the north looked to Vascony while Lisbon looked to the Collusion.
-
-### 3.2 1925: the collapse (answering Q3)
-
-Options for who fell, and why:
-- **(A) My default: the lights go out.** In winter 1925, Vascony interferes with the powerline. It might sever it, impound a cable ship, or simply "inspect" it for weeks. Lisbon goes dark, trams and pumps stop, and the government of **Premier [name]** falls in the Yansieve chamber.
-  - This is the one fragility canon names outright ("relying on Vascon goodwill not to interfere"), so it does the most work for the least invention.
-  - It also pays off in the 1950 bill.
-  - It echoes 251.5's own word: *quïsc de foyer*, "putting-out of the hearth; lights out".
-- **(B) The Red House.** The government was **Ubiquitous**, perhaps planning to nationalise the line or to tax Drengot concessions. The Collusion quietly funds an *averjon*, and the government falls amid strikes and leaked papers. This is the "perhaps responsible" read, and it lets the later 1961 Furore echo it.
-- **(C) A combination:** a Ubiquitous premier, Collusion-backed opposition and a Vascon cut, so that every party has a share of the blame. That suits a question historians still argue over.
-- **Who led it.** Options for the answer to Q3:
-  - a premier, for example **Teodoro Mascarennas**, **Ilda Carrasquero** or **Joaquin Sarmento** (names in the Lourinnan/Dourao style);
-  - a coalition named after a material on the Mortar model, such as the **Lime**, **Slate** or **Cork** government (*Portingale cork!*);
-  - the monarch.
-- **Twist option: the monarch.** In 1755 "King Eustace himself stepped up". In 1925 the king (or queen) **did not**: they left Lisbon for the north, or for Vascony. The monarchy's quiet exit could be one of the Anarchy's lasting results, which would make Portingale a republic by 1950. (Caution: this rhymes closely with Natalia II's 1894 abdication.)
-
-### 3.3 1925–c.1935: what "breakdown of state control" looks like
-
-- **No working government, but plenty of authority.** The Yansieve chamber sits but cannot form a stable government. City councils, guilds, parishes, landowners, port unions and the **Braga lineball club** fill the gap locally. (The club runs bread lines and a militia, which explains its later "continent-leading" prestige and the 1950 82,000-seat arena.)
-- **How the laws reversed (answering Q4).** Civil registrars and family courts stop being paid. Births, marriages and inheritance revert to **the parishes and local notables**, who apply the old Modest-era rules. So the 1910s reforms lapse in practice within months, and by about 1927 in law: a rump chamber repeals what it cannot enforce. The reversal is the *consequence* of collapse, not anyone's policy, which is exactly what the quiz's wording implies.
-- **And the opposite current.** The same breakdown ends **censorship**. In Lisbon, with no state censor, a "rabblerouser" can print *Galatheus* in 1930. So the Anarchy is two things at once: conservative in the parishes and a free-for-all in the cities. Vascony and Morrack ban the book because it shows what happens when nobody is in charge.
-- **The all-night city.** Curfews and closing hours go unenforced, so Lisbon stays up: ***madrugar***. Foreign journalists bring back ***madrugoir*** "nightclub" (early 20C in Borlish), along with ***créu*** (128.4). This ties 251.5's Lexember word *quïsc de foyer* ("closing time, last orders, curfew bell") to the absence of one.
-- **The Collusion's role, after the fact.**
-  - The **Peujon Rous** pays for printing presses in the north. *Roxa Comba* ("red dove", a calque of Peujon Rous) is founded in the Groin around 1927 as one of the few papers that never stops printing. That explains the "loose" affiliation: the Collusion could not formally own a paper in a country it was accused of breaking.
-  - When the Collusion creates its **Ministry for Consequences in 1932**, its first published report could be on Portingale. That makes the Anarchy the reason the Ministry exists, and connects 215.5 to 55.5.
-- **Optional far threads:**
-  - The **Carpenters** (1940 London plot) begin among the Lisbon radicals of the Anarchy.
-  - **Maya Tavares** (fl. 1950) grows up in it.
-
-### 3.4 c.1935: the end
-
-- **(A) My default: the Mortar coalition.** Parties from north and south join a coalition that names itself after what binds bricks together. It restores the registries, pays the courts and governs (in some form) into 1950. Its long memory of the blackout drives the 1950 threshold-mill bill. The **Ministry for Farming**'s 1950 opposition and then volte-face reflects the rural north's distrust of Lisbon-made schemes.
-- **(B) Vascony steps in.** The north asks for Vascon "assistance", and the threat of a Vascon occupation (an echo of the 1449 partition) shocks Lisbon into a settlement. That makes Vascony villain and midwife both.
-- **(C) A Collusion-brokered settlement in Belgrade.** It reuses the Laic setting and anticipates Tavares's 1950 Belgrade talk.
-- **Timing check:** an end around 1935 leaves the new government just in time for the **1937 Veldsvindung**, which would make a good final note for the piece.
-
-### 3.5 Legacy hooks (optional)
-
-- **The family laws.** They are restored piecemeal by the Mortar coalition after 1935. Optionally they are finished only in **1970**, as Portingale's part in the simultaneous legalisation, which would also answer 146.5 Q8 if you want that answered here. I'd leave Q8 alone unless you already know the answer.
-- **The film.** The untitled film "set during the Portingale Anarchy" (201.3) could be named and dated.
-- **The threshold mill at the Groin** (155.5) is in the north, the region that suffered most from the blackout, which may be deliberate.
+### 1.3 Rulings locked in (2026-12-05 & 2026-12-16)
+- **Kept & ruled:**
+  - Canon fixes already applied across the repo (Ambrose II, the Groin, Calè).
+  - **Borders:** Portingale encompasses **Galice** [Galicia] in the north down to **Lisbon** and **St. Ives** [Setúbal] in the south, and does **not** include the Algarve or much of the Beja region (putting **Calè** [Oporto] near the country's geographic midpoint and **Lisbon / St. Ives** close to the **Andalus** frontier).
+  - **Frederico Siqueira** as the premier who fell in 1925 — **assassinated** amid the collapse.
+  - **No monarch by 1925**, the monarchy having ended **acrimoniously in the 1880s** (still in living memory, with **restoration well within the Overton window**).
+  - **Yansieve** < Arabic *yānaṣīb* "lottery" (a chamber chosen at least partly by lot).
+  - The **two reversed legal developments** (`103.5 Q4`): **(1)** a sweeping, secularising **omnibus social reform bill** on sex, gender, and family structure (disempowering small-church courts), and **(2)** **agrarian and regional-charter (*forais*) abolition**.
+  - The **three-zone social/geographic gradient** during the collapse (cities/ports vs. middle lands vs. far interior).
+  - **Inland university town (#4):** **Vissew** (Portingale **Visseu**) [Viseu], right at Portingale's inland centre beside medieval royal Calè, whose displaced alchemists help build Lisbon's Faculty of Alchemy.
+  - **The Anarchy film (`201.3 jagatteyar`, #5):** ***Masquira de Chumbo*** ("Lead Mask"), a mid-1950s "Spring Tide" masquira-noir (c. 1954–57) set in sleepless 1930–31 Lisbon.
+  - **252.5 presentation format:** **Option 2** — a 1934 **Collusion Ministry for Consequences** report excerpt.
+- **Retired:** The undersea-powerline blackout as the trigger of 1925 (and the procedural quorum-trap constitution). The undersea powerline belongs instead to post-Anarchy / post-Veldsvindung reconstruction (late 1930s–1940s), which makes both the Anarchy and the narrow 1950 3-vote threshold-force debate far more historically plausible.
 
 ---
 
-## 4. Formats for the eventual .5
+## 2. Structural Roots: A Twice-Partitioned Buffer State (1755–1908)
 
-Pentrose used a plain encyclopedic layout. These formats would be fresh:
+To understand why Portingale fractured so cleanly in 1925, it helps to strip away real-world Portugal's long-unified monarchy and overseas empire. Boralverse Portingale has **no empire of its own** — Vascony, Morrack, Britain, and the Stadbund took the oceanic routes — and spent almost three centuries **partitioned between its land neighbours**.
 
-1. **An extract from a Ministry for Consequences report.** For example *Report on Consequences in Portingale, 1925–1933*, Roun, 1933. It is dry and numbered, and the Collusion is marking its own homework. This **format has never been used**, and it lets "perhaps responsible" be both concealed and visible at once.
-2. **A *Roxa Comba* anniversary special:** "The Numeric Decade" by Victor Fidalgo, around 1975, the 50th anniversary. Each entry is a number, as in 13.5: "3: …", "1925: …", "82 thousand: …". It reuses canon's own in-world column, is short by nature, and fits 300–500 words.
-3. **The answer sheet** the Royal Tommarth Castinghouse never printed, for the *Excourse Puzzlers* (182.1), with answers expanded into paragraphs.
-4. **Collected notes** (the Ireland or Black Mirror format): the safe default.
+That history — across a country stretching from **Galice** [Galicia] in the north down to **Lisbon** and **St. Ives** [Setúbal] in the south (excluding the Algarve and most of the Beja country, which belong to **Andalus**) — left behind four sharply distinct zones within one Atlantic strip:
 
----
+1. **The Former Vascon North (Galice, the Groin, Braga, down to central Calè):** Ruled by Vascony from the 1410s/1449 until the Romantic Wars, when Vascony lost it to Andalus. Culturally Catholic, fiercely defensive of ancient municipal charters (*forais*) and Vascon-era privileges, and economically split between its **Atlantic ports** (the Groin in northern Galice; **Calè** [Oporto] near the country's geographic midpoint — trading north by sea) and its **conservative interior** (centred on the archdiocese and landed gentry around Braga).
+2. **The Southern Rim (Lisbon, St. Ives, the lower Tanga):** Conquered by Morrack in 1457 and held inside the Andalusi sphere far longer than the north. Sitting right near the modern **Andalus** frontier, this southern edge is urban, maritime, and cosmopolitan, with a sizeable Mostara/Andalusi commercial heritage and institutional habits borrowed from Andalus — chief among them the **yansieve** (*yānaṣīb*), the provincial council drawn partly by lot so that no single magnate house could permanently capture it.
+3. **The Middle Lands (inland Beira around Vissew, the Mondego country, and the lower Tanga estates):** A commercial agricultural corridor between Calè and Lisbon, anchored inland by the old episcopal and university town of **Vissew** (Portingale **Visseu**) [Viseu], founded near medieval royal Calè's heartland. Neither insulated by subsistence nor cushioned by sea trade, the middle lands depended wholly on open roads, stable credit, and clear property law.
+4. **The Eastern and Galician Uplands (interior Galice and Trás-os-Montes bordering Vascon Leon):** Rugged, thinly settled subsistence country with poor communications, accustomed to ignoring Lisbon whenever Lisbon was weak.
 
-## 5. Political setup before, during and after (round two)
+### The end of the monarchy (1880s) and the Yansieve Republic
+After the All-Saints' earthquake of 1755 and the ensuing Democratic Wars invasions, the restored Portingale crown survived for over a century as a precarious buffer monarchy propped up by the mutual jealousy of Vascony and Andalus. It finally broke in the **1880s** — just a few years before Borland abolished its own monarchy in 1894.
 
-Your premise:
-- there is no polity-wide authority;
-- each city and its surrounds goes it alone;
-- the big cities keep a semblance of normality;
-- the remotest countryside barely notices;
-- the middle lands are hit hardest.
+Unlike Borland's relatively contained transition, Portingale's break with the crown was **bitter and acrimonious**. Between the **1850 Laic Declarations** (which Portingale signed, though parish and church courts retained deep local power outside Lisbon) and the Good Game era, the monarchy alienated urban reformers — **Ezio Carvallo**'s *Tejan de Masquira ou Jalico* (1860) captured a rising scorn for aristocratic hypocrisy — while also clashing with commercial elites over foreign debts and royal patronage. A sharp dynastic and fiscal crisis in the 1880s forced the royal family out (into exile, likely in Vascony or Andalus) without settling the underlying quarrel.
 
-This section builds that gradient out of canon. You chose the blackout. Where this section differs from 3.1 and 3.3, it replaces them.
+Crucially, in **1925 the monarchy was still easily within living memory** (only some forty years gone), and **monarchist restoration remained well within the Overton window**. Royalist clubs, aristocratic landowners, conservative northern bishops, and nostalgic officers never fully accepted the republic as permanent — meaning any severe crisis in Lisbon immediately reopened the question of bringing back the crown.
 
-### 5.1 Three canon facts that do most of the work
+To govern without a king, the republican framers elevated the old Andalusi-inherited **Yansieve** (*yānaṣīb*) principle to the national level: a representative chamber chosen at least partly by lot from regional civic rolls, designed to keep any one region or oligarchy from capturing Lisbon. In practice, however, **the rolls were compiled locally** — by municipal guilds in the ports and by parish registers and property assessors in the provinces — leaving the Yansieve tilted toward entrenched local notables while Lisbon's executive ministries remained fragile coalitions bargaining with semi-autonomous cities, rural estates, and church courts.
 
-1. **The Collusion absorbs cities before states.** The New Urban Mesh was "an alliance of autonomous cities" (101.5). Several Borlish cities joined the Collusion through the Mesh, "although not the capital", and Natalia II abdicated in 1894 amid the upheaval (26.5). So when the Collusion deals with a city over its state's head, it is doing what it has always done.
-2. **The Collusion knows undersea lines.** The Mesh's Axbane–Texel undersea barric line of the 1850s was "one of the world's first" (106.5). A Drengot cable to Portingale is the same craft seventy years on.
-3. **Vicinity has two faces.**
-   - Vicinity means "liberty, localism and diversity". It is linked to regional languages and "nontraditional familial structures", but it has also justified ghettos (176.5).
-   - The Collusion backed *averjon* against Ubiquitous administrations (53.4).
-   - A country of autonomous cities is Vicinity with no centre, and it shows both faces at once: freedom in Lisbon and parochialism in the parishes. That is exactly the split that the reversed laws (Q4) and *Galatheus*'s gender exploration need.
-
-A real-world fact also suits: Portugal has almost no coal. Cheap imported astraphor would tempt a coal-poor state to electrify everything at once.
-
-### 5.2 Before: the wired state (c. 1910–1925)
-
-- **A centralised state.**
-  - Lisbon governs through appointed prefects. Provinces have no assemblies of their own, and city councils are ceremonial.
-  - The old municipal charters are museum pieces. These are the real-world *forais*; the northern cities also hold Vascon-era charters from 1449 to c.1650.
-  - The state's reach *is* its infrastructure: railway, tachygraph, grid, registrars, taxmen and schoolteachers.
-  - That is why a collapse at the centre leaves nothing in between.
-- **The cable.**
-  - Around 1912, a **copper** government signs for Drengot astraphor. Copper means commercial and economically right-wing (*nohas*, 17th Lexember entry).
-  - The cable crosses the Bay [of Biscay] through waters Vascony claims, and comes ashore at **the Groin**.
-  - One trunk line, "the spine", runs south: the Groin → Calè → the middle lands → Lisbon.
-  - On cheap power, Portingale electrifies its main railway, its tachygraph relays, Lisbon's trams and water pumps, and the irrigation pumps and mills along the spine. It sells off coal locomotives it no longer needs.
-  - This also sets up the later threshold mill at the Groin (155.5): it is built where the cable came ashore, on the same grid.
-- **The reforming government (c. 1919–1925).**
-  - A **tin** government (tin means economically left-wing, *casdir*) of **Ubiquitous** sympathies, under **Premier [name]**, is the answer to Q3.
-  - It passes the family-law reforms: civil marriage, divorce, legitimacy, and a **national civil registry** that takes births, marriages and deaths off the parish books.
-  - One law, everywhere: this is Ubiquity's whole programme.
-  - Parishes and northern towns resent it. The Collusion funds their resistance as *averjon*, perhaps through the Peujon Rous presses that later become *Roxa Comba*.
-- **Three tilts in the north, not one bloc.** This corrects 3.1's simple north–south seam.
-  - **The Groin**, the cable town, looks to the Collusion.
-  - **Braga**, ex-Vascon and the seat of an archbishop, loves *I am Ambrose* (1923) and looks to Vascony.
-  - **Calè** sells wine to whoever pays.
-  - In the south, **Lisbon** is the Ubiquitous capital and **St Ives** trades with Andalus.
-- **Vascony's motive.** Vascony watched Borland join the Collusion city by city. Now the Collusion has a cable ashore at the Groin and money in northern presses. Stopping the line is meant to keep Portingale from going the way of Borland.
-
-### 5.3 1925: the line goes dead
-
-- **The cut.** In winter 1925 Vascony stops the cable with an "inspection" at sea that never ends.
-- **Optional, for the "perhaps":** the cable carries a **Red House signal wire** alongside the power, and Vascony cites it as grounds. The Collusion denies it. The 1960 Darchild memorandum and the 1961 Furore later make the charge look plausible but prove nothing, which is why historians still say "perhaps".
-- **The spine falls silent.**
-  - Trains stop on the main line.
-  - The tachygraph to the provinces fails, so Lisbon cannot even talk to its prefects.
-  - Lisbon's trams and water pumps stop.
-- **The government falls (Q3).** The copper parties abandon the premier.
-- **The chamber fails quorum rather than dissolving.**
-  - With the trains stopped, members from the north stay home, and no successor government ever commands a majority.
-  - From 1926 the ministries in Lisbon still claim to govern Portingale, but their writ runs no further than the tram lines. That gives you "no polity-wide authority" without anyone formally abolishing anything.
-- **Vascony's miscalculation.** Vascony meant a short, sharp lesson. Instead it got a collapsed neighbour, refugees on its border, and a patchwork of autonomous cities, which is exactly what the Collusion is best at dealing with.
-
-### 5.4 During: the cities, the middle lands and the far country (1926–c.1933)
-
-**The cities keep going.** All of them except Braga are ports: they trade by sea and bypass the dead railway. They have their own coal gasworks and harbour generators. When Lisbon's money stops being honoured outside Lisbon, they print their own scrip. Each has a different regime:
-- **Lisbon:**
-  - the rump ministries, plus whoever holds the street;
-  - no money for censors and no police to enforce closing hours, which gives the all-night city (*madrugar*), *Galatheus* (1930), and Dourao the rabblerouser;
-  - grain comes by sea from Andalus, Lisbon's old masters.
-- **The Groin:**
-  - the "lit city": the Collusion moors a coal-fired generator ship in the harbour and powers the Groin alone;
-  - it deals with the city, not the state, which is the Mesh pattern again;
-  - *Roxa Comba* starts here around 1927.
-- **Calè:**
-  - run by a council of wine merchants;
-  - it ships wine to Borland and takes coal back. (Optional link to 250.5: the coal comes through Pentrose's coal wharves.)
-- **Braga:**
-  - inland, but fed by its own green hinterland;
-  - the archbishop and the lineball club are the authorities: bread lines, a watch, and fixtures that are the one thing still crossing city borders;
-  - this is the root of the club's later "continent-leading" standing.
-- **St Ives:** fish, salt and the Andalus trade.
-
-**The middle lands suffer most.** These are the belt between Calè and Lisbon (the Mondego country around [Coimbra]), the Douro wine valley inland of Calè, and the lower Tanga farmland. They were the newest beneficiaries of the wired state, so they lost the most:
-- **Power:** electric pumps and mills stop, and there is no coal to replace them.
-- **Markets:**
-  - wine, cork, olive oil and grain have no railway to market;
-  - people here are not subsistence farmers and can't simply fall back on it.
-- **Violence:**
-  - the cities' militias forage here;
-  - the land is contested between city spheres;
-  - bandits work the dead railway.
-- **Copper theft:**
-  - the grid's copper wire is stripped and sold, an irony given what "copper" names in politics;
-  - it also makes reunification physically hard, because the spine has to be restrung (5.5).
-- **The registries (answers Q4).**
-  - The civil registrars and family courts are unpaid and leave, and the only registers still kept are the parish books.
-  - Marriages, births and inheritance revert to the parish and its old rules.
-  - The cities keep their own registers. So the 1910s reforms survive in Lisbon and the Groin but lapse in the parishes.
-  - By about 1927 the rump chamber repeals what it cannot enforce: the reversal is a consequence of collapse, not a policy.
-- **The university.**
-  - The old university town in the middle lands empties, and its alchemists move to Lisbon. That is the founding of **Lisbon's Faculty of Alchemy**.
-  - It explains the 1950 wish to "elevate" a Faculty that is still young and has something to prove.
-
-**The far country barely notices.** This means the northeastern uplands and the dry interior. They had no grid to lose and live mostly by subsistence farming. What they do notice:
-- the taxman and the recruiting sergeant stop coming;
-- salt, sugar, coffee and lamp oil get dear;
-- the post stops, and with it emigrants' remittances;
-- a bridge that washes out in 1927 is never mended;
-- the schoolteacher goes home.
-
-**Names for the period** (optional):
-- *the Anarchy*: a foreign press coinage, from Drengot or Borlish papers;
-- *o Escuro* ("the Dark"): Lisbon's name;
-- "the years without the taxman": the uplands' name.
-
-### 5.5 After: the restringing (c. 1932–1935) and the settlement
-
-- **The line returns.**
-  - The Collusion's new anthracite government settles with Vascony around 1932–33, and power flows again under formal Vascon guarantees. Canon's "relying on Vascon goodwill" is now a written thing.
-  - The same government founds the Ministry for Consequences in 1932, chastened, and the Ministry's first report is on Portingale (see 3.3).
-- **But power reaches only the Groin.**
-  - The spine south has been stripped. Each city and middle-land district must agree to let the line be restrung across its territory and to share what flows.
-  - Light is the incentive to rejoin: cities that sign get lit, and holdouts stay dark.
-  - The middle lands, which carry the poles, finally have leverage.
-- **The Mortar coalition is the compact that restrings the spine.**
-  - At first it is a coalition of cities and districts, the mortar between the bricks.
-  - By 1950 it is a parliamentary coalition that still carries the name.
-  - That gives the 1950 bill its edge: the coalition founded to reconnect the line votes, fifteen years later, to end the country's dependence on it.
-- **A less centralised constitution (c. 1935).**
-  - The prefects are abolished, and the Anarchy-era city spheres become the new administrative units.
-  - Boundaries in the middle lands stay contested longest.
-  - **The Yansieve chamber** seats delegates by city sphere (see ruling 1 below).
-- **The family laws come back piecemeal.** Lisbon and the Groin restore them first; parish registers persist in the north and the middle lands for years. (146.5 Q8 stays untouched.)
-- **The Ministry for Farming** becomes the middle lands' voice. Its 1950 opposition and then volte-face read naturally: farmers distrust Lisbon-made schemes, then realise threshold power means pumps that Vascony can never switch off.
-- **The Veldsvindung (1937)** hits a barely restrung polity two years later.
-
-### 5.6 Rulings needed
-
-1. **Yansieve.** Canon also has "the 1940 Yansieve conference in London" (222.5 Q8). It is the false half of a quiz item, but it has to sound plausible, so "Yansieve" is probably not a Portingalese proper name. It is more likely a general term: a kind of chamber or delegate assembly, a voting method, or a movement. If it means something like "chamber of delegates from cities or regions", it fits 5.5 exactly. What did you intend?
-2. **The monarchy.** The simplest option is that there is none by 1925; no monarch is attested since Eustace in 1755. The alternative is a figurehead who stays in Lisbon and is, for a decade, in practice only king of Lisbon.
-3. **The premier:** their name, and their party. My lean is tin and Ubiquitous.
-4. **Optional extras**, to keep or cut: the Red House signal wire; the Groin's generator ship; Pentrose coal; copper-wire theft; the Faculty's move to Lisbon; the three names for the period.
-5. **[Coimbra]** has no Boralverse name yet. It needs one if the piece names it.
+### The cultural fault line
+By 1900, Portingale sat directly on western Europe's sharpest ideological seam:
+- In the north and rural interior, the nineteenth-century **Modest Arrangement** resurgence had mutated into a durable conservative-clerical culture, reinforced by the **Blue Marian** movement (which championed women's legal standing and inheritance *inside* a strictly religious, hierarchical family order, looking back to Vascon polemicist Diana Theodora Queiroz).
+- In Lisbon and the ports, **Household Renovation** attitudes (secular marriage, non-traditional family structures, contraceptives, masquira-inflected tovaric visibility) were spreading rapidly from Britain, Borland, and the Riverine Cities — alongside **Prodigal Faith** congregations brought back across the Atlantic by sailors and returning Novomundane emigrants, unsettling both the established Church and secular rationalists.
 
 ---
 
-## 6. Round three: rulings and the Yansieve constitution
+## 3. The Post-Millstone Squeeze (1908–1925)
 
-### 6.1 Rulings (2026-12-05)
+The **Millstone War (1897–1908)** did not conquer Portingale, but it broke the international balance that had kept it quiet.
 
-- **Canon fixes** are applied; see 1.4.
-- **No monarch by 1925.** In the monarch's place there is a system that is especially prone to sudden, irreversible collapse.
-- **The premier who fell in 1925 is Frederico Siqueira** (answering Q3).
-- **All the optional extras from 5.6 stay** for now.
-- **Yansieve** comes from Arabic *yānaṣīb* "lottery". It means any chamber of representatives chosen at least partly by lot, or once chosen that way.
-  - Portingale's chamber is one such chamber.
-  - "The 1940 Yansieve conference in London" (222.5 Q8) then reads naturally as a gathering of such chambers or their advocates.
+### Behind Vascony's back
+The war's inadequate settlements left western Europe locked in a bitter cold war between the **Drengot Collusion** to the north (Kent, France, Burgundy, London, Borland) and the **Vascony–Provence** alignment to the south. Portingale's geography suddenly became strategic: it sat **directly on Vascony's western flank**, with deep Atlantic harbours facing the Collusion's sea lanes.
 
-### 6.2 Where Portingale's lot comes from (options)
+Short of coal, bruised by wartime shipping losses, and blocked overland by punitive Vascon customs duties, Portingale's copperplate cabinets of the 1910s turned north by sea:
+- **Drengot capital** (London, Paris, and Roun syndicates) financed Portingale's postwar debt, coastal railway extensions, dock upgrades at the Groin and Calè, and early municipal gas/electric works, taking long-term port and tariff concessions in return.
+- **Collusion shipping** brought coal and manufactures south and carried wine, cork, tin, and wool north.
+- **Cultural penetration followed credit:** the Borlish-founded **Peujon Rous** media guild invested in northern printing houses, while Collusion engineers, diplomats, and factors became everyday fixtures in the Groin and Calè.
 
-- **(a) From Andalus (my lean).**
-  - Andalus rules Portingale from the mid-17th century. It governs its provinces through councils drawn by lot, so that no local magnate can capture them: an imperial device against faction.
-  - When Portingale regains independence (somewhere in the c.1650–1755 gap), it keeps its drawn council, Arabic name and all. The kings, Eustace of 1755 included, rule alongside it.
-  - When the monarchy ends, the chamber is left as the whole state.
-  - This fills the gap, and it explains why a Romance-speaking polity's chamber has an Arabic name.
-- **(b) From Bensaíd.**
-  - *The Three Cities* (1751) already carried Arabic *nohas* and *casdir* into European languages.
-  - If one of its three cities is governed by lot, it carried *yansieve* too, and Portingale's founders would be following a Vascon treatise. That is a small irony, given 1925.
-- **(a) and (b) combine:** Bensaíd could have been describing the Andalus councils.
+To **Vascony**, the parallel with **Borland (1890–94)** — where coastal cities had entered the Collusion's New Urban Mesh ahead of the crown, pulling the whole island in and toppling its monarchy — was unmistakable and alarming. **Andalus**, watching from the south, had its own anxieties: Cordova had no desire to see Drengot influence reach the mouth of the Tanga, nor to see Vascony re-enter Iberia's western flank.
 
-### 6.3 The constitution of the lot (before 1925)
+Inside Portingale itself, the debate over whether the country belonged to **Iberia** or to the **Drengot Atlantic sphere** grew feverish. When director **Agochino** released ***I am Ambrose*** (*Sou Ambroxo*) in **1923** — a nuanced, grandly shot portrait of Ambrose III, the Vascon ruler who had held northern Portingale during its Novomundane golden age — it became an instant political flashpoint: applauded in Braga and Leon as a celebration of shared Iberian destiny, denounced in Lisbon's radical papers as servile nostalgia for an old conqueror.
 
-It was written after the monarchy ended, to make sure no person or party could ever hold power by right. Every safeguard against tyranny is also a single point of failure:
+### Frederico Siqueira and the Ubiquitous programme (c. 1920–1924)
+Out of postwar inflation, middle-land tenant unrest, and anger at foreign Drengot concessions rose **Frederico Siqueira**, a Lisbon jurist and **tinplate** (*casdir*) reformer aligned with the rapidly growing international ideology of **Ubiquity**.
 
-1. **The chamber is the whole state.**
-   - There is no monarch, no president and no upper house.
-   - The Yansieve chamber chooses the premier and ministers, possibly from outside its own members.
-   - Their authority lapses when the chamber's does.
-2. **Hard terms, no carry-over.**
-   - Each chamber sits for three years and ceases at midnight on the last day of its final year.
-   - Nobody sits a day past their lot, and there is no caretaker clause.
-3. **One draw, one roll, one place.** The new chamber is drawn in public in Lisbon on the first day of the year (1 March), from a single national roll.
-4. **Seating by deadline.**
-   - The drawn are summoned by tachygraph and must take their seats within a fixed period.
-   - If there is no quorum by then, the draw is void.
-5. **Only a sitting chamber can order an out-of-season draw or amend the constitution.** This was meant to stop any faction calling a convenient redraw.
-6. **Money is voted yearly.** Without a sitting chamber there is no lawful tax and no lawful salary.
-7. **No chamber may bind its successor by treaty in its final year.** This was meant to stop an outgoing chamber locking in its own policy. In 1925 it means nobody can renew the Line Convention (7.5).
+To Siqueira's wing — backed by Lisbon dock and factory unions, secular university circles, radical journalists, and land-hungry tenant leagues in the south — Portingale's whole history of weakness had one cause: **patchwork localism**. Ancient *forais*, clerical courts, guild monopolies, and foreign port concessions were all forms of the same feudal fragmentation. Only **one uniform, egalitarian national law** — Ubiquity in practice — could make Portingale modern, solvent, and sovereign against *both* Vascony and Roun.
 
-Further points:
-- **Optional: the deadline shrinks.** In the 1910s, with trains and tachygraph, the seating deadline is cut (from ninety days to fifteen, say) to shorten the gap between chambers. That shortcut is exactly what makes 1925 fatal.
-- **The lot decides each term's colour.** A chamber happens to be drawn copper-leaning or tin-leaning.
-  - The 1911 chamber (copper) signs for the cable.
-  - The 1920 chamber (tin) chooses Siqueira, and the 1923 chamber (tin again) keeps him.
-  - Optional: Siqueira was a civil registrar, or a schoolmaster, before the lot found him.
-- **Siqueira's reforms and the roll.**
-  - The national civil registry *is* the roll.
-  - The reforms (civil marriage, divorce, legitimacy) put people on it who were never on the parish books: children born outside marriage, and couples married only before the registrar. Optionally, women's eligibility for the lot is one of the reforms too.
-  - One roll, with everyone equal before the lot: Ubiquity written as a constitution.
+Swept into the premiership around **1920–21** by a tinplate-Ubiquitous swing in the Yansieve chamber (after wartime dislocation and postwar debt scandals discredited the old copperplate elites), Siqueira pushed through **two landmark legal developments between 1921 and 1924** — the exact reforms later asked about in Tremonnow's *Making History* course (`103.5 Q4`) — alongside fiscal audits of Drengot concessions:
 
-### 6.4 1925: the eleventh hour
+1. **The Omnibus Social & Family Reform Bill (sex, gender, family structure, and secularisation):** A sweeping legislative package that brought **Household Renovation** and aggressive **Laic** norms into binding national law all at once. It redefined legal marriage, divorce, guardianship, non-traditional households, inheritance, and legal recognition around sex and gender under purely secular civil statutes; abolished local morality-censorship boards; and extended legal personality to minority and **Prodigal Faith** congregations. Critically, it **stripped the small-church powers of their judicial authority** — disempowering the network of parish, diocesan, and local ecclesiastical **small-courts** that had adjudicated family status, inheritance, domestic disputes, and moral infractions for centuries (costing local clergy both institutional leverage and court revenues). This drew fierce opposition from two directions at once: people opposed on moral or religious principle (Modest traditionalists, Blue Marian conservatives who wanted women's rights *inside* a religious-hierarchical frame, and Vascon/Morrack observers next door) *and* the disempowered small-church institutions themselves.
+2. **The Agrarian and Regional-Charter (*Forais*) Abolition:** Dismantled centuries-old municipal *forais*, regional customs privileges, merchant guild monopolies, and residual agrarian/manorial estate rights in favour of uniform national administration, progressive land taxation on large middle-land estates, and a **single national civil registry** replacing local parish and guild rosters as the basis for the Yansieve rolls. In parallel, Lisbon opened audits to tax, regulate, or buy out **Drengot railway, port, and banking concessions** in the Groin, Calè, and Lisbon.
 
-The Boralverse year begins on 1 March, so winter 1925 (IRL December 1925 to February 1926) is still 1925. The sequence:
-
-1. **A lame duck.** The 1923 chamber's term ends at the close of 1925, so in its final months it is a lame duck.
-2. **The cable stops.** In late 1925 Vascony stops the cable.
-3. **The government falls.** Siqueira's government falls in the dark weeks. The lame-duck chamber can't agree on a successor before midnight on the last day of 1925. That is "the government whose collapse in 1925".
-4. **The draw fails.** On the first day of 1926 the draw goes ahead in Lisbon, by lamplight.
-   - The tachygraph is dead and the trains have stopped, so summonses go by road.
-   - The northern drawees can't come, or their cities tell them not to.
-   - The deadline passes without a quorum, and the draw is void.
-5. **Nothing can restart it.**
-   - With no sitting chamber, nobody can lawfully order a redraw or change the rules.
-   - Taxes and salaries have no legal basis.
-   - This is the "breakdown of state control": not a coup, but a lapse that the rules forbid anyone to repair.
-
-This sits squarely on 251.5's Lexember word, *quïsc de foyer*: closing time, last orders, eleventh hour, lame duck.
-
-### 6.5 The lot during and after
-
-**During (1926–c.1933):**
-- **Lisbon's draw.** The rump ministries hold an unofficial draw from Lisbon's roll alone. The other cities won't recognise "a Lisbon chamber, not a Portingale one".
-- **Other cities.** Cities that still keep rolls draw their own councils, Lisbon among them. Others don't bother: Calè has its wine merchants, Braga its archbishop and club.
-- **The middle lands.** Only the parish books survive there, so any local draw uses the parish roll. That roll leaves off exactly the people the reforms had added. So the reversal of the family laws (Q4) is also a narrowing of who counts.
-
-**After (the Mortar constitution, c.1935).** Each fragility gets an answer:
-- **Local draws:** each city sphere holds its own draw, so one failure can't stop the whole.
-- **Overlapping terms:** a third of the chamber is redrawn each year, so it is never empty.
-- **Continuing supply:** if no budget passes, money continues at last year's level.
-- **Proposal and decision are split.**
-  - The **Mortar coalition** of city governments persists across draws and proposes laws.
-  - The drawn **Yansieve chamber** decides.
-  - That is canon's 1950 wording: "the Mortar coalition's proposal… passed in the Yansieve chamber".
-- **Advisory boards:** ministry advisory boards brief the drawn members. That is how the **Ministry for Farming advisory board**'s volte-face could swing a chamber of ordinary citizens by three votes.
-- **Optional, to fit "at least partly by lot":** after 1935 the lot draws from pools nominated by each city sphere, rather than from the whole roll.
+### The converging coalition of enemies
+In four years, Siqueira succeeded in uniting nearly every powerful actor inside and outside Portingale against Lisbon — for completely incompatible reasons:
+- **Small-church powers, northern clergy, Modest leagues, and Blue Marian societies** (strongest in Braga, rural Galice, and provincial towns) raged against both the moral content of the omnibus bill and the stripping of ecclesiastical small-courts.
+- **Monarchist restorationists** — never reconciled to the acrimonious 1880s abolition — seized on Siqueira's attack on ancient *forais*, landed estates, and church courts as proof that the Yansieve republic had descended into Ubiquitous tyranny, rallying around the exiled royal line as the guarantor of traditional liberties.
+- **Middle-land estate owners and coastal merchant oligarchies** (Calè's wine houses, the Groin's shipping syndicates) saw the *forais* abolition, agrarian taxes, and guild dissolution as an existential blow to property and trade.
+- **Vascony and Morrack** watched Siqueira's omnibus sex/gender and secularisation statutes with ideological dread, fearing Ubiquitous radicalism spilling across the border into Leon or Andalus.
+- **The Drengot Collusion — and specifically Roun's Red House** — saw a strategic asset slipping into the hands of an anti-concession Ubiquitous regime. Following the pattern that gave Borlish the political sense of ***averjon*** (53.4), the Collusion's 1920s administration quietly authorised covert Red House support — money, printing equipment, intelligence, and eventually smuggled arms — for anti-Siqueira opposition networks across northern and coastal Portingale: copperplate merchants, Vicinity regionalists, disgruntled military officers, and anti-Ubiquitous leagues.
 
 ---
 
-## 7. How and why Vascony stopped the line
+## 4. 1925: The Collapse
 
-### 7.1 The gap
+Siqueira's government did not fall to a single dramatic coup or a single technical glitch; it broke under a **synchronised financial, regional, and covert squeeze** across late 1924 and 1925.
 
-Rounds two and three gave Vascony a motive (the Borland precedent) and a verb (an endless "inspection"). They did not give:
-- a build-up;
-- a reason the line was Vascony's to stop at all;
-- a trigger that falls in 1925;
-- a reason it stayed dark for years.
+1. **The Credit and Trade Vice (late 1924 – mid-1925):**
+   Amid broader monetary tightening across northwestern Europe — 1925 is the same year Borland restructures its own currency around the *gemma* (⍚) — Drengot banking syndicates in Roun and London refused to roll over Portingale's treasury bills unless Siqueira halted his concession audits and restored municipal port privileges. Simultaneously, Vascony tightened customs controls along the Leon and Galice borders, choking northern overland commerce while turning a blind eye to opposition exiles and arms crossing in the opposite direction.
+2. **Fiscal Collapse and Provincial Refusal:**
+   Starved of foreign credit and customs revenue, Lisbon fell behind on paying civil registrars, secular teachers, magistrates, and provincial garrisons. In the spring and summer of 1925, municipal councils in **Calè** and **Braga** joined rural landowners in a coordinated **tax strike**, refusing to remit revenues to Lisbon or recognise the new national Yansieve roll.
+3. **The Northern *Averjon*, Chamber Fracture, and the Assassination of Siqueira (autumn 1925):**
+   Backed quietly by Red House funds routed through shipping fronts — and cheered on from across the border by Vascon clerical networks and monarchist exiles — an *averjon* alliance of northern merchant militias, dissident army units, and provincial leagues seized customs houses and tachygraph stations in parts of Galice and the north. When Siqueira went before the Yansieve chamber to demand emergency powers to enforce the *forais* abolition and collect taxes by force, **the chamber broke apart**: copperplate, northern, and royalist-sympathising delegates walked out, accusing Lisbon of Ubiquitous dictatorship; moderate tinplate members recoiled from civil war; and urban militants clamoured to arm the unions.
+   Days later — amid street fighting and cabinet paralysis — **Frederico Siqueira was assassinated** in Lisbon. The killing detonated the crisis. Whether the assassin acted for a northern Modest/monarchist cell, a Red House–backed *averjon* operative, or an embittered lone fanatic was hotly disputed at the time and never settled to everyone's satisfaction. Siqueira's government collapsed instantly in a storm of reprisals, mutual accusations, and mutinies (`146.5 Q3`).
+4. **Why no successor could hold the centre:**
+   With **no monarch** to arbitrate (yet an active restorationist movement clamouring to install one!), an officer corps split across republican, royalist, and regional lines, and an empty treasury, legitimacy splintered three ways at once:
+   - a revolving series of **rump Lisbon cabinets** claiming continuity from the remaining Yansieve delegates, whose writ steadily shrank to the Tanga estuary;
+   - **coastal merchant-republican councils** in the Groin and Calè rejecting both Lisbon's Ubiquity and a royal restoration; and
+   - **northern clerical, agrarian, and monarchist leagues** centred on Braga and the interior, some openly proclaiming a restoration of the 1880s royal line while Vascony watched warily across the border.
 
-This section supplies all four. It replaces the "Vascony's motive" bullet in 5.2 and the "cut" bullets in 5.3. **Vascony never cut anything: it declined to renew a lease.**
-
-**Ruled 2026-12-05:**
-- The mechanism is the **lapsed lease** (7.5). The storm-break alternative (7.8) is set aside.
-- The line leaves the Collusion at **Cougnes** [La Rochelle]. That implies France's Atlantic shore reaches Cougnes, with Vascony beginning at Bordew's river. No existing canon conflicts.
-
-### 7.2 Why the line was Vascony's to stop
-
-Canon: Drengot astraphor reached Portingale "via undersea powerline… thus relying on Vascon goodwill not to interfere" (34.5, 55.5). To make that literal:
-
-- **A power line is not a post line.**
-  - By the 1900s post lines crossed oceans (105.5).
-  - Pushing astraphor itself under the sea is harder. A 1912 power line can only run about **twenty leagues** under water before it needs a **relay house** ashore to lift it again. The figure echoes the "less than twenty leagues" of the first undersea post lines of the 1850s (105.5).
-- **So the line cannot cross the deep Bay [of Biscay].** It hugs the shallow shelf all the way around:
-  - from **Cougnes** [La Rochelle], the Collusion's southernmost Atlantic port, just north of the Vascon border;
-  - across the mouth of Bordew's own river [the Gironde], where the first relay house stands within sight of the Vascon capital's sea door;
-  - down the Aquitain coast;
-  - along the Vask and Leon coast past **Bilvaw** [Bilbao];
-  - and in at the Groin.
-- **Every relay house stands on a Vascon headland.** They are staffed by Drengot engineers under Vascon licence.
-- **So "relying on Vascon goodwill" is literal.** The line is undersea, but its relay houses stand on Vascon soil, and Vascon customs officers hold the keys.
-
-### 7.3 The Line Convention (1912)
-
-- **A treaty of three parties:** Vascony, the Collusion and Portingale. It runs for **twelve years** from the line's opening in 1913, so it falls due in **1925**.
-- **Signed for Portingale** by the copper-leaning chamber drawn in 1911 (see 6.3).
-- **Vascony's price:**
-  - a **transit toll** on every unit of power carried;
-  - **taps** for its own coastal towns. Bilvaw and the Vask ports draw power from the relay houses as it passes.
-- **Why Vascony agreed in 1912:**
-  - It needed the money after the Millstone War.
-  - Its coast had little power of its own.
-- **Why Portingale accepted the risk:**
-  - it had no coal;
-  - the Groin was the nearest landfall;
-  - and the taps seemed to guarantee goodwill: Vascony would never cut a line its own towns drank from.
-- **Option: part of the post-war settlements.** The Convention is one of the post-Millstone settlements, signed by Vascony under pressure. That gives canon's "inadequacy of the post-war settlements" (91.5) a concrete example and Vascony a standing grievance.
-
-### 7.4 Twelve years of souring (1913–1925)
-
-This is the "particularly tense" two decades after the Millstone War (34.5), seen from the coast. Grievances pile up:
-
-- **The rival's power runs past Vascon headlands** into a land Vascony once ruled. Portingale was "its economic heart", lost in the Romantic Wars.
-- **The Collusion deals with Portingale's cities over Lisbon's head.** The Groin's direct contracts and the Peujon Rous presses (5.2) look like the Borland pattern starting again.
-- **The safeguard decays.**
-  - Vascon hydro mills in the Pyrenees come online through the 1910s and 20s (an invention).
-  - By 1925 the coastal towns no longer need the taps, and the toll is small change.
-  - The hostage that guaranteed Vascony's goodwill has stopped mattering.
-- **The signal wire** (an extra you kept).
-  - Vascony comes to suspect that a Red House signal wire runs in the cable alongside the power.
-  - If so, every relay house is a Drengot listening post on Vascon soil.
-- **Modest opinion.** The Vascon press attacks Lisbon's divorce and legitimacy laws. This is a theme in the press, not government policy, but it means few in Vascony will mourn the Siqueira government.
-- **Incidents** (pick any or none):
-  - a customs search of a relay house (c.1919);
-  - a toll dispute that goes to arbitration;
-  - a relay-house keeper expelled as a spy (c.1922).
-
-### 7.5 1925: the lease runs out
-
-1. **Vascony's terms for renewal.**
-   1. **Inspection rights** over the relay houses and the cable. This is the signal-wire question.
-   2. **A higher toll.**
-   3. **No Drengot cable-ship berth at the Groin.** The Groin's council has been negotiating one directly with Roun, the city-by-city pattern again. Vascony reads a permanent Drengot station there as a naval foothold on its flank.
-2. **The Collusion refuses inspection.** Either it has something to hide, or it treats inspection as an intolerable precedent.
-3. **Siqueira cannot sign.**
-   - Under the constitution of the lot, **a chamber in its final year cannot bind its successor by treaty** (rule 7 in 6.3).
-   - Siqueira asks for an interim extension until the 1926 chamber sits.
-   - Vascony declines. It reckons a short dark spell will make the new chamber pliant.
-4. **Closing time.**
-   - The Convention lapses in autumn 1925.
-   - Vascon customs officers padlock the relay houses "pending a new convention", and the Drengot engineers are escorted to the frontier.
-   - **No cable is cut and no law is broken: Vascony simply stops being generous.** This is *quïsc de foyer* again: closing time, last orders.
-5. **Three names for it.** Vascon notes speak of a "suspension", the Drengot press of "the cut", and Lisbon of *o Escuro*.
-
-### 7.6 Why it stayed dark: Vascony's miscalculation
-
-- **What Vascony expected:** a few weeks of darkness, after which the 1926 chamber would sit and sign on Vascon terms.
-- **What happened:** the blackout itself stopped the draw (6.4). No chamber means no counterparty: nobody in Portingale can lawfully sign anything. Vascony's lever broke the hand it meant to twist.
-- **It backfires.** The Collusion is content to deal with cities. It lights the Groin with a generator ship (5.4), so Vascony's lever pulls the north closer to Roun, which is the opposite of what it intended.
-- **Why Vascony doesn't simply reopen:** that would be a public climbdown, and it would hand the Collusion its line back uninspected. So there is stalemate.
-- **The stalemate breaks c.1932–33.**
-  - The Collusion's new anthracite government accepts inspection, having quietly pulled the wire.
-  - A second Convention writes Vascon guarantees into law: canon's "goodwill" becomes a clause.
-  - The relay houses reopen, and power reaches the Groin (5.5).
-
-### 7.7 The "perhaps", explained
-
-Three parties each did one ordinary thing:
-- Vascony closed relay houses on its own soil when a lease ran out.
-- The Collusion refused an inspection that would have kept them open.
-- Portingale's constitution made it impossible to sign anything in time.
-
-The 1960 Darchild memorandum later shows that the signal wire was real. So the Collusion's refusal was a cover-up, and historians say it "perhaps held some responsibility" (55.5). They cannot say more, because Vascony could have reopened at any time.
-
-### 7.8 Alternative mechanism: a break and a permit (set aside 2026-12-05)
-
-If a lapsed lease feels too bloodless:
-- A winter storm, or a Vascon trawler's anchor, breaks the line in Vascon waters in late 1925.
-- A Drengot cable ship needs a **Vascon repair permit** to work there, and Vascony attaches the same three conditions to it.
-- So chance starts the blackout and Vascony prolongs it. "Interfere" then means withholding the permit.
-- This keeps a second layer of doubt: was it ever really a storm?
-- It can stand alone, or combine with 7.5, with the break coming weeks before the lease's renewal date.
-
-
-================================
-
-The Portingale Anarchy
-
-cutting in translation from the pages of the 1st November 1975 edition of Roxa Comba, weekly paper from the Groin [A Coruña], marking fifty years since the beginning of the Portingale Anarchy.
-
-Feature: The Numeric Decade
-- by Victor Fidalgo
-
-11: The number of relay houses padlocked by Vascon customs officers at midnight fifty years ago today. The Drengot line could carry astraphor [electricity] only some twenty leagues under the sea before it had to come ashore and be lifted again, so it ran the long way round the bay [of Biscay]: from Cougnes [La Rochelle], across the mouth of the river at Bordew, past Bilvaw [Bilbao] and along the Leon coast to its landfall here. Every relay house stood on a Vascon headland. No cable was cut; the officers posted notices reading "pending a new convention" and escorted the Drengot engineers to the frontier.
-
-12: The years of the Line Convention between Vascony, the Collusion and Portingale, which lapsed with the padlocks. Vascony had been paid in tolls and in power for its own coastal towns, but by 1925 its new mills in the Pyrenees had made the power a small thing. Its terms for renewal were a higher toll, no Drengot cable-ship berth at the Groin, and the right to inspect the relay houses, which it suspected of carrying a Red House signal wire. The Collusion refused the inspection. Whether from principle or concealment was argued for thirty-five years, until the Darchild memorandum of 1960 lent weight to the Vascon side.
-
-6: The weeks that the government of Frederico Siqueira survived in the dark. The constitution forbade a chamber in its final year to bind its successor by treaty, so Siqueira could not sign a new convention, and Vascony refused him an extension until the next chamber sat. His government fell in December, and the outgoing chamber could not agree on a successor before its term ran out at the end of February. Portingale had no king to step up, as Eustace had after the All-Saints' earthquake of 1755.
-
-71: The number of the 240 names drawn for the new Yansieve chamber, by lamplight in Lisbon on the first morning of 1926 [1 March], who had taken their seats when the fifteen days allowed ran out. That deadline had been cut from ninety days in 1913, when the trains and the tachygraph made it easy; that spring there were neither. Without a quorum the draw was void, and only a sitting chamber could order another. From then on, no tax and no salary in Portingale had any lawful basis.
-
-1300: The civil registrars on the state's books in 1925. Few outside the cities were still at their desks a year later. The national registry had been the heart of Siqueira's reforms, which brought in civil marriage, divorce and the legitimacy of children born outside marriage. Where only the parish books were left, marriage and inheritance went back to the parish and its older rules, and in 1927 the chamber that Lisbon drew from its own roll repealed what it could no longer enforce.
-
-1: The number of Portingale cities whose trams ran through that first winter: ours. In December a Drengot generator ship moored in the harbour and lit the Groin and nowhere else; the Collusion found a city easier to deal with than a country. This paper first went to press by its light in 1927.
-
-14: The scrips in circulation in Portingale in 1928, by this paper's count at the time. Each city that could feed itself governed itself. The ministries in Lisbon went on administering a city they could no longer see beyond; Calè was run by its wine merchants, who shipped wine to Pentrose for coal; Braga by its archbishop and its lineball club, whose fixtures were for some years the only regular traffic between cities; St. Ives by its salt and its trade with Andalus.
-
-0: The curfew bells rung in Lisbon between 1926 and 1933. With nobody to enforce closing hours, the city learned to madrugar, to stay up all night, and visitors took the word home with them. With nobody to pay a censor, the rabblerouser Marcio Dourao could print _Galatheo_ there in 1930, the book which Vascony and Morrack banned and which has since appeared in more than twenty languages.
-
-70: The leagues of the spine between Calè and Lisbon stripped of their copper wire by 1932 and sold by the pound. The middle lands suffered worst. Their pumps and mills had run on the line and their wine, cork and grain had gone to market by it; without either they were left to the foraging of city militias and to bandits on the dead railway. The old university emptied, and its alchemists went south to found the Faculty of Alchemy in Lisbon.
-
-9: The years that the taxman stayed away from the uplands of the northeast, where no line had ever reached. There the decade cost only the post, the schoolteacher and cheap lamp oil, and it is still remembered as the years without the taxman. Lisbon calls it o Escuro, the Dark; the name Anarchy came from the foreign press.
-
-17: The cities and districts that had signed the Mortar compact by the spring of 1935. The Collusion's anthracite government accepted Vascon inspection in 1933 and the relay houses reopened that summer, but the spine south of here had been stripped. Each city and district had to agree to let it be restrung across its land in return for a share of what it carried, and those that held out stayed dark. The compact's council still proposes our laws; the Yansieve chamber, drawn now in each city's sphere with a third renewed every year, still decides them.
+Within a year of Siqueira's murder, there was no single authority in Portingale capable of collecting national taxes, paying national judges, or enforcing law from one end of the country to the other.
 
 ---
 
-## Curation notes (not for posting)
+## 5. A Decade of "Anarchy": The Frozen Proxy Standoff and the Three Zones (1925–c. 1935)
 
-**Shape.**
-- The date is Saturday 1 November 1975. It is fifty years to the day since the padlocks, the anniversary of the All-Saints' earthquake, and *Roxa Comba*'s publishing day.
-- The opening number, 11, is a quiet nod to the eleventh day of Lexember.
+### Why it lasted ten years
+Foreign journalists — especially in Borland, Kent, and Vascony — quickly dubbed the breakdown **"the Portingale Anarchy"**. Later historians (such as those behind Tremonnow's *Making History* course and *Excourse Puzzlers*'s pointed phrase *"the so-called Portingale Anarchy"*) stress that it was rarely mindless chaos. It was a **frozen proxy standoff** shaped directly by the trauma of the Millstone War:
 
-**Canon it answers.**
-- Q3 (146.5, 182.1): Frederico Siqueira.
-- Q4 (103.5, 213.1): civil marriage, divorce and legitimacy, through the registry.
-- Dates: 1925 to 1935. Q8 is left alone.
-- It also explains:
-  - Vascon goodwill (34.5, 55.5);
-  - the "perhaps" (55.5);
-  - *Galatheo*;
-  - *madrugar*;
-  - Lisbon's Faculty of Alchemy;
-  - Braga's lineball standing;
-  - the Mortar coalition and the Yansieve chamber of 1950 (13.5).
+- **Nobody dared invade openly.** A full Vascon march into Galice risked bringing the Drengot Collusion's fleet into the Groin and triggering a second Millstone War; a direct Collusion occupation risked uniting Vascony, Provence, and Andalus against Roun.
+- **Everybody had enough leverage to prevent a rival victory.** Roun kept its coastal clients solvent through shipping, credit, and discreet subsidies (backing northern presses like *Roxa Comba* via the Peujon Rous guild while keeping ownership formally "loose" to avoid diplomatic rupture). Vascony quietly sustained clerical and Modest networks in Braga and the north to block Drengot consolidation. Andalus and Morrack policed the southern frontier, trading pragmatically with St. Ives and Lisbon while sheltering exiled southern magnates and ensuring Ubiquitous militants could not spill east toward Seville or Cordova.
 
-**New canon it introduces** (for the survey, vault and claims once posted):
-- **The Line Convention:**
-  - 12 years, signed in 1912; opened in 1913, which is implied rather than stated;
-  - Cougnes [La Rochelle] to the Groin;
-  - 11 relay houses on Vascon headlands, at a 20-league power-line limit;
-  - Vascony's tolls and taps, and its Pyrenees mills;
-  - its three renewal terms;
-  - the suspected Red House signal wire.
-- **The constitution and the draw:**
-  - no king by 1925;
-  - no treaty may bind a successor in a chamber's final year;
-  - a 240-seat drawn chamber;
-  - a 15-day seating deadline, cut from 90 in 1913;
-  - the void draw of 1 March 1926, with 71 seated;
-  - the 1927 repeal by a Lisbon-only chamber.
-- **During the Anarchy:**
-  - 1,300 registrars;
-  - the generator ship at the Groin;
-  - *Roxa Comba* founded in 1927;
-  - 14 scrips (1928);
-  - Calè wine for Pentrose coal;
-  - Braga's archbishop and club;
-  - no curfew bells in Lisbon from 1926 to 1933;
-  - 70 leagues of copper stripped;
-  - the Faculty of Alchemy founded by alchemists from the emptied old university;
-  - "the years without the taxman" and *o Escuro*.
-- **The end:**
-  - the Collusion accepts inspection in 1933;
-  - the Mortar compact of 17 cities and districts (1935);
-  - after 1935 the chamber is drawn by city sphere with thirds renewed.
+The result was a decade of **low-level chronic fracture**: shifting municipal truces, local militias, rival scrips, intermittent railway sabotage, and radically diverging local orders across Portingale's three zones.
 
-**Length.**
-- The draft is about 960 words. Recent .5 notes pieces run 470–560 (248.5: 564, 249.5: 468, Pentrose: 516).
-- Items in words: 11 (103), 12 (108), 6 (88), 71 (90), 1300 (84), 1 (54), 14 (83), 0 (68), 70 (83), 9 (59), 17 (97).
+### Zone 1: The Big Cities and Ports — Autonomous Enclaves
+Linked to the sea (or, in Braga's case, backed by a cohesive church-and-hinterland network), the major cities maintained recognisable urban life, issuing local scrips and striking separate trade deals abroad — each turning into a micro-regime of its own:
 
-**One route to about 550 words**, most expendable first:
-1. **Drop 14** (−83): the scrips and the city list. It carries Pentrose coal and Braga's lineball, but reads like a list.
-2. **Drop 9** (−59): the far country. Its last sentence, with the three names, could move into 70.
-3. **Drop 1** (−54): the generator ship. This loses *Roxa Comba*'s founding, but the "city easier than a country" point is already implied by 11 and 17.
-4. **Fold 1300 into 71** (about −50): keep only the registry, the three reforms and the parish books.
-5. **Trim the route in 11** to "from Cougnes [La Rochelle] round the bay to its landfall here" (about −30). Also trim the inspection sentence in 12 and the last sentence of 17 (about −40).
+- **Lisbon (the sleepless rump capital):** Still nominally the seat of the republic, cycling through powerless cabinets and rival urban councils. With national policing and censorship shattered, Lisbon experienced a strange, electric paradox: severe poverty and street clashes alongside unprecedented cultural and social licence. Curfews and closing regulations went unenforced; cafés, underground taverns, and music halls stayed open till dawn, popularising the verb ***madrugar*** ("stay up all night"), which foreign correspondents and sailors carried into Borlish as ***madrugoir*** ("nightclub, nightlife") alongside the street oath ***creu*** (< *créu*). Radical pamphlets, Prodigal Faith chapels, tovaric salons, and masquira-inspired theatre flourished openly. It was in this unpoliced Lisbon of **1930** that author and rabblerouser **Marcio Dourao** published ***Galatheo, jait'O Sciença do Ben e do Mao*** — a work whose sharp political satire and open gender exploration could be printed in Lisbon precisely because no state censor had the power to stop it, even as **Vascony** and **Morrack** immediately banned it across their borders while foreign publishers translated it into over twenty languages.
+- **The Groin (the Collusion gateway):** Governed by a copperplate syndicate of shipowners and port officials closely tied to Drengot trade routes. Served as the northern bridgehead for Collusion shipping, Borlish and Norman correspondents, and anti-Ubiquitous exiles; ***Roxa Comba*** grew here as a durable weekly tethered loosely to the **Peujon Rous** guild.
+- **Calè (the merchant republic in all but name):** Run by its centuries-old wine-exporting houses and dock guilds, guarding strict commercial neutrality, trading wine to Borland and Britain for coal and grain, and paying off local rail guards to keep the Douro outlet open.
+- **Braga (the Modest/clerical and restorationist stronghold):** Inland, fed by a loyal green hinterland, and governed in practice by a conservative coalition of the archdiocese, restored ecclesiastical small-courts, Blue Marian civic leagues, and **monarchist restorationists** looking sympathetically toward Vascony. (The royalist wing repeatedly tried and failed to rally the ports behind a crowned pretender — Calè's and the Groin's merchants had no interest in trading Lisbon's Ubiquity for a Braga king.) Civic institutions filled the vacuum of the missing state — famously including **Braga's lineball club**, whose welfare kitchens and cross-zone truce fixtures made it a rare symbol of shared Portingale identity and laid the emotional foundation for its later continent-leading stature (and 1950 82,000-seat arena).
+- **St. Ives:** Quiet maritime enclave living on salt, fisheries, and cross-border commerce with **Andalus**, keeping its harbour open to Cordova and Málaga ships while ducking Lisbon's factional street fighting.
 
-**Small choices to check:**
-- *Galatheo* (the Portingale title, as in 55.5) or *Galatheus* (the English one).
-- "[1 March]" glosses the in-universe new year. Drop it if readers know the calendar.
-- The old university town is left unnamed, because [Coimbra] has no Boralverse name yet.
-- "The ministries … a city they could no longer see beyond" may be too clever. A plainer version: "went on administering Lisbon alone".
+### Zone 2: The Middle Lands — The Crucible of Violence and Legal Reversal
+Between Calè and the Tanga lay the true casualty of the Anarchy. Commercial farmers, tenant growers, vineyard towns, and small inland cities had neither sea-lanes nor self-sufficient subsistence to fall back on:
+
+- **Economic and military ruin:** Rival Lisbon Ubiquitous columns, northern *averjon* bands, and city foraging parties repeatedly crossed the middle lands, levying duplicate taxes, seizing harvests, and tearing up stretches of rail and steeplepost wire to deny them to opponents. Wine, cork, and olive shipments rotted without reliable transport or accepted currency.
+- **The abrupt reversal of Siqueira's two legal developments (answering 103.5 Q4):** This was where the breakdown of state control produced its sharpest social and institutional counter-revolution. Once unpaid civil registrars, secular judges, and state land commissioners fled to the cities or resigned, **disempowered small-church courts, rural landowners, monarchist leagues, and municipal notables immediately reclaimed their old ground**:
+  - **Reversal of the omnibus social & family bill:** Civil registries were shut, ignored, or burned. **Small-church courts** promptly reopened across the provinces, voiding secular divorces and non-traditional household registrations, restoring parish-only marriage, legitimacy, and traditional inheritance rules (or restricting women's claims back inside narrow Blue Marian / ecclesiastical bounds), shutting secular schools, and driving out Prodigal Faith congregations and open tovaric circles toward the ports.
+  - **Reversal of the agrarian and *forais* abolition:** Provincial towns and landed estates unilaterally reinstated their old municipal *forais*, local market tolls, guild courts, and rural tenancy dues — breaking the unified national market into dozens of overlapping local jurisdictions.
+  - By **1927–28**, successive weakened cabinets in Lisbon formally suspended or repealed the enforcement clauses of both 1921–24 packages outside the capital simply to lure provincial delegates back to negotiating tables — ratifying on paper what local power had already reversed on the ground.
+- **Intellectual flight from Vissew to Lisbon:** Caught between economic isolation, requisitioning bands, and conservative/small-church backlash, scholars and natural theorists from the old inland university at **Vissew** (Portingale **Visseu**) [Viseu] relocated south to Lisbon — swelling **Lisbon's Faculty of Alchemy** with ambitious provincial talent and setting up its mid-century drive to become an international scientific centre.
+
+### Zone 3: The Eastern and Galician Uplands — "The Years Without Lisbon"
+Remote mountain villages across interior Galice and the Trás-os-Montes borderlands had barely seen Siqueira's registrars before 1925 and saw almost no militias after it. Life went on by local village custom and parish calendar. What reached them was scarcity rather than gunfire: no post, no migrant remittances from the ports or Novomund, expensive salt and lamp oil, closed state schools, and washed-out bridges left unmended for a decade — remembered dryly afterward as *"the years without the taxman"* or *"the years without Lisbon"*.
+
+---
+
+## 6. Resolution and Historical Afterlife (1932–1961)
+
+### Why the deadlock broke (1932–1935)
+Three interlocking shifts in the wider Boralverse finally ended the standoff in the mid-1930s:
+
+1. **The 1932 Anthracite Turn in the Collusion:** In 1932, a new **anthracite government** took office in the Drengot Collusion and created the editorially independent **Ministry for Consequences** under Runcibal Sawyer-Boon (215.5). Horrified by how 1920s Red House covert adventurism had produced a ten-year running sore on Vascony's border — damaging Collusion trade, alienating moderate Europeans, and inadvertently turning Lisbon into an international beacon of banned radical writing — Roun curtailed *averjon* subsidies and pressed its northern port allies to negotiate a settlement.
+2. **A Darkening Global Decade:** Europe and the Atlantic were visibly entering more dangerous waters. Downriver Europe consolidated via the **Sava Compact (1932)**; across the Atlantic, the **Lovac Wars** were pounding Mashick toward its **1936 Ubiquitous Revolution**; and international shipping and credit were already sagging ahead of the **1937 Veldsvindung**. Neither Vascony nor Andalus wanted a fractured buffer state on its flank in a coming global downturn.
+3. **Domestic Exhaustion:** Ten years of competing scrips, gutted middle-land harvests, and provincial banditry had bankrupted both Lisbon's Ubiquitarians and the northern merchant-clerical alliances.
+
+### The Mortar Settlement and the Reformed Yansieve (c. 1934–1935)
+Representatives of the autonomous cities, middle-land agrarian councils, northern dioceses, and Lisbon ministries hammered out a deliberately unheroic constitutional compromise known as **the Mortar compact** — named explicitly for what binds mismatched regional bricks together without trying to crush them into Ubiquitous uniformity.
+
+- **A redesigned Yansieve chamber:** After ten years of factional warfare, *no* bloc trusted a winner-take-all parliamentary majority or a strong ideological premier. The settlement entrenched the **Yansieve chamber** as the supreme legislative arbiter, drawn by **staggered regional sortition** from city-sphere and district pools (so a portion rotated each year and neither Lisbon nor the northern provinces could ever sweep or boycott the whole assembly at once).
+- **The Mortar coalition and the end of restorationism:** The cross-regional pact of moderate coastal merchants, chastened tinplate reformers, and agrarian representatives evolved into the enduring **Mortar coalition**, which coordinated ministries and brought compromise bills before the drawn Yansieve delegates. By trading away Ubiquitous centralism in exchange for formal acceptance of the republic, the Mortar settlement finally pushed monarchist restoration to the political margins — though the memory of how close it came lingered for a generation.
+- **Institutional voice for the middle lands:** Because the agrarian interior had paid the heaviest price for Lisbon's 1920s overreach, the settlement gave **ministry advisory boards** — above all the **Ministry for Farming advisory board** — formal standing to brief the sortition-drawn Yansieve members on rural impacts. (This is the exact mechanism by which the Ministry for Farming's last-minute volte-face swings the Yansieve chamber by **3 votes** in October 1950; 13.5.)
+- **The unresolved legal compromise:** Siqueira's reversed 1921–24 reforms were restored only piecemeal — civil registries and secular courts returned to the cities and eventually nationally, while family law, religious schooling, and inheritance stayed locked in uneasy Blue Marian / regional compromises for decades (fuel for mid-century social debates and, potentially, Portingale's participation in later laic reforms).
+
+### How the Anarchy connects forward into later canon
+- **The 1937 Veldsvindung & the Drengot powerline:** Just two years after reunification, the global crash of 1937 hit a still-fragile Mortar republic. Needing cheap energy and reconstruction capital that neither Vascony nor Andalus could supply, Portingale accepted **Drengot Collusion infrastructure loans and an undersea astraphor powerline** running past Vascony's coast in the late 1930s/1940s. That left Portingale simultaneously grateful for Collusion economic support and nervously "relying on Vascon goodwill not to interfere" (55.5) — explaining *both* why Portingale's public was still split over the Collusion in 1950 *and* why the Mortar coalition's threshold-force bill passed by only 3 votes (13.5) before launching the 1950s–60s nuclear boom (the Groin mill, exporting to Lombardy by 1970).
+- **Maya Tavares & the Prodigal Faiths (1950):** Portingale political theorist Maya Tavares's keynote in Belgrade on the **Prodigal Faiths** at the 1950 Laic centenary (13.5, 220.5) draws on living Portingale memory of how Novomundane faiths collided with Modest and Laic politics during the 1920s–30s.
+- **The 1960 Darchild Memorandum & 1961 Furore:** When Romney Darchild's memorandum exposed the Red House's clandestine record (34.5), declassified Roun files finally confirmed Collusion funding of the 1925 Portingale *averjon*. Historians still debate how decisive Roun's money was versus Portingale's own north–south fractures and Vascon pressure — which is precisely why modern reference works hedge that the Collusion *"perhaps held some responsibility"* (55.5).
+- **Cultural memory:** *Galatheo* remained banned in Vascony and Morrack for decades (turning it into a smuggled classic across Iberia), while Portingale cinema returned to the decade during the 1940s–50s **Spring Tide** of masquira film — most famously ***Masquira de Chumbo*** ("Lead Mask", mid-1950s; the Anarchy-set film referenced in 201.3 *jagatteyar*), a masquira-noir set in sleepless 1930–31 Lisbon amid underground *Galatheo* printers, forged municipal scrips, Vascon customs spies, monarchist restorationist envoys, and refugees fleeing the middle lands.
+
+---
+
+## 7. Open Rulings / Knobs to Turn
+
+Items 1–5 were ruled on **2026-12-16** and folded into Sections 1–6 above:
+- **1. End of the monarchy (ruled):** **1880s** (just before Borland's 1894 abolition), acrimonious, leaving restoration well within the Overton window through 1925–35.
+- **2. Siqueira's fate (ruled):** **Assassinated** in 1925 amid the collapse, fuelling panic and competing conspiracy theories.
+- **3. Reversed legal developments (ruled):** **(1)** an omnibus secularising social reform bill on sex/gender and family structure (disempowering small-church courts), and **(2)** agrarian and regional-charter (*forais*) abolition.
+- **4. Inland university town (ruled):** **Vissew** (Portingale **Visseu**) [Viseu], dead centre of Portingale's inland middle lands (with borders encompassing Galicia and excluding the Algarve / most of Beja).
+- **5. The Anarchy film (`201.3 jagatteyar`, ruled):** ***Masquira de Chumbo*** ("Lead Mask"), mid-1950s Spring Tide masquira-noir set in 1930–31 sleepless Lisbon.
+
+Still open for ruling:
+- **6. 146.5 Q8 (the 1970 simultaneous legalisations):** kept open while musing.
+
+---
+
+## 8. Options for Presenting a Slice as a Blog Post (300–700 words)
+
+Rather than trying to cram the entire ten-year dossier into one `.5` post, each option below uses an in-universe frame that **exists *because* of the Anarchy** and illuminates one sharp facet while implying the rest.
+
+### Option 1: Post-Furore Historical Reassessment (c. 1965–1975, or *The Structure of Twentieth-Century Polities* / *The Light that Casts a Thousand Shadows*)
+- **The artifact:** An excerpt from a historian's chapter written *after* the **1961 Furore** opened the Red House archives — e.g., a Portingale historian in Lisbon (or an older Maya Tavares, or Ollamec Vamncoury examining Ubiquity vs. Vicinity in *The Light that Casts a Thousand Shadows*).
+- **Facet spotlighted:** Directly tackles *"perhaps held some responsibility"* (55.5): how Roun's newly leaked 1925 *averjon* files reshape the story of Siqueira's fall, while arguing that Roun only lit dry Iberian timber (Vascon border pressure, the Modest/Blue Marian vs. Household Renovation clash, and Portingale's old north–south fracture).
+- **Why it works for 252.5 (450–600 words):** Feels seamlessly embedded in the 1908–1961 European arc, pays off the Red House / *averjon* / Darchild threads, and reads like classic Boralverse political history (in the vein of 176.5, 215.5, and 231.5).
+
+### Option 2: Collusion Ministry for Consequences — Declassified Audit Extract (1933–1934)
+- **The artifact:** An excerpt from an early report by **Runcibal Sawyer-Boon's** brand-new **Ministry for Consequences** (established 1932 by the Collusion's anthracite government; 215.5), coldly assessing the eight-year unintended fallout of the previous Roun administration's Portingale *averjon* policy.
+- **Facet spotlighted:** The **three-zone breakdown** seen through chilly bureaucratic eyes — noting how Drengot trade survived in the Groin and Calè while middle-land markets collapsed, Siqueira's civil reforms reverted to parish control, Lisbon turned into an unpoliced radical print hub (*Galatheo*), and Vascony tightened its border.
+- **Why it works (400–550 words):** A completely fresh in-universe voice (the blog has never actually shown a Ministry for Consequences document!), darkly ironic (the Collusion auditing its own meddling), and immediately embeds Portingale inside Collusion domestic politics right at the 1932 turning point.
+
+### Option 3: Preface to the First Legal Vascon Edition of *Galatheo* (c. 1968–1974)
+- **The artifact:** An editor's or translator's introduction written when **Vascony** finally lifts its decades-long ban on Marcio Dourao's 1930 *Galatheo* (following the post-Furore / late-1960s cultural thaw).
+- **Facet spotlighted:** Explains the vanished **"background politics"** of 1925–30 to younger Vascon readers who no longer recognise the allusions — Siqueira's Household Renovation laws, the abrupt provincial Modest/Blue Marian rollback, why sleepless unpoliced Lisbon (*madrugar*) was the only place in Iberia where Dourao's gender-bending myth pastiche could go to press, and why Vascony and Morrack banned it.
+- **Why it works (400–550 words):** Ties politics, law, gender, and literature into a single intimate, culturally rich voice — a strong change of pace from pure encyclopaedia entries, and very faithful to Boralverse's love of books-about-books.
+
+### Option 4: Tremonnow Open School *Making History* Seminar Reading — "The So-Called Anarchy"
+- **The artifact:** A short course reading from the Tremonnow Open School's *Making History* module (the exact course that asks the Anarchy exam question in 103.5 / 213.1), examining how historical labels distort events.
+- **Facet spotlighted:** Contrasts the foreign-press label *"the Portingale Anarchy"* with what actually happened on the ground — competing city regimes (Lisbon, the Groin, Calè, Braga, St. Ives), a frozen proxy standoff between Roun, Vascony, and Andalus, the rapid provincial rollback of Siqueira's 1921–24 laws, and the pragmatic Mortar / Yansieve peace.
+- **Why it works (450–600 words):** Explicitly cashes the wording of `103.5` and `146.5` (*"so-called"*), naturally handles the three-zone contrast without sounding like a list, and keeps a crisp, essayistic academic tone.
+
+### Option 5: Programme Notes for an Iberian Cinema Double-Bill (1923 & the Anarchy Film)
+- **The artifact:** Film-society / archival screening notes pairing Agochino's ***I am Ambrose*** (1923) with a classic postwar film set during the Anarchy (cashing `201.3 jagatteyar`).
+- **Facet spotlighted:** Uses two films to bookend the crisis — *I am Ambrose* capturing the tense 1923 debate over Vascony vs. the Collusion just before Siqueira's fall, and the Anarchy film depicting daily survival across the fractured middle lands, Lisbon's all-night *madrugar* underworld, and the exhaustion that produced the Mortar settlement.
+- **Why it works (350–500 words):** Playful, visually evocative, ties two existing cinema hooks (`122.5` and `201.3`) together, and leaves the macro-diplomacy evocatively in the background.
+
+
+---
+
+## 9. Draft for 252.5 (Option 2: 1934 Ministry for Consequences Report)
+
+**The Portingale Anarchy** *(alt. title: **Consequences in Portingale**)*
+
+> excerpt from *Report on the Consequences of Iberian Policy (1924–1933)*, published in 1934 by the newly established Ministry for Consequences of the Drengot Collusion (the north-western European alliance-federacy), under Runcibal Sawyer-Boon. Written in Roun [Rouen] for the Collusion's anthracite administration, the report examined the state breakdown known abroad as the Portingale Anarchy; its terse references to "irregular consular disbursements" drew wider scrutiny only after the Red House disclosures of 1961.
+
+…the Ministry finds that the Collusion's informal intervention in Portingale [Portugal and Galicia] over the past decade has failed on its own commercial and strategic terms.
+
+**1. Background and the 1925 collapse.** Since the Millstone War (1897–1908), Portingale has sat awkwardly in our maritime orbit—valuable as a counterweight behind Vascony's back, bordered on the south by Andalus, and governed without a king since the acrimonious abolition of its crown in the 1880s. Monarchist restoration remained an active cause within living memory, while the republic's Yansieve chamber—drawn in part by lot from local rolls—left ministries perpetually bargaining with provincial notables.
+
+Between 1921 and 1924, Premier Frederico Siqueira's tinplate [left-wing], Ubiquitous-leaning government attempted to end this fragmentation through uniform national law. Two measures proved decisive: an omnibus social reform bill secularising family structure, inheritance, and legal standing around sex and gender—stripping the provincial small-church courts of centuries-old jurisdiction—and the abolition of agrarian privileges and ancient regional charters (*forais*), paired with audits of Drengot port and rail concessions. Together, they united clerical conservatives, monarchists, landed estates, and coastal merchants against Lisbon. When Collusion banks tightened credit in 1925 and Vascony raised border duties, northern councils declared a tax strike, and *averjon* [opposition] groups seized customs houses—aided, as our audit confirms, by irregular consular disbursements from Roun. The Yansieve chamber fractured, and Siqueira's assassination in late 1925 ended central authority overnight.
+
+**2. The stalemate (1925–1933).** Neither the Collusion, Vascony, nor Andalus has been willing to risk open invasion so soon after the Millstone War. Instead, rival foreign patronage has frozen Portingale into three distinct realities:
+
+- *The coastal cities and Braga* have survived on sea trade and local scrips under incompatible regimes. The Groin [A Coruña] and central Calè [Oporto] remain tied to Collusion shipping, while St. Ives [Setúbal] trades across the southern frontier with Andalus. Inland Braga is held by its archbishop, restored church courts, and monarchist leagues; its lineball club's truce-day fixtures are among the few institutions still crossing provincial lines. In rump Lisbon, meanwhile, the collapse of policing and censorship has turned an impoverished capital into a sleepless hub of all-night *madrugar* nightlife and unchecked radical printing—producing Marcio Dourao's *Galatheo* (1930), banned in Vascony and Morrack yet already widely translated abroad.
+- *The middle lands* between Calè and the Tanga [Tagus] have borne the worst of the violence and market ruin. As unpaid civil registrars fled, reopened small-church courts abruptly reversed Siqueira's social reforms, local *forais* snapped back into force, and displaced scholars from the inland university at Vissew [Viseu] relocated south to Lisbon's Faculty of Alchemy.
+- *The eastern and Galician uplands* have seen few militias, experiencing the decade chiefly as the quiet disappearance of post, schools, and road repair.
+
+**3. Conclusions.** The previous administration sought a pliant commercial partner on Vascony's flank; instead, Roun has inflamed Vascon hostility, ruined our inland markets, and turned Lisbon into an unpoliced press for Ubiquitous polemic. This Ministry recommends ending all irregular subsidies to northern *averjon* factions and backing the cross-regional "Mortar" delegates now negotiating a reformed, regionally drawn Yansieve settlement…

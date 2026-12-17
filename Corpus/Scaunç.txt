@@ -82,7 +82,7 @@ bors /bɔʀz/ [bɔːz] fund, allowance, stipend
 
 bors scholer /bɔʀz skoˈlɛʀ/ [bɔːz skʊˈlɛː] scholarship, grant
 
-< Second part attested from 10C as skolar, scholair “pertaining to academia”.  Derived from schol “school, academia” + the adjectival -er suffix, itself from Latin -ārius with the same meaning. Phrase first attested 15C in reference to the New School in Vithor (Viðor).
+< Second part attested from 10C as skolar, scholair “pertaining to academia”. Derived from schol “school, academia” + the adjectival -er suffix, itself from Latin -ārius with the same meaning. Phrase first attested 15C in reference to the New School in Vithor (Viðor).
 
 Ðe voun calscon fallent fair por l'oc bors scholer cavir.
 They will do whatever it takes to get this grant.
@@ -134,7 +134,7 @@ Even if we provided them with aid, they would not reciprocate later.
 
 bakilau /ˌbakiˈlo/ [ˌbakɪˈlo] cod, marine fish of the family Gadidae
 
-< Origin contested. Extant from 9C as cabeilau, bacalau (among other variants), from Middle Dutch (Mi-Willem), cf. French cabillaud “cod”. Entered Middle Dutch either from some derivation of baculum “stick, rod”, or else from Basque kabailao “cod”. Formerly assumed to be a direct loan from Vask into Boral – see also other naval/fishing terminology like hagr “mast" – but this is now considered phonetically untenable.
+< Origin contested. Extant from 9C as cabeilau, bacalau (among other variants), from Middle Dutch (Mi-Willem), cf. French cabillaud “cod”. Entered Middle Dutch either from some derivation of baculum “stick, rod”, or else from Basque kabailao “cod”. Formerly assumed to be a direct loan from Vask into Boral – see also other naval/fishing terminology like hagr “mast” – but this is now considered phonetically untenable.
 
 J'oyeu ne Horð ðe pascn for bakilau.
 I heard that in Horth they only eat cod.
@@ -346,7 +346,7 @@ viol cemtir /vjɔl tsɛmˈtɪʀ/ [vɪˈjɔl tsɪnˈtɪː] graveyard fiddles
 
 Refers to the mysterious sound of string instruments in the air, which in Borlish folklore is attributed to various spirits connected to death, and to cemeteries in particular. Usually said to be low, mournful melodies. Apparently a tradition peculiar to Borland, as no closely analogous figures are seen in stories abroad.
 
-Featured  in the opera Ale in Fiamme “Wings Afire” (a retelling of the story of Icarus which famously takes place entirely after the events of the myth), composed by Venisian Chiarina Bruno and first performed in 1824. Her first work, she is said to have heard the tale of the viol cemtir from her brother Jacomo, who had fought alongside Borlish soldiers in the Second German War.
+Featured in the opera Ale in Fiamme “Wings Afire” (a retelling of the story of Icarus which famously takes place entirely after the events of the myth), composed by Venisian Chiarina Bruno and first performed in 1824. Her first work, she is said to have heard the tale of the viol cemtir from her brother Jacomo, who had fought alongside Borlish soldiers in the Second German War.
 
 Vos orreð viol cemtir moutessem, com dit, all'hour pre y lugnt.
 They say you will most often hear the graveyard fiddles the hour before dawn.
@@ -1019,7 +1019,7 @@ descombr /dɛsˈkɔmbʀ̩/ to go to bed, to lie down to sleep
 
 fourth conjugation, -oy variant (past participle descont)
 
-< from Old Borlish de(s)combr “to recline”, from Latin dēcumbō “I lie down, I fall”. Evidence from Taglour etc. suggests the pronunciation [deˈʃɔmbr̩] was common until at least the sixteenth century, but analogy with other verbs in des-, such as descovrir “to discover” produced the modern pronuncation.
+< from Old Borlish de(s)combr “to recline”, from Latin dēcumbō “I lie down, I fall”. Evidence from Taglour etc. suggests the pronunciation [deˈʃɔmbr̩] was common until at least the sixteenth century, but analogy with other verbs in des-, such as descovrir “to discover” produced the modern pronunciation.
 
 Com os tu suggerir ig jo so ja descont pre minogt ?
 How dare you suggest I have ever gone to bed before midnight?
@@ -1042,7 +1042,7 @@ I ask that your children don't step on my toes.
 
 ongulað /ˌɔngiˈlaθ/ [ˌɔŋgɪˈlaθ] hooved animal, ungulate
 
-< late 17C, borrowed from Latin ungulātus “having hooves or claws” with influence from ongr “hoof”, or perhaps via French ongulé with the same meaning and influenced by French ongle. The Latin from ungula “claw, hoof” plus the adjectival derivation -ātus. First used as a noun in Borlish in Jan Prestr's 1780 work Classifaction of the Child-bearing Beasts.
+< late 17C, borrowed from Latin ungulātus “having hooves or claws” with influence from ongr “hoof”, or perhaps via French ongulé with the same meaning and influenced by French ongle. The Latin from ungula “claw, hoof” plus the adjectival derivation -ātus. First used as a noun in Borlish in Jan Prestr's 1780 work Classification of the Child-bearing Beasts.
 
 Ðe saven noc ig balen son comportandessem a ongulað.
 They didn't know that whales were most closely related to ungulates.
@@ -1134,24 +1134,6 @@ J'ay graç luy dar. Mama, a loy de star atheos, n'aye un cogtaçon soul pos a re
 
 ##
 
-
-5m Fevruer
-
-fondamen /ˌfɔndaˈmɛn/ basis, fundamentals, base, basics
-
-also fondamen corpore /ˌkɔʀpoˈʀe/ chemical element(s), periodic table
-
-< 15C, borrowed from Latin fundāmen “foundation, basis”, probably via French fondamen (with vowel shift by analogy with the inherited fonder “to found, to set up”). Note the final stress due to borrowing; in direct descendants we instead see scamn < exāmen “swarm”, for example. Sense in chemistry (literally, “material basis”) from early 19C, though attested in various Romance languages from the late 18C.
-
-Fal jo t'instroy l'enter fondamen, pre tu attent uncos novel.
-I must teach you the basics before you try something new.
-/ˈfal ʒo tɪnˈstʀɔj lɛnˈtɛʀ ˌfɔndaˈmɛn | ˈpʀe tu aˈtɛnt ɪnˈkɔz noˈvɛl/
-
-Y fondamen corpore n'aug son aquifer eð ignifer.
-The elements found in water are hydrogen and oxygen.
-/i ˌfɔndaˈmɛn ˌkɔʀpoˈʀe ˈnoj sɔn ˌakwiˈfɛʀ eθ ˌajniˈfɛʀ/
-
-##
 
 5m Fevruer
 
@@ -1271,7 +1253,7 @@ sauð /soθ/ ewe, female sheep, nanny goat
 
 see also kes de sauð goat's cheese
 
-< 10C, from Old Borlish sauð, sawð from Old Nose sauðr “sheep”, borrowed along with veð < veðr “ram”.
+< 10C, from Old Borlish sauð, sawð from Old Norrish sauðr “sheep”, borrowed along with veð < veðr “ram”.
 
 Nos eum tras y camp, genoil dessou parmy sauð e lorrell'agnel.
 We crossed the field, knee-deep in ewes and their lambs.
@@ -1284,7 +1266,7 @@ We crossed the field, knee-deep in ewes and their lambs.
 
 cainç a ney d'aost /ˈkents a ˈni daˈɔst/ fortuitous coincidence, once-in-a-blue-moon chance
 
-< first attested 18C, literally “(an) August snow event”, usually referring to a positive occurence. The first word analysable synchronically as cair “fall, happen” plus the nominaliser -nç, but probably just directly from Late Latin cadentia “result, occurence”. The other words are simple descendants of Latin nivem “snow” and augustus “August”.
+< first attested 18C, literally “(an) August snow event”, usually referring to a positive occurrence. The first word analysable synchronically as cair “fall, happen” plus the nominaliser -nç, but probably just directly from Late Latin cadentia “result, occurrence”. The other words are simple descendants of Latin nivem “snow” and augustus “August”.
 
 Nossy nuçal ant regnbou doblað ny ciel sta un cainç a ney d'aost.
 Our wedding having a double rainbow in the sky was a happy coincidence.
@@ -1472,7 +1454,7 @@ also to shock, to startle; (military) to rout, to make retreat
 
 [For intransitive senses of all definitions, use s'enclinar.]
 
-< attested as enclinar et al. in Old Borlish with most of the modern meanings, along with “to bend; to assuage; to dispel (disease)”. The word descends transparently from Latin inclīnō “I tilt, etc.”.  The generic meaning “to shock” is in evidence from at least 14C.
+< attested as enclinar et al. in Old Borlish with most of the modern meanings, along with “to bend; to assuage; to dispel (disease)”. The word descends transparently from Latin inclīnō “I tilt, etc.”. The generic meaning “to shock” is in evidence from at least 14C.
 
 L'enclina sy quil por y caf se pon pieç polç dessur.
 He would tilt the head of his bed up a couple of inches.
@@ -1516,7 +1498,7 @@ astuç /aˈstɪts/ tip, clue, (piece of) advice, trick
 
 also astuçar /ˌastiˈtsaʀ/ to advise, to counsel, to mentor (from 19C)
 
-< borrowed 16C from Latin astūtia “cunning, shrewdness, strategem”. The adjective astut “shrewd” from the same source does exist, although the inherited reusant is more common.
+< borrowed 16C from Latin astūtia “cunning, shrewdness, stratagem”. The adjective astut “shrewd” from the same source does exist, although the inherited reusant is more common.
 
 Jo vil un astuç te dar ða ja tu sa noc cal fair.
 I'll give you a hint if you ever don't know what to do.
@@ -1567,7 +1549,7 @@ of animals rabid
 
 more generally frantic, intensely eager
 
-< 9C, from Old English ƿod “crazy”, from Classical Germanic vōdas “excited, angry”. Less negative senses attested from 15C, specifically in the construction se pondr voud a “to look foward to”.
+< 9C, from Old English ƿod “crazy”, from Classical Germanic vōdas “excited, angry”. Less negative senses attested from 15C, specifically in the construction se pondr voud a “to look forward to”.
 
 Le t'amau, e le sta voud den.
 /ˌle taˈmo | e ˈle sta ˈvud dɛn/
@@ -1955,7 +1937,7 @@ The events of the next week are our rite of passage.
 
 collocquour /ˌko.loˈkwuʀ/ [ˌko.lʊˈkʊː] journalist, reporter
 
-< 19C, agentive derivarion from collocquar “to converse, to talk with”, in the sense “one who performs interviews”, broadening to the modern sense by 1900. The verb from Latin colloquor “I converse, I discuss”, from con- + loquor “I speak”.
+< 19C, agentive derivation from collocquar “to converse, to talk with”, in the sense “one who performs interviews”, broadening to the modern sense by 1900. The verb from Latin colloquor “I converse, I discuss”, from con- + loquor “I speak”.
 
 Veint annað eld, le hamtau ne Cordova e denoy collocquour.
 
@@ -2002,7 +1984,7 @@ also calmar to still, to stop moving
 
 < late 14C, borrowed from Italian calmo, calmare via Old French calme, calmer (or possibly via some Spanish intermediate). Originally only a noun calma “calm, stillness”, from Greek καῦμα (kaûma) “heat, burning”. The semantic shift appears to be “burning > midday heat > rest during the midday heat”, cf. Late Latin verb caumō “I rest in the shade”.
 
-Note calmar does not mean “to calm” as many cognates do (for example, French calmer); for that sense, use keðar < quiētō).
+Note calmar does not mean “to calm” as many cognates do (for example, French calmer); for that sense, use keðar < quiētō.
 
 Le resgardau e vis y tarnour ponent e calm a cost y sougl.
 
@@ -2191,7 +2173,7 @@ The above map approximates the conditions in Spain shortly after the Aragonese c
 
 melle /meˈle/ high society, good company, the activities of the rich and powerful
 
-< Borrowed 15C from Middle French meslee “brawl, confused fight, mixture” variably as mesle, melley, etc. (whether the orthographic <s> which had already been lost in French pronuncation was ever pronounced in Boral is debated). The French itself from mesler “to mix”, from Vulgar Latin misculō, a variant of misceō “I mix”. Original sense of “brawl, tournament (especially one of hand-to-hand combat)” ameliorates to “social gathering, party (in particular, of the aristocracy)” by the late 17C. Modern sense probably influenced by Kentish melee, a later borrowing popular in London in the decades following the Democratic Wars and its independence.
+< Borrowed 15C from Middle French meslee “brawl, confused fight, mixture” variably as mesle, melley, etc. (whether the orthographic <s> which had already been lost in French pronunciation was ever pronounced in Boral is debated). The French itself from mesler “to mix”, from Vulgar Latin misculō, a variant of misceō “I mix”. Original sense of “brawl, tournament (especially one of hand-to-hand combat)” ameliorates to “social gathering, party (in particular, of the aristocracy)” by the late 17C. Modern sense probably influenced by Kentish melee, a later borrowing popular in London in the decades following the Democratic Wars and its independence.
 
     Nascra l'ivan tost aðief por jo vel y melle rassistr l'oc saçon ?
 
@@ -2207,7 +2189,7 @@ noðriç /nɔðˈʀɪts/ [nʊˈʀɪs] wet-nurse, nanny, child-minder
 
 also noðriçar /ˌnɔð.ʀiˈtsaʀ/ [ˌnɔ.ʀɪˈtsɐː] to babysit, to nurse, to nanny
 
-< late 12C as nodriç and others (with the same meaning), either directly from Latin nūtrīx, nūtrīcem “wet-nurse” or more likely from a Late Latin from *nutrīcia (note the short initial /u/). Verbal derivation attested from 17C.
+< late 12C as nodriç and others (with the same meaning), either directly from Latin nūtrīx, nūtrīcem “wet-nurse” or more likely from a Late Latin form *nutrīcia (note the short initial /u/). Verbal derivation attested from 17C.
 
     Faldra noðriç a Manuel tandic nos faim melle a Cordin.
 
@@ -2241,7 +2223,7 @@ Like most in her employ, Victoria generally keeps late hours in all things – i
 “Por tant, noc un production tan gra ? Alor certan vos sceust un doncel m'accaçar coll'ec novel ?” rou Claudia, asseyent eð y magð ablegant cant la cour la sarvir.
 “And yet it's not as grave as all that? Then surely you could have sent one of your girls to tell me?” Claudia asks, taking a seat and waving off the maid who rushes to serve her.
 
-“Jo sta toð cas deur quelt, e creye uncos luxuir benoçar,” dig Victoria cos conjuraçonnant, sy cop leyant. “Parcanç un bris meðes d'entrig. Oc a digr, Annetta vis un monc entrant ag bourg.”
+“Jo sta toð cas deur quil, e creye uncos luxuir benoçar,” dig Victoria cos conjuraçonnant, sy cop leyant. “Parcanç un bris meðes d'entrig. Oc a digr, Annetta vis un monc entrant ag bourg.”
 “I was up anyway, and I thought I could use a little luxury,” Victoria says, a little conspiratorially, and lifts her teacup. “And perhaps a spot of gossip. You see, Annetta saw a monk entering the town.”
 
 Ig, Claudia paus. “Un monc,” dobr la un pog souvars, contr ig Victoria soury con gien fossettant. “Ac ?”
@@ -2254,7 +2236,7 @@ Claudia pauses at that. “A monk,” she repeats, somewhat incredulous, while V
 
 foran /foˈʀan/ foreign, abroad, of a different people of state
 
-< 13C in later Old Borlish foran “foreign(er)”, from Vulgar Latin forānus “outsider”, derived from adverb forās “outside” (which also gives Boral for “only, except”. Mostly displaced parrin < peregrīnus in this sense, now used only in religious contexts (cognates include English pilgrim).
+< 13C in later Old Borlish foran “foreign(er)”, from Vulgar Latin forānus “outsider”, derived from adverb forās “outside” (which also gives Boral for “only, except”). Mostly displaced parrin < peregrīnus in this sense, now used only in religious contexts (cognates include English pilgrim).
 
 L'oc noðriç foudent es nossell'ivan addocent ne lengaç foran eð a diabr!
 
@@ -2514,7 +2496,7 @@ also light brown (esp. of hair or eyes)
 
 in particular, nouç colorn /ˌnuts koˈlɔʀn/ [ˈnuskʊˈlɔːn] hazelnut
 -
-< 9C in Old Borlish colorne, from Latin adjective colurnus “made from hazelwood”, an idiosyncratic derivation from corylus “hazel tree”, from Greek κόρῠλος (kórulos) with the same meaning. Colour sense from 15C, constrasting with lighter miel and darker castagn (lit. honey, chestnut).
+< 9C in Old Borlish colorne, from Latin adjective colurnus “made from hazelwood”, an idiosyncratic derivation from corylus “hazel tree”, from Greek κόρῠλος (kórulos) with the same meaning. Colour sense from 15C, contrasting with lighter miel and darker castagn (lit. honey, chestnut).
 
     Jo sgardau vars l'Adriaç ne yaurt a nouç colorn pascent.
 
@@ -2688,7 +2670,7 @@ in essence, antonym of exuberant, loud, indulgent
 
 issugt /iˈsajt/ dried, wrung out, unexciting, uninspiring
 
-< Attested 14C but presumably extant earlier, from Latin exsūctus “dried out, extracted”, passive participle of exsūgō “I suck out”, via postulated Old Borlish *issuȝt. It was used predominately of fruit until 17C; the first metaphorical use comes from the trial transcripts of notorious Viðor robber Marc Couvorpeg (known internationally from the play-biography The Foxtail Gang, which was performed in at least twelve countries and composed in libro in 1711.)
+< Attested 14C but presumably extant earlier, from Latin exsūctus “dried out, extracted”, passive participle of exsūgō “I suck out”, via postulated Old Borlish *issuȝt. It was used predominately of fruit until 17C; the first metaphorical use comes from the trial transcripts of notorious Viðor robber Marc Couvorpeg (known internationally from the play-biography The Foxtail Gang, which was performed in at least twelve countries and composed in libro in 1711).
 
     Cascif vel un hom foudent un desc scadom aromar con narichel issugt ?
 
@@ -2958,7 +2940,7 @@ See also:
 
 apprestment /ˌa.pʀɛstˈmɛnt/ [ˌa.pʀɪsˈmɛn(t)] preparation, planning, arrangement
 
-< 18C, nominal derivation from apprestar “to prepare, to set out”, itself a causative verbal dervation ca. 11C from Old Borlish prest “ready”. This originally from Late Latin præstus, from adverb praestō “present, ready”.
+< 18C, nominal derivation from apprestar “to prepare, to set out”, itself a causative verbal derivation ca. 11C from Old Borlish prest “ready”. This originally from Late Latin præstus, from adverb praestō “present, ready”.
 
     Parcanç ottem sera vos ignoreð l'apprestment de bilrod.
 
@@ -3133,7 +3115,7 @@ dezein /deˈzin/ decade, period of ten years
 
 in older writing a group of ten things
 
-< from 9C Old Borlish decein, degeȝn “decade”, from Latin decennium with the same meaning (itself from decem “ten” and annum “year”). Influenced 11C by Old French dizaine “group of ten”, from diz “ten + -aine, from Latin -ānus (an adjectival ending).
+< from 9C Old Borlish decein, degeȝn “decade”, from Latin decennium with the same meaning (itself from decem “ten” and annum “year”). Influenced 11C by Old French dizaine “group of ten”, from diz “ten” + -aine, from Latin -ānus (an adjectival ending).
 
     Londr nell'ec dezein posc y var deye acier parformar a fin surveur.
 
@@ -3205,7 +3187,7 @@ first -ir conjugation, s variant (past participle lous)
 
 porrujon /ˌpo.ʀiˈʒɔn/ balcony, mezzanine
 
-< 10C, from Old Borlish prodrujon, podruscon “overhang, charge (military)”, nominalisation of verb prodrure “to thrust forwards, to bulge out”. This from Latin verb prōtrūdō “I push forwards, I protrude”. First r presumably lost to dissimiliation. Architectural senses from 16C; military sense displaced 13C by assaut, from French.
+< 10C, from Old Borlish prodrujon, podruscon “overhang, charge (military)”, nominalisation of verb prodrure “to thrust forwards, to bulge out”. This from Latin verb prōtrūdō “I push forwards, I protrude”. First r presumably lost to dissimilation. Architectural senses from 16C; military sense displaced 13C by assaut, from French.
 
     Poll'un ant porrujon vars aust vos faldra moneð may spendr.
 
@@ -3350,7 +3332,7 @@ heloit /heˈlɔit/ noise, racket, din
 
 rather, noise (often undesired) that impedes communication or listening
 
-< 9C in Old Borlish helued, ȝelloud “sound, noise”, from Old Dutch gelúd, past participle of lúdon “to make noise, to sound”.  Development of the Boral diphthong may be under continued influence of the Dutch, and early borrowings of initial /ge, gi/ are notoriously variable.
+< 9C in Old Borlish helued, ȝelloud “sound, noise”, from Old Dutch gelúd, past participle of lúdon “to make noise, to sound”. Development of the Boral diphthong may be under continued influence of the Dutch, and early borrowings of initial /ge, gi/ are notoriously variable.
 
     Y heloit contondent no sta for un hom y port d'entranç crullant.
 
@@ -3400,7 +3382,7 @@ souscreut /suˈxʀawt/ signature, logo
 
 more generally something characteristic of a person, place or group
 
-< late 15C in Middle Borlish souscrit “signature, approval, authorisation”, past participle of souscrir “to sign, to authorise”, adapted from Latin subscrībō “I append, I write underneath”, after the practice of signing one's name of the end of documents. The verb was later remodelled as souscreir (now archaic), with the participle souscreut, by analogy with -r verbs ending in -eir such as creir “to believe” (past participle creut). Extension to “characteristic feature” 18C; to “logo” 19C as an innovation of the Global Workshop decades.
+< late 15C in Middle Borlish souscrit “signature, approval, authorisation”, past participle of souscrir “to sign, to authorise”, adapted from Latin subscrībō “I append, I write underneath”, after the practice of signing one's name at the end of documents. The verb was later remodelled as souscreir (now archaic), with the participle souscreut, by analogy with -r verbs ending in -eir such as creir “to believe” (past participle creut). Extension to “characteristic feature” 18C; to “logo” 19C as an innovation of the Global Workshop decades.
 
     Y joun rey vil jamay souscreut dar all'oc concort abhorrent.
 
@@ -3526,7 +3508,7 @@ cogmaðer /ˌkɔj.maˈðɛʀ/ [ˌkɔj.mɐˈðɛː] holidaymaker, vacationer
 
 that is, someone who is on holiday
 
-< first attested in modern sense 1819 in the Peujon Rous a Viðor (The Vithor Red Dove, a weekly newspaper with antigovernmental leanings; it supported in particular the mozard protests against the Concert during the Second German War), from cogmað “time off, holiday” with the suffix -er, forming agents or adjectives. The word is seen earlier in 17C meaning “recreational, related to pastimes” but this is an independent usage already obselete by the late 18C. The noun cogmað itself from Old Borlish coȝmað “leave, time off”, from Latin commeātus “supplies, convoy, leave”.
+< first attested in modern sense 1819 in the Peujon Rous a Viðor (The Vithor Red Dove, a weekly newspaper with antigovernmental leanings; it supported in particular the mozard protests against the Concert during the Second German War), from cogmað “time off, holiday” with the suffix -er, forming agents or adjectives. The word is seen earlier in 17C meaning “recreational, related to pastimes” but this is an independent usage already obsolete by the late 18C. The noun cogmað itself from Old Borlish coȝmað “leave, time off”, from Latin commeātus “supplies, convoy, leave”.
 
     L'hostel peninsoler sur Ausbagn fornira tout por y cogmaðer particuler.
 
@@ -3641,7 +3623,7 @@ aloud /aˈlud/ lute
 
 also deit aloudan, literally lutist's fingers, to describe particularly nimble, subtle or dextrous work
 
-< 13C, from late Old Borlish alout, alaud “lute” etc., from Old Vascon alouda, aleut via Old French alaude (modern French laude /lod/ with rebracketing). This is from  Arabic اَلْعُود‎ (al-ʿūd “wood”), probably via a 10C Old Spanish alouda or similar. See also Roman aliuto, Barcelon leut; the masculine variant appears to have spread east from Aquitaine.
+< 13C, from late Old Borlish alout, alaud “lute” etc., from Old Vascon alouda, aleut via Old French alaude (modern French laude /lod/ with rebracketing). This is from Arabic اَلْعُود‎ (al-ʿūd “wood”), probably via a 10C Old Spanish alouda or similar. See also Roman aliuto, Barcelon leut; the masculine variant appears to have spread east from Aquitaine.
 
     Tras port oye jo un hom harp ben aloud crullant.
 
@@ -3733,7 +3715,7 @@ In this year, Gurjat theorist Manesh Camdar published his research on fecundatio
 
 mettr a regest /ˈmɛt.tʀ‿a ʀeˈʒɛst/ to document, to register, to record
 
-< attested from late 14C, literally “to put to (a) register”, from verb mettr < Latin mittō “I put” and noun regest “register, document”. The noun is a mediaeval borrowing from Late Latin regesta “list, things written down, neuter plural of regestus, past participle of regerō "I record, I carry back”.
+< attested from late 14C, literally “to put to (a) register”, from verb mettr < Latin mittō “I put” and noun regest “register, document”. The noun is a mediaeval borrowing from Late Latin regesta “list, things written down”, neuter plural of regestus, past participle of regerō “I record, I carry back”.
 
     Nos deyeu tout noscon vis mettr a regest.
 
@@ -4006,7 +3988,7 @@ relicquat /ˌʀe.liˈkwat/ museum, antiquary, collection of old things
 
 camin cadarað /kaˈmɪn ˌka.daˈʀaθ/ [kɐˈmɪn ˌka.dɐˈʀaθ] primrose path, easy life, life of hedonism, the road to hell
 
-that is, a deceptively easy or appealing decision of series of decisions, which however lead one astray or to damnation—especially choices offered by a malevolent actor
+that is, a deceptively easy or appealing decision or series of decisions, which however lead one astray or to damnation—especially choices offered by a malevolent actor
 
 < 17C, coined by writer and philosopher Caðoval Thoitom in his 1641 allegory Through the Heghlant Forest, or the Ruin of Little Lady Alissa, literally meaning “distilled pathway”. The noun camin “way” is an Old Borlish borrowing, either from Norman or Spanish sailors, from Late Latin cammīnus “way”, itself from Gaulish. The adjective cadarað “distilled” is the past participle of cadarar, a slightly later borrowing from Spanish, presumably related to Arabic قطرات <qaṭarāt> “droplets”, in reference to the process of distillation.
 
@@ -4085,7 +4067,7 @@ This will be no classic: come only for the views (of beautiful forests, and a be
 
 recoglenç /ˌʀe.kɔjˈlɛnts/ [ˌʀe.kʊjˈlɛ̃s] harvest, production, manufacture
 
-< regular nominal derivation from recoglir “to reap, to harvest”, from Latin recolligō “to collect, to gather again”. First used outside an agricultural context in the seventeenth century, with an uptick and entry into general usage in the nineteeth during the Global Workshop decades.
+< regular nominal derivation from recoglir “to reap, to harvest”, from Latin recolligō “to collect, to gather again”. First used outside an agricultural context in the seventeenth century, with an uptick and entry into general usage in the nineteenth during the Global Workshop decades.
 
     Y scaðr tissour Tiong parmis recoglenç d'accostur laboriosessem.
 
@@ -4153,7 +4135,7 @@ also one of the suits in (Romantic) playing cards, represented by a circle
 
 parsan /paʀˈsan/ [pɐːˈsan] recovery, healing
 
-< from 12C Old Borlish parsan “cure, act of healing”, deverbal noun from parsanar “to cure, to heal (someone)"—this later shifts to intransitive "to get better, to recover” and probably pulls the noun along with it. This verb is a direct descendant of Latin persānō “I heal (someone) thoroughly or completely”, intensive form of sānō “I heal, I cure”; see also sānus > san “healthy”.
+< from 12C Old Borlish parsan “cure, act of healing”, deverbal noun from parsanar “to cure, to heal (someone)”—this later shifts to intransitive “to get better, to recover” and probably pulls the noun along with it. This verb is a direct descendant of Latin persānō “I heal (someone) thoroughly or completely”, intensive form of sānō “I heal, I cure”; see also sānus > san “healthy”.
 
     Por y lign de Natagl e Joseph, oy no fo la spien a parsan.
 
@@ -4311,7 +4293,7 @@ History V: Europe from the Imperia to the Fracture (answers on sheet 233)
 
 pommat /poˈmat/ [pʊˈmat] ointment, unction, salve
 
-< 16C from Roman pomada “ointment”, probably (?) via French pommade, from a collective of pomo “apple”, so named since many early ointments used a base of mashed apples. Formerly and dialectically used for cosmetic products but nowadays mostly restricted to medicinal pastes or gels. See for example pommat hebetant “topical painkiller”.
+< 16C from Roman pomada “ointment”, probably (?) via French pommade, from a collective of pomo “apple”, so named since many early ointments used a base of mashed apples. Formerly and dialectally used for cosmetic products but nowadays mostly restricted to medicinal pastes or gels. See for example pommat hebetant “topical painkiller”.
 
     Val nos landreu y ferið e soulor mettreu un pommat contr zoia dessur.
 
@@ -4357,7 +4339,7 @@ Instead she remained standing at the bar, keys in her left hand and a gratifying
 
 svoccar /svoˈkaʀ/ [zvʊˈkɐː] bring up, mention, remind (sb) of
 
-< first attested 14C as esvocar “call forth, summon”, either directly taken/calqued from Latin ēvocō “I lure, entice, summon” or a synchronic derivation from vocar “call, ask for, backon”, itself from Latin vocō with the same sense.
+< first attested 14C as esvocar “call forth, summon”, either directly taken/calqued from Latin ēvocō “I lure, entice, summon” or a synchronic derivation from vocar “call, ask for, beckon”, itself from Latin vocō with the same sense.
 
     Carraçon caveu le raug cant vos lo svoccau ?
 
@@ -5020,7 +5002,7 @@ martel prendr /maʀˈtɛl ˈpʀɛn.dʀ̩/ to step up, pitch in, help out
 
 varous /vaˈʀuz/ shop, store, warehouse, stock, especially for non-food items
 
-< 14C as varhous “warehouse, storage place”, from some Germanic compound, most probably Horther or Low Saxon. Earlier attestation of an Old English *wærhūs are disputed. In any case, from Classical German roots varō “goods, wares” and hūsam “house”. Meaning “shop, place to buy things” since late 18C.
+< 14C as varhous “warehouse, storage place”, from some Germanic compound, most probably Horther or Low Saxon. Earlier attestations of an Old English *wærhūs are disputed. In any case, from Classical German roots varō “goods, wares” and hūsam “house”. Meaning “shop, place to buy things” since late 18C.
 
     Jo fo yent tost demay eð y varous cociner no sta ovart.
 
@@ -5075,7 +5057,7 @@ quagir /kwaˈgɪr/ [kwɐˈgɪː] to tremble, shiver, quake
 
 also quagment /kwagˈment/ a trembling, a shiver, an earthquake
 
-< 9C in Old Borlish, attested in various forms: quagiar, kegar, cokir among others. From Old English cwacian “quake"—eventually settled into -ir¹ conjugation with past participle quait /kwEt/. Noun from 14C, first seen in reference to the 1348 Furlain earthquake.
+< 9C in Old Borlish, attested in various forms: quagiar, kegar, cokir among others. From Old English cwacian “quake”—eventually settled into -ir¹ conjugation with past participle quait /kwEt/. Noun from 14C, first seen in reference to the 1348 Furlain earthquake.
 
     "Jo poð noc oc sgardar,” dis la, vois quagent.
 
@@ -5123,7 +5105,7 @@ Darren Brodus
 
 redugr /reˈda.jr̩/ [ʀɪˈda.jɐ] to quell, subdue, subjugate; to diminish, reduce, bring down
 
-< 9C in Old Borlish reduȝre /reˈdʉɣ.rə/ “to quell (as of military resistance)”, semi-learned borrowing from Mediæval Latin redūcō idem, patterning after conduȝre < condūcō. Non-miltary senses a common Romance development and may reflect evolving use in Scholastic Latin; attested in Boral by 15C.
+< 9C in Old Borlish reduȝre /reˈdʉɣ.rə/ “to quell (as of military resistance)”, semi-learned borrowing from Mediæval Latin redūcō idem, patterning after conduȝre < condūcō. Non-military senses a common Romance development and may reflect evolving use in Scholastic Latin; attested in Boral by 15C.
 
 Y novel rout vil y burden redugr de març portar a Damborn.
 
@@ -5374,7 +5356,7 @@ manouvr /maˈnu.vr̩/ [mɐˈnu.vɐ] tactic, manœuvre, turn (of a game), act
 
 reitfiar /ritˈfjar/ [ʀɪtˈfjɐː] to solidify, strengthen, fix in place
 
-< in Middle Borlish from 14C, verbal derivation from reit “rigid, stiff, solid” with factitive suffix -fiar < Latin -ficō. The adjective comes regularly from Latin rigidus “stuff, rigid, inflexible”. Some semantic bleed from rectifiar “to straighten out, put to order, rectify” seems likely.
+< in Middle Borlish from 14C, verbal derivation from reit “rigid, stiff, solid” with factitive suffix -fiar < Latin -ficō. The adjective comes regularly from Latin rigidus “stiff, rigid, inflexible”. Some semantic bleed from rectifiar “to straighten out, put to order, rectify” seems likely.
 
     Y majon mandaðer borallesc no sta reitfiað pre siecr ogtoç.
 
@@ -5388,7 +5370,7 @@ reitfiar /ritˈfjar/ [ʀɪtˈfjɐː] to solidify, strengthen, fix in place
 
 voutaç /vuˈtats/ witch, sorcerer, warlock
 
-< first attested in 11C voutaç “witch”, nominal derivation of voutir “to bewitch” (modern Boral also “to ensnare, captivate, engross”), This is a semantic evolution from earlier vou(l)tir “to mislead, deceive” < “to turn around, to divert”, originally from Vulgar Latin volvita~volta “a turning”, from Latin volūta “spiral”, feminine passive participle of volvō “I roll, tumble”.
+< first attested in 11C voutaç “witch”, nominal derivation of voutir “to bewitch” (modern Boral also “to ensnare, captivate, engross”). This is a semantic evolution from earlier vou(l)tir “to mislead, deceive” < “to turn around, to divert”, originally from Vulgar Latin volvita~volta “a turning”, from Latin volūta “spiral”, feminine passive participle of volvō “I roll, tumble”.
 
     Trou mey un voutaç possent mell'heir sanar.
 
@@ -5705,7 +5687,7 @@ The Ascendant will doubtless be a staple of the summer screen, and it well deser
 
 nijommar /ˌniˈʒoˈmar/ [ˌni.ʝʊˈmɐː] to bind books, (metaphorically) to compile, to bring together, (in alchemy) to synthesise
 
-< 10C in Old Borlish neȝjo(n)mar, a derivation modelled after earlier neȝjonment, "bookbinding" (modern Boral nijomment "binding, compilation, synthesis"). The noun is presumably a faux derivation from *neȝjon, neȝsion (although these are not attested), from Latin nexiō "tying together, fastening". This is the nominalisation of nectō "I bind, tie, fasten", whence via Middle Borlish semi-learned borrowing we also have connectr "to connect,  link up" and connexion "connection, link".
+< 10C in Old Borlish neȝjo(n)mar, a derivation modelled after earlier neȝjonment, "bookbinding" (modern Boral nijomment "binding, compilation, synthesis"). The noun is presumably a faux derivation from *neȝjon, neȝsion (although these are not attested), from Latin nexiō "tying together, fastening". This is the nominalisation of nectō "I bind, tie, fasten", whence via Middle Borlish semi-learned borrowing we also have connectr "to connect, link up" and connexion "connection, link".
 
     Frederic rovau : "Cu nijommau l'oc livr tan ligs ?"
 
@@ -5897,7 +5879,7 @@ vriðel /vriˈðɛl/ [vʀɪˈðɛl] curtains, drapes, blinds, (in figurative use
 
 folker /fɔlˈkɛr/ [fʊlˈkɛː] fern, bracken, thick brambles; countryside covered in these plants, especially when it is thus impassable; (in mathematics) fractal, self-similar figure
 
-< first attested 11C in various forms as Old Borlish folcair, falcaȝr, felcair,… “fern, bracken”. This comes from a reconstructed Vulgar Latin *filicāria (“thicket of ferns”), although there were probably variants with inital vowel as <a> or <u>. This noun is a late-derivation collective of Latin filix “fern”, probably from Greek. Despite popular attempts to link the Borlish form to Old English folc “people, nation, crowd”, this is semantically untenable.
+< first attested 11C in various forms as Old Borlish folcair, falcaȝr, felcair,… “fern, bracken”. This comes from a reconstructed Vulgar Latin *filicāria (“thicket of ferns”), although there were probably variants with initial vowel as <a> or <u>. This noun is a late-derivation collective of Latin filix “fern”, probably from Greek. Despite popular attempts to link the Borlish form to Old English folc “people, nation, crowd”, this is semantically untenable.
 
     Folker pendr tras port poð aer cordiallessem dar a vossy repaðr.
 
@@ -5986,7 +5968,7 @@ broccat /broˈkat/ [bʀʊˈkat] brocade, thick silk fabric, usually embossed wit
 
 zoia /zoˈja/ [zʊjˈja] microbe, microorganism; any of the one-celled forms of life
 
-< late 17C in translation of medical and biological texts, from Scholatic Latin zoia "microbe", originaly a neuter plural but quickly used as a singular. The Latin formed from Greek *zoion (ζῷῐον /zo.i.on/), literally "small animal". For a period in the late 19C some attempted to restrict its use to microbes without kernel [nucleus] but this never caught on. Whether to include bdella [viruses] as zoia was more contentious, and is still inconsistent across modern languages.
+< late 17C in translation of medical and biological texts, from Scholastic Latin zoia "microbe", originally a neuter plural but quickly used as a singular. The Latin formed from Greek *zoion (ζῷῐον /zo.i.on/), literally "small animal". For a period in the late 19C some attempted to restrict its use to microbes without kernel [nucleus] but this never caught on. Whether to include bdella [viruses] as zoia was more contentious, and is still inconsistent across modern languages.
 
     Memorað vos y zoia cholera produgnt ?
 
@@ -6080,7 +6062,7 @@ temporane /tɛmˌpo.raˈne/ [tɪmˌpo.ʀɐˈne] contemporary, concurrent, simlut
 
 scencar /xɛnˈkar/ [çɪŋˈkɐː] to pour (out), to give or offer a drink, to toast (with preposition scencar a)
 
-< 10C in Old Borlish scencar /ʃenˈkar/ "to pour, serve a drink", from Old English scencian with the same sense (palatal dissimilation may have occured, or there may be Norrish influence; see also Kentish shink "to spill"). Its use meaning "to toast (someone)" is attested from the thirteenth century.
+< 10C in Old Borlish scencar /ʃenˈkar/ "to pour, serve a drink", from Old English scencian with the same sense (palatal dissimilation may have occurred, or there may be Norrish influence; see also Kentish shink "to spill"). Its use meaning "to toast (someone)" is attested from the thirteenth century.
 
     Vayað ny salon e scencheð tey un dragm a brandvin.
 
@@ -6115,7 +6097,7 @@ He's the Prophet, and like a boy running an errand, he's played his part. And it
 
 ascuranç /ˌa.xiˈrants/ [ˌa.çɪˈʀans] certificate, certification, licence; patent, proof of authenticity
 
-< first used in legal records in 14C ascuranç "licence, certification, legal permission" in reference to a Pentros brewery. It is a nominalisation of ascurar "to ensure, to secure", itself an (older) verbal derivarion from scur "safe, secure". This comes from Latin sēcūrus "careless, fearless, safe"; only the final sense survived even into Old Borlish.
+< first used in legal records in 14C ascuranç "licence, certification, legal permission" in reference to a Pentros brewery. It is a nominalisation of ascurar "to ensure, to secure", itself an (older) verbal derivation from scur "safe, secure". This comes from Latin sēcūrus "careless, fearless, safe"; only the final sense survived even into Old Borlish.
 
     Y Minister a Famigl va m'accaçar sell'ascuranç a mort!
 
@@ -6269,7 +6251,7 @@ stivað /stiˈvaθ/ [stɪˈvaθ] crowded, stuffed; fed up, frustrated
 
 quarf /ˈkwarf/ wharf, quay, jetty, pier; also (train) station
 
-< attested from 10C in Old Borlish western dialects (various forms) carf, querf “breakwater, riverbank; langing place for boats”, from Old English hwearf “heap, embankment, wharf”. There was possible influence from Old Norrish hverf “turning, curve” (the cognate to hwearf), although this is contested. The semantics of quarf broadened to pile-supported structures like piers by the seventeenth century, displacing biðr “pier, jetty” (from Vulgar Latin petricus, related to petra “stone”).
+< attested from 10C in Old Borlish western dialects (various forms) carf, querf “breakwater, riverbank; landing place for boats”, from Old English hwearf “heap, embankment, wharf”. There was possible influence from Old Norrish hverf “turning, curve” (the cognate to hwearf), although this is contested. The semantics of quarf broadened to pile-supported structures like piers by the seventeenth century, displacing biðr “pier, jetty” (from Vulgar Latin petricus, related to petra “stone”).
 
     Dou picq najel yemen ag quarf, cargað de pescot.
 
@@ -6354,7 +6336,7 @@ Here we truly depart from the Gallic development with the debuccalisation of fin
 
 sclar d'ogl /xlar ˈdɔjl/ [l̥ɐːˈdɔ.jl] blink, instant, very short amount of time
 
-< 16C, a nominalisation from the verb phrase l'ogl sclarar “to blink (one's eyes)”, used metaphorically to describe the brevity of a blink. The noun ogl “eye” is directly from Latin oculus via Old Borlish oȝl(e) [oɣlə ~ oʎːə], having the same sense. The verb (now obsolete) is from Old Borlish isclarar “to flash, brighten, light up”, from Vulgar Latin exclārō “I lighten , illuminate, clarify” (literally “I make light, clear”).
+< 16C, a nominalisation from the verb phrase l'ogl sclarar “to blink (one's eyes)”, used metaphorically to describe the brevity of a blink. The noun ogl “eye” is directly from Latin oculus via Old Borlish oȝl(e) [oɣlə ~ oʎːə], having the same sense. The verb (now obsolete) is from Old Borlish isclarar “to flash, brighten, light up”, from Vulgar Latin exclārō “I lighten, illuminate, clarify” (literally “I make light, clear”).
 
     Ne sclar d'ogl l'au y quist coglt e le faye lign a sy maðr.
 
@@ -6419,7 +6401,7 @@ corrir preuç /koˈrɪr ˈprawts/ [kʊˈʀɪː ˈpʀaws] to jog, to trot (to run
 
 capparol /ˌka.paˈrɔl/ [ˌka.pɐˈʀɔl] chapter, section (of a book); also element of a sequence, stint
 
-< 10C in Old Borlish caveparol, cauparol “chapter” with perhaps phonological influence from Mediæval Latin capitulum “chapter (of a book or an organisation, esp. the Catholic Church)”. This is a calque from Old English heafodword “chapter”, literally “headword”, an eastern variant of heafodweard “chapter, lit. headguard” formed presumably by folk etymology. The variant is seen primarly in East Anglian sources (and in the short-lived Gambrig chronicle in Borland). The other senses capparol obtained, referring to a point in a sequence (of events, usually), are attested from the early sixteenth century.
+< 10C in Old Borlish caveparol, cauparol “chapter” with perhaps phonological influence from Mediæval Latin capitulum “chapter (of a book or an organisation, esp. the Catholic Church)”. This is a calque from Old English heafodword “chapter”, literally “headword”, an eastern variant of heafodweard “chapter, lit. headguard” formed presumably by folk etymology. The variant is seen primarily in East Anglian sources (and in the short-lived Gambrig chronicle in Borland). The other senses capparol obtained, referring to a point in a sequence (of events, usually), are attested from the early sixteenth century.
 
     Jo vil descombr posc l'oc capparol finir.
 
@@ -6496,7 +6478,7 @@ bustr /ˈbɪs.tr̩/ [ˈbɪs.tɐ] example, exemplar, standard, instance
 
 also com bustr /kɔm ˈbɪs.tr̩/ [kʊmˈbɪs.tɐ] for example, for instance
 
-< from Middle Borlish busr /ˈby.zr̩/, from Old Borlish bus(e)n /byz(ə)n/ “example, edict, command”. This comes from Old English bȳsen “example, parable, precept”, from Classical German būsnis with the same senses. It displaced native Old Borlish exemple, a semi-learned from Latin exemplum “sample, example”, whence also issambr “slaughter, massacre, ruin” (by way of “warning, threat”).
+< from Middle Borlish busr /ˈby.zr̩/, from Old Borlish bus(e)n /byz(ə)n/ “example, edict, command”. This comes from Old English bȳsen “example, parable, precept”, from Classical German būsnis with the same senses. It displaced native Old Borlish exemple, a semi-learned borrowing from Latin exemplum “sample, example”, whence also issambr “slaughter, massacre, ruin” (by way of “warning, threat”).
 
     Val ty dragment doubr y bustr equallessem com possibr.
 
@@ -6510,7 +6492,7 @@ also com bustr /kɔm ˈbɪs.tr̩/ [kʊmˈbɪs.tɐ] for example, for instance
 
 naðeu /naˈðaw/ intuitive, easy to understand; naïve, not thought through, basic
 
-< attested in Boral since 10C in Old Borlish naðew /naˈðew/, from Latin nātīvus “created, innate, natural"—see also the later reborrowing natif "original, native, unprocessed, raw (material)”. The word had acquired its negative connotations by the Middle Borlish period, concurrently with the French naif, from the same source.
+< attested in Boral since 10C in Old Borlish naðew /naˈðew/, from Latin nātīvus “created, innate, natural”—see also the later reborrowing natif “original, native, unprocessed, raw (material)”. The word had acquired its negative connotations by the Middle Borlish period, concurrently with the French naif, from the same source.
 
     vossell'heir compren noc meðes y detagl naðeu a histoir.
 
@@ -6536,7 +6518,7 @@ There at last they united with the Welsh explorers, shouting the immortal line a
 
 trasir /traˈzir/ [tʀɐˈzɪː] (transitive) to cross, traverse, go through; to penetrate, saturate, permeate; (intransitive) to be understood, come across; to die, pass away
 
-< attested in Old Borlish as tras(e)ir “to go across, through”; in earlier texts it is still treated as a compound of tras- “across” Latin trāns- “through, across, beyond” and (e)ir “to go” < Latin eō, īre “I go”. As eir acquires suppletive forms from vādō “I go, walk”, trasir is reanalysed as a regular -ir¹ verb; this process is complete by the Middle Borlish period. The intransitive usage is original, though with the transitive senses (it was used with the preposition par “by, through”). We see the newer senses of “permeate” and of “be understood” used from the fourteenth century. In the sense “pass on, die” its use is cyclical; it last returned to common use in the 1920s.
+< attested in Old Borlish as tras(e)ir “to go across, through”; in earlier texts it is still treated as a compound of tras- “across” < Latin trāns- “through, across, beyond” and (e)ir “to go” < Latin eō, īre “I go”. As eir acquires suppletive forms from vādō “I go, walk”, trasir is reanalysed as a regular -ir¹ verb; this process is complete by the Middle Borlish period. The intransitive usage is original, though with the transitive senses (it was used with the preposition par “by, through”). We see the newer senses of “permeate” and of “be understood” used from the fourteenth century. In the sense “pass on, die” its use is cyclical; it last returned to common use in the 1920s.
 
     Y bal seyon lançað traseu direct y fenestr.
 
@@ -6653,7 +6635,7 @@ What does mac Harlach's point of view regarding the Sack of Santrafew reveal abo
 
 mamour /maˈmur/ [mɐˈmʊː] marble, (proscribed) chalk, gypsum; off-white, slightly grey
 
-< from Old Borlish ma(r)mre, marmor “marble”, from Latin marmor sometimes with analogy to the masculine noun ending -or (that is, from word forms marmor or marmōrem respectively). Sporadic loss of the first <r> probably first occured in the initial-stress variant (see also Maucr “Wednesday” < Mercurī) but had spread to the final-stress variant by 1000 N, by which time the latter was predominant.
+< from Old Borlish ma(r)mre, marmor “marble”, from Latin marmor sometimes with analogy to the masculine noun ending -or (that is, from word forms marmor or marmōrem respectively). Sporadic loss of the first <r> probably first occurred in the initial-stress variant (see also Maucr “Wednesday” < Mercurī) but had spread to the final-stress variant by 1000 N, by which time the latter was predominant.
 
     Eð vos y grant ouvr ne mamour vis, oc fait de Lorenzo ?
 
@@ -6667,7 +6649,7 @@ mamour /maˈmur/ [mɐˈmʊː] marble, (proscribed) chalk, gypsum; off-white, sli
 
 gyr cottidian /ˈʒɪr ˌko.tiˈdjan/ body clock, circadian rhythm
 
-< from the mid-nineteenth century in reference to the systems in the biology of an organism which are periodic with a period of roughly one day. It is a specialisation from the generic term gyr veunt “living cycles”, itself a calque from Scholastic Latin gȳrī vīventēs, both of which are attested from a few decades earlier. The noun gyr “orbit, cycle” is borrowed from Latin gȳrus “circle, cycle, orbit, ring”, from Greek γῦρος (gûros) “ring”. The adjective cottidian “daily” is a Middle Borlish borrowing of Latin cotīdiānus “everyday, quotidian, ordinary"—see the inherited word cojan "ordinary, boring, unsurprising”.
+< from the mid-nineteenth century in reference to the systems in the biology of an organism which are periodic with a period of roughly one day. It is a specialisation from the generic term gyr veunt “living cycles”, itself a calque from Scholastic Latin gȳrī vīventēs, both of which are attested from a few decades earlier. The noun gyr “orbit, cycle” is borrowed from Latin gȳrus “circle, cycle, orbit, ring”, from Greek γῦρος (gûros) “ring”. The adjective cottidian “daily” is a Middle Borlish borrowing of Latin cotīdiānus “everyday, quotidian, ordinary”—see the inherited word cojan “ordinary, boring, unsurprising”.
 
     Ig crevoscr a my gyr cottidian enter foutuð.
 
@@ -6722,7 +6704,7 @@ spornar /spɔrˈnar/ [spʊːˈnɐː] to reject, avoid, spurn, abhor; (slang) to 
 
 deð apar /ˈdɛθ aˈpar/ [ˈde.ðɐˌpɐː] come on!, let's go!, please!; an expression of encouragement, an attempt to persuade someone to go along with what you want
 
-< attested since the Middle Borlish period, when it was straightforwardly the imperative of dar apar “to hand over, let go, release; to acquiesce”, literally “to give through”. The verb dar is directly from Latin dō “I give, offer”, while apar is an adverbial derivation from the preposition par < Latin per “through, by, during”. The verb had become obsolote outside this expression by the early nineteenth century, supplanted by expanded use of verbs like laiscar “to let go, drop, loosen”.
+< attested since the Middle Borlish period, when it was straightforwardly the imperative of dar apar “to hand over, let go, release; to acquiesce”, literally “to give through”. The verb dar is directly from Latin dō “I give, offer”, while apar is an adverbial derivation from the preposition par < Latin per “through, by, during”. The verb had become obsolete outside this expression by the early nineteenth century, supplanted by expanded use of verbs like laiscar “to let go, drop, loosen”.
 
     Deð apar e tu broucara my grand-aldr accarnt!
 
@@ -6821,7 +6803,7 @@ sboc /sbɔk/ [zbɔk] smirk, insincere smile, smug expression
 
 also sboccar /sboˈkar/ [zbʊˈkɐː] to smirk, smile insincerely, be smug
 
-< the verb is original, dating back to the ninth centry in Old Borlish isboccar [is.bokˈkar] “to scoff at, mock, deride”, one of the few examples of the intensive/pejorative is-…-ar verbal derivation that survives into modern use (another is slançar “to rush, speed, hurry”). The prefix is- is from Latin ex- “out, away, throughout, thoroughly”. The core noun boc “mouth” comes with little change from Vulgar Latin bucca “mouth” < “jawbone, cheek”, of Gaulish origin. The deverbal noun sboc is attested from the thirteenth century.
+< the verb is original, dating back to the ninth century in Old Borlish isboccar [is.bokˈkar] “to scoff at, mock, deride”, one of the few examples of the intensive/pejorative is-…-ar verbal derivation that survives into modern use (another is slançar “to rush, speed, hurry”). The prefix is- is from Latin ex- “out, away, throughout, thoroughly”. The core noun boc “mouth” comes with little change from Vulgar Latin bucca “mouth” < “jawbone, cheek”, of Gaulish origin. The deverbal noun sboc is attested from the thirteenth century.
 
     L'instroyour au un sboc y fascandessem.
 
@@ -6871,7 +6853,7 @@ vatr /ˈva.tr̩/ [ˈva.tɐ] (in geometry) sine, the ratio of the opposite side t
 
 Etymology: adapted from Medieval/early Scholastic Latin vatrus “sine” (also attested are alvatrō, vater, etc.), itself loaned via Cordovan mathematical texts from Arabic وَتَر <watar> “(bow)string, sinew; chord of a circle, sine of an angle”. This is ultimately a calque of Sanscrit ज्या <jiā> “bowstring, sine”; the polysemy arises by picturing an arc of a circle with the chord drawn as a bow with bowstring.
 
-[See also arrum /aˈrɪm/ [ɐˈʀɪm] cosine (of an angle). The word vatr is conventionally abbreviated to vat, as in “π/4 · vat = 1″.]
+[See also arrum /aˈrɪm/ [ɐˈʀɪm] cosine (of an angle). The word vatr is conventionally abbreviated to vat, as in “π/4 · vat = 1”.]
 
     L'oc delt trey mil annað eld surcas enombr a issent de vatr.
 
@@ -7185,7 +7167,7 @@ kevlar /keˈvlar/ [kɪˈvlɐː] robbery, burglary, theft, the act of acquiring p
 
 Also romanç kevlar | heist story, tale in which a heist is central to the plot, especially considered as a subgenre of masquira novels and films
 
-Etymology: disputed. The noun first definite attestation in writing is in the 1793 work An Enumeration of Thieves' Cant (originally in Boral as Enombr a Vanagl Saccacer), describing the slang of the Damvath underworld. Originally referring to any robbery, the narrower sense has been strengthened by its association to fiction; the twentieth century saw kevlar borrowed into many languages to refer to the genre of stories—see English kevler romance, for example.
+Etymology: disputed. The noun's first definite attestation in writing is in the 1793 work An Enumeration of Thieves' Cant (originally in Boral as Enombr a Vanagl Saccacer), describing the slang of the Damvath underworld. Originally referring to any robbery, the narrower sense has been strengthened by its association to fiction; the twentieth century saw kevlar borrowed into many languages to refer to the genre of stories—see English kevler romance, for example.
 
 Possible antedatings to Pentrose/Axbane slang have led some to conjecture a connection to a Welsh *cafelat "act of obtaining", although the phonetic implausibility (the Welsh would have penultimate stress) and the utter lack of outside evidence for this derivative of verb cafel "to get, be given" tally against it. Furthermore, if the intriguing reference to vol quȝralle "quiral (?) theft" in a fourteenth-century record of Jeluðrou court proceedings is an ancestor, the period (before substantial Welsh immigration to the cities of southern Borland) and the location (a minor northern town) rule this theory out definitively.
 
@@ -7411,7 +7393,7 @@ Marin put his hand on top of Vanna's, spreading his slim fingers over the harden
 
 brogmoð /brɔjˈmɔθ/ [bʀʊjˈmɔθ] mead, alcoholic beverage made from fermented honey and spices
 
-Etymology: attested from the late ninth century in northern Old Borlish bromiod et al. "bragget, mixture of mead and malt ale". The second half of the name is clearly a borrowing from Old Norrish mjóðr "mead", while the first suggests a Latin *brocis (malt?). This could come from Gaulish bracis "malt" or perhaps a Borland Celtic *brax (?); either way it is almost cerainly of Celtic origin. The semantic shift to meaning just "mead" is hard to date, but is complete no later than the fifteenth century.
+Etymology: attested from the late ninth century in northern Old Borlish bromiod et al. "bragget, mixture of mead and malt ale". The second half of the name is clearly a borrowing from Old Norrish mjóðr "mead", while the first suggests a Latin *brocis (malt?). This could come from Gaulish bracis "malt" or perhaps a Borland Celtic *brax (?); either way it is almost certainly of Celtic origin. The semantic shift to meaning just "mead" is hard to date, but is complete no later than the fifteenth century.
 
 Nos sereu tout brogmoð beint e tort dell'ivan pascent.
 /nɔz seˈraw tut brɔjˈmɔθ bint e tɔrt ˌde.liˈvan ˈpa.xɛnt/
@@ -7858,7 +7840,7 @@ What follows is an enumeration of the "also-rans", primarily all the vocab I cre
 
 - naf /naf/ [naf] nave, main body of a church building; from Latin navis, perhaps with some Old French influence.
 
-- lausc /lox/ [lox] (dated) see!, I told you so!, interjection expression vindication or relief; partly from some phrases containing l'au "had it", but the origin of the coda -sc is unclear.
+- lausc /lox/ [lox] (dated) see!, I told you so!, interjection expressing vindication or relief; partly from some phrases containing l'au "had it", but the origin of the coda -sc is unclear.
 
 - crougl /krujl/ [ˈkʀu.jl] knuckle, crook, joints of the fingers or toes or any features of a similar shape; presumably from Old English cnucel "knuckle" but only attested from the fourteenth century.
 
@@ -7878,7 +7860,7 @@ What follows is an enumeration of the "also-rans", primarily all the vocab I cre
 
 - amaçgat /ˌa.matsˈgat/ [ˌa.mɐsˈgat] nursery, a room or area in a household or an external business set apart for the care of children; via Mostara or other Spanish amazgato "nursery, flowerbed, place for growing plants", from Andalus Arabic اَلْمَسْقَى‎ <al-másqa> "seedbed".
 
-- trencsachet /ˌtrɛnk.saˈkɛt/ [ˌtʀɛŋk.sæˈkɛt] pickpocket, cutpurse, petty thief, one whose employs sleight of hand to steal from people's pockets; univerbation of trenc sachet "slices pockets".
+- trencsachet /ˌtrɛnk.saˈkɛt/ [ˌtʀɛŋk.sæˈkɛt] pickpocket, cutpurse, petty thief, one who employs sleight of hand to steal from people's pockets; univerbation of trenc sachet "slices pockets".
 
 - varmar /varˈmar/ [vɐːˈmɐː] to wriggle, squirm, to twist one's body with short writhing movements; verbal derivation from varm < Latin vermis "worm".
 
@@ -7892,7 +7874,7 @@ What follows is an enumeration of the "also-rans", primarily all the vocab I cre
 
 - trelamn /treˈla.mn̩/ [tʀɪˈla.mɐn] triangle, polygon with three sides; from Old Borlish tre lamne < Latin tres laminæ "three blades" (the meaning of the noun shifting to "edge" by the Old Borlish period).
 
-- acquïr /ˌa.kwajˈɪr/ [ˌa.kwɐˈjɪː] to acquiesce, assent, consent, to be satisfied without oppositon; reborrowing from Latin acquiēscō "I rest".
+- acquïr /ˌa.kwajˈɪr/ [ˌa.kwɐˈjɪː] to acquiesce, assent, consent, to be satisfied without opposition; reborrowing from Latin acquiēscō "I rest".
 
 ---
 
@@ -8024,7 +8006,7 @@ fleus /flawz/
 - (slang) money, cash, when acquired illegally or dishonestly
 - (child talk) teddy, stuffed animal
 
-Etymology: the cloth sense is original, descending from Old Borlish fleos et al. "fleece, wool pile", a borrowing from Old English flēos "fleece". Usage for velvet in particular seen from the fourteenth century, and extension to any luxurious texile or texture from the sixteenth.
+Etymology: the cloth sense is original, descending from Old Borlish fleos et al. "fleece, wool pile", a borrowing from Old English flēos "fleece". Usage for velvet in particular seen from the fourteenth century, and extension to any luxurious textile or texture from the sixteenth.
 
 The liqueur is a genericisation, originally used for the Fleus d'Arcabil mixer first manufactured in the early 19th century, which has entered common use in various languages. The criminal usage is roughly contemporaneous, apparently from Cappatian naval cant. The twentieth-century sense of "stuffed animal" is likely a loan translation from New Provincial vellut, which acquired that meaning some decades earlier.
 
@@ -8059,7 +8041,7 @@ stancour /stanˈkur/ [stɐŋˈkʊː]
 - tinker, repairman, person (usually itinerant) who mends household objects and appliances;
 - meddler, gossip, busybody, matchmaker, one who interferes in something not of their concern
 
-Etymology: from Old Borlish istancre "whitesmith", later remodelled by analogy with the agentive -our ending (from Latin -ātōrem). This in turn is presumably—given the Gambrig chronicle's attestion of istincere "tinsmith"—a partial loan translation from Old English tincere which has the same sense, modified to conform to existing istan "tin" < Latin stannum "tin".
+Etymology: from Old Borlish istancre "whitesmith", later remodelled by analogy with the agentive -our ending (from Latin -ātōrem). This in turn is presumably—given the Gambrig chronicle's attestation of istincere "tinsmith"—a partial loan translation from Old English tincere which has the same sense, modified to conform to existing istan "tin" < Latin stannum "tin".
 
 The extension to generic "repairman" and eventually "meddler" is ill-attested in the literature but likely around (especially in Damvath and its environs) by the seventeenth century, given the role of the recurring character Olaur in Kisneð's satirical plays.
 
@@ -8386,7 +8368,7 @@ nacleu /naˈklaw/
 - uphill, downhill, in a direction along a slope or incline;
 - off course, in an unintended or unfavourable direction
 
-Etymology: first seen in Old Borlish n(e) acliv /n aˈklɪw/ "uphill", an adverb formed by the fusion of preposition ne "in" with acliv < Latin acclīvis "sloped, rising, steep". To explain the early broadening also to "downhill, sloped downward", some have suggested influnce from a word *decliv < dēclīvis "sloping downward", but this is not attested in Old Borlish text.
+Etymology: first seen in Old Borlish n(e) acliv /n aˈklɪw/ "uphill", an adverb formed by the fusion of preposition ne "in" with acliv < Latin acclīvis "sloped, rising, steep". To explain the early broadening also to "downhill, sloped downward", some have suggested influence from a word *decliv < dēclīvis "sloping downward", but this is not attested in Old Borlish text.
 
 In the Middle Borlish period the word quickly gains traction as an adjective (the metaphorical extensions to "awry, off course" occurring in both parts of speech simultaneously). As a noun it only overtakes now-obsolete appent "slope" < appendr "to lean, tilt" in the seventeenth century.
 
@@ -8407,7 +8389,7 @@ voncir /vɔnˈtsɪr/ [vʊnˈtsɪː]
 
 Etymology: the word appears in various forms in Old Borlish—voncer, vounceir "beeswax", among others—and while the second syllable descends unproblematically from Latin cēra "wax, beeswax, honeycomb", the first syllable is of unclear etymology. 
 
-Most accepted (though rather ad-hoc) is the theory that the first syllable derives from Old Engish bēon "bees", possibly influenced in its first consonant by Old Borlish aveȝle "bee" < Latin apicula "little bee". Less likely is compounding with a hypothetical Old Borlish word *awon /awˈvɔn/ "beehive", which could descend regularly from a Latin *alvō, alvōnis, an unattested declension variant of alvus/alveus "hollow, cavity, beehive".
+Most accepted (though rather ad-hoc) is the theory that the first syllable derives from Old English bēon "bees", possibly influenced in its first consonant by Old Borlish aveȝle "bee" < Latin apicula "little bee". Less likely is compounding with a hypothetical Old Borlish word *awon /awˈvɔn/ "beehive", which could descend regularly from a Latin *alvō, alvōnis, an unattested declension variant of alvus/alveus "hollow, cavity, beehive".
 
 L'ec bojay ne voncir acataust vos ou?
 /lɛk boˈʒe ne vɔnˈtsɪr ˌa.kaˈtost vɔz u/
@@ -8496,7 +8478,7 @@ vorpal /vɔrˈpal/ [vʊːˈpal]
 - (of lodgings) cramped, not spacious, uncomfortably restricted in size or space
 - pixellated, blocky, of disappointingly low resolution
 
-Etymology: originally in the culinary sense, a borrowing in the late eighteenth century from Normal vourpel "diced", itself from Saxon wurpel "die, cube". This is a native word descending from Classical German vurpilas "die" (compare Bavarn würfil with the same meaning).
+Etymology: originally in the culinary sense, a borrowing in the late eighteenth century from Norman vourpel "diced", itself from Saxon wurpel "die, cube". This is a native word descending from Classical German vurpilas "die" (compare Bavarn würfil with the same meaning).
 
 To refer to housing it is attested since the nineteenth century, at around the same time as the use for imagery—in that sense, it is an 1821 calque from Provincial icon dau "die image" used to criticise the newly unveiled Steeplepost Tapestry in Ambrosia.
 
@@ -8784,7 +8766,7 @@ gam sgarant /gam sgaˈrant/ [ˌgan.zgɐˈʀan(t)]
 - wanderlust, itchy feet, a strong impulse or longing to travel;
 - malaise, a generalised sense of dissatisfaction with one's current circumstances
 
-Etymology: the phrase literally means "legs wandering" and is attested from the eighteenth century. The noun gam descends from Late Latin gamba, which itself is from Ancient Greek κάμπη (kámpē)  "turn, bend".
+Etymology: the phrase literally means "legs wandering" and is attested from the eighteenth century. The noun gam descends from Late Latin gamba, which itself is from Ancient Greek κάμπη (kámpē) "turn, bend".
 
 The verb sgarar "to wander, get lost" comes from Old Borlish isgarar "to lead astray", a borrowing from Old French esgarer in the same sense. This is a derivation of garer "to place, position" which is from Frankish warón "to guard, keep watch".
 
@@ -8847,7 +8829,7 @@ scompigl /xɔmˈpajl/ [xʊmˈpa.jl]
 
 also scompiglar /ˌxɔm.pajˈlar/ [ˈxɔm.pɐjˈlɐː] to disrupt, to thow into chaos
 
-Etymology:  Borrowed in both noun and verb forms from Italian scompiglio, scompigliare "(to cause a) mess" in the Middle Borlish period. The Italian is a derivation of pigliare "to grab", which descends from Latin pilō  "to pull out hair, to plunder"—whence also Boral piglar "to loot,  pillage" (which may have influenced the modern meaning).
+Etymology:  Borrowed in both noun and verb forms from Italian scompiglio, scompigliare "(to cause a) mess" in the Middle Borlish period. The Italian is a derivation of pigliare "to grab", which descends from Latin pilō "to pull out hair, to plunder"—whence also Boral piglar "to loot, pillage" (which may have influenced the modern meaning).
 
     Alcun hom sceu y scompigl redugr ny vesteul.
     /alˈkɪn ɔm xaw i xɔmˈpajl reˈdaj.r̩ ni veˈstawl/
@@ -8942,7 +8924,7 @@ moðnaut /mɔðˈnot/ [mʊðˈnot]
 - sailor, seaman, mariner, person in the business of navigating ships or a member of the crew of such;
 - fellow, chap, man, a male person often held in some regard by the speaker
 
-Etymology: from Middle Borlish moðnaut "sailor", of uncertain origin. Most likely, although somewhat phonetically implausible, is that is descends from Middle Dutch matenout "bunkmate" < mate "mat, hammock" and henout "companion" (whence also Middle French matelot "sailor" and thus Kentish mattlet "(lower) seaman, below-decks shipworker".
+Etymology: from Middle Borlish moðnaut "sailor", of uncertain origin. Most likely, although somewhat phonetically implausible, is that it descends from Middle Dutch matenout "bunkmate" < mate "mat, hammock" and henout "companion" (whence also Middle French matelot "sailor" and thus Kentish mattlet "(lower) seaman, below-decks shipworker").
 
 Alternatively, an earlier origin in the (probably Horther) Old Norrish compound møtu-nautr "food companion" has been proposed; some also claim that this is the original etymon later influenced in meaning by the Middle Dutch above. Despite superficial similarity, certainly unrelated to Latin nauta or Greek ναύτης <naútes> "sailor".
 
@@ -9300,7 +9282,7 @@ lovastr /loˈvastr̩/ [lʊˈvas.tɐ]
 - chatty, gossipy, prone to friendly informal conversation;
 - nosy, prying, snoopy, offensively curious or inquisitive
 
-Etymology: from Old Borlish lo(ȝ)vaçtre "talkative, forthcoming" (also loȝvastre following the syncretism of Latinate adverbial ending -aciter with pejorative -aster), from Latin loquāciter "in a talkative manner". Deletion of yogh in the first syllable is seen also in sevir "to follow" < Vulgar Latin sequīre; the behaviour of medial -qu- is somewhat inconsistent and may by conditioned by the surrounding vowels. Development of the more negative senses of the word occurs in the early Modern Borlish period.
+Etymology: from Old Borlish lo(ȝ)vaçtre "talkative, forthcoming" (also loȝvastre following the syncretism of Latinate adverbial ending -aciter with pejorative -aster), from Latin loquāciter "in a talkative manner". Deletion of yogh in the first syllable is seen also in sevir "to follow" < Vulgar Latin sequīre; the behaviour of medial -qu- is somewhat inconsistent and may be conditioned by the surrounding vowels. Development of the more negative senses of the word occurs in the early Modern Borlish period.
 
 Tan lovastr es ty sour por toð gent sauraun den oy.
 /tan loˈvastr‿ɛz ti sur pɔr tɔθ ʒɛnt soˈron dɛn ɔj/
@@ -9331,7 +9313,7 @@ jubon /ʒiˈbɔn/
 - doublet; close-fitting jacket without sleeves (especially in more recent use);
 - wrapper, wrapping; the material in which something is wrapped to protect it from the elements
 
-Etymology: from fifteenth century jubon "doublet", borrowed via Vascon from synonymoys Mostara (al)juba, itself adapted from Arabic جُبَّة "jubbah, long garment". Variously in and out of fashion across Europe and her diasporas since the Revitalist period; notably absent for almost a century from the advent of Straightforward Fashion during the Long Peace. Extension to other wrappings and packaging is seen from the eighteenth century.
+Etymology: from fifteenth century jubon "doublet", borrowed via Vascon from synonymous Mostara (al)juba, itself adapted from Arabic جُبَّة "jubbah, long garment". Variously in and out of fashion across Europe and her diasporas since the Revitalist period; notably absent for almost a century from the advent of Straightforward Fashion during the Long Peace. Extension to other wrappings and packaging is seen from the eighteenth century.
 
 Jo sente magn voluð ne jubon de cogr.
 /ʒo sɛnˈte mɛjn voˈlɪθ ne ʒiˈbɔn de kɔjr̩/
@@ -9594,7 +9576,7 @@ farrago /ˌfa.raˈgo/ [ˌfa.ʀɐˈgo]
 - hash, chopped food (usually meat and potatoes) mixed together;
 - jumble, hodgepodge, miscellany, a collection of various things or people
 
-Etymology: borrowed in the seventeenth century from Latin farrago "fodder for animals, mishmash", likely via somewhat-earlier use in Italian cuisine. Used metaphorically from the very beginning, retained from its use in the way in Latin.
+Etymology: borrowed in the seventeenth century from Latin farrago "fodder for animals, mishmash", likely via somewhat-earlier use in Italian cuisine. Used metaphorically from the very beginning, retained from its use in this way in Latin.
 
 J'ay un desc farrago nos cogt.
 /ʒe ɪn dɛx ˌfa.raˈgo nɔz kɔjt/
@@ -9628,7 +9610,7 @@ xiphar /ksiˈfar/ [ksɪˈfɐː]
 - sellsword, freelance, a mercenary of the medieval period and especially such a person from the Masreck [the Levant]
 - henchman, lackey, loyal subordinate usually working for someone with criminal  or otherwise-ill intent
 
-Etymology: via Italian from late medieval Greek ξιφάρα <xiphára> "longsword, scimitar", an augmentative of ξῐ́φος <xíphos> "sword". Used metonymically in the second sense since the early nineteenth century in selfconscious reference to a fictionalised medieval period.
+Etymology: via Italian from late medieval Greek ξιφάρα <xiphára> "longsword, scimitar", an augmentative of ξῐ́φος <xíphos> "sword". Used metonymically in the second sense since the early nineteenth century in self-conscious reference to a fictionalised medieval period.
 
 Jo vos lau ag treu dell'eç xiphar.
 /ʒo vɔz lo ɛj traw dɛˈlɛts ksiˈfar/
@@ -9699,7 +9681,7 @@ y jainç tauger /i ʒents toˈgɛr/ [ɪˈʝens tʊˈgɛː]
 
 Etymology: Literally meaning "the upstairs tactic", the phrase is attested from the late nineteenth century during the Good Game period whose politics were reflected in the popular literature.
 
-The noun jainç "tactic, move (in a game), attempt" is an Old Borlish nominalisation from verb jair "to cast, throw (as of a die)", from synonymous Latin iaciō (or perhaps directly from a Latin noun iaciēntia "an instance of casting". The adjective tauger "upstairs, (by extension) more general" is a Middle Borlish adjectival derivation from noun taug /tog/ "floor, storey, level, layer", a borrowing via Barcelon from Arabic طَبَقَة <ṭabaqa> "layer, stratum".
+The noun jainç "tactic, move (in a game), attempt" is an Old Borlish nominalisation from verb jair "to cast, throw (as of a die)", from synonymous Latin iaciō (or perhaps directly from a Latin noun iaciēntia "an instance of casting"). The adjective tauger "upstairs, (by extension) more general" is a Middle Borlish adjectival derivation from noun taug /tog/ "floor, storey, level, layer", a borrowing via Barcelon from Arabic طَبَقَة <ṭabaqa> "layer, stratum".
 
 Des sovaugr mesveu jo y jainç tauger.
 /dɛz soˈvojr  mɛzˈvaw ʒo i ʒents togɛr/
@@ -10217,7 +10199,7 @@ cossy sceint /koˈsi xint/ [kʊˈsi çint]
 
 Etymology: literally "there being thus"; the adverb cossy "thus, in that way" comes from Old Borlish cossi, traditionally identified with Italian cosí as deriving from Vulgar Latin eccum sīc "this thus" but in fact likely from *causa sīc "the thing thus".
 
-The word sceint is the present participle of sceir "for there to be", used in existential constructions. This verb descends from early Old Borlish sier "to stay, be be present" (among other attested forms), from Latin sedeō "I sit, stay".
+The word sceint is the present participle of sceir "for there to be", used in existential constructions. This verb descends from early Old Borlish sier "to stay, be present" (among other attested forms), from Latin sedeō "I sit, stay".
 
 Y scavour cossy sceint poð noc hand dar all'hom poið.
 /i xaˈvur koˈsi xint pɔθ nɔk hand dar aˈlɔm pɔjθ/
@@ -10845,7 +10827,7 @@ daugnam /dogˈnam/
 
 Etymology: borrowed in the late nineteenth century from Markland English daugnam /ˈdəwg.nəm/ "contemptible man, idiot"; the word's etymology often mistakenly linked to Sarzan Dawkinholm (whose surname was pronounced the same), long-serving and much-lambasted Outland Minister in Markland at the time.
 
-In fact, the surname and the word both descend from variously-spelt epithets for illegimate offspring in the royal houses of medieval Albion. These are Anglicisations of the Norman daucun houme "from nobody"—compare modern Boral alcun hom /ˌa.gɪˈnɔm/ "nobody".
+In fact, the surname and the word both descend from variously-spelt epithets for illegitimate offspring in the royal houses of medieval Albion. These are Anglicisations of the Norman daucun houme "from nobody"—compare modern Boral alcun hom /ˌa.gɪˈnɔm/ "nobody".
 
 Ty fraðr es untal daugnam incaint sceir sy lucr volar.
 /ti ˈfra.ðr̩ ɛz ɪnˈtal dogˈnam ɪnˈkent xir si ˈli.kr̩ voˈlar/
@@ -11134,7 +11116,7 @@ oblimanç /ˌo.bliˈmants/ [ˌo.blɪˈmans]
 - desire, craving, longing, strong attraction towards something or the condition of wanting something deeply;
 - passion, enthusiasm, zeal, fervour, a powerful emotion or excitement in the pursuit of some end goal;
 
-Etymology: nominal derviation from oblimar "to desire, crave", from synonymous Medieval Latin oblīmō (or directly from a Latin noun oblīmantia, though there is no record of this derivation in Latin until the fifteenth century). This verb is formed from the intensive prefix ob- and the verb līmō "I am eager for, I lust after".
+Etymology: nominal derivation from oblimar "to desire, crave", from synonymous Medieval Latin oblīmō (or directly from a Latin noun oblīmantia, though there is no record of this derivation in Latin until the fifteenth century). This verb is formed from the intensive prefix ob- and the verb līmō "I am eager for, I lust after".
 
 In turn, līmō and the related noun līmus reflect a relatinisation of Old Borlish lim "lust" (now archaic outside the expression lim aïr "be eager"), which must be a descendant of synonymous Latin libīdō (accusative libīdinem; compare the outcome of Latin -tūdinem as -tum in e.g. soltum "solitude", presumably via an intermediary -tūmine).
 
@@ -11310,7 +11292,7 @@ dagaðy /ˌda.gaˈði/
 - here and there, intermittently, in or at various places or times;
 - sporadically, seldom, not often in space or time
 
-Etymology: early Middle Borlish univerbation of adverbial phrase d'ac að ii "from here to there" (compare dagormay "from now on" < d'ac or may "from here now [and] more]").
+Etymology: early Middle Borlish univerbation of adverbial phrase d'ac að ii "from here to there" (compare dagormay "from now on" < d'ac or may "from here now [and] more").
 
 Dagaðy floriscen zillapr ny lag.
 /ˌda.gaˈði ˌflo.riˈxɛn zɪˈla.pr̩ ni lɛj/
@@ -11584,7 +11566,7 @@ seucq /sawk/
 - legacy, aftereffects, impact, the consequences of a person's life and the ways in which they have changed the world;
 - (in particular) descendants, progeny, one's children and their children etc. as opposed to one's forebears
 
-Etymology: from Old Borlish seucque, siuke "track, path", from Borland Latin silqua, sēlqua "track, trail (of an animal)". Thought to reflect a Borland Kelt word *seilquar, from earlier *sleiquro (in which case cognate with Welsh łwybr "path").  Extended in sense to metaphorical "things left behind one" at least by the fifteeneth century but probably earlier.
+Etymology: from Old Borlish seucque, siuke "track, path", from Borland Latin silqua, sēlqua "track, trail (of an animal)". Thought to reflect a Borland Kelt word *seilquar, from earlier *sleiquro (in which case cognate with Welsh łwybr "path"). Extended in sense to metaphorical "things left behind one" at least by the fifteenth century but probably earlier.
 
 Nos trovaum un seucq forgað de laprot.
 /nɔz troˈvom ɪn sawk fɔrˈgaθ de laˈprɔt/
@@ -11603,7 +11585,7 @@ svattour /svaˈtur/ [zvɐˈtʊː]
 
 also svattar /svaˈtar/ [zvɐˈtɐː] to scout, investigate, act as an early warning
 
-Etymology: agent noun and verb from Middle Borlish svat, svet "reconnaisance, scouting" (now obsolete), from synonymous early Saxon sweat /zvɛːt/. The word was borrowed in the thirteenth century, during the various conflicts subsequent to the German Secession. Extension from military contexts is attested in the eighteenth century, with its use by the svattour pavar private detectives of Damvath.
+Etymology: agent noun and verb from Middle Borlish svat, svet "reconnaissance, scouting" (now obsolete), from synonymous early Saxon sweat /zvɛːt/. The word was borrowed in the thirteenth century, during the various conflicts subsequent to the German Secession. Extension from military contexts is attested in the eighteenth century, with its use by the svattour pavar private detectives of Damvath.
 
 Nos nolau hur dar for an svattour noscon confiabr.
 /nɔz noˈlo hɪr dar fɔr an svaˈtur noˈxɔn kɔnˈfja.br̩/
@@ -12478,7 +12460,7 @@ bro /bro/ [bʀo]
 
 Etymology: often conflated with synonymous Willem broe or Merch brow /bru/ (both clippings of words for "brother") and likely influenced in usage by these, but thought to be otherwise unrelated. In the Middle Borlish period we primarily see the spelling brau "hero, worthy man", suggesting a connection to braf "brave, heroic" from Italian via French.
 
-Early and uncertain attestions of a word ?prau "poss. fighter, warrior" constitute an alternative etymology; this word may reflect the Latin adjective pravus "perverse, vicious", although the semantic connection is tenuous.
+Early and uncertain attestations of a word ?prau "poss. fighter, warrior" constitute an alternative etymology; this word may reflect the Latin adjective pravus "perverse, vicious", although the semantic connection is tenuous.
 
 Nos aum issaur magn je ados, bro!
 /nɔz om ɪˈsor mɛjn ʒe aˈdɔz | bro/
@@ -12898,7 +12880,7 @@ epu /eˈpi/ [ɪˈpi]
 
 Etymology: modern borrowing from French épu "express, direct, unhindered, available, at hand", first seen in Boral in the names of imported shopfronts such as Panier, whose Panier Épu establishments were much smaller but offered better deals than the main line.
 
-Cognate with Boral speut "free, unfettered, clear", the word épu reflects Old French espeü, past participle of moribund verb espeïr "to free, untangle, prepare". from Latin expediō "I remove the shackles of, I carry out, I am profitable".
+Cognate with Boral speut "free, unfettered, clear", the word épu reflects Old French espeü, past participle of moribund verb espeïr "to free, untangle, prepare", from Latin expediō "I remove the shackles of, I carry out, I am profitable".
 
 Jo n'ay scið l'ec scoclet epu plu pascr.
 /ʒo ne xɪθ lɛk xoˈklɛt eˈpi pli ˈpa.xr̩/
@@ -13056,7 +13038,7 @@ aposc /aˈpɔx/ [ɐˈpɔx]
 - henceforth, going forward, in future, from now on, at all times after the present;
 - onward, continually, going on without pause or hesitation;
 
-Etymology: adverbial derivation from preposition posc "after, since" < Late  Latin posque < post quem "after which". This word was originally  restricted to taking complements "after I get back" rather than nominal arguments "after the wedding", for which one would use now-obsolete pos < Latin post "after, behind"; the former had displaced the latter by  the fifteenth century.
+Etymology: adverbial derivation from preposition posc "after, since" < Late Latin posque < post quem "after which". This word was originally restricted to taking complements "after I get back" rather than nominal arguments "after the wedding", for which one would use now-obsolete pos < Latin post "after, behind"; the former had displaced the latter by the fifteenth century.
 
     Y cat venoirn aç seðel aposc.
     /i kat veˈnɔj.rn̩ ats seˈðɛl aˈpɔx/
@@ -13200,7 +13182,7 @@ livað /liˈvaθ/ [lɪˈvaθ]
 - weather-beaten, scuffed, having a damaged or discoloured surface due to exposure to the elements;
 - weary, frustrated, fed up, having one's reserves of patience or contentment entirely exhausted
 
-Etymology: past participle of livar "tan, darken, make leather from rawhide", itself a verbal derivation from noun lif "tan, oak bark or similar compound using in tanning leather". This reflects either an unattested Latinate derivative of līveō "I am bruised" or a Kelt form cognate with Cambrick łiw "dye, paint".
+Etymology: past participle of livar "tan, darken, make leather from rawhide", itself a verbal derivation from noun lif "tan, oak bark or similar compound used in tanning leather". This reflects either an unattested Latinate derivative of līveō "I am bruised" or a Kelt form cognate with Cambrick łiw "dye, paint".
 
 Sco livað den!
 /xo liˈvaθ dɛn/
@@ -13296,7 +13278,7 @@ bos /bɔz/ [bɔz]
 - (specifically) rifle, shotgun, musket, a less portable long-barrelled gun and especially in reference to historical firearms;
 - (by extension) any handheld device which is activated by a trigger and shoots or sprays objects or substances from a tube
 
-Etymology: clipping of armbos, arm bos "boss weapon", folk-etymological borrowing (after arm "weapon") from Dutch armbósz "gun, (originally) crossbow". This is itself adapated from earlier forms such as arbalst under the influence of arm "arm (limb)", and these forms reflect Medieval Latin arbalista "crossbow".
+Etymology: clipping of armbos, arm bos "boss weapon", folk-etymological borrowing (after arm "weapon") from Dutch armbósz "gun, (originally) crossbow". This is itself adapted from earlier forms such as arbalst under the influence of arm "arm (limb)", and these forms reflect Medieval Latin arbalista "crossbow".
 
 Jo montau ag tabr e clignau my bos yert a haut.
 /ʒo mɔnˈto ɛj ˈta.br̩ e klajˈno mi bɔz jɛrt a hot/
@@ -13412,7 +13394,7 @@ Teak panels lined the bedroom.
 - raspberry, the plant Rubus idaeus or the red fruit thereof;
 - purple-red, the colour of the ripe fruit
 
-Etymology; further diminutive of obsolete çarvin, cervin, itself abbreviated from Old Borlish baȝ cervin "raspberry, lit. fawn berry". The Old Borlish cervin "fawn, young deer" is a derivative of çarf "deer", from synonymous cervus in Latin.
+Etymology: further diminutive of obsolete çarvin, cervin, itself abbreviated from Old Borlish baȝ cervin "raspberry, lit. fawn berry". The Old Borlish cervin "fawn, young deer" is a derivative of çarf "deer", from synonymous cervus in Latin.
 
 Mell'acquetta er çarvinot ramenant starc.
 /mɛˌla.kwɛˈta ɛr ˌtsar.viˈnɔt ˌra.meˈnant stark/
@@ -13674,7 +13656,7 @@ cuidar /kajˈdar/ [kɐjˈdɐː]
 - think, believe, suppose, to have an opinion about something;
 - propose, intend, mean, have in mind, to fix one's mind upon something
 
-Etymology: from Old Borlish, borrowed from Old French cuidier "to consider, presume, think", which reflects the synoymous cōgitō in Latin. Displaced always-rare coiðar "to think" from the same source.
+Etymology: from Old Borlish, borrowed from Old French cuidier "to consider, presume, think", which reflects the synonymous cōgitō in Latin. Displaced always-rare coiðar "to think" from the same source.
 
 Yon erað vos cuidant cas quelt?
 /jɔn eˈraθ vɔz kajˈdant kaz kwɛlt/
@@ -13890,7 +13872,7 @@ enonç /eˈnɔnts/ [ɪˈnons]
 - list, enumeration, the compilation of a set of items;
 - order, ordering, a particular arrangement of a given set in sequence
 
-Etymology: deverbal noun from enonçar "enumerate, list, order", orignally "make a report". This descends via Old Borlish from Latin ēnūntiō "I disclose, express, report".
+Etymology: deverbal noun from enonçar "enumerate, list, order", originally "make a report". This descends via Old Borlish from Latin ēnūntiō "I disclose, express, report".
 
 L'oc enonç es abrangent a my nom ou?
 /lɔk eˈnɔnts ɛz ˌa.branˈʒɛnt a mi nɔm u/
@@ -14871,7 +14853,7 @@ stovir /stoˈvɪr/ [stʊˈvɪː]
 - lack, be missing, to (potentially) suffer from not having;
 - be wanted, be desirable, to be desired by someone
 
-Etymology: from Old Borlish istover "be necessary", a verbal derivation of istof "obligaton, necessity, need". This is a univerbation of Latin phrase est opus "there is need". The shift to less urgent wants is relatively recent, occuring over the course of the nineteenth century. Stovir still connotes stronger desire than the alternative construction desirar "to want" (colloquially 'sirar), which sees more use for polite requests.
+Etymology: from Old Borlish istover "be necessary", a verbal derivation of istof "obligaton, necessity, need". This is a univerbation of Latin phrase est opus "there is need". The shift to less urgent wants is relatively recent, occurring over the course of the nineteenth century. Stovir still connotes stronger desire than the alternative construction desirar "to want" (colloquially 'sirar), which sees more use for polite requests.
 
 Me stou fort y lasc laçar cant lo's n'odysse.
 /me stu fɔrt i lax laˈtsar kant lɔz ˌno.diˈse/
@@ -15156,7 +15138,7 @@ sdroy /sdrɔj/ [zdʀɔj]
 - freight, cargo, goods or items in transport;
 - depot, warehouse, building in which goods are stored in the course of transporting them
 
-Etymology: first attested in the late medieval period as isdroȝ "freight, goods in transport over water; (especially) goods in the maritime trade mesh of the Stadbund [a group of cities in northern Germany and the surrounding regions]", borrowed from synoymous zdruog in contemporary Saxon. This is likely from Polish zdroi "(water) spring, small stream; origin, source, place to find something", though this word's sense development appears to be due to Saxon influence.
+Etymology: first attested in the late medieval period as isdroȝ "freight, goods in transport over water; (especially) goods in the maritime trade mesh of the Stadbund [a group of cities in northern Germany and the surrounding regions]", borrowed from synonymous zdruog in contemporary Saxon. This is likely from Polish zdroi "(water) spring, small stream; origin, source, place to find something", though this word's sense development appears to be due to Saxon influence.
 
 Salað y vec ag hal sdroy.
 /saˈlaθ i vɛk ɛj hal sdrɔj/
@@ -15583,7 +15565,7 @@ This white chocolate has too much vanilla.
 caglou irrayar /kɛjˈlu ˌɪ.reˈjar/ [kɪjˈlu ˌɪ.ʀɪˈʝɐː]
 - focus, concentrate, place emphasis, to direct energy or attention to the exclusion of other things;
 
-Etymology: idiom from the nineteenth century, literally "to shine (a) spotlight", transferred from its literal sense in the theatre. The noun caglou "lens, perspective, focus, spotlight; thrust, gist, nub (of an idea)" comes from Norman caillow "small stone, lens", possibly of Kelt origin. The verb irrayar "to shine, radiate, illuminate"  reflects post-Classical Latin irradiō "I light up".
+Etymology: idiom from the nineteenth century, literally "to shine (a) spotlight", transferred from its literal sense in the theatre. The noun caglou "lens, perspective, focus, spotlight; thrust, gist, nub (of an idea)" comes from Norman caillow "small stone, lens", possibly of Kelt origin. The verb irrayar "to shine, radiate, illuminate" reflects post-Classical Latin irradiō "I light up".
 
 Mell'ouvr irray caglou sur ustolment.
 /mɛˈluvr̩ ɪˈre kɛjˈlu sɪr ˌi.stɔlˈmɛnt/
@@ -15747,7 +15729,7 @@ Etymology: disputed. Semantically it should derive from Latin carmen "poem, inca
 
 Reanalysis of the plural carmina as a feminine singular is, however, not out of the question. One might then suppose that dissimilation produced *carmira, but again this is unattested.
 
-The word has seen significant semantic bleaching over time; the sense "poem" is first seen in the fifteen century, the sense "article" in the eighteenth, and the sense "(mesh)post" in the late twentieth.
+The word has seen significant semantic bleaching over time; the sense "poem" is first seen in the fifteenth century, the sense "article" in the eighteenth, and the sense "(mesh)post" in the late twentieth.
 
 Jo componoy l'oc caum por cinq baðr.
 /ʒo ˌkɔm.poˈnɔj lɔk kom pɔr tsɪnk ˈba.ðr̩/
@@ -16379,7 +16361,7 @@ cas sar /kaz sar/ [kɐsˈsɐː]
 - online, available over or accessed via the Internet;
 - cyber-, pertaining to the Internet or to activities conducted on the subject of or via the Internet
 
-Etymology: phrase first attested in the 1980s, from the preposition cas "pertaining to, on the subject of, at the home of, with respect to, when it comes to" (via Old Borlish cas from Latin casa "house") and the noun sar "fishnet, mesh, network" (from the synonmous Vask). The noun sar in this usage ("the Internet") is shortened from the phrase sar pistol "lit. the message mesh", itself translating Roun French mail pistre /maʒ piːtə/ in the same sense. This was first used in 1968 work of fiction Starsail, by Ashford Pasquier.
+Etymology: phrase first attested in the 1980s, from the preposition cas "pertaining to, on the subject of, at the home of, with respect to, when it comes to" (via Old Borlish cas from Latin casa "house") and the noun sar "fishnet, mesh, network" (from the synonymous Vask). The noun sar in this usage ("the Internet") is shortened from the phrase sar pistol "lit. the message mesh", itself translating Roun French mail pistre /maʒ piːtə/ in the same sense. This was first used in 1968 work of fiction Starsail, by Ashford Pasquier.
 
 Nos som gran sviðour a conemir cas sar.
 /nɔz sɔm gran sviˈður a ˌko.neˈmɪr kaz sar/
@@ -16656,7 +16638,7 @@ The balcony in our suite overlooks the beachfront.
 seucq historic /sawk ˌhɪ.stoˈrɪk/ [sawk ˌhɪ.stʊˈʀɪk]
 - posterity, legacy, the status of something from the perspective of future generations
 
-Etymology: collocation first seen in legal use in the eighteenth century, originally referring to certain inherited effects. The adjective historic "historical" is a direct borrowing from Latin historicus, while the noun seucq "footpath, trail, tracks; legacy, progeny" is murkier. It descends from Borland Latin silqua, sēlqua "track (of an animal)", though to be of Kelt origin.
+Etymology: collocation first seen in legal use in the eighteenth century, originally referring to certain inherited effects. The adjective historic "historical" is a direct borrowing from Latin historicus, while the noun seucq "footpath, trail, tracks; legacy, progeny" is murkier. It descends from Borland Latin silqua, sēlqua "track (of an animal)", thought to be of Kelt origin.
 
 Nuvr so jo my seucq historic molinant.
 /ˈnivr̩ so ʒo mi sawk ˌhɪ.stoˈrɪk ˌmo.liˈnant/
@@ -17136,7 +17118,7 @@ annex denover /aˈnɛks ˌde.noˈvɛr/ [ɐˈnɛks ˌde.nʊˈvɛː]
 
 Etymology: idiom attested from the nineteenth century, literally "final-stage addition". The noun annex "supplement, appendix, addition, boost, enhancement, refinement" is a deverbal from verb annexar "to supplement, append, boost, refine", which comes via Scholastic Latin annexō from Classical annexus "attachment".
 
-The adjective denover is a contemporary derivation from denou "conclusion, ending, denouement; the final stage of any process", itself also a deverbal from denovar "untie, unravel; end". This is an Old Borlish derivation from nou "know, tangle", from the synonymous nōdus in Latin.
+The adjective denover is a contemporary derivation from denou "conclusion, ending, denouement; the final stage of any process", itself also a deverbal from denovar "untie, unravel; end". This is an Old Borlish derivation from nou "knot, tangle", from the synonymous nōdus in Latin.
 
 L'oc sorty enter sta tor annex denover.
 /lɔk sɔrˈti ɛnˈtɛr sta tɔr aˈnɛks ˌde.noˈvɛr/
@@ -17840,7 +17822,7 @@ key /ki/ [ki]
 - switch, toggle, button, a physical device that is pressed to (de)activate a mechanism (or a virtual representation of such a device);
 - key, one of several small buttons corresponding to characters on a device for typing text
 
-Etymology: from Old Borlish key, keȝ, caiȝ "toggle, dowel, pin for securing rope or fabric", a dialect form of stanard caiȝle /ke(j)ʎə/ (soon lost). This reflects Vulgar Latin cavicla (cf. French cheville, Venisian caúcia), from Classical Latin clavicula "bolt, bar, small key".
+Etymology: from Old Borlish key, keȝ, caiȝ "toggle, dowel, pin for securing rope or fabric", a dialect form of standard caiȝle /ke(j)ʎə/ (soon lost). This reflects Vulgar Latin cavicla (cf. French cheville, Venisian caúcia), from Classical Latin clavicula "bolt, bar, small key".
 
 Neleð y gran key roug appoyar.
 /neˈlɛθ i gran ki ruj ˌa.pɔˈjar/
@@ -18729,7 +18711,7 @@ hau /ho/ [ho]
 - hi, hey, hello, an informal greeting;
 - hey, oi, a way to get somebody's attention
 
-Etymology: in the first sense, a continuation of Middle Borlish hauð! "hello, good day", literally "health". The word hauð "health", now archaic, was borrowed in the Old Borlish period from synonymous hǣlþ in contemporary English. The form and informality of the greeting have been influenced by the second sense, which is probably of onomatopeic origin.
+Etymology: in the first sense, a continuation of Middle Borlish hauð! "hello, good day", literally "health". The word hauð "health", now archaic, was borrowed in the Old Borlish period from synonymous hǣlþ in contemporary English. The form and informality of the greeting have been influenced by the second sense, which is probably of onomatopoeic origin.
 
 "Hau a toð gent," dis y giðour quaucant.
 /ho a tɔθ ʒɛnt | dɪz i giˈður kwoˈkant/
@@ -19212,7 +19194,7 @@ compleis /kɔmˈpliz/ [kʊmˈpliz]
 - player, contestant, someone involved in a sport or game;
 - participant, someone taking part in any activity
 
-Etymology: Middle Borlish, past participle of now-obsolete compleitr "to involve, to require the participation of" (compare extant se pleitr "to involve onself, participate"). This descends from Latin complector "I encircle, involve, include".
+Etymology: Middle Borlish, past participle of now-obsolete compleitr "to involve, to require the participation of" (compare extant se pleitr "to involve oneself, participate"). This descends from Latin complector "I encircle, involve, include".
 
 Y compleis spartessem courn gaðan tars.
 /i kɔmˈpliz sparˈtɛ.sɛm ku.rn̩ gaˈʒan tarz/
@@ -20202,7 +20184,7 @@ rostr /ˈrɔ.str̩/ [ˈʀɔ.stɐ]
 - nib, the point of a pen or similar tool;
 - tip, any pointed extremity
 
-Etymology: an uncomplicated descendant from Latin rōstrum "bill, beak, snout, muzzle; prow". The latter meanings are thought to derive from the anatomical senses of the Latin word. Extension from boats to other vehicles and then into metaphorical usage occured during the Middle Borlish period.
+Etymology: an uncomplicated descendant from Latin rōstrum "bill, beak, snout, muzzle; prow". The latter meanings are thought to derive from the anatomical senses of the Latin word. Extension from boats to other vehicles and then into metaphorical usage occurred during the Middle Borlish period.
 
 Y rostr a my creðon es coroccað.
 /i ˈrɔ.str̩ a mi kreˈðɔn ɛz ˌko.rɔˈkaθ/
@@ -20313,7 +20295,7 @@ a squid /a skwɪd/ [a skwɪd]
 - on the take, corrupt, bought, bribed, accepting money from illicit sources in exchange for their influence;
 - subverted, in the pocket (of), secretly under someone else's control
 
-Etymology: 19C, analysable as a phrase meaning "at handshake", using the slang term squid "handshake; informal agreement, under-the-table deal". However, it is unclear whether the noun squid is a backformation, as the phrase may have been borrowed wholesale from contemporary Welsh á sguyd "with a (hand)shake", a derivative of verb squid "shake, toss, tremble".
+Etymology: 19C, analysable as a phrase meaning "at handshake", using the slang term squid "handshake; informal agreement, under-the-table deal". However, it is unclear whether the noun squid is a backformation, as the phrase may have been borrowed wholesale from contemporary Welsh á sguyd "with a (hand)shake", a derivative of verb sguyd "shake, toss, tremble".
 
 J'aye spien ig l'oç madarc no fos a squid.
 /ʒɛˈje spjɛn aj lɔts maˈdark no fɔz a skwɪd/
@@ -20390,7 +20372,7 @@ ne fousc /ne fux/ [nɪˈfux]
 - broke, penniless, destitute, having no money;
 - bankrupt, ruined, in a position of not having enough money to pay one's debts
 
-Etymology: nineteenth-century idiom literally meaning "in (a) pit". The noun fousc "pit, hole in the ground; trap, snare, pitfall" descends with meaning pracatically unchanged via Old Borlish fouz /futʃ/ from fovea in Latin. The coventionalised intensifier for this idiom is arð "steep", which has been analogised to other expressions for poverty; cf. povr arð "very poor".
+Etymology: nineteenth-century idiom literally meaning "in (a) pit". The noun fousc "pit, hole in the ground; trap, snare, pitfall" descends with meaning practically unchanged via Old Borlish fouz /futʃ/ from fovea in Latin. The conventionalised intensifier for this idiom is arð "steep", which has been analogised to other expressions for poverty; cf. povr arð "very poor".
 
 Jo luy dau un cromn neðan le surcous ne fousc arð.
 /ʒo laj do ɪn krun neˈðan le sɪrˈkuz ne fux arθ/
@@ -21388,7 +21370,7 @@ liesc bouclant /ljɛx buˈklant/ [ljɛç bʊˈklant]
 - time loop, (in fiction) a period experienced by one or more people repeatedly;
 - (by extension) routine, monotonous or repetitive activity such as errands that are done many times with little variation
 
-Etymology: idiom from the late 19th century, literally "looping duration". The noun liesc "term, period, duration" is a Old Borlish deverbal from lejar "stop moving, crash" (the word originally meaning "endpoint"), from Insular Latin laedicō "I hit, collide". The verb bouclar "loop, curl, go in a circle" derives from Old Borlish boucle "loop, bracelet" (modern boucr), via Old French from Latin buccula "chinstrap".
+Etymology: idiom from the late 19th century, literally "looping duration". The noun liesc "term, period, duration" is an Old Borlish deverbal from lejar "stop moving, crash" (the word originally meaning "endpoint"), from Insular Latin laedicō "I hit, collide". The verb bouclar "loop, curl, go in a circle" derives from Old Borlish boucle "loop, bracelet" (modern boucr), via Old French from Latin buccula "chinstrap".
 
 The phrase was first used in the translation of 1882 work Cludor ncar Vantel "A Postman in Wrexham", which features such a time loop.
 
@@ -22005,7 +21987,7 @@ borjonnar /ˌbɔr.ʒɔˈnar/ [ˌbɔː.ʝʊˈnɐː]
 - impend, forthcome, loom, be imminent, show signs of, to be about to start;
 - bring forward, prepone, expedite, accelerate, to make something happen sooner
 
-Etymology: Middle Borlish verb from borjon "bud; beginning, first sign", cognate with Old French burjon "bud, sprout". This is either from Frankish burio "offshoot, descendant", or from Latin burriō "down, fluff" (or both). Proscribed in the latter senses by stickler, although attestations are widespread from the 19th century.
+Etymology: Middle Borlish verb from borjon "bud; beginning, first sign", cognate with Old French burjon "bud, sprout". This is either from Frankish burio "offshoot, descendant", or from Latin burriō "down, fluff" (or both). Proscribed in the latter senses by sticklers, although attestations are widespread from the 19th century.
 
 Skig aular ag quarf ða cay ploy borjonnant.
 /skai oˈlar ɛj kwarf ða ke plɔi ˌbɔr.ʒɔˈnant/
@@ -22237,7 +22219,7 @@ zovay cavir /zoˈve kaˈvɪr/ [zʊˈve kɐˈvɪː]
 - take a taxi, go via cab, to travel somewhere as a passenger in a taxicab;
 - take the easy way out, follow the path of least resistance, to take a course of action which requires minimal personal effort
 
-Etymology: late ninetenth century, literally "to get (a) taxi". The noun zovay "taxi" is a clipping of earlier carrot zovay "taxi carriage", often mistakenly capitalised to carrot Zovay by analogy with other types of carriage named after places.
+Etymology: late nineteenth century, literally "to get (a) taxi". The noun zovay "taxi" is a clipping of earlier carrot zovay "taxi carriage", often mistakenly capitalised to carrot Zovay by analogy with other types of carriage named after places.
 
 The word was borrowed via French from Furlain slang term zovaie "coach for hire with a taximeter", literally "convenience" (one did not have to pay up front, unlike earlier hired coaches). This is a derivative of verb zovà "be useful, be convenient", from Latin iuvō "I help; I please".
 
@@ -22258,7 +22240,7 @@ n'eç cahut /nɛts kaˈhɪt/ [ˌnɛs.kɐˈhɪt]
 - separately, independently, without any communication or collaboration;
 - estranged, alienated, no longer speaking to one another (especially after a falling out)
 
-Etymology: idiom attested from the eighteenth century, literally meaning "in cabins". The noun cahut "cabin, dorm, sleeping quarters" is a Middle Borlish borrowing, originally in a naval context, from synonyous caihute in Middle Dutch. This is possibly a portmanteau of Old French cabane and hutte, both meaning "hut, shack".
+Etymology: idiom attested from the eighteenth century, literally meaning "in cabins". The noun cahut "cabin, dorm, sleeping quarters" is a Middle Borlish borrowing, originally in a naval context, from synonymous caihute in Middle Dutch. This is possibly a portmanteau of Old French cabane and hutte, both meaning "hut, shack".
 
 The Borlish idiom appears roughly contemporaneously with cognate idioms in other languages, such as Merch's in cahutes "independently".
 
@@ -22501,7 +22483,7 @@ beuscr /bauxr̩/ [ˈbau.xɐ]
 - bro, dude, guy, an ironic term of approbation for a male friend (especially one who has just been particularly cool);
 - (colloq, adv.) very, extremely, particularly, to a surprisingly great extent.
 
-Etymology: somehwat muddled. The -scr ending likely descends from Latin diminutive suffix -usculus, here used in either a belittling or euphemistic sense. The rest is thought to reflect Latin bēlua "wild animal, beast", although the development of the /l/ is irregular.
+Etymology: somewhat muddled. The -scr ending likely descends from Latin diminutive suffix -usculus, here used in either a belittling or euphemistic sense. The rest is thought to reflect Latin bēlua "wild animal, beast", although the development of the /l/ is irregular.
 
 In ironic usage it is attested from the early twentieth century; as a generic intensifier somewhat later. The derived comparative beuscerrem "to an even greater extent" is seen only very occasionally as a one-off neologism.
 
@@ -22700,7 +22682,7 @@ cavir yert /kaˈvɪr jɛrt/ [kɐˈvɪː ʝɛːt]
 - turn on, switch on, activate, start, boot up, to begin operating;
 - (of a business) open, to start serving customers
 
-Etymology: early Modern Borlish idiom literally meaning "to get awake". The verb cavir "get" is a direct descendant of capiō "take, pick, recieve", used in the sense "become" since the Middle Borlish period. The adjective yert "awake, alert; (of a business) open" descends via Old Borlish yerte "standing, upright, vertical" and synonymous ērctus in Vulgar Latin from Classical ērēctus "raised, built, erected". Extended from people to machinery and thence to businesses by the nineteenth century.
+Etymology: early Modern Borlish idiom literally meaning "to get awake". The verb cavir "get" is a direct descendant of capiō "take, pick, receive", used in the sense "become" since the Middle Borlish period. The adjective yert "awake, alert; (of a business) open" descends via Old Borlish yerte "standing, upright, vertical" and synonymous ērctus in Vulgar Latin from Classical ērēctus "raised, built, erected". Extended from people to machinery and thence to businesses by the nineteenth century.
 
 J'attenoy cos infruniscent tandic y grimmour cave yert.
 /ˌʒa.teˈnɔi kɔz ɪnˌfri.niˈxɛnt tanˈdɪk i grɪˈmur kaˈve jɛrt/
@@ -22983,7 +22965,7 @@ lançbal /ˌlantsˈbal/ [ˌlansˈbal]
 - (loosely, informal) other team sports involving throwing a ball;
 - hot potato, something which gets passed on rapidly due to nobody wanting to deal with it
 
-Etymology: eighteenth-century compound from lançar "to throw" and bal "ball". The verb descends from Late Latin lanceō "I launch, shoot, pierce", a derivative of Classical lancea "javelin, spear". Compare caugtrbal "kickball, football", which dates from roughly the same time as a word but whose rules were standardised several decaded later than lineball. In the last sense the word is attested from the 1950s.
+Etymology: eighteenth-century compound from lançar "to throw" and bal "ball". The verb descends from Late Latin lanceō "I launch, shoot, pierce", a derivative of Classical lancea "javelin, spear". Compare caugtrbal "kickball, football", which dates from roughly the same time as a word but whose rules were standardised several decades later than lineball. In the last sense the word is attested from the 1950s.
 
 Candon y nuverrem es ig Istr Boral vencoy ny torne a lançbal?
 /kanˈdɔn i niˈvɛ.rɛm ɛz ai ɪstr̩ boˈral vɛnˈkɔi ni torˈne a ˌlantsˈbal/
@@ -23101,7 +23083,7 @@ tourm /turm/ [tʊːm]
 - team, group of people playing on the same side of a sport or game;
 - swarm, colony, hive, collective noun for various insects
 
-Etymology: Middle Borlish, via the conflation of contemporary French tourme "troop" and Dutch torem "tower, fort". The former is a borrowing from an Italian descendant of Latin turma "troop, team", while the latter is probably a borrowing from a Romance decendant of Latin turris "tower". As a collective noun it is attested from the sixteenth century for ants and somewhat later for some other animals.
+Etymology: Middle Borlish, via the conflation of contemporary French tourme "troop" and Dutch torem "tower, fort". The former is a borrowing from an Italian descendant of Latin turma "troop, team", while the latter is probably a borrowing from a Romance descendant of Latin turris "tower". As a collective noun it is attested from the sixteenth century for ants and somewhat later for some other animals.
 
 Stoura un tourm ottem all'oc kevlar.
 /stuˈra ɪn turm ˈɔ.tɛm aˈlɔk kɛˈvlar/
@@ -23290,7 +23272,7 @@ euxon /aukˈsɔn/ [ɐukˈsɔn]
 - quartz, an abundant mineral made of crystalline or amorphous silicon dioxide;
 - jargon, technobabble, scientific words or concepts that do not (or appear to not) make any sense
 
-Etymology: compare Scholastic Latin euxō "quartz" and Malchassian Greek εὔξώνας • euxṓnas "quartz", both first attested in the tweflth century. Traditionally connected to early Ancient Greek ἐΰξοος • eúxoos "well-polished" and the verb ξύω • xúō "scrape, polish", though this theory has some diachronic and semantic issues. The adjective is attested in Epic literature but no later, and moreover the root pertains very specifically to wood (being related to ξόανον xóanon "wooden image" and ξύλα • xúla "timber").
+Etymology: compare Scholastic Latin euxō "quartz" and Malchassian Greek εὔξώνας • euxṓnas "quartz", both first attested in the twelfth century. Traditionally connected to early Ancient Greek ἐΰξοος • eúxoos "well-polished" and the verb ξύω • xúō "scrape, polish", though this theory has some diachronic and semantic issues. The adjective is attested in Epic literature but no later, and moreover the root pertains very specifically to wood (being related to ξόανον xóanon "wooden image" and ξύλα • xúla "timber").
 
 More recently it has been suggested that the word was borrowed into Latin (and then Greek) from a vernacular. Multiple early attestations have led scholars to propose that the word might have come from Borlish itself. If so, the most accepted theory is that the word is originally from attested Old English eolh-sond "amber", literally "elk-sand".
 
@@ -24026,7 +24008,7 @@ maugr /ˈmojr̩/ [ˈmo.ʝɐ]
 - outskirts, the region surrounding a built-up area;
 - sidelines, the outside of any activity
 
-Etymology: via Old Borlish marȝr, mauȝr "margin, edge" from Latin margō "border, margin, edge". In the geographical sense originaly referring specifically to the rural areas near to the city of Damvath. The term is seen in the last metaphorical sense from the eighteenth century onward.
+Etymology: via Old Borlish marȝr, mauȝr "margin, edge" from Latin margō "border, margin, edge". In the geographical sense originally referring specifically to the rural areas near to the city of Damvath. The term is seen in the last metaphorical sense from the eighteenth century onward.
 
 Nos som livað d'ableganç vars y maugr.
 /nɔz sɔm liˈvaθ ˌda.bleˈgants varz i ˈmojr̩/
@@ -24589,7 +24571,7 @@ senglottaç /ˌsɛn.glɔˈtats/ [ˌsɛŋ.glʊˈtats]
 - gripe, grievance, cavil, a petty or trivial objection or criticism;
 - any long, drawn-out, high-pitched sound (especially one which is annoying)
 
-Etymology: nineteenth century derivative from senglot or the related verb senglottar "sob, sigh, lament". These descend from Vulgar Latin singluttus "sob, hiccup", a alteration of synoynmous singultus in Classical Latin under the influence of gluttiō "I swallow, gulp". Metaphorical use is attested from the early twentieth century.
+Etymology: nineteenth century derivative from senglot or the related verb senglottar "sob, sigh, lament". These descend from Vulgar Latin singluttus "sob, hiccup", an alteration of synonymous singultus in Classical Latin under the influence of gluttiō "I swallow, gulp". Metaphorical use is attested from the early twentieth century.
 
 Le sta resoluð a casc senglottaç ignorar.
 /le sta ˌre.soˈlɪθ a kax ˌsɛn.glɔˈtats ˌai.noˈrar/
@@ -25079,7 +25061,7 @@ ouger /uˈʒɛr/ [ʊˈʝɛː]
 - emcee, moderator, the person running an event;
 - presenter, anchor, the face of a programme on radio, TV, etc.
 
-Etymology: from Middle Borlish ouger "landlord/lady", altered from louger via rebracketing of the definite article. This is an agent derivative of now-obsolete lousc "shelter; inn", borrowed from Old French loge "shelter; covered walkway, hut, small room", via synoymous laubia in Medieval Latin from the Classical German root laubam "leaf, foliage". The word has been applied also to other host roles since the seventeenth century.
+Etymology: from Middle Borlish ouger "landlord/lady", altered from louger via rebracketing of the definite article. This is an agent derivative of now-obsolete lousc "shelter; inn", borrowed from Old French loge "shelter; covered walkway, hut, small room", via synonymous laubia in Medieval Latin from the Classical German root laubam "leaf, foliage". The word has been applied also to other host roles since the seventeenth century.
 
 Le's un ouger sobottal cay set annað.
 /lɛz ɪn uˈʒɛr ˌso.bɔˈtal ke sɛt aˈnaθ/
@@ -25143,7 +25125,7 @@ dob /dɔb/ [dɔb]
 - byname, nickname, moniker, sobriquet, a familiar form of address for someone or something;
 - handle, username, a string of characters used to identify an account on a digital system
 
-Etymology: originally in the first sense, a deverbal noun from dobar "confer knighthood upon, dub". This is a borrowing of Old French adober "equip, arm; dub", which appers to come from a German root related to Classical German dubilas "peg, dowel". In extended use the word is seen from as early as the fourteenth century; the first attestation of the last sense is from 1964.
+Etymology: originally in the first sense, a deverbal noun from dobar "confer knighthood upon, dub". This is a borrowing of Old French adober "equip, arm; dub", which appears to come from a German root related to Classical German dubilas "peg, dowel". In extended use the word is seen from as early as the fourteenth century; the first attestation of the last sense is from 1964.
 
 Cu vel un nom sceint issarr com dob?
 /ki vɛl ɪn nɔm xint iˈsarr̩ kɔm dɔb/
@@ -25177,7 +25159,7 @@ further excerpts from the Veriloquace Glossary of Alchemy, a reference quire com
 
 calamine /ˈka.lɐ.məin/ [calamine] conventionalised name for the chalk [carbonate] of jast [zinc], a mineral known since antiquity, used in the smelting of brass and the treatment of rashes. 1645 < Scholastic Latin calamīna < sporadic alteration of Classical cadmīa "calamine; slag, dross" < Ancient Greek Κᾰ́δμος • Kắdmos "Cadmus, legendary founder of Thebes".
 
-od configure /ˈɔd ˈkɔn.fɪˌgjəuə/ [diastereoisomer] one of two or more configures [stereoisomers] of a substance which cannot be superimposed upon each other or upon each other's mirror images. Contrast with a mirrored pair of even configures [enantiomers]. 1922, compound of od "unpaired, indivisible by two" and configure "shape, arrangement". The first < Early Merch odde < Old Norrish [Norrish] oddi "third; odd" < oddr "sharp point; triangle" < Classical German usdas "sharp point; position". The second < Scholastic Latin cōnfigūra "moulding, shape" < Classical cōnfigūrō "I mould" < figūrō "I form, shape" < figūra "shape, form".
+od configure /ˈɔd ˈkɔn.fɪˌgjəuə/ [diastereoisomer] one of two or more configures [stereoisomers] of a substance which cannot be superimposed upon each other or upon each other's mirror images. Contrast with a mirrored pair of even configures [enantiomers]. 1922, compound of od "unpaired, indivisible by two" and configure "shape, arrangement". The first < Early Merch odde < Old Norrish [Norse] oddi "third; odd" < oddr "sharp point; triangle" < Classical German usdas "sharp point; position". The second < Scholastic Latin cōnfigūra "moulding, shape" < Classical cōnfigūrō "I mould" < figūrō "I form, shape" < figūra "shape, form".
 
 palaquate /ˈpa.lɐˌkwɛːt/ [oxalic acid] the simplest twice-acid oil [dicarboxylic acid], containing only two atoms of coke [carbon] and being a colourless and crystalline substance found in plants. 1834 < Scholastic Latin palaquātum < Sanscrit पालक्यावत् • pālaciāvat or its Gurjat [Gujarati] reflex પાલકવાડો • pālacvād̦o "characterised by spinach" < Gurjat પાલક • pālac "spinach" < Sanscrit पालक्या • pālaciā "beet, leafy vegetable". The substance was first extracted from the leaves of spinach during the Long Peace period.
 
@@ -25526,7 +25508,7 @@ She seems worth the benefit of the doubt.
 
 171.5: Novomundane Landfall
 
-The Novomundane Landfall (Borlish Abanc Novomondan) occurred in 1471 N, when a ship that was part of a New Navarre Enterprise fishing expedition in the North Atlantic sighted and made landfall on the island of Brasil [Newfoundland]. It marks the start of prolonged contact between the Vetomund [Afroeurasia] and the Novomund [Americas] (notwithstanding evidence of sporadic Norrish [Norrish] contact with the region), and the first century following the Landfall is known to historians as the Intertwining Century.
+The Novomundane Landfall (Borlish Abanc Novomondan) occurred in 1471 N, when a ship that was part of a New Navarre Enterprise fishing expedition in the North Atlantic sighted and made landfall on the island of Brasil [Newfoundland]. It marks the start of prolonged contact between the Vetomund [Afroeurasia] and the Novomund [Americas] (notwithstanding evidence of sporadic Norrish [Norse] contact with the region), and the first century following the Landfall is known to historians as the Intertwining Century.
 
 The terms Novomund and Mendeva [North America] date to this voyage; a surviving map from the Landfall voyage itself is marked terrae mendevalensis, after the Vask [Basque] mendeval "west".
 
@@ -25579,7 +25561,7 @@ incombir /ˌɪn.kɔmˈbɪr/ [ˌɪŋ.kʊmˈbɪː]
 - press, overlay, to put pressure upon from above;
 - loom, tower, to stand tall nearby (usually in a threatening manner)
 
-Etymology: originally in the first senses, a Middle Borlish borrowing from Latin incumbō "I lie upon, I recline". The physical senses are attested later and may be based on the Latin (or may show influence from related descombr "go to bed, lie down to sleep).
+Etymology: originally in the first senses, a Middle Borlish borrowing from Latin incumbō "I lie upon, I recline". The physical senses are attested later and may be based on the Latin (or may show influence from related descombr "go to bed, lie down to sleep").
 
 T'incombisce te leyar tostessem.
 /tɪnˌkɔm.biˈxe te liˈjar tɔˈstɛ.sɛm/
@@ -26038,7 +26020,7 @@ gevrment /ˌgɛvr̩ˈmɛnt/ [ˌgɛ.vɐˈmɛnt]
 - nitty-gritty, nuts and bolts, the (possibly figurative) inner workings of any object or concept;
 - minutiae, intricacies, the (often trivial) tiny or precise details of a situation
 
-Etymology: derivation with the gestalt suffix -ment < Latin -mentum from the noun gevr "electrical wire". This is a borrowing via synomous guèvre in Parisian from Welsh guivr "wire". In turn this appears to have been borrowed from Old English wīr "metal thread", likely influenced in form by guevr "amber" due to the latter's electrical properties. In metaphorical use the term is seen from the mid-twentieth century.
+Etymology: derivation with the gestalt suffix -ment < Latin -mentum from the noun gevr "electrical wire". This is a borrowing via synonymous guèvre in Parisian from Welsh guivr "wire". In turn this appears to have been borrowed from Old English wīr "metal thread", likely influenced in form by guevr "amber" due to the latter's electrical properties. In metaphorical use the term is seen from the mid-twentieth century.
 
 Din noc divertið par gevrment.
 /dɪn nɔk ˌdi.vɛrˈtɪθ par ˌgɛvr̩ˈmɛnt/
@@ -26268,7 +26250,7 @@ martelment /ˌmar.tɛlˈmɛnt/ [ˌmɐː.tɪlˈmɛnt]
 - thud, thump, whack, knock, the sound made by a blunt collision;
 - emphasis, accent, stress, focus, drawing attention to something particular
 
-Etymology: noun derivation from martellar "hammer, pound; emphasise, accentuate", which itself comes from noun martel "hammer". This descends from Late Latin martellus "hammer", a variant diminutive of synoymous marculus in Classical Latin. This term developed its metaphorical senses in tandem with the verb, during the late Middle Borlish period.
+Etymology: noun derivation from martellar "hammer, pound; emphasise, accentuate", which itself comes from noun martel "hammer". This descends from Late Latin martellus "hammer", a variant diminutive of synonymous marculus in Classical Latin. This term developed its metaphorical senses in tandem with the verb, during the late Middle Borlish period.
 
 J'ama y martelment sur huyaç nell'oraçon.
 /ʒaˈma i ˌmar.tɛlˈmɛnt sɪr haˈjats nɛˌlo.raˈtsɔn/
@@ -27065,7 +27047,7 @@ feurðon /faurˈðɔn/ [ˌfa.wɐˈðɔn]
 - rood, vergée, a traditional unit of land area equal to one quarter of an acre;
 - decare, a modern metric unit of land area defined as ten thousand square feet
 
-Etymology: originally in the first sense, part of the traditional system of area measures used on Borland along with the acr "acre" (also called the jur in the east). The word reflects Old Borlish feorðon, forðin "rood", from Old English féorðing or Old Norrish [Norrish] fiórðungr "quarter, fourth part". The word was redefined in the nineteenth century with the adoption of dime [metric] units, being the numerically closest measure available (compare the Turk دونوم • dönüm or the Nivoner [Japanese] たんぶ • tambu, units which were similarly adjusted to this new dime measure).
+Etymology: originally in the first sense, part of the traditional system of area measures used on Borland along with the acr "acre" (also called the jur in the east). The word reflects Old Borlish feorðon, forðin "rood", from Old English féorðing or Old Norrish [Norse] fiórðungr "quarter, fourth part". The word was redefined in the nineteenth century with the adoption of dime [metric] units, being the numerically closest measure available (compare the Turk دونوم • dönüm or the Nivoner [Japanese] たんぶ • tambu, units which were similarly adjusted to this new dime measure).
 
 Y majon terraun set nell'oc feurðon.
 /i maˈʒɔn tɛˈron sɛt nɛˈlɔk faurˈðɔn/
@@ -27082,7 +27064,7 @@ yauvnar /jovˈnar/ [ʝʊvˈnɐː/
 - tamp down, flatten, to hit or push against from above to make smooth or flat;
 - unruffle, smooth out, to remove the bumpiness from by e.g. stretching out;
 
-Etymology: originally in the latter senses, descendant of Old Borlish iawnar "to smooth, even, flatten". This is a borrowing from Old Norrish [Norrish] jafna "to make even", a verbal derivative of jafn "even; equal, same". Specialisation to the act of tapping the flat of one's hand against something is seen from the fifteenth century.
+Etymology: originally in the latter senses, descendant of Old Borlish iawnar "to smooth, even, flatten". This is a borrowing from Old Norrish [Norse] jafna "to make even", a verbal derivative of jafn "even; equal, same". Specialisation to the act of tapping the flat of one's hand against something is seen from the fifteenth century.
 
 Le s'yauvnau y cavel sborreyað cos van.
 /le sjovˈno i kaˈvɛl ˌsbɔ.riˈjaθ kɔz van/
@@ -27314,7 +27296,7 @@ barrougl /baˈrujl/ [bɐˈʀʊjl]
 - trolley, cart, a conveyance for carrying groceries or other items around a shop;
 - buggy, pram, stroller, a small carriage in which an infant or toddler sits or lies and is pushed around
 
-Etymology: via Old Borlish beroȝl "handcart, trolley" from synonymous birocla in Vulgar Latin. This reflects birotula, a diminutive from late Latin birota "two-wheeled cart" which comes from bi- "double" and rota "wheel". Compare Tuscan baroccio and Old French beroue, brouette, both meaning "cart". The term was likely influenced by the unrelated Old English bearwe "basket, handcart". In more general use the term is comparatively recent, only seen from the late ninteenth century.
+Etymology: via Old Borlish beroȝl "handcart, trolley" from synonymous birocla in Vulgar Latin. This reflects birotula, a diminutive from late Latin birota "two-wheeled cart" which comes from bi- "double" and rota "wheel". Compare Tuscan baroccio and Old French beroue, brouette, both meaning "cart". The term was likely influenced by the unrelated Old English bearwe "basket, handcart". In more general use the term is comparatively recent, only seen from the late nineteenth century.
 
 Le sta quemant com babe ne barrougl.
 /le sta kweˈmant kɔm baˈbe ne baˈrujl/
@@ -27331,12 +27313,12 @@ He was as snug as a bug in a rug.
 - to place underneath something else;
 - ram, shove, to drive with some force;
 - compact, compress, to cause to be in a more convenient shape or configuration;
-- (reflexive) fold up, curl up, to bend onself and hold onto one's legs; 
+- (reflexive) fold up, curl up, to bend oneself and hold onto one's legs; 
 - (reflexive) fit, be neat, to be suited to taking up some particular space
 
 Etymology: disputed. The word is often presumed to be a metathetic reflex of Old Borlish (a)ieðar [(a)dʒiˈðar] "ram, drive, push forward". This descends from Latin arietō "strike, batter", a verbal derivative from ariēs "ram; battering ram". However, this verb is last attested over two centuries before the first evidence of ðejar in the Middle Borlish period.
 
-The alternative with the most backing is that the word reflects Latin adiciō "I throw at; I attach, augment", which has semantic and phonetic plausibility, although no intermediate forms are in evidence. Other suggestions, like a first-conjugation variant of Latin adigō "I drive, hurl, compel" or a Norrish [Norrish] verb like þjá "force" or þeisa "thrust, rush", have rarely been credited.
+The alternative with the most backing is that the word reflects Latin adiciō "I throw at; I attach, augment", which has semantic and phonetic plausibility, although no intermediate forms are in evidence. Other suggestions, like a first-conjugation variant of Latin adigō "I drive, hurl, compel" or a Norrish [Norse] verb like þjá "force" or þeisa "thrust, rush", have rarely been credited.
 
 Jo ðejau y pie neðan y port se closisceus.
 /ʒo ðeˈʒo i pje neˈðan i pɔrt se ˌklo.ziˈxauz/
@@ -27867,7 +27849,7 @@ sdroyet /sdrɔˈjɛt/ [zdʀʊˈʝɛt]
 - (archaic, historical) étui, toolbox, a miniature (often ornamental) case for holding small items like needles or other utilitarian things;
 - drive, card, a device for storing digital data;
 
-Etymology: diminutive of noun sdroy "depot, warehouse, stockpile", first attested in Middle Borlish isdroȝ "freight, goods transported by water". This was borrowed via synoymous zdruog in contemporary Saxon, likely from Polish zdroi "spring, small stream; origin, source". The historical and modern senses are presumed to be independent derivations; the latter first appears over a century after the former became practically obsolete.
+Etymology: diminutive of noun sdroy "depot, warehouse, stockpile", first attested in Middle Borlish isdroȝ "freight, goods transported by water". This was borrowed via synonymous zdruog in contemporary Saxon, likely from Polish zdroi "spring, small stream; origin, source". The historical and modern senses are presumed to be independent derivations; the latter first appears over a century after the former became practically obsolete.
 
 L'a echo vardið ny sdroyet por reðrtien.
 /la eˈko varˈdɪθ ni sdrɔˈjɛt pɔr ˌrɛð.r̩ˈtjɛn/
@@ -28507,7 +28489,7 @@ tannir /taˈnɪr/ [tɐˈnɪː]
 - set, fix, mordant, to make (e.g. dye) fast or permanent;
 - vulcanise, to treat (rubber) with sulfur to make it harder and more durable
 
-Etymology: Middle Borlish, verbal derviation from the noun tan "oak bark" (from which tannic acid is obtained). This is a borrowing from synonymous tan in Old French, ultimately from Gaulish tannos "green oak". Extension to various other procedure for making materials harder or more durable is seen through the early modern period and into the twentieth century.
+Etymology: Middle Borlish, verbal derivation from the noun tan "oak bark" (from which tannic acid is obtained). This is a borrowing from synonymous tan in Old French, ultimately from Gaulish tannos "green oak". Extension to various other procedure for making materials harder or more durable is seen through the early modern period and into the twentieth century.
 
 Gent tanniscen gles par mejan d'yedic.
 /ʒɛnt ˌta.niˈxɛn glɛz par meˈʒan djeˈdɪk/
@@ -28846,7 +28828,7 @@ uscar /iˈxar/ [ɪˈxɐː]
 - point, face, orient, to cause to be turned in given direction;
 - (computing) set, assign, to give a particular value
 
-Etymology: early modern Borlish, a backformation from earlier uscer "doorman, porter". This is a borrowinng of Kentish usher "doorman", via synonymous ussier in Old French and ultimately ōstiārius in Latin. This etymon is an agentive formation from ōstium "door". The word was first used for changing the orientation of inanimate objects in the 19th century, and in the computing sense in theoretical work during the 1910s.
+Etymology: early modern Borlish, a backformation from earlier uscer "doorman, porter". This is a borrowing of Kentish usher "doorman", via synonymous ussier in Old French and ultimately ōstiārius in Latin. This etymon is an agentive formation from ōstium "door". The word was first used for changing the orientation of inanimate objects in the 19th century, and in the computing sense in theoretical work during the 1910s.
 
 Vos ignoist y mojol uscar ag contað de settoç.
 /vɔz ajˈnɔjst i moˈʒɔl iˈxar ɛj kɔnˈtaθ de sɛˈtɔts/
@@ -28864,7 +28846,7 @@ dos /dɔz/ [dɔz]
 - exercise, drill, an activity done as practice or training;
 - set, a fixed number of repetitions of a particular exercise performed as a unit
 
-Etymology: originally in the first sense, a semi-learned borrowing from Late Latin dosis "dose", itself from Greek δόσις • dósis "gift, portion; dose". The word's extension to other measured quantities is seen in the Middle Borlish period. The latter senses originate in the military slang of the late nineteeth century, spreading into civilian use amid body-building fads during the twentieth.
+Etymology: originally in the first sense, a semi-learned borrowing from Late Latin dosis "dose", itself from Greek δόσις • dósis "gift, portion; dose". The word's extension to other measured quantities is seen in the Middle Borlish period. The latter senses originate in the military slang of the late nineteenth century, spreading into civilian use amid body-building fads during the twentieth.
 
 Jo save noc ou poðir un dos may de gouth complir.
 /ʒo saˈve nɔk u poˈðir ɪn dɔz me de guθ kɔmˈplɪr/
@@ -29036,7 +29018,7 @@ vry /vri/ [vʀi]
 - power, influence, the ability to effect one's will or to have people consider one an authority;
 - kudos, acclaim, accolades, praise, credit for one's achievements
 
-Etymology: nineteenth-century borrowing from a lenited form of Welsh bri "prestige, honour". This descends from pre-Classical Kelt brīgos "importance, weight", though to be cognate with Latin gravis "heavy". Originally a somewhat déclassé slang term, the word had passed into the ordinary register by the mid-twentieth century. A brief period of use as a approbatory interjection was over outside ironic mimicry by the 1980s.
+Etymology: nineteenth-century borrowing from a lenited form of Welsh bri "prestige, honour". This descends from pre-Classical Kelt brīgos "importance, weight", thought to be cognate with Latin gravis "heavy". Originally a somewhat déclassé slang term, the word had passed into the ordinary register by the mid-twentieth century. A brief period of use as a approbatory interjection was over outside ironic mimicry by the 1980s.
 
 Un Honour de Hatfell gajannar gal vry moulous.
 /ɪn oˈnur de hatˈfɛl ˌga.ʒaˈnar gal vri muˈluz/
@@ -29213,7 +29195,7 @@ barricheyar /ˌba.riˈkjar/ [ˌba.ʀɪˈkjɐː]
 - galvanise, energise, thrill, excite, to render delighted or eagerly anticipatory;
 - shock, zap, to cause electricity to pass through (as to cause pain or death)
 
-Etymology: nineteenth century, verbal derivative with the causative suffix -eyar < Latin -idiō, -izō "I make _" from adjective barric "electric" (formerly also a noun, now displaced by astraphor "electricity", from Greek). This in turn entered Borlish during the previous century, originating in Arabic رْق • barq "lightning". In metaphorical or emotional use the word is attested almost at once.
+Etymology: nineteenth century, verbal derivative with the causative suffix -eyar < Latin -idiō, -izō "I make _" from adjective barric "electric" (formerly also a noun, now displaced by astraphor "electricity", from Greek). This in turn entered Borlish during the previous century, originating in Arabic بَرْق • barq "lightning". In metaphorical or emotional use the word is attested almost at once.
 
 Y visn brasser ag port me barricheyau y man.
 /i ˈvɪz.n̩ braˈsɛr ɛj pɔrt me ˌba.riˈkjo i man/
@@ -29754,7 +29736,7 @@ lon mensc /lɔn ˈmɛnx/ [lɔm ˈmɛŋx]
 - without a reference, without a character, not being entitled to an employer's testimony when applying to a new job;
 - (by extension) cold turkey, abruptly and without consideration for comfort
 
-Etymology: originally in legal expressions such as destourm lon mensc "dishonourable discharge", the phrase literally means "without honour". The preposition lon "without" reflects Latin longē "far away"; the archaic noun mensc "honour; mercy; courtesy; decorum" was borrowed in the Old Borlish period from Old Norrish mennska "humanity". Extension to non-miltary and non-employment contexts occurred in the mid-twentieth century.
+Etymology: originally in legal expressions such as destourm lon mensc "dishonourable discharge", the phrase literally means "without honour". The preposition lon "without" reflects Latin longē "far away"; the archaic noun mensc "honour; mercy; courtesy; decorum" was borrowed in the Old Borlish period from Old Norrish mennska "humanity". Extension to non-military and non-employment contexts occurred in the mid-twentieth century.
 
 La's attenent a caffay salir lon mensc.
 /laz ˌa.teˈnɛnt a kaˈfe saˈlɪr lɔn mɛnx/
@@ -29964,7 +29946,7 @@ The word stobor first referred to sprites in the folklore of Awry [~Hungary] and
 
 Peoples the world over have imagined that the images they create taking on a life of their own. Some of the oldest civilisations created figurines like the Egyptian voshapty [ushabti] or the warriors of Lleswan [Terracotta Army] to act as attendants or guardians in the afterlife. Other peoples have associated intangible spirits with physical representations, like the minx [nkisi] of middle Africa or the assistants of Hephaestus.
 
-The carved wooden figures erected at Norrish [Norrish] sacred sites were understood not merely as representations of the gods but as temporary residences: the…
+The carved wooden figures erected at Norrish [Norse] sacred sites were understood not merely as representations of the gods but as temporary residences: the…
 
 ##
 
@@ -29996,7 +29978,7 @@ madrugoir /ˌma.driˈgɔir/ [ˌma.dʀɪˈgɔjɐ]
 - nightlife, clubland, the collection of venues open at night in a given location or the mass of people who frequent them;
 - night out, bender, an (especially raucous) instance of going to a nightclub
 
-Etymology: early 20C, place derivation from verb madrugar "to stay up late at night, (strictly) to pull an all-nighter". This was borrowed from Portingale madrugar, the root also of that language's madrugada "the small hours, the period between midnight and dawn". These descend metathetically via Old Portingale  madurgar "to rise early" from Vulgar Larin mātūricō "I hurry, make haste; (literally) I ripen", itself a derivative of mātūrus "ripe". Seen in extended use from the 1940s.
+Etymology: early 20C, place derivation from verb madrugar "to stay up late at night, (strictly) to pull an all-nighter". This was borrowed from Portingale madrugar, the root also of that language's madrugada "the small hours, the period between midnight and dawn". These descend metathetically via Old Portingale madurgar "to rise early" from Vulgar Larin mātūricō "I hurry, make haste; (literally) I ripen", itself a derivative of mātūrus "ripe". Seen in extended use from the 1940s.
 
 Val la jolley ag madrugoir.
 /val la ʒɔˈli ɛj ˌma.driˈgɔir/
@@ -30548,7 +30530,7 @@ bel declar /bɛl dɛˈklar/ [bɛl dɪˈklɐː]
 - words of wisdom, adage, proverb, saying, maxim, a statement or instruction that has obtained credit through long use;
 - cliché, chestnut, saw, platitude, a well-worn story or phrase whose original impact has been dulled through overuse
 
-Etymology: early modern idiom, literally "beautiful claim". The phrase was potentially influenced by earlier parol de beldomn "gentlewomen's words". Negative or derisory usagee is attested from the nineteenth century. The noun declar is a deverbal from declarar "claim", borrowed from Latin dēclārō "I announce, reveal, prove".
+Etymology: early modern idiom, literally "beautiful claim". The phrase was potentially influenced by earlier parol de beldomn "gentlewomen's words". Negative or derisory usage is attested from the nineteenth century. The noun declar is a deverbal from declarar "claim", borrowed from Latin dēclārō "I announce, reveal, prove".
 
 Orruð y reverend parol for ne bel declar.
 /ɔˈrɪθ i ˌre.veˈrɛnd paˈrɔl fɔr ne bɛl dɛˈklar/
@@ -31436,7 +31418,7 @@ souðurr /suˈðɪr.r̩/ [sʊˈðɪ.ʀɐ]
 - oppress, stifle, to trap heat or humidity to an uncomfortable extent;
 - to secretly undermine the effectiveness of an organisation or undertaking
 
-Etymology: Middle Borlish derivation of ðurr "kindle, set fire to" with the prefix sou "under". The root descends from Vulgar Latin adūrō "I singe, scorch", itself a prefixed extension of ūrō "I burn", while the prefix descends from Latin preposition sub "under". The sense appearing to have spread from firewood via compost to disease by the eighteenth century, while the weather sense is attested earlier from the sixteenth century. Use in espionage appears in the 1940s as a calque of Welsh marwlosca "I smoulder; I act as a double-agent" in spycraft fiction.
+Etymology: Middle Borlish derivation of ðurr "kindle, set fire to" with the prefix sou "under". The root descends from Vulgar Latin adūrō "I singe, scorch", itself a prefixed extension of ūrō "I burn", while the prefix descends from Latin preposition sub "under". The sense appears to have spread from firewood via compost to disease by the eighteenth century, while the weather sense is attested earlier from the sixteenth century. Use in espionage appears in the 1940s as a calque of Welsh marwlosca "I smoulder; I act as a double-agent" in spycraft fiction.
 
 Nos erau astr mirant cant y banfoy souðure.
 /nɔz eˈro ˈastr̩ miˈrant kant i banˈfɔi ˌsu.ðiˈre/
@@ -31558,7 +31540,7 @@ nosthybrist /ˌnɔ.sθiˈbrɪst/ [ˌnɔ.sθɪˈbʀɪst]
 - homer, partisan, (of a team supporter) blind to any fault of the local side;
 - traditionalist, regressive, in favour of a return to a notional version of the past
 
-Etymology: eighteenth-century derviation from nosthybr "chauvinism, bias towards familiar or local things". This is from Scholastic Latin nosthybris, from Greek νόστος • (nóstos) "return, arrival; homecoming" and ύβρις • (hýbris) "pride, insolence". Briefly in positive use, the term was quickly adopted as a term of disdain and by the late nineteenth century could be used to attack almost any ideology with any principles at all.
+Etymology: eighteenth-century derivation from nosthybr "chauvinism, bias towards familiar or local things". This is from Scholastic Latin nosthybris, from Greek νόστος • (nóstos) "return, arrival; homecoming" and ύβρις • (hýbris) "pride, insolence". Briefly in positive use, the term was quickly adopted as a term of disdain and by the late nineteenth century could be used to attack almost any ideology with any principles at all.
 
 Nos moliscau a y bau nosthybrist noc scoutar.
 /nɔz ˌmo.liˈxau a i bo ˌnɔ.sθi bʀɪst nɔk xuˈtar/
@@ -31630,7 +31612,7 @@ cochiglot /ˌko.kaiˈlɔt/ [ˌko.kɐiˈlɔt]
 - ampersand, a ligature of <et> representing the word "and";
 - codpiece, cup, box, a rigid protective garment covering the penis and testicles
 
-Etymology: Middle Borlish, diminutive of cochigl "shell; spiral", from Late Latin cocchilia "shell", a combination of Classical conchȳlium "shellfish" and coccum "scarlet berry, insect". In the first sense it displaced part of the sematic space of limaç "slug, (obsolete or dialect0 snail", which reflects synonymous līmāx in Latin. Metaphorical use for slow people is seen from the seventeenth century; the latter senses are presumed to be independent extensions of the notion of a "small spiral" and "small shell", respectively.
+Etymology: Middle Borlish, diminutive of cochigl "shell; spiral", from Late Latin cocchilia "shell", a combination of Classical conchȳlium "shellfish" and coccum "scarlet berry, insect". In the first sense it displaced part of the semantic space of limaç "slug, (obsolete or dialect) snail", which reflects synonymous līmāx in Latin. Metaphorical use for slow people is seen from the seventeenth century; the latter senses are presumed to be independent extensions of the notion of a "small spiral" and "small shell", respectively.
 
 Skig star tal cochiglot neðan nos traiscneu!
 /skai star tal ˌko.kaiˈlɔt neˈðan nɔz trexˈnau/
@@ -31954,7 +31936,7 @@ vason /vaˈzɔn/ [vɐˈzɔn]
 - sward, green, lawn, the grassy surface of open ground;
 - pitch, the field of play (especially in lineball)
 
-Etymology: directly from Old Borlish vason "turf", borrowed from synoymous wason in Old French or directly from its Old Dutch source; either way from Classical German vasō "meadow, field". Later semantic developments appear to parallel and postdate those in Norman French, including (by the nineteenth century) its use in sports.
+Etymology: directly from Old Borlish vason "turf", borrowed from synonymous wason in Old French or directly from its Old Dutch source; either way from Classical German vasō "meadow, field". Later semantic developments appear to parallel and postdate those in Norman French, including (by the nineteenth century) its use in sports.
 
 Sy fraðr voun y tapeç sur y vason despondr con y trenchet.
 /si ˈfraðr̩ vun i taˈpɛts sɪr i vaˈzɔn dɛˈspɔndr̩ kɔn i trɛnˈkɛt/
@@ -32059,7 +32041,7 @@ issaughar /ˌɪ.soˈjar/ [ˌɪ.sʊˈʝɐː]
 - irrigate, flood, to let water cover or suffuse land;
 - leach, wash out, to drain something of its substance
 
-Etymology: from Old Borlish issauȝar "drain, let water out of", via a synoymous exaquō "I drain" in Vulgar Latin from the Classical root noun aqua "water". Cognate with Tuscan sciacquare "rinse", whence the modern borrowing sciacquato "watercolour".
+Etymology: from Old Borlish issauȝar "drain, let water out of", via a synonymous exaquō "I drain" in Vulgar Latin from the Classical root noun aqua "water". Cognate with Tuscan sciacquare "rinse", whence the modern borrowing sciacquato "watercolour".
 
 Soul issaugheð y paðel; despardað noc y savon.
 /sul ˌɪ.soˈjɛθ i paˈðɛl | ˌdɛ.sparˈdaθ nɔk i saˈvɔn/
@@ -32151,7 +32133,7 @@ laçogl /laˈtsɔjl/ [lɐˈtsɔil]
 - ostentatious, flashy, dressed so as to be noticed;
 - conspicuous, made deliberately to draw attention
 
-Etymology: early modern Borlish, an exocentric compound of laçar "catch" and ogl "eye". The verb laçar was borrowed in the Old Borlish period from Old English læċċan "grab, seize, apprehend", while the noun ogl descends directly from synoymous oculus in Latin. In practice the term usually has derisive connotations of either classlessness or deceit.
+Etymology: early modern Borlish, an exocentric compound of laçar "catch" and ogl "eye". The verb laçar was borrowed in the Old Borlish period from Old English læċċan "grab, seize, apprehend", while the noun ogl descends directly from synonymous oculus in Latin. In practice the term usually has derisive connotations of either classlessness or deceit.
 
 Sy curtel sta d'un roug luiç oðig laçogl.
 /si kɪrˈtɛl sta dɪn ruj laits oˈðaj laˈtsɔjl/
@@ -32236,7 +32218,7 @@ ottonam /ˌɔ.toˈnam/ [ˌɔ.tʊˈnam]
 - brass band, a body of players on such instruments especially of a town or a military;
 - blare, fanfare, a loud brazen burst of sound
 
-Etymology: Middle Borlish, borrowed along with otton "brass" from Tuscan ottoname "brassware" and ottone "brass". This is a rebacketing of earlier lottone, borrowed from Arabic لَاطُون • lāṭūn "copper alloy", itself from a Classical Turk altūn "gold metal" that may be related to contemporary Chinese 銅 • dūng "copper". The musical senses developed through the eighteenth and nineteenth centuries.
+Etymology: Middle Borlish, borrowed along with otton "brass" from Tuscan ottoname "brassware" and ottone "brass". This is a rebracketing of earlier lottone, borrowed from Arabic لَاطُون • lāṭūn "copper alloy", itself from a Classical Turk altūn "gold metal" that may be related to contemporary Chinese 銅 • dūng "copper". The musical senses developed through the eighteenth and nineteenth centuries.
 
 L'ottonam se faun de doncel groun.
 /ˌlɔ.toˈnam se fon de dɔnˈtsɛl grun/
@@ -33440,7 +33422,7 @@ pantachualtað /panˌta.kjalˈtaθ/ [pɐnˌta.kjɐlˈtaθ]
 - (pejorative) one-size-fits-all, panacea-mongering, the pretence that one remedy or rule fits every case;
 - (art, architecture, pejorative) placelessness, the quality of a work that could stand anywhere and belongs nowhere
 
-Etymology: nineteenth century, noun from pantachual "universal, context-independent", a learned coinage from Greek πανταχοῦ • pantakhoû "everywhere", from πᾶς • pâs "all", with the Latinate adjective suffix -al. Both words began in philosophical writing, but they became widely current only in the twentieth century, as neutral alternatives to ubicq and ubicqtað", whose association with the ideology of Ubiquity made them politically loaded. The historiographical sense is from the turn of the twentieth century, and the disparaging senses come from criticism of art and architecture some decades later. It is often paired with its counterpart entauthaltað "localism".
+Etymology: nineteenth century, noun from pantachual "universal, context-independent", a learned coinage from Greek πανταχοῦ • pantakhoû "everywhere", from πᾶς • pâs "all", with the Latinate adjective suffix -al. Both words began in philosophical writing, but they became widely current only in the twentieth century, as neutral alternatives to ubicq and ubicqtað, whose association with the ideology of Ubiquity made them politically loaded. The historiographical sense is from the turn of the twentieth century, and the disparaging senses come from criticism of art and architecture some decades later. It is often paired with its counterpart entauthaltað "localism".
 
 Y novel quarvol fo improbað desig sy pantachualtað.
 /i noˈvɛl kwarˈvɔl fo ˌɪm.proˈbaθ deˈzaj si panˌta.kjalˈtaθ/
@@ -34047,7 +34029,93 @@ There's an eighteen-wheeler wedged under the bridge.
 
 [---]
 
-*conworld althist entry
+Consequences in Portingale
+
+excerpt from Report on the Consequences of Spanish Conduct (1924–1933), published in 1934 by the Drengot Collusion [a federacy in NW Europe]'s newly established Ministry for Consequences, run by Runcibal Sawyer-Boon. This section treats the state breakdown known abroad as the Portingale Anarchy. During the 1961 "Furore" its references to "irregular consular disbursements" were treated as evidence in the case against the Collusion's administration.
+
+…failed on its own commercial and strategic terms.
+
+Background and 1925
+
+Portingale has been a republic since the acrimonious deposition of the monarchy some fifty years ago. Restoration has remained an active cause to this day, with perennial royalist sentiment appearing in the Yansieve chamber. Portingale was a valuable maritime partner to the Collusion (hereafter "we, us, our") as a trans-Vascon counterweight and as a friendly post for monitoring the Morrack [Moroccan] sphere. The comparable power of local notables and fragmented legal codes was a continued challenge to their parliament, which drew its representation partly by lot from local rolls.
+
+Premier Frederico Siqueira's tinplate [left-wing] government, inclined to Ubiquity, attempted to end this fragmentation between 1921 and 1924. An ambitious bill which secularised the law concerning family structure, inheritance, and gender denied the small-church courts their centuries-old jurisdiction. This was soon followed by the abolition of agrarian privileges and ancient charters (known as forais), alongside audits of Drengot port and rail concessions. In sum, Siqueira had united the clergy, the rump monarchists, the landed, and the merchants against his administration.
+
+In 1925, with our banks lending less to Lisbon and Vascony raising border duties, northern councils declared a tax strike on June 24 and seized customs houses. We have obtained confirmation of aid by irregular consular disbursements from Roun. The Yansieve chamber failed to assemble, and Siqueira's assassination on January 14 ended central authority overnight.
+
+Stalemate
+
+We, Vascony and Andalus (which is to say Morrack) alike have been unwilling to risk open invasion, but our inabilities to refrain from patronage have frozen Portingale into an ungoverned and ungovernable patchwork.
+
+The coastal cities and Braga survive on sea trade, local agricultural demesnes and their own or borrowed currencies. The Groin [A Coruña] and Calè [Oporto] depend on our ships, while St. Ives [Setúbal] trades with Andalus. Inland, Braga is held by its archbishop and run by its restored church courts, propped up with Papal coin. In Lisbon, meanwhile, the lack of policing and censorship has left a wretched (or from another view, Arcadian) hub of madrugorial vice and radical printing.
+
+The worst of the collapse has fallen on the midlands between Calè and the Tanga [Tagus]. When unpaid civil registrars fled, small-church courts abruptly reversed Siqueira's social reforms and forais revenged themselves on the undesired elements of their populace. We are aware that the scholars from the Vissew [Viseu] university have relocated south to Lisbon, whose own Faculty continues to receive (variously licit) funding from overseas.
+
+The eastern and northern uplands have attracted less overt militial violence but have been acutely if quietly deprived of essential services, such as of post, schools, hospitals and road repair.
+
+Advice
+
+The previous administration sought a pliant commercial partner on Vascony's flank. It conjured instead the inflammation of Vascon hostility, ruined our own inland markets, and rendered Lisbon a nursery of Ubiquitous polemic. This Ministry recommends…
 
 ##
 
+252.6: Lexember 2026 - 19: yemones "nineteenth hole"
+
+yemones /ˌje.moˈnɛz/ [ˌʝe.mʊˈnɛz]
+- furlane, velvet slipper, a soft-soled slipper with an embroidered velvet upper as those made around Iemone [Gemona] in Furlain [Friuli];
+- (loosely) slipper, house shoe, any similar item of footwear;
+- night in, an idle indoor gathering at which nobody has dressed to go out;
+- staff lounge, common room, crew room, a room where people who are off duty can sit at their ease;
+- clubroom, après-ski, nineteenth hole, the bar or lounge where people gather after a day's outdoor recreation
+
+Etymology: late eighteenth century, from Furlain iemonese "of Iemone". The slippers spread from Furlain during the Long Peace, in the same wave as voinacciale "armourcloth" fashion. A few decades later the word was being used in university slang for an evening one could attend in slippers. It came to mean a staff room in the twentieth century by way of barracks and hospitals. The clubroom sense comes directly from evening huts for Alpine climbers and skiers, and it later spread to clubhouse bars for many other sports.
+
+Compleis cleunfeyan nell'yemones toð y crevoscr.
+/kɔmˈpliz ˌklawn.fiˈjan nɛˌlje.moˈnɛz tɔθ i kreˈvɔ.xr̩/
+[kʊmˈpliz ˌklawnˈfjan nɪˌlje.mʊˈnɛz tɔ.ði kʀɪˈvɔ.xɐ]
+player crowd-ipf.3p in=df=nineteenth.hole all df evening
+Players crowded the nineteenth hole all evening.
+
+##
+
+252.7: Lexember 2026 - 20: arbr de Taxim "twenty questions"
+
+arbr de Taxim /ˈar.br̩ de taˈksɪm/ [ˈɐː.bɐ de tɐˈksɪm]
+- (logic, historical) Porphyrian tree, tree of division, a scholastic diagram that defines a thing by splitting broad categories into contrasting pairs;
+- twenty questions, a parlour game in which players attempt to identify a secret object by asking yes-or-no questions;
+- (mathematics) binary tree, the abstract structure of a rooted graph with child degree at most two;
+- decision tree, troubleshooting chart, binary search, a branching sequence of yes-or-no tests used to isolate a fault, diagnosis or search target;
+- hair-splitting, false dichotomy, a pedantic insistence on the existence of a binary distinction
+
+Etymology: Middle Borlish, a partial calque of Arabic شَجَرَة التَّقْسِيم • shajarat at-taẋím "tree of division" via Scholastic Latin. While arbr "tree" (from Latin arbor) translates shajara, the second noun was left untranslated and mistaken for the name of an Arab logician. The parlour-game sense dates from the eighteenth century. The mathematical sense of a binary tree is late nineteenth-century, from which grew the twentieth-century methodics senses of a decision tree and binary search, while the colloquial sense of a false dichotomy is also twentieth-century.
+
+Nos luïsceum arbr de Taxim ny convey.
+/nɔz ˌlaj.iˈxaum ˈar.br̩ de taˈksɪm ni kɔnˈvi/
+[nɔz ˌlajˈxaum ˈɐː.bɐ de tɐˈksɪm ni kʊɱˈvi]
+1p play-pst.1p tree of Taxim in-df train
+We played twenty questions on the train.
+
+##
+
+253.1: Lexember 2026 - 21: fais anneyour "twenty-one"
+
+fais anneyour /fez aˈnjur/ [fez ɐˈnjʊː]
+- loadline, Plimsoll line, Plimsoll mark, a band painted on a ship's hull marking the deepest draught to which it may be safely loaded;
+- twenty-one, blackjack, pontoon, any of several card games with similar rules in which players attempt to reach but not exceed a target value;
+- safe maximum, rated limit, upper bound, the greatest load that something or someone can sustain without failing;
+- point of no return, Rubicon, critical point, the moment or place in any process beyond which something is irreversible;
+- brinkmanship, pushing one's luck, the tactic or habit of pressing a risk right up to a threshold in the hope of forcing another's hand
+
+Etymology: late seventeenth-century, calque of Willem Dutch verdrinkerstrép "drowner-stripe", the sailors' name for the hull loadlines enforced by the Stadbund merchant guilds and later standardised across the shipyards of the New Urban Mesh. The Borlish phrase combines fais "stripe, band" (via Old French from Latin fascia) with anneyour "drowner", an agent noun from anneyar "drown, overwhelm" (from Vulgar Latin adnecō "I drown"). The card-game sense arose in the eighteenth century among Borlish and Willem sailors. In the nineteenth century the phrase expanded from shipping and workshop engineering to any safe maximum or rated limit, and thence to a point of no return beyond which a process cannot be reversed. The final sense of brinkmanship dates from twentieth-century politics.
+
+Y moðnaut pardeu sy parsou de fais anneyour ag tarn.
+/i mɔðˈnot parˈdau si parˈsu de fez aˈnjur ɛj tarn/
+[i mʊðˈnot pɐːˈdau si pɐːˈsu de fez ɐˈnjʊː‿ʀɛj tɐːn]
+df sailor lose-pst 3s.gn wage from stripe drowner at-df tavern
+The sailor lost his pay playing twenty-one in the pub.
+
+[---]
+
+(translation)
+
+##
