@@ -1,13 +1,15 @@
 % !TEX root = ../b-rg.tex
 \chapter{Verb Tables}\label{app:verb-tables}
 
-This appendix gives the full paradigms of the four model verbs of the regular conjugations (Chapter~\ref{ch:verb-morphology}). Except in the future, the singular has a single form for all three persons, which is shown spanning both singular columns.
+This appendix gives the full paradigms of the four model verbs of the regular conjugations (Chapter~\ref{ch:verb-morphology}), and of the most important irregular verbs. Where the singular has a single form for all three persons, as in every tense of the regular verbs but the future, it is shown spanning both singular columns.
+
+% A paradigm that is not a float and is kept on one page
+\newenvironment{paradigm}{\par\medskip\noindent\begin{minipage}{\textwidth}\centering\small\setlength{\tabcolsep}{3pt}}{\end{minipage}\par\medskip}
 
 \section{Regular verbs}
 
-\begin{table}[ht]
-    \centering\small\setlength{\tabcolsep}{4pt}
-    \begin{tabular}{l l l l l l}
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
         \multicolumn{6}{c}{\bl{cantar} `sing' (\bl{-ar})} \\
         \hline
         \multicolumn{6}{l}{infinitive \bl{cantar}, present participle \bl{cantant}, past participle \bl{cantað}} \\
@@ -23,11 +25,10 @@ This appendix gives the full paradigms of the four model verbs of the regular co
         imperative & \multicolumn{2}{l}{\bl{cant}} & \bl{canteu} & \bl{canteð} & \\
         \hline
     \end{tabular}
-\end{table}
+\end{paradigm}
 
-\begin{table}[ht]
-    \centering\small\setlength{\tabcolsep}{4pt}
-    \begin{tabular}{l l l l l l}
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
         \multicolumn{6}{c}{\bl{ðurr} `burn' (\bl{-r})} \\
         \hline
         \multicolumn{6}{l}{infinitive \bl{ðurr}, present participle \bl{ðurnt}, past participle \bl{ðus}} \\
@@ -43,11 +44,10 @@ This appendix gives the full paradigms of the four model verbs of the regular co
         imperative & \multicolumn{2}{l}{\bl{ður}} & \bl{ðurau} & \bl{ðurað} & \\
         \hline
     \end{tabular}
-\end{table}
+\end{paradigm}
 
-\begin{table}[ht]
-    \centering\small\setlength{\tabcolsep}{4pt}
-    \begin{tabular}{l l l l l l}
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
         \multicolumn{6}{c}{\bl{dormir} `sleep' (\bl{-ir}, type 1)} \\
         \hline
         \multicolumn{6}{l}{infinitive \bl{dormir}, present participle \bl{dorment}, past participle \bl{dormið}} \\
@@ -63,11 +63,10 @@ This appendix gives the full paradigms of the four model verbs of the regular co
         imperative & \multicolumn{2}{l}{\bl{dorm}} & \bl{dormau} & \bl{dormað} & \\
         \hline
     \end{tabular}
-\end{table}
+\end{paradigm}
 
-\begin{table}[ht]
-    \centering\small\setlength{\tabcolsep}{4pt}
-    \begin{tabular}{l l l l l l}
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
         \multicolumn{6}{c}{\bl{finir} `finish' (\bl{-ir}, type 2)} \\
         \hline
         \multicolumn{6}{l}{infinitive \bl{finir}, present participle \bl{finiscent}, past participle \bl{finið}} \\
@@ -83,11 +82,297 @@ This appendix gives the full paradigms of the four model verbs of the regular co
         imperative & \multicolumn{2}{l}{\bl{finisc}} & \bl{finiscau} & \bl{finiscað} & \\
         \hline
     \end{tabular}
-\end{table}
+\end{paradigm}
 
-% --- Planned: irregular verbs ---
-% Full paradigms for star 'be' (es, son ...), er (copula), aïr 'have', eir
-% 'go, have to', fair 'do, make', dar 'give', poðir, valir, stovir, savir,
-% vol-/nol-, and sample verbs showing the regular-class irregularities
-% (-oy past stem: interrompr; i-mutation: tenir, venir, remanir; reduced
-% future: poðir, tenir). Corpus evidence: planning/verb-evidence.md.
+\section{Irregular verbs}\label{sec:irregular-tables}
+The verbs below are irregular in more than one principal part. Their uses are described in Chapter~\ref{ch:copulas}, and the types of irregularity in Section~\ref{sec:verb-irregularities}.
+
+\subsection{Being, having and becoming}
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{star} `be'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{star}, present participle \bl{stant}, past participle \bl{stað}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \bl{so} & \bl{es} & \bl{som} & \bl{soð} & \bl{son} \\
+        imperfect & \multicolumn{2}{l}{\bl{sta}} & \bl{stau} & \bl{stað} & \bl{stan} \\
+        preterite & \multicolumn{2}{l}{\bl{fo}} & \bl{fom} & \bl{fost} & \bl{forn} \\
+        future & \bl{seray} & \bl{sera} & \bl{sereu} & \bl{sereð} & \bl{seraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{sey}} & \bl{seyau} & \bl{seyað} & \bl{sein} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{fos}} & \bl{fosseu} & \bl{fosseð} & \bl{fosn} \\
+        imperative & \multicolumn{2}{l}{\bl{sey}} & \bl{seyau} & \bl{seyað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+The copula \bl{er} has only an imperfect: singular \bl{er}, plural \bl{erau, erað, ern}. It borrows its other tenses from \bl{star} (Section~\ref{sec:star-er}).
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{aïr} `have'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{aïr}, present participle \bl{ayent}, past participle \bl{aut}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \bl{ay} & \bl{a} & \bl{eu} & \bl{eð} & \bl{aun} \\
+        imperfect & \multicolumn{2}{l}{\bl{aye}} & \bl{ayau} & \bl{ayað} & \bl{ayen} \\
+        preterite & \multicolumn{2}{l}{\bl{au}} & \bl{aum} & \bl{aust} & \bl{aurn} \\
+        future & \bl{array} & \bl{arra} & \bl{arreu} & \bl{arreð} & \bl{arraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{ay}} & \bl{ayau} & \bl{ayað} & \bl{ain} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{aus}} & \bl{ausseu} & \bl{ausseð} & \bl{ausn} \\
+        imperative & \multicolumn{2}{l}{\bl{ay}} & \bl{ayau} & \bl{ayað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{denir} `become'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{denir}, present participle \bl{denent}, past participle \bl{denuð}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{dien}} & \bl{deneu} & \bl{deneð} & \bl{dienn} \\
+        imperfect & \multicolumn{2}{l}{\bl{dene}} & \bl{denau} & \bl{denað} & \bl{denen} \\
+        preterite & \multicolumn{2}{l}{\bl{denoy}} & \bl{denoim} & \bl{denoist} & \bl{denoirn} \\
+        future & \bl{dendray} & \bl{dendra} & \bl{dendreu} & \bl{dendreð} & \bl{dendraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{din}} & \bl{deinau} & \bl{deinað} & \bl{dinn} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{denois}} & \bl{denoisseu} & \bl{denoisseð} & \bl{denoisn} \\
+        imperative & \multicolumn{2}{l}{\bl{dien}} & \bl{deinau} & \bl{deinað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+\bl{Venir} `come' and \bl{tenir} `hold' are inflected like \bl{denir}.
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{remanir} `remain'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{remanir}, present participle \bl{remanent}, past participle \bl{remanuð}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \bl{remain} & \bl{reman} & \bl{remaneu} & \bl{remaneð} & \bl{remainn} \\
+        imperfect & \multicolumn{2}{l}{\bl{remane}} & \bl{remanau} & \bl{remanað} & \bl{remanen} \\
+        preterite & \multicolumn{2}{l}{\bl{remaneu}} & \bl{remaneum} & \bl{remaneust} & \bl{remaneurn} \\
+        future & \bl{remandray} & \bl{remandra} & \bl{remandreu} & \bl{remandreð} & \bl{remandraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{remain}} & \bl{remainau} & \bl{remainað} & \bl{remainn} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{remaneus}} & \bl{remaneusseu} & \bl{remaneusseð} & \bl{remaneusn} \\
+        imperative & \multicolumn{2}{l}{\bl{remain}} & \bl{remainau} & \bl{remainað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\subsection{Going, doing, giving and falling}
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{eir} `go; have to'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{eir}, present participle \bl{eint}, past participle \bl{eut}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \bl{vay} & \bl{va} & \bl{vam} & \bl{vað} & \bl{van} \\
+        imperfect & \multicolumn{2}{l}{\bl{eye}} & \bl{eyau} & \bl{eyað} & \bl{eyen} \\
+        preterite & \multicolumn{2}{l}{\bl{eu}} & \bl{eum} & \bl{eust} & \bl{eurn} \\
+        future & \bl{erray} & \bl{erra} & \bl{erreu} & \bl{erreð} & \bl{erraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{vay}} & \bl{vayau} & \bl{vayað} & \bl{vain} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{eus}} & \bl{eusseu} & \bl{eusseð} & \bl{eusn} \\
+        imperative & \multicolumn{2}{l}{\bl{va}} & \bl{vayau} & \bl{vayað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{fair} `do, make'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{fair}, present participle \bl{faint}, past participle \bl{fait}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{fay}} & \bl{faim} & \bl{faið} & \bl{faun} \\
+        imperfect & \multicolumn{2}{l}{\bl{faye}} & \bl{fayau} & \bl{fayað} & \bl{fayen} \\
+        preterite & \multicolumn{2}{l}{\bl{fey}} & \bl{feim} & \bl{feist} & \bl{feirn} \\
+        future & \bl{farray} & \bl{farra} & \bl{farreu} & \bl{farreð} & \bl{farraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{faç}} & \bl{façau} & \bl{façað} & \bl{façn} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{feis}} & \bl{feisseu} & \bl{feisseð} & \bl{feisn} \\
+        imperative & \multicolumn{2}{l}{\bl{faç}} & \bl{façau} & \bl{façað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{dar} `give'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{dar}, present participle \bl{dant}, past participle \bl{dað}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{da}} & \bl{dau} & \bl{dað} & \bl{daun} \\
+        imperfect & \multicolumn{2}{l}{\bl{da}} & \bl{dau} & \bl{dað} & \bl{dan} \\
+        preterite & \multicolumn{2}{l}{\bl{dau}} & \bl{daum} & \bl{daust} & \bl{daurn} \\
+        future & \bl{daray} & \bl{dara} & \bl{dareu} & \bl{dareð} & \bl{daraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{day}} & \bl{dayau} & \bl{dayað} & \bl{dain} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{daus}} & \bl{dausseu} & \bl{dausseð} & \bl{dausn} \\
+        imperative & \multicolumn{2}{l}{\bl{da}} & \bl{dayau} & \bl{dayað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+An obsolete imperative \bl{deð} survives in the expression \bl{deð apar!} `come on!'.
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{cair} `fall'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{cair}, present participle \bl{caint}, past participle \bl{cout}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{cay}} & \bl{caim} & \bl{caið} & \bl{cain} \\
+        imperfect & \multicolumn{2}{l}{\bl{caye}} & \bl{cayau} & \bl{cayað} & \bl{cayen} \\
+        preterite & \multicolumn{2}{l}{\bl{cou}} & \bl{coum} & \bl{coust} & \bl{courn} \\
+        future & \bl{carray} & \bl{carra} & \bl{carreu} & \bl{carreð} & \bl{carraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{cay}} & \bl{cayau} & \bl{cayað} & \bl{cain} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{cous}} & \bl{cousseu} & \bl{cousseð} & \bl{cousn} \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\subsection{Modal verbs}
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{poðir} `can'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{poðir}, present participle \bl{poðent}, past participle \bl{scið}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{poð}} & \bl{poum} & \bl{pouð} & \bl{poun} \\
+        imperfect & \multicolumn{2}{l}{\bl{poðe}} & \bl{poðau} & \bl{poðað} & \bl{poðen} \\
+        preterite & \multicolumn{2}{l}{\bl{sceu}} & \bl{sceum} & \bl{sceust} & \bl{sceurn} \\
+        future & \bl{porray} & \bl{porra} & \bl{porreu} & \bl{porreð} & \bl{porraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{pos}} & \bl{posseu} & \bl{posseð} & \bl{posn} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{sceus}} & \bl{sceusseu} & \bl{sceusseð} & \bl{sceusn} \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{savir} `know'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{savir}, present participle \bl{savent}, past participle \bl{saut}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \bl{say} & \bl{sa} & \bl{saveu} & \bl{saveð} & \bl{saun} \\
+        imperfect & \multicolumn{2}{l}{\bl{save}} & \bl{savau} & \bl{savað} & \bl{saven} \\
+        preterite & \multicolumn{2}{l}{\bl{saveu}} & \bl{saveum} & \bl{saveust} & \bl{saveurn} \\
+        future & \bl{sauray} & \bl{saura} & \bl{saureu} & \bl{saureð} & \bl{sauraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{saif}} & \bl{saivau} & \bl{saivað} & \bl{saivn} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{saveus}} & \bl{saveusseu} & \bl{saveusseð} & \bl{saveusn} \\
+        imperative & \multicolumn{2}{l}{\bl{saif}} & \bl{saivau} & \bl{saivað} &  \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{deïr} `owe; must'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{deïr}, present participle \bl{deyent}, past participle \bl{deut}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{dey}} & \bl{deyeu} & \bl{deyeð} & \bl{dein} \\
+        imperfect & \multicolumn{2}{l}{\bl{deye}} & \bl{deyau} & \bl{deyað} & \bl{deyen} \\
+        preterite & \multicolumn{2}{l}{\bl{deyeu}} & \bl{deyeum} & \bl{deyeust} & \bl{deyeurn} \\
+        future & \bl{derray} & \bl{derra} & \bl{derreu} & \bl{derreð} & \bl{derraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{dey}} & \bl{deyau} & \bl{deyað} & \bl{dein} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{deyeus}} & \bl{deyeusseu} & \bl{deyeusseð} & \bl{deyeusn} \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{valir} `be worth; ought'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{valir}, present participle \bl{valent}, past participle \bl{valuð}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{val}} & \bl{valeu} & \bl{valeð} & \bl{vaun} \\
+        imperfect & \multicolumn{2}{l}{\bl{vale}} & \bl{valau} & \bl{valað} & \bl{valen} \\
+        preterite & \multicolumn{2}{l}{\bl{valoy}} & \bl{valoim} & \bl{valoist} & \bl{valoirn} \\
+        future & \bl{valdray} & \bl{valdra} & \bl{valdreu} & \bl{valdreð} & \bl{valdraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{vail}} & \bl{vailau} & \bl{vailað} & \bl{vailn} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{valois}} & \bl{valoisseu} & \bl{valoisseð} & \bl{valoisn} \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{volir} `will'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{volir}, present participle \bl{volent}, past participle \bl{voluð}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{vil}} & \bl{voum} & \bl{vouð} & \bl{voun} \\
+        imperfect & \multicolumn{2}{l}{\bl{vole}} & \bl{volau} & \bl{volað} & \bl{volen} \\
+        preterite & \multicolumn{2}{l}{\bl{voloy}} & \bl{voloim} & \bl{voloist} & \bl{voloirn} \\
+        future (rare) & \bl{voldray} & \bl{voldra} & \bl{voldreu} & \bl{voldreð} & \bl{voldraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{vel}} & \bl{veleu} & \bl{veleð} & \bl{veln} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{volois}} & \bl{voloisseu} & \bl{voloisseð} & \bl{voloisn} \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l l@{}}
+        \multicolumn{6}{c}{\bl{nolir} `won't'} \\
+        \hline
+        \multicolumn{6}{l}{infinitive \bl{nolir}, present participle \bl{nolent}} \\
+        \hline
+        & 1\textsc{sg} & 2/3\textsc{sg} & 1\textsc{pl} & 2\textsc{pl} & 3\textsc{pl} \\
+        \hline
+        present & \multicolumn{2}{l}{\bl{nil}} & \bl{noum} & \bl{nouð} & \bl{noun} \\
+        imperfect & \multicolumn{2}{l}{\bl{nole}} & \bl{nolau} & \bl{nolað} & \bl{nolen} \\
+        preterite & \multicolumn{2}{l}{\bl{noloy}} & \bl{noloim} & \bl{noloist} & \bl{noloirn} \\
+        future (rare) & \bl{noldray} & \bl{noldra} & \bl{noldreu} & \bl{noldreð} & \bl{noldraun} \\
+        pres.\ subjunctive & \multicolumn{2}{l}{\bl{nel}} & \bl{neleu} & \bl{neleð} & \bl{neln} \\
+        impf.\ subjunctive & \multicolumn{2}{l}{\bl{nolois}} & \bl{noloisseu} & \bl{noloisseð} & \bl{noloisn} \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+\subsection{Verbs with only a third person}
+The subject of \bl{sceir} is what exists, and that of \bl{stovir} is what is needed, so only the third person is found. The person who needs something is an oblique (\bl{Me stou\ldots} `I need\ldots'), and a pronoun with \bl{sceir} is an object clitic (Section~\ref{sec:existence}).
+\begin{paradigm}
+    \begin{tabular}{@{}l l l l l@{}}
+        & \multicolumn{2}{l}{\bl{sceir} `there be'} & \multicolumn{2}{l}{\bl{stovir} `be needed'} \\
+        \hline
+        & 3\textsc{sg} & 3\textsc{pl} & 3\textsc{sg} & 3\textsc{pl} \\
+        \hline
+        present & \bl{scey} & \bl{scein} & \bl{stou} & \bl{stoun} \\
+        imperfect & \bl{sceye} & \bl{sceyen} & \bl{stove} & \bl{stoven} \\
+        preterite & \bl{sceu} & \bl{sceurn} & \bl{stoveu} & \bl{stoveurn} \\
+        future & \bl{scerra} & \bl{scerraun} & \bl{storra} & \bl{storraun} \\
+        pres.\ subjunctive & \bl{scey} & \bl{scein} & \bl{stouf} & \bl{stouvn} \\
+        impf.\ subjunctive & \bl{sceus} & \bl{sceusn} & \bl{stoveus} & \bl{stoveusn} \\
+        \hline
+        present participle & \multicolumn{2}{l}{\bl{sceint}} & \multicolumn{2}{l}{\bl{stovent}} \\
+        past participle & \multicolumn{2}{l}{\bl{sceut}} & \multicolumn{2}{l}{\bl{stovuð}} \\
+        \hline
+    \end{tabular}
+\end{paradigm}
+
+% TODO: a second round could add cavir, veir, digr, mettr, pascr, yembr and
+% ovrir (forms collected at the end of planning/irregular-verbs.md).

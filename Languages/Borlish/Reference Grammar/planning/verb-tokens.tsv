@@ -6,7 +6,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 16253	teir	amount.to-inf	?	?	INF		teir	Oc abseïð, jo sau tout a teir cas tey	Excluding that, I know everything there is to be had when it comes to you
 16258	teir	amount.to-inf	?	?	INF		teir	Jo sau tout a teir	I know everything there is to be had
 21430	noiteyar	spend.night-inf	?	?	INF		noiteyar	Jo recuida jamay noiteyar n'un davarn.	I realised I'd never stayed in a resort.
-24870	cardonar	card-inf	?	?	INF		cardonar	Tu vel nos aïðar a l'ec fil cardonar ou?	Can you help us untangle these wires?
+24870	cardonnar	card-inf	?	?	INF		cardonnar	Tu vel nos aïðar a l'ec fil cardonnar ou?	Can you help us untangle these wires?
 31091	pacentar	be.patient.to-inf	?	?	INF		pacentar	Jo poð ceu segr de tal semblant pacentar.	I have little patience for men of that ilk.
 13930	groça	envy-ipf	?	?	IPFV	1SG	groça	Jo groça y stoir geoscopic de my fraðr.	I envied my brother's globe-trotting tales.
 14012	ponau	put-1p.imp	?	?	IPFV	1PL	ponau	Nos se ponau voud a sy vellisqment dehiscn.	We looked forward to his plans falling apart.
@@ -54,7 +54,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 25130	survism	oversee-1p.pst	?	?	PST	1PL	survism	Nos survism y spanjon dy quaðeglad.	We oversaw the campus extension.
 26207	cou	fall-pst	?	?	PST	?	cou	Tu te hoccovau y voç e cou ouç.	You went "ahem" and silence fell.
 27269	reloy	comeback.pst	?	?	PST	?	reloy	Sy figl reloy sur y hayennaç con un movaç.	His kid continued the homework with a pout.
-30125	valeurn	merit-pst.3p	?	?	PST	3PL	valeurn	L'ec corrovað valeurn y gra vraseyant alcot?	How well did the novices rise to the occasion?
+30125	valoirn	merit-pst.3p	?	?	PST	3PL	valoirn	L'ec corrovað valoirn y gra vraseyant alcot?	How well did the novices rise to the occasion?
 30303	jey	throw.pst	?	?	PST	?	jey	J'ascovau e jey morvaç sur my camis.	I sneezed and got snot on my shirt.
 32482	mesplagheu	displease-pst	?	?	PST	?	mesplagheu	Stikettanç com belligrman mesplagheu noc y slectour.	Being labelled as a warmonger didn't deter the voters.
 32656	sceu	can.pst	?	?	PST	1SG	sceu	Jo sceu noc y melody spinglar.	I couldn't identify the tune.
@@ -78,13 +78,13 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 19946	paut	eat.p.pst	?	?	PST.PTCP		paut	Ðe aun cascun dou clou a vastel ja paut.	They've eaten two pieces of cake each.
 24482	vessonnað	outfit-p.pst	?	?	PST.PTCP		vessonnað	Soldart vessonnað descenoirn des y camul.	Soldiers in uniform spilled out of the jeep.
 8589	desfayað	disprefer-2p.sbj	?	?	SBJV	2PL	desfayað	Nos creim vos desfayað y morrig goðamer acconnoscr.	We believe you'd prefer not to meet our bigoted aunt.
-12521	revin	come.back.sbj	?	?	SBJV	?	revin	Deð lour gevou cant y rafayat revin.	Give them a heads-up if the tailor comes back.
-26043	din	become.sbj	?	?	SBJV	?	din	Din noc divertið par gevrment.	Don't be distracted by minutiae.
+12521	revin	come.back.sbj	?	?	SBJV	?	revin	Dayað lour gevou cant y rafayat revin.	Give them a heads-up if the tailor comes back.
+26043	dien	become	denir	ir1	IMP	2SG	dien	Dien noc divertið par gevrment.	Don't be distracted by minutiae.
 8683	arreu	have.fut-1p	aur (have)	IRR	FUT	1PL	arreu	Nos n'arreu magn vivirc neðan y scon vec kiglar.	We won't have much leeway to catch the second bus.
 23676	arra	have.fut	aur (have)	IRR	FUT	3SG	arra	L'arra oç saut ig caye sy mariðaç dovem nienter.	He must have known his second marriage was void.
 26010	arreð	have.fut-2p	aur (have)	IRR	FUT	2PL	arreð	Vos s'arreð n'impisantour tras catr minut.	You will feel weightless for four minutes.
 11052	aïr	have-inf	aur (have)	IRR	INF		aïr	N'yement e l'aucoum bacchabond veint save jo bon aïr par y convoc sbolognant a toð mell'amig.	When I arrived and saw the orgiastic crowd I knew I’d been right to make all my friends come with me.
-15604	aïr	have-inf	aur (have)	IRR	INF		aïr	Stoura aïr me cors pall'ec epoc commotual.	I'd like these turbulent times to be over.
+15604	aïr	have-inf	aur (have)	IRR	INF		aïr	Storra aïr me cors pall'ec epoc commotual.	I'd like these turbulent times to be over.
 16751	aïr	have-inf	aur (have)	IRR	INF		aïr	J'eye sauf a aïr y hapr yent.	I'd nearly got all the groceries.
 17690	aïr	have-inf	aur (have)	IRR	INF		aïr	Jo sceu noc grap aïr all'outraç tars dell'oç bougr.	I couldn't believe the cad's sheer effrontery.
 19663	aïr	have-inf	aur (have)	IRR	INF		aïr	J'yemoy scið aïr kes raspað demay sad.	I realised I'd grated far too much cheese.
@@ -162,7 +162,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 30938	a	have	aur (have)	IRR	PRS	?	a	Sy femn a y cambr coricheyað.	His wife has fillled his house with chintz.
 31842	a	have	aur (have)	IRR	PRS	?	a	Y floy a sy ðaugr sovrað dou veg par y siecr derran.	The river has overflowed twice in the last century.
 18864	ayent	have-p.prs	aur (have)	IRR	PRS.PTCP		ayent	L'a heu allagherrem an ivan ayent hopr receut.	He looked happier than a kid with new toys.
-7077	aurn	have-pst.3p	aur (have)	IRR	PST	3PL	aurn	Ðe aurn cogmað fait ag manneç mauser mivocan.	They had gone on holiday in the sun belt of Mivock.
+7077	aurn	have-pst.3p	aur (have)	IRR	PST	3PL	aurn	Ðe aurn cogmað fait ag manneç mauser Mivocan.	They had gone on holiday in the sun belt of Mivock.
 8162	au	have-pst	aur (have)	IRR	PST	?	au	Alcun hom au y lamp fornið con zygom.	No-one had installed a switch for the light.
 9796	ayen	have-pst.3p	aur (have)	IRR	PST	3PL	ayen	Jamay n'ayen ðe un bourg uvrauterrem vis.	They had never seen such an idyllic town.
 11141	aut	have.p.pst	aur (have)	IRR	PST.PTCP		aut	Nuvr ay jo un oblimanç aut vars possenç illimitabr.	Lately I have had a craving for unlimited power.
@@ -172,7 +172,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 22543	ay	have.sbj	aur (have)	IRR	SBJV	?	ay	M'orruð un hom ay my bos oundrað.	I think someone's broken my gun.
 17506	carra	fall-fut	cair (fall)	IRR	FUT	?	carra	Carra je Naðal oc porrujonnant.	Christmas is just round the corner.
 28138	carra	fall-fut	cair (fall)	IRR	FUT	?	carra	Parcanç l'oc hour carra	Perhaps the time will come
-13614	caye	fall-ipf	cair (fall)	IRR	IPFV	?	caye	Caye trencaç yon jo venoy primer n'Ausbagn.	It was freezing when I first came to Axbane.
+13614	caye	fall-ipf	cair (fall)	IRR	IPFV	?	caye	Caye trencaç yon jo venoy primer a Ausbagn.	It was freezing when I first came to Axbane.
 14194	caye	fall-ipf	cair (fall)	IRR	IPFV	?	caye	Caye un pont a los tras y reu.	Stepping stones spanned the stream.
 17782	caye	fall-ipf	cair (fall)	IRR	IPFV	?	caye	Teyen catorç frend ag tarn candon caye l'occijon.	The inn had fourteen guests at the time of the murder.
 19491	cayen	fall-3p.ipf	cair (fall)	IRR	IPFV	3PL	cayen	Cayen orðenjanç theoretic plusour descovart par bonaventur.	Many scientific inventions were discovered by chance.
@@ -203,7 +203,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 26824	cay	fall	cair (fall)	IRR	PRS	?	cay	Cay un adolescenç a them d'alumn ne Tecamau.	It's a coming-of-age tale about Tecamaw schoolkids.
 28309	cain	fall-3p	cair (fall)	IRR	PRS	3PL	cain	Cain entrquïsc n'hour scið par y liesc quic.	Breaks are at set times during the workday.
 28327	cain	fall-3p	cair (fall)	IRR	PRS	3PL	cain	Cain minut alcot prell'orisontment Jovial?	How many minutes is it until the set of Jupiter?
-32558	cay	fall	cair (fall)	IRR	PRS	?	cay	Cay saçon a kembang ou deut ag joivr ben ag veil occas?	Is it firework season due to the cold or to late sunsets?
+32558	cay	fall	cair (fall)	IRR	PRS	?	cay	Cay saçon a kembang ou deut ag joivr ben ag vegl occas?	Is it firework season due to the cold or to late sunsets?
 7962	caint	fall-ptcp.prs	cair (fall)	IRR	PRS.PTCP		caint	Eð hour alcot es caint y storcment?	And for how long has the blackmail been going on?
 7510	caurreð	get-fut.2p	cavir (get)	IRR	FUT	2PL	caurreð	Reuvað entarn neðan vos caurreð tout mephit!	Come back inside so you don't all catch a chill!
 8754	cavir	get-inf	cavir (get)	IRR	INF		cavir	Sbolognment sera toll'ec kynous cavir pront candon recas.	It must be a pain needing to have all these ingredients to hand.
@@ -237,7 +237,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 10222	dar	give-inf	dar (give)	IRR	INF		dar	Y scavour cossy sceint poð noc hand dar all'hom poið.	As a journalist, they cannot have sex with their source.
 21319	dar	give-inf	dar (give)	IRR	INF		dar	Me stove pieç parol bisan dar a my fraðr.	I had to tell my brother some hard truths.
 7796	dan	give-imp.3p	dar (give)	IRR	IPFV	3PL	dan	Jarry accis dan aer cordial ag salon.	Pottery lamps gave the parlour a welcoming feel.
-12521	deð	give-imp.p	dar (give)	IRR	IPFV	PL?	deð	Deð lour gevou cant y rafayat revin.	Give them a heads-up if the tailor comes back.
+12521	dayað	give-imp.p	dar (give)	IRR	IMP	PL?	dayað	Dayað lour gevou cant y rafayat revin.	Give them a heads-up if the tailor comes back.
 11299	dant	give-prp	dar (give)	IRR	PRS	?	dant	Cogmaðer son sbay dant ag cascat n'Onnacra.	Tourists are gawping at the Onnacra waterfalls.
 11608	dar	give	dar (give)	IRR	PRS	?	dar	Nos nolau hur dar for an svattour noscon confiabr.	We were only going to hire a PI we could trust.
 12223	da	give	dar (give)	IRR	PRS	?	da	Da mey toxen pront la Yam Olau veir.	Alert me as soon as you see Uncle Ollie.
@@ -255,7 +255,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 29371	day	give.sbj	dar (give)	IRR	SBJV	3SG	day	T'orruð ou le day gouth cosogr mey?	Do you think I'm a rebound for him?
 27986	deyeu	owe-1p	deïr (owe, must)	IRR	PRS	1PL	deyeu	Nos deyeu vos benaular por vossy droughanç.	We must thank you all for your contributions.
 30036	dein	owe-3p	deïr (owe, must)	IRR	PRS	3PL	dein	Ðe dein moneð an demeg dy varennastr.	They owe money to half the underworld.
-21208	dig	say	dir (say)	IRR	PRS	?	dig	Dig mey; tu va noc a y los me çaveyar.	Tell me; you don't have to sugarcoat it.
+21208	dig	say	dir (say)	IRR	PRS	?	dig	Dig mey; tu va noc y los me çaveyar.	Tell me; you don't have to sugarcoat it.
 23577	dignt	say-p.prs	dir (say)	IRR	PRS.PTCP		dignt	L'oç segr es dignt tojorn le vil scaur ag mur ne Pompeï.	That guy's always saying he'll make a name for himself.
 14371	dis	say.pst	dir (say)	IRR	PST	1SG	dis	Jo dis noc l'oç meyon inquittað con!	I didn't say what I've been quoted as saying!
 17221	dis	say.pst	dir (say)	IRR	PST	1SG	dis	"Cay zar!" dis jo cant corrau nos.	"It's not a game!" I said as we ran.
@@ -272,8 +272,8 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 16751	eye	go-ipf	eir (go)	IRR	IPFV	1SG	eye	J'eye sauf a aïr y hapr yent.	I'd nearly got all the groceries.
 21634	eyau	go-ipf.1p	eir (go)	IRR	IPFV	1PL	eyau	Nos eyau monnocquar tras seg acr por ac yembr.	We had to trudge through six fields to get here.
 17412	va	go	eir (go)	IRR	PRS	?	va	Oc voscon accommis va contr y scagl a natur.	What you've done is against the natural order of things.
-21208	va	go	eir (go)	IRR	PRS	?	va	Dig mey; tu va noc a y los me çaveyar.	Tell me; you don't have to sugarcoat it.
-26546	vay	go	eir (go)	IRR	PRS	1SG	vay	Jo vay noc a l'ec broðoquin scoutar.	I don't have to listen to this bullshit.
+21208	va	go	eir (go)	IRR	PRS	?	va	Dig mey; tu va noc y los me çaveyar.	Tell me; you don't have to sugarcoat it.
+26546	vay	go	eir (go)	IRR	PRS	1SG	vay	Jo vay noc l'ec broðoquin scoutar.	I don't have to listen to this bullshit.
 8431	eurn	go.pst-3p	eir (go)	IRR	PST	3PL	eurn	Y fraðr dou eurn cosogr com zachet.	The two brothers stuck together like glue.
 16482	eu	go.pst	eir (go)	IRR	PST	1SG	eu	J'eu sauf a lou sveilar n'ortellent atras.	I nearly woke them up as I snuck past.
 20979	eum	go.pst-1p	eir (go)	IRR	PST	1PL	eum	Nos eum enfugr pront la nos fom soccos destr.	We had to run as soon as we were rumbled.
@@ -315,7 +315,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 31441	erau	cp.ipf-1p	er (COP)	IRR	IPFV	1PL	erau	Nos erau astr mirant cant y banfoy souðure.	We stargazed as the campfire smouldered.
 10268	s	cop	er (COP)	IRR	PRS	1SG	s	Jo's debriscellisant por scoy d'un seman a scitation.	I'm laying the groundwork for a piece-of-cake exam week.
 13205	sco	cop.1s	er (COP)	IRR	PRS	1SG	sco	Sco livað den!	I'm fed up of it!
-16152	erau	ipf-1p	er (COP)	IRR	PRS	1PL	erau	Nos erau flannant lonc y rif, ig carnt yon beller acatar.	We were walking down the strand, looking to buy sweets.
+16152	erau	ipf-1p	er (COP)	IRR	PRS	1PL	erau	Nos erau flannant lonc y rif, ig carnt yon beller accatar.	We were walking down the strand, looking to buy sweets.
 19680	erau	imp-1p	er (COP)	IRR	PRS	1PL	erau	Nos erau y fabr parcorrent set hour.	We'd been rehearsing for seven hours.
 13417	er	cop.pst	er (COP)	IRR	PST	?	er	Mell'acquetta er çarvinot ramenant starc.	My liqueur tasted strongly of raspberries.
 7416	sereu	be-fut.1p	es/sta (be)	IRR	FUT	1PL	sereu	Nos sereu tout brogmoð beint e tort dell'ivan pascent.	We'll all be drinking mead and eating Christmas pie.
@@ -326,7 +326,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 24047	star	be-inf	es/sta (be)	IRR	INF		star	Jo lo stim uncos entr y vajot de star un hivocin.	I find it's one of the perks of being a wallflower.
 31635	star	be-inf	es/sta (be)	IRR	INF		star	Skig star tal cochiglot neðan nos traiscneu!	Don't be such a slowcoach or we'll be late!
 7386	ern	be-imp.3p	es/sta (be)	IRR	IPFV	3PL	ern	Ðe ern armað a pont costroir enter ne far jout.	They were tasked with building a bridge of cast iron alone.
-7663	ern	be.imp-3p	es/sta (be)	IRR	IPFV	3PL	ern	Fuyo joun ern cantant, aziant sull'ec ranscel.	Young robins were singing, stood on the branches.
+7663	ern	be.imp-3p	es/sta (be)	IRR	IPFV	3PL	ern	Joun fuyo ern cantant, aziant sull'ec ranscel.	Young robins were singing, stood on the branches.
 7930	stan	be-imp.3p	es/sta (be)	IRR	IPFV	3PL	stan	Y cambr hur noscon dað avars stan bolegs e capaç.	The rooms that we rented were tidy and spacious.
 8031	er	be.ipf	es/sta (be)	IRR	IPFV	?	er	Y sartour er un fleus neir embrostant.	The dressmaker was embroidering a black velvet.
 8215	sta	be-imp	es/sta (be)	IRR	IPFV	1SG	sta	Jo sta spait demay a porsief luy fair.	I was too scared to run after her.
@@ -355,7 +355,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 7108	son	be.3p	es/sta (be)	IRR	PRS	3PL	son	Hour alcot son ty cosvour disceint?	How long have your cousins been missing?
 7130	s	be.3s	es/sta (be)	IRR	PRS	3SG	s	Comburnç no's for detaxion con ignifer magn hastous.	Burning is just a very fast reaction with oxygen.
 7194	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Loy paregl ny cour es ajoutað de bon romanç kevlar.	The same part of the heart delights in a good heist story.
-7291	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Sot es toscivr acatar sec lon bouðr ben queimasc.	It's silly to buy a sandwich dry without butter or cream cheese.
+7291	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Sot es toscivr accatar sec lon bouðr ben queimasc.	It's silly to buy a sandwich dry without butter or cream cheese.
 7962	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Eð hour alcot es caint y storcment?	And for how long has the blackmail been going on?
 8966	son	be.3p	es/sta (be)	IRR	PRS	3PL	son	Dou aragn son y platcouf flaðrant.	Two spiders are climbing on the ceiling.
 9210	so	be.1s	es/sta (be)	IRR	PRS	1SG	so	Jo so l'oc beint por my dolour youdar.	I'm drinking this to numb the pain.
@@ -363,7 +363,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 9244	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Lorry veðerrem es tal ouveg cos nuvr.	Their eldest has been so sullen lately.
 9305	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Tan lovastr es ty sour por toð gent sauraun en oy.	Your sister's so gossipy everyone will know about it now.
 9501	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	"Inacavabr es soup a kigmau pascr con digntað, donc nel attendr," avars la, l'oc Laum forniscent de pudour dec le n'aye ja *stað* attenent.	"It's impossible to eat lardon soup with dignity, so please don't try," she remarked, which was embarrassing because Will hadn't *been* trying.
-10040	s	be.s	es/sta (be)	IRR	PRS	SG?	s	Jo's roglfiant cas Theudesc lepçan parolar.	My spoken Lepsick Dutch is getting rusty.
+10040	s	be.s	es/sta (be)	IRR	PRS	SG?	s	Jo's roglfiant cas Theudesc Lepçan parolar.	My spoken Lepsick Dutch is getting rusty.
 10204	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Querellabr es ou l'oç imascry fos vray meðes volað.	It's debatable whether that sculpture was even really stolen.
 10850	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Ty fraðr es untal daugnam incaint sceir sy lucr volar.	Your brother's the kind of dupe who'll get his money stolen.
 11020	es	be.3s	es/sta (be)	IRR	PRS	3SG	es	Broucabr a bas es vencr ne vellisquant.	Winning by using a rules exploit is less fun.
@@ -404,7 +404,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 19765	son	be.3p	es/sta (be)	IRR	PRS	3PL	son	Ðe son y trave costroint toð y jorn.	They've been doing the jigsaw all day.
 20000	s	be	es/sta (be)	IRR	PRS	3SG	s	J'osc sy cigl novel; la's mallovicher sad demay.	I hate her new girlfriend; she's far too chipper.
 20033	s	be	es/sta (be)	IRR	PRS	1SG	s	Jo's cuidant cos nuvr a my dois extollir.	I've been meaning to upgrade my phone.
-20207	es	be	es/sta (be)	IRR	PRS	?	es	Y rostr a my creðon es coroccað.	The tip of my pencil has snapped.
+20207	es	be	es/sta (be)	IRR	PRS	?	es	Y rostr de my creðon es coroccað.	The tip of my pencil has snapped.
 20302	es	be	es/sta (be)	IRR	PRS	?	es	Noc imprefait es ig tell'heir denoy sleut.	I'm not surprised your son's a politician.
 20412	soð	be.2p	es/sta (be)	IRR	PRS	2PL	soð	Com soð vos tout dijarnt a mesur dell'ec asc inoïð?	How are you faring in these unprecedented times?
 20762	es	be	es/sta (be)	IRR	PRS	?	es	L'indrec de my sour es se trovant entr hugt e gavisc.	My sister's charity is going from strength to strength.
@@ -442,7 +442,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 28589	es	be	es/sta (be)	IRR	PRS	?	es	Sy morrig es steðig sad cas theu.	Her aunt's very set in her ways.
 28607	es	be	es/sta (be)	IRR	PRS	?	es	Nossy dottr es melle faint entr y govey galant.	Our daughter's hobnobbing with the smart set.
 28712	son	be.3p	es/sta (be)	IRR	PRS	3PL	son	Certan dy niveu catr son y scaunç de melodram parsiscent.	Some in the fourth set are learning musical scriptwriting.
-28746	es	be	es/sta (be)	IRR	PRS	?	es	Ty jahesment es angostessem sur y mien.	Your TV set is thinner than mine.
+28746	es	be	es/sta (be)	IRR	PRS	?	es	Ty jahesment es angostessem ag mien.	Your TV set is thinner than mine.
 28763	es	be	es/sta (be)	IRR	PRS	?	es	Y lasc es jagatteyað nell'Anarchy Portingal.	The film is set during the Portingale Anarchy.
 28940	son	be.3p	es/sta (be)	IRR	PRS	3PL	son	Casc toun ajos son un mornç a morn flagitant.	Each suburb is demanding a piece of the action.
 29759	s	be	es/sta (be)	IRR	PRS	3SG	s	La's attenent a caffay salir lon mensc.	She's trying to quit coffee cold turkey.
@@ -502,7 +502,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 28548	fey	do.pst	far (do)	IRR	PST	?	fey	L'actour fey exeunt voud dy scenoir.	The actor stormed out of the studio.
 28833	fey	do.pst	far (do)	IRR	PST	?	fey	L'ormal dy baðrment fey commet par vrolliscour.	The orchestra started the set with a crowdpleaser.
 31368	feirn	do.pst-3p	far (do)	IRR	PST	3PL	feirn	L'ec fraðr narc se feirn acconnosc eld veint catr.	The stepbrothers met when they were twenty-four.
-7077	fait	do-ptcp.pst	far (do)	IRR	PST.PTCP		fait	Ðe aurn cogmað fait ag manneç mauser mivocan.	They had gone on holiday in the sun belt of Mivock.
+7077	fait	do-ptcp.pst	far (do)	IRR	PST.PTCP		fait	Ðe aurn cogmað fait ag manneç mauser Mivocan.	They had gone on holiday in the sun belt of Mivock.
 8231	faint	do-ptcp.pts	far (do)	IRR	PST.PTCP		faint	Gent ern autoschedon faint a dou lonc y torg clojonnað.	People were sparring in pairs around the private square.
 11997	fait	do-p.pst	far (do)	IRR	PST.PTCP		fait	Scerraun doç batesm ac fait l'oc jorn.	Twelve baptisms will be performed here today.
 19201	fait	do-p.pst	far (do)	IRR	PST.PTCP		fait	Icon alcot a tu fait coll'oc celaminour?	How many photos have you taken with this camera?
@@ -583,7 +583,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 10222	sceint	there.be-ptcp.prs	sceir (there is)	IRR	PRS.PTCP		sceint	Y scavour cossy sceint poð noc hand dar all'hom poið.	As a journalist, they cannot have sex with their source.
 23261	sceint	there.be-p.prs	sceir (there is)	IRR	PRS.PTCP		sceint	Cay gravatoir y massem de descovan ja sceint dy siecr catorç.	It's the largest collection of extant fourteenth-century folios.
 31546	sceint	there.be-p.prs	sceir (there is)	IRR	PRS.PTCP		sceint	Cal çod hamt y coyol dy canvaskel sceint oy?	Which team is leading the league right now?
-23106	stoura	need-fut	stovir (be needed)	IRR	FUT	?	stoura	Stoura un tourm ottem all'oc kevlar.	This heist will need a better crew.
+23106	storra	need-fut	stovir (be needed)	IRR	FUT	?	storra	Storra un tourm ottem all'oc kevlar.	This heist will need a better crew.
 28358	storra	need-fut	stovir (be needed)	IRR	FUT	3SG	storra	Me storra le vin y tabr despondr pre nos pascau.	I need him to come and set the table before we eat.
 19053	stove	need-ipf	stovir (be needed)	IRR	IPFV	?	stove	Te stove un cottegl a ty dois accatar?	Did you need to buy a new phone case?
 21319	stove	must-ipf	stovir (be needed)	IRR	IPFV	?	stove	Me stove pieç parol bisan dar a my fraðr.	I had to tell my brother some hard truths.
@@ -622,7 +622,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 16767	vien	come	venir (come)	IRR	PRS	?	vien	Un bougr insuet vien de laurar cas y haprman.	A new guy's just started at the grocer's.
 26669	vien	come	venir (come)	IRR	PRS	?	vien	Vien n'oc hour alant a haun	Soon a safe landfall will come
 13061	venoirn	come-pst-3p	venir (come)	IRR	PST	3PL	venoirn	Y cat venoirn aç seðel aposc.	The cats came forth in droves.
-13614	venoy	come-pst	venir (come)	IRR	PST	1SG	venoy	Caye trencaç yon jo venoy primer n'Ausbagn.	It was freezing when I first came to Axbane.
+13614	venoy	come-pst	venir (come)	IRR	PST	1SG	venoy	Caye trencaç yon jo venoy primer a Ausbagn.	It was freezing when I first came to Axbane.
 28358	vin	come.sbj	venir (come)	IRR	SBJV	3SG	vin	Me storra le vin y tabr despondr pre nos pascau.	I need him to come and set the table before we eat.
 14895	vole	will-imp	vol- (will, FUT)	IRR	IPFV	?	vole	Y preç ag davarn vole nossy jougl.	The hotel's price would be the clincher.
 21045	vole	will-ipf	vol- (will, FUT)	IRR	IPFV	1SG	vole	Jo vole pogntar apar ma jo broncau.	I meant to flirt but I chickened out.
@@ -630,7 +630,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 23317	volen	will.ipf	vol- (will, FUT)	IRR	IPFV	?	volen	Sell'ec gest volen rebondir cos incommorant.	His acts would have immediate consequences.
 16238	volois	will-sbj.ipf	vol- (will, FUT)	IRR	IPFV.SBJV	?	volois	E fin a tu aus doç tu dorme sou lumner, neðan Bon Jesu volois smargr des vogt dy foscur e lor raug te cavir por ty maðr noc aïðar con sy maðr	And until you were twelve you'd sleep in the light, so that Jesus wouldn't come out from the pitch dark and then get angry with you for not helping your mum with her mum
 7946	voun	will-3p	vol- (will, FUT)	IRR	PRS	3PL	voun	Cal voun ðe por lorrell'erraç idoneïsar?	What will they do to fix their mistakes?
-8773	voum	fut-1p	vol- (will, FUT)	IRR	PRS	1PL	voum	Nos voum noc sy volary outrscac venjar ou?	Are we just going to ignore his brazen thievery?
+8773	noum	won't-1p	nol- (NEG.FUT)	IRR	PRS	1PL	noum	Nos noum sy volry outrscac venjar ou?	Are we just going to ignore his brazen thievery?
 14297	voum	will-1p	vol- (will, FUT)	IRR	PRS	1PL	voum	Com voum nos se corrir pall'oc glonscel?	How will we get out of this mess?
 14596	vouð	will.2p	vol- (will, FUT)	IRR	PRS	2PL	vouð	Comoscon vouð vos l'oc delit motivar?	How are you going to justify this crime?
 18648	vil	will	vol- (will, FUT)	IRR	PRS	1SG	vil	Jo vil molir an requïçon idoneyessem de my caf d'an posc.	I'll ask my boss for a more convenenient weekend next year.
@@ -650,7 +650,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 18383	veleð	will.sbj-2p	vol- (will, FUT)	IRR	SBJV	2PL	veleð	Veleð y luam covauclir pre exeunt fair.	Please put the toilet lid down before leaving.
 19781	veleu	will.sj-1p	vol- (will, FUT)	IRR	SBJV	1PL	veleu	Nos veleu soumoin jair a nossy conemour.	We'd like to shout out our patrons.
 21395	veleð	will.sbj-2p	vol- (will, FUT)	IRR	SBJV	2PL	veleð	Com veleð vos farar ða vos cay un liesc bouclant?	What would you do if you were in a time loop?
-24870	vel	will.sbj	vol- (will, FUT)	IRR	SBJV	2SG	vel	Tu vel nos aïðar a l'ec fil cardonar ou?	Can you help us untangle these wires?
+24870	vel	will.sbj	vol- (will, FUT)	IRR	SBJV	2SG	vel	Tu vel nos aïðar a l'ec fil cardonnar ou?	Can you help us untangle these wires?
 25148	vel	will.sbj	vol- (will, FUT)	IRR	SBJV	?	vel	Cu vel un nom sceint issarr com dob?	Who'd use a real name as a username?
 25566	vel	will.sbj	vol- (will, FUT)	IRR	SBJV	?	vel	Lor rou y diac ouð y ley vel y taus terren allocquar.	The journo then asks if the law will affect land tax.
 28293	veleð	will.sbj-2p	vol- (will, FUT)	IRR	SBJV	2PL	veleð	Veleð l'oc smaraut beyollir ne my çondr.	Please set this emerald into my pendant.
@@ -663,14 +663,14 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 13446	ablegau	expel-pst	ablegar	ar	PST	?	-au	Ubictað ablegau mell'yam deur Ommad.	Ubiquity drove my uncle from Ommad.
 24429	abrevant	water-p.prs	abrevar	ar	PRS.PTCP		-ant	M'orruðe l'ouger er nos abrevant auvorn.	I thought the host gave us lots to drink.
 22423	acavau	manage-pst	acavar	ar	PST	?	-au	Ja ou vos ignorað comoscon y runastr l'acavau?	Do you still not know how the magician did it?
-7291	acatar	buy-inf	accatar	ar	INF		-ar	Sot es toscivr acatar sec lon bouðr ben queimasc.	It's silly to buy a sandwich dry without butter or cream cheese.
-11701	acatar	buy-inf	accatar	ar	INF		-ar	Nos benoçaum y hiat por douçur acatar.	We used the interval to get sweets.
-16152	acatar	buy-inf	accatar	ar	INF		-ar	Nos erau flannant lonc y rif, ig carnt yon beller acatar.	We were walking down the strand, looking to buy sweets.
+7291	accatar	buy-inf	accatar	ar	INF		-ar	Sot es toscivr accatar sec lon bouðr ben queimasc.	It's silly to buy a sandwich dry without butter or cream cheese.
+11701	accatar	buy-inf	accatar	ar	INF		-ar	Nos benoçaum y hiat por douçur accatar.	We used the interval to get sweets.
+16152	accatar	buy-inf	accatar	ar	INF		-ar	Nos erau flannant lonc y rif, ig carnt yon beller accatar.	We were walking down the strand, looking to buy sweets.
 19053	accatar	buy-inf	accatar	ar	INF		-ar	Te stove un cottegl a ty dois accatar?	Did you need to buy a new phone case?
 26913	accatar	buy-inf	accatar	ar	INF		-ar	Se poðe pom accatar teint ogtoç solt a cascun.	You could buy apples for eighteen pence each.
 27785	accatar	buy-inf	accatar	ar	INF		-ar	Se poð ou scadom ben ugnlac accatar.	You can buy either tomatoes or onions.
-8412	acataust	buy-pst.2p	accatar	ar	PST	2PL	-aust	L'ec bojay ne voncir acataust vos ou?	Was it you who bought these beeswax candles?
-20885	acatau	buy-pst	accatar	ar	PST	1SG	-au	J'acatau dou quignou de nossy govondry.	I bought two pastries from our canteen.
+8412	accataust	buy-pst.2p	accatar	ar	PST	2PL	-aust	L'ec bojay ne voncir accataust vos ou?	Was it you who bought these beeswax candles?
+20885	accatau	buy-pst	accatar	ar	PST	1SG	-au	J'accatau dou quignou de nossy govondry.	I bought two pastries from our canteen.
 24223	accataum	buy-pst-1p	accatar	ar	PST	1PL	-aum	Nos accataum trenc a lox dy stal ant un canougf a fais blau.	We bought pizza from the stall with a blue-striped awning.
 30592	accataurn	buy-pst-3p	accatar	ar	PST	3PL	-aurn	Y xiphar accataurn bos por tre quid a cascun.	The mercs bought guns for three credits each.
 32446	accatau	buy-pst	accatar	ar	PST	3SG	-au	L'accatau tre pajot a savon vert teyent un solt a cascun.	He bought three green bars of soap for a shilling each.
@@ -719,16 +719,16 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 31057	autrað	change-p.pst	autrar	ar	PST.PTCP		-að	Lorry sentenç no son autrað tras un carantein.	Their beliefs haven't changed in forty years.
 16874	azia	stand-ipf	aziar	ar	IPFV	?	-a	Tras sougl azia segr moulous un bos svingant.	At the door was a bulky man holding a gun.
 20853	azia	stand-ipf	aziar	ar	IPFV	1SG	-a	J'azia ne spien ig un hom interromois my laur d'asn.	I stood, hoping someone would interrupt the tedium.
-7663	aziant	stand-ptcp.prs	aziar	ar	PRS.PTCP		-ant	Fuyo joun ern cantant, aziant sull'ec ranscel.	Young robins were singing, stood on the branches.
+7663	aziant	stand-ptcp.prs	aziar	ar	PRS.PTCP		-ant	Joun fuyo ern cantant, aziant sull'ec ranscel.	Young robins were singing, stood on the branches.
 16238	aïðar	help-inf	aïðar	ar	INF		-ar	E fin a tu aus doç tu dorme sou lumner, neðan Bon Jesu volois smargr des vogt dy foscur e lor raug te cavir por ty maðr noc aïðar con sy maðr	And until you were twelve you'd sleep in the light, so that Jesus wouldn't come out from the pitch dark and then get angry with you for not helping your mum with her mum
-24870	aïðar	help-inf	aïðar	ar	INF		-ar	Tu vel nos aïðar a l'ec fil cardonar ou?	Can you help us untangle these wires?
+24870	aïðar	help-inf	aïðar	ar	INF		-ar	Tu vel nos aïðar a l'ec fil cardonnar ou?	Can you help us untangle these wires?
 29837	aðendrar	tour-inf	aðendrar	ar	INF		-ar	La passau y quoncein par y Novomont aðendrar.	She spent her twenties travelling the Americas.
 16227	bajau	kiss-pst	bajar	ar	PST	2SG	-au	Eð ant eld novoç bajau tu un doncel eð oc t'ajoutaçau la noc y plurem	And at the age of nineteen you kissed a girl and didn't have the most fun with it
 29218	barricheyau	zap-pst	barricheyar	ar	PST	?	-au	Y visn brasser ag port me barricheyau y man.	The brass doorknob gave me an electric shock.
 27151	bechettaum	dug.in-pst-1p	bechettar	ar	PST	1PL	-aum	Nos bechettaum jug posc l'elocquy.	We dug in straight after the speech.
 27986	benaular	thank-inf	benaular	ar	INF		-ar	Nos deyeu vos benaular por vossy droughanç.	We must thank you all for your contributions.
 15863	benoçabr	use-pot	benoçar	ar	POT		-abr	Tu a scaumel lavaç meyon benoçabr ou?	Do you have a spare pen I can borrow?
-11701	benoçaum	use-pst-1p	benoçar	ar	PST	1PL	-aum	Nos benoçaum y hiat por douçur acatar.	We used the interval to get sweets.
+11701	benoçaum	use-pst-1p	benoçar	ar	PST	1PL	-aum	Nos benoçaum y hiat por douçur accatar.	We used the interval to get sweets.
 18823	benoçant	use-p.pst	benoçar	ar	PST.PTCP		-ant	Jo no's un cougt droccað benoçant posc un dezein.	I haven't used a compact disc in ten years.
 32539	benoçað	use-p.pst	benoçar	ar	PST.PTCP		-að	Y mandrin benoçað poll'occijon vene de cuindr a pom.	The cyanide used in the murder came from apple pips.
 6996	blasmaust	condemn	blasmar	ar	PRS	3PL	-aust	Cascif parmist vos coroncr remainn e lou blasmaust noc?	Why did you permit pretenders to remain without censure?
@@ -740,7 +740,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 29654	brouc	enjoy	broucar	ar	PRS	3SG	-ø	La brouc un çut tal plen cas music.	She has a lot of musical potential.
 8885	broucaum	spend.time-1p.pst	broucar	ar	PST	1PL	-aum	Nos broucaum un crevoscr vunnastr accougl.	We spent a merry evening together.
 15480	cadarað	distil-p.pst	cadarar	ar	PST.PTCP		-að	Cay un ronç cadarað d'ougl tascban.	It's an extract of vanilla flavouring.
-7663	cantant	sing-ptcp.prs	cantar	ar	PRS.PTCP		-ant	Fuyo joun ern cantant, aziant sull'ec ranscel.	Young robins were singing, stood on the branches.
+7663	cantant	sing-ptcp.prs	cantar	ar	PRS.PTCP		-ant	Joun fuyo ern cantant, aziant sull'ec ranscel.	Young robins were singing, stood on the branches.
 21496	cargeð	load-2p.sbj	cargar	ar	SBJV	2PL	-eð	Cargeð y boist ny big ða ðe voun lo quottar.	Load the boxes into the boot if they'll fit.
 29545	cirteyar	peddle-inf	cirteyar	ar	INF		-ar	Mame me dis de plu luy me cirteyar.	Mum told me to stop mithering her.
 29200	cirteyant	peddle-p.prs	cirteyar	ar	PRS.PTCP		-ant	Y vrolliscour er pildr entisour cirteyant.	The influencer was hawking boner pills.
@@ -756,10 +756,10 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 22647	conteyau	count-ipf.1p	conteyar	ar	IPFV	1PL	-au	Nos s'asseyau tras port e conteyau assuvar.	We sat outside and counted shooting stars.
 18511	convoccar	invite-inf	convoccar	ar	INF		-ar	Stou ty sour convoccar dec la's tan ricottabr.	You should invite your sister; she's so funny.
 30938	coricheyað	chintz-p.pst	coricheyar	ar	PST.PTCP		-að	Sy femn a y cambr coricheyað.	His wife has fillled his house with chintz.
-20207	coroccað	crack-p.pst	coroccar	ar	PST.PTCP		-að	Y rostr a my creðon es coroccað.	The tip of my pencil has snapped.
+20207	coroccað	crack-p.pst	coroccar	ar	PST.PTCP		-að	Y rostr de my creðon es coroccað.	The tip of my pencil has snapped.
 13779	corrogau	develop-1p	corrogar	ar	PRS	1PL	-au	Nos corrogau alcheðr l'oc treborth.	We're redeveloping this seaside resort.
 11878	corroular	verify-inf	corroular	ar	INF		-ar	Se poðe noc l'ec rumour d'un batman corroular.	The rumours of a vigilante were unsubstantiable.
-15604	cors	run-p.pst	corsar	ar	PST.PTCP		-ø	Stoura aïr me cors pall'ec epoc commotual.	I'd like these turbulent times to be over.
+15604	cors	run-p.pst	corsar	ar	PST.PTCP		-ø	Storra aïr me cors pall'ec epoc commotual.	I'd like these turbulent times to be over.
 9418	cossir	consider	cossirar	ar	PRS	1SG	-ø	Jo cossir tell'yam rascettongandessem.	I find your uncle more fascinating.
 17521	cossirn	consider-3p	cossirar	ar	PRS	3PL	-n	pog cossirn lorry liesc scholer la un Eden soluð.	Few remember their time at that school fondly.
 29929	costojar	protect-inf	costojar	ar	INF		-ar	L'aye un pedisecq offiçað a y roum costojar.	He had set a lackey to guard the room.
@@ -817,7 +817,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 12804	filar	spin-inf	filar	ar	INF		-ar	Y lan a filar se coun pisað cos inequal.	The wool to spin was unfairly distributed.
 11509	flagitant	insist-p.prs	flagitar	ar	PRS.PTCP		-ant	Ðe son flagitant lorry port jamay zamicar.	They're insisting they never lock their door.
 28940	flagitant	demand-p.prs	flagitar	ar	PRS.PTCP		-ant	Casc toun ajos son un mornç a morn flagitant.	Each suburb is demanding a piece of the action.
-16152	flannant	stroll-p.prs	flannar	ar	PRS.PTCP		-ant	Nos erau flannant lonc y rif, ig carnt yon beller acatar.	We were walking down the strand, looking to buy sweets.
+16152	flannant	stroll-p.prs	flannar	ar	PRS.PTCP		-ant	Nos erau flannant lonc y rif, ig carnt yon beller accatar.	We were walking down the strand, looking to buy sweets.
 8483	flannaum	amble-pst.1p	flannar	ar	PST	1PL	-aum	Nos flannaum pall'yarç colloir ant yeðrot parlocant.	We ambled down the pergola with ivy all around us.
 8949	flaðrant	climb-ptcp.prs	flaðrar	ar	PRS.PTCP		-ant	Tre moðnaut ern y cordamn flaðrant.	Three sailors were climbing in the rigging.
 8966	flaðrant	climb-ptcp.prs	flaðrar	ar	PRS.PTCP		-ant	Dou aragn son y platcouf flaðrant.	Two spiders are climbing on the ceiling.
@@ -863,7 +863,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 28763	jagatteyað	set-p.pst	jagatteyar	ar	PST.PTCP		-að	Y lasc es jagatteyað nell'Anarchy Portingal.	The film is set during the Portingale Anarchy.
 12988	jannestar	sweep-inf	jannestar	ar	INF		-ar	Te val casc joccon presument jannestar.	You should ignore all the smug jokesters.
 22877	javigar	trawl-inf	javigar	ar	INF		-ar	Nos stou la javigar des caucet.	We must leave no stone unturned.
-24992	javigar	trawl-inf	javigar	ar	INF		-ar	Or bon, tenau a lo javigar.	Alright, let's keep searching.
+24992	javigar	trawl-inf	javigar	ar	INF		-ar	Or bon, teinau a lo javigar.	Alright, let's keep searching.
 13023	javigaum	trawl-pst-1p	javigar	ar	PST	1PL	-aum	Nos javigaum toð y majon livr por detaxion cas aur.	We searched the whole library for syntheses involving gold.
 30001	jolley	go.out	jolleyar	ar	PRS	3SG	-ø	Val la jolley ag madrugoir.	She should be at the club.
 18019	jolleyaum	go.out-pst-1p	jolleyar	ar	PST	1PL	-aum	Je mell'osceyan jolleyaum nos ag scen.	For my birthday we went to the theatre.
@@ -928,11 +928,11 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 7442	parlocn	flank-3pl	parlocar	ar	PRS	3PL	-n	Haucetr e corf le parlocn, symbol auspecer intermanent.	The hawks and ravens around him are symbols of prophecy.
 8483	parlocant	flank-ptcp.prs	parlocar	ar	PRS.PTCP		-ant	Nos flannaum pall'yarç colloir ant yeðrot parlocant.	We ambled down the pergola with ivy all around us.
 11205	parnommað	celebrate-p.pst	parnommar	ar	PST.PTCP		-að	Y çavel de ty sour es parnommað.	Your sister's intellect is renowned.
-10040	parolar	speak.inf	parolar	ar	INF		-ar	Jo's roglfiant cas Theudesc lepçan parolar.	My spoken Lepsick Dutch is getting rusty.
+10040	parolar	speak.inf	parolar	ar	INF		-ar	Jo's roglfiant cas Theudesc Lepçan parolar.	My spoken Lepsick Dutch is getting rusty.
 17747	parolar	speak-inf	parolar	ar	INF		-ar	My sour nil pausar ne parolar de sy cigl.	My sister keeps talking about her boyfriend.
 25873	parolau	speak-pst	parolar	ar	PST	?	-au	Sceye un ouç plentivous cant alcun hom parolau.	There was a tense silence before anyone spoke.
 22723	parsemnar	sow-inf	parsemnar	ar	INF		-ar	Enceð a y novel parsemnar ig jo sail oc jorn.	Start spreading the news that I'm leaving today.
-23772	passar	pass-inf	passar	ar	INF		-ar	Me stoura Janvier passar con gent rustr.	I'll have to spend January among rustics.
+23772	passar	pass-inf	passar	ar	INF		-ar	Me storra Janvier passar con gent rustr.	I'll have to spend January among rustics.
 19825	passau	pass-pst	passar	ar	PST	1SG	-au	Jo passau y trasson nell'exedr a quarvol.	I spent the layover in the airport lounge.
 24410	passau	pass-pst	passar	ar	PST	1SG	-au	Jo passau un ðorof de groun jos l'odysse.	I passed a gaggle of teens by the cinema.
 25218	passaurn	pass-pst.3p	passar	ar	PST	3PL	-aurn	Ðe passaurn y ralley par jacas pegr.	They spent the afternoon chatting idly.
@@ -993,7 +993,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 12380	retornar	return-inf	retornar	ar	INF		-ar	Nos venau de retornar posc sortir ag vousc.	We had just got back from a tryst together.
 10698	robar	dress-inf	robar	ar	INF		-ar	Dagormay erra la sy parol robar volonter.	From now on she'll have to choose her words wisely.
 14281	rob	dress	robar	ar	PRS	3SG	-ø	La rob y parol bogr grivlað.	She doesn't mince words.
-10040	roglfiant	rust-ptcp.prs	roglfeyar	ar	PRS.PTCP		~iant	Jo's roglfiant cas Theudesc lepçan parolar.	My spoken Lepsick Dutch is getting rusty.
+10040	roglfiant	rust-ptcp.prs	roglfeyar	ar	PRS.PTCP		~iant	Jo's roglfiant cas Theudesc Lepçan parolar.	My spoken Lepsick Dutch is getting rusty.
 9837	rondant	hang.out-ptcp.prs	rondar	ar	PRS.PTCP		-ant	Cascif es tu rondant coll'ec quomodolibet?	Why do you hang out with this libertine crowd?
 26690	rovau	ask-1p	rovar	ar	PRS	1PL	-au	E rovau nos nien de may	And we ask for nothing more
 7757	rovað	ask.for-ptcp.pst	rovar	ar	PST.PTCP		-að	A fin ig tu caif y livr teyon rovað, jo calmau ag varous fin all'augtanç.	So you'd get the book you wanted, I stayed at the shop until it arrived.
@@ -1013,7 +1013,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 7477	scencað	pour-ptcp.pst	scencar	ar	PST.PTCP		-að	Vitriol scencað sur calamin nastisc copros a jast.	Pouring vitriol on calamine produces jast's cuprose.
 14393	sciftar	spread-inf	sciftar	ar	INF		-ar	J'am çamoc sciftar ag tostuð.	I like to have jam on toast.
 14474	sciftað	spread-p.pst	sciftar	ar	PST.PTCP		-að	J'ay my pan sciftað a çamoc demay.	I've spread too much jam on my bread.
-26546	scoutar	listen-inf	scoutar	ar	INF		-ar	Jo vay noc a l'ec broðoquin scoutar.	I don't have to listen to this bullshit.
+26546	scoutar	listen-inf	scoutar	ar	INF		-ar	Jo vay noc l'ec broðoquin scoutar.	I don't have to listen to this bullshit.
 31563	scoutar	listen-inf	scoutar	ar	INF		-ar	Nos moliscau a y bau nosthybrist noc scoutar.	We strove not to listen to the jingoist chanting.
 31768	sdroyað	store-p.pst	sdroyar	ar	PST.PTCP		-að	Y nombler volau pieç y bors sdroyað par blisnot.	The banker stole some of the funds kept in escrow.
 8791	sgarant	wander-ptcp.prs	sgarar	ar	PRS.PTCP		-ant	Gam sgarant me cof donc j'enfugheu.	Wanderlust called me and so I ran away.
@@ -1032,7 +1032,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 15962	spaiðant	scrape-p.prs	spaiðar	ar	PRS.PTCP		-ant	Nos targoim y fenestr de joivr ne spaiðant.	We scraped frost off the window.
 32656	spinglar	pin-inf	spinglar	ar	INF		-ar	Jo sceu noc y melody spinglar.	I couldn't identify the tune.
 31074	spuðau	abhor-pst	spuðar	ar	PST	?	-au	Y collocquour spuðau a sy paðr sposar.	The journalist refused to vouch for her father.
-15604	stoura	be.needed-fut	star	ar	FUT	?	-oura	Stoura aïr me cors pall'ec epoc commotual.	I'd like these turbulent times to be over.
+15604	storra	be.needed-fut	star	ar	FUT	?	-orra	Storra aïr me cors pall'ec epoc commotual.	I'd like these turbulent times to be over.
 17161	stu	be.needed	star	ar	PRS	1PL	-u	/nɔz stu i ðank ˈsvɛl.dr̩ ˌprɛ.liˈkɔn zar/	We need to thin out the crowd before the real competition.
 23953	stima	find-ipf	stimar	ar	IPFV	1SG	-a	Jo stima noc se sceus aðief gajannar.	I didn't think the prize was enough.
 25837	stima	think-ipf	stimar	ar	IPFV	3SG	-a	Le stima vos fosseð un hom troç e de sanc ðus.	He thought you were fierce and hot-blooded.
@@ -1087,7 +1087,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 30647	volað	steal-p.pst	volar	ar	PST.PTCP		-að	Y lettr volað interman nossell'un soul zaloc.	The stolen letter is our only bargaining chip.
 17236	voloppant	swaddle-p.prs	voloppar	ar	PRS.PTCP		-ant	Jo sarrau voloppant y dorangot atorn.	I pulled the overcoat tight around me.
 28116	voðant	vow-p.prs	voðar	ar	PRS.PTCP		-ant	Voðant cos illogic ig tu parman	Illogically vowing that you are still here
-30125	vraseyant	impress-p.prs	vraseyar	ar	PRS.PTCP		-ant	L'ec corrovað valeurn y gra vraseyant alcot?	How well did the novices rise to the occasion?
+30125	vraseyant	impress-p.prs	vraseyar	ar	PRS.PTCP		-ant	L'ec corrovað valoirn y gra vraseyant alcot?	How well did the novices rise to the occasion?
 28021	vuscar	wish-inf	vuscar	ar	INF		-ar	Ða jo creye ne vuscar	If I believed in wishing
 28074	vuscar	wish-inf	vuscar	ar	INF		-ar	Ma vuscar fay sogn	But wishing is dreaming
 28128	vuscar	wish-inf	vuscar	ar	INF		-ar	Lor ða jo crey ne vuscar	So if I believe in wishing
@@ -1100,14 +1100,14 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 11509	zamicar	lock-inf	zamicar	ar	INF		-ar	Ðe son flagitant lorry port jamay zamicar.	They're insisting they never lock their door.
 30392	zamicað	lock-p.pst	zamicar	ar	PST.PTCP		-að	Rumorað es ig l'oç prinç sey zamicað an masmorrat.	That prince is rumoured to be locked in a dungeon.
 22614	æternar	mark-inf	æternar	ar	INF		-ar	L'ec imascry voun l'Issambr a Lappier æternar.	These statues will commemorate the Lappier Massacre.
-21208	çaveyar	cushion-inf	çaveyar	ar	INF		-ar	Dig mey; tu va noc a y los me çaveyar.	Tell me; you don't have to sugarcoat it.
+21208	çaveyar	cushion-inf	çaveyar	ar	INF		-ar	Dig mey; tu va noc y los me çaveyar.	Tell me; you don't have to sugarcoat it.
 17537	ðalleyant	spreadeagle-p.prs	ðalleyar	ar	PRS.PTCP		-ant	Dou cat ern ðalleyant sou sol blanc.	Two cats were basking in the sunlight.
 32046	ðarar	farm-inf	ðarar	ar	INF		-ar	Ðe voun cal seget ðarar sull'oc acr?	Which crop will they farm in this field?
 27341	ðejau	tuck-pst	ðejar	ar	PST	1SG	-au	Jo ðejau y pie neðan y port se closisceus.	I wedged the door open with my foot.
 13133	ðescar	feed-inf	ðescar	ar	INF		-ar	Faç la noc gavir neðan sy soir ðescar.	Making her have fun will only make her sadder.
 27253	ðescar	bait-inf	ðescar	ar	INF		-ar	Caye gimmolt lasdr a y smoutour ðescar.	It was a pathetic attempt to egg on the riots.
 16857	ðescant	feed-p.prs	ðescar	ar	PRS.PTCP		-ant	Cay l'oç muncef un amaçgat ðescant vars huyaç.	That district is a hotspot of mob activity.
-25166	abhoir	abhor	abhorrir	ir1	PRS	1SG	~ir	J'abhoir cont de heros saluberrem.	I despise tales of virtuous heroes.
+25166	abhougr	abhor	abhorrir	ir1	PRS	1SG	~ougr	J'abhougr cont de heros saluberrem.	I despise tales of virtuous heroes.
 19592	abrange	include-ipf	abrangir	ir1	IPFV	?	-e	Y pascman abrange zaquesc e desc assovent y dou.	The eatery had both snacks and full meals.
 27818	abseïr	be.absent-inf	abseïr	ir1	INF		-ïr	Val y signal ou "Abseïr Jug" ben "Skig Acceir"?	Should the sign say "Keep Out" or "No Entry"?
 16253	abseïð	be.absent-p.pst	abseïr	ir1	PST.PTCP		-ïð	Oc abseïð, jo sau tout a teir cas tey	Excluding that, I know everything there is to be had when it comes to you
@@ -1172,7 +1172,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 15161	salað	dismount-2p.sbj	salir	ir1	SBJV	2PL	-að	Salað y vec ag hal sdroy.	Get off the bus at the depot.
 18054	sart	serve.p.pst	sarvir	ir1	PST.PTCP		~t	Scey vigt vecin sart all'oc pascman.	This restaurant serves local food.
 28036	scouðir	rescue-inf	scouðir	ir1	INF		-ir	Jo reu sabler a tug te scouðir	I'd turn back time because I long to save you
-9336	sente	fell-ipf	sentir	ir1	IPFV	1SG	-e	Jo sente magn voluð ne jubon de cogr.	I felt very sexy wearing a leather doublet.
+9336	sente	fell-ipf	sentir	ir1	IPFV	1SG	-e	Jo sente magn voluð ne jubon ne cogr.	I felt very sexy wearing a leather doublet.
 12380	sortir	go.out-inf	sortir	ir1	INF		-ir	Nos venau de retornar posc sortir ag vousc.	We had just got back from a tryst together.
 12843	sortir	go.out-inf	sortir	ir1	INF		-ir	Y dou tarnaç laundaurn ne sortir.	The two regulars stumbled as they left.
 19019	sorteu	go.out-pst	sortir	ir1	PST	?	-eu	My gramma sorteu un boist plen de crochet.	My gran brought out a full tin of biscuits.
@@ -1180,14 +1180,14 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 9921	soumonir	remind-inf	soumonir	ir1	INF		-ir	Vel my tarsc d'accat me soumonir posc nossell'yenç.	Please remind me of my shopping list when we arrive.
 26806	soureyeu	smile-pst	soureïr	ir1	PST	?	-yeu	La tenoy sy veðrdon n'oc ort e soureyeu.	She held up her trophy and grinned.
 13579	souseyeu	settle-pst	souseïr	ir1	PST	?	-yeu	L'agent dy Majon Roug souseyeu l'oç scard commoðer.	The Red House agent dealt with that resistance group.
-23772	stoura	necessary-fut	stovir	ir1	FUT	?	~ura	Me stoura Janvier passar con gent rustr.	I'll have to spend January among rustics.
+23772	storra	necessary-fut	stovir	ir1	FUT	?	~rra	Me storra Janvier passar con gent rustr.	I'll have to spend January among rustics.
 22877	stou	needed	stovir	ir1	PRS	1SG	~u	Nos stou la javigar des caucet.	We must leave no stone unturned.
 14970	teissent	weave-p.prs	teissir	ir1	PRS.PTCP		-ent	Cal mocry son ðe teissent oy?	What nonsense are they spouting now?
 18123	teissuð	weave-p.pst	teissir	ir1	PST.PTCP		-uð	My sour ignoy vondrous alcot sta y pegl meyon luy teissuð.	My sister kindly overlooked how ugly the hat I knitted her was.
 26742	tendra	hold-fut	tenir	ir1	FUT	?	-dra	Cu tendra nis ac?	Whose fault is it?
 26581	tenir	hold-inf	tenir	ir1	INF		-ir	Orruð le crey poðir sy mensc eð y mansc tenir.	He seems to think he can have it both ways.
 26806	tenoy	hold-pst	tenir	ir1	PST	3SG	-oy	La tenoy sy veðrdon n'oc ort e soureyeu.	She held up her trophy and grinned.
-24992	tenau	hold-1p.sbj	tenir	ir1	SBJV	1PL	-au	Or bon, tenau a lo javigar.	Alright, let's keep searching.
+24992	teinau	hold-1p.sbj	tenir	ir1	SBJV	1PL	-au	Or bon, teinau a lo javigar.	Alright, let's keep searching.
 23432	tost	roast.p.pst	tostir	ir1	PST.PTCP		-ø	Gehennant ig nos ayau porc errevour tost y dou por y fest.	Embrassingly we'd both made pork redeemer for the feast.
 9616	traseu	cross-pst	trasir	ir1	PST	1SG	-eu	Jo traseu y cogn un rað illabond portant.	I went round the corner carrying a fold-up bike.
 20523	trassonnau	transition-pst	trasir	ir1	PST	?	-sonnau	Y baðrment trassonnau an bercellot desbiacq.	The ensemble shifted to a swung ballad.
@@ -1203,7 +1203,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 22741	congenið	beget-p.pst	congenir	ir2	PST.PTCP		-ið	Y parol 'sauð' e 'veð' son congenið de Veðr Norresc.	The words 'ewe' and 'ram' descend from Old Norrish.
 18383	covauclir	cover-inf	covauclir	ir2	INF		-ir	Veleð y luam covauclir pre exeunt fair.	Please put the toilet lid down before leaving.
 14012	dehiscn	split-3p	dehir	ir2	PRS	3PL	-iscn	Nos se ponau voud a sy vellisqment dehiscn.	We looked forward to his plans falling apart.
-26043	divertið	distract-p.pst	divertir	ir2	PST.PTCP		-ið	Din noc divertið par gevrment.	Don't be distracted by minutiae.
+26043	divertið	distract-p.pst	divertir	ir2	PST.PTCP		-ið	Dien noc divertið par gevrment.	Don't be distracted by minutiae.
 10950	emplið	fill-pt.pst	emplir	ir2	PST	1SG	-ið	N'y tarsc nascenç recevent fo jo emplið con baury.	I was filled with panic when I got the birthday card.
 29945	enhautiscent	boost-p.prs	enhautir	ir2	PRS.PTCP		-iscent	Pharmac foncçon enhautiscent son valent nell'oc cors.	This competition allows performance-enhancing drugs.
 20033	extollir	upgrade-inf	extollir	ir2	INF		-ir	Jo's cuidant cos nuvr a my dois extollir.	I've been meaning to upgrade my phone.
@@ -1270,7 +1270,7 @@ line	form	gloss	lemma	class	category	person	ending	sentence	translation
 25631	car-r	seek-inf	carr	r	INF		--r	yem-m grin-n car-r	The letter ‹ ð › is pronounced /θ/ word-finally and /ð/ otherwise; the letter ‹ x › regularly denotes the phoneme sequence /ks/.
 12863	care	seek-ipf	carr	r	IPFV	1SG	-e	Cant scandr jo care garaf idone.	As I climbed I looked for convenient handholds.
 7540	carnt	seek-ptcp.prs	carr	r	PRS.PTCP		-nt	Ðe voltisceurn nell'askouð irront, tragç carnt.	They lingered in the cracked vault, looking for clues.
-16152	carnt	seek-p.prs	carr	r	PRS.PTCP		-nt	Nos erau flannant lonc y rif, ig carnt yon beller acatar.	We were walking down the strand, looking to buy sweets.
+16152	carnt	seek-p.prs	carr	r	PRS.PTCP		-nt	Nos erau flannant lonc y rif, ig carnt yon beller accatar.	We were walking down the strand, looking to buy sweets.
 16030	commettr	commit-inf	commettr	r	INF		-r	Orruð l'occijon commettr con pujoncr jagottað.	It seems the murderer used a serrated dagger.
 12619	comprene	understand-ipf	comprendr	r	IPFV	1SG	~e	Jo comprene noc sceye pallort ny farrago.	I didn't realise the hash would have mussels in.
 7386	costroir	build-inf	costroir	r	INF		-r	Ðe ern armað a pont costroir enter ne far jout.	They were tasked with building a bridge of cast iron alone.

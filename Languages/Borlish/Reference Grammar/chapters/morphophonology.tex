@@ -1,30 +1,163 @@
 % !TEX root = ../b-rg.tex
 \chapter{Morphophonology}\label{ch:morphophonology}
-\stub
 
-% --- Planned sections ---
-% Gathers the alternations that recur across inflection and derivation, so
-% the Adjectives, Verb Morphology and Word Formation chapters can
-% cross-reference them instead of restating them.
-%
-% \section{Coda neutralisation and its reversal}
-%   ð~θ, s~z, ʒ~x, v~f or vowel change (nað-ar naθ, cav-ir caf, bav-ar bo);
-%   currently exemplified under Phonotactics -- move here or cross-reference.
-% \section{Stem-final adjustments before vowel-initial suffixes}
-%   ç -> c, c -> ch, q -> qu, consonant doubling to keep a vowel checked,
-%   revoicing (tart tardessem, braf bravessem), -Vu -> -Vv-, -ous -> -os-,
-%   -e -> -ey- (currently stated for comparatives; do verbs behave alike?).
-% \section{Syllabic consonants in inflection}
-%   -abr -> -abl-, -r -> -er- (stabr stablessem, nuvr nuverrem);
-%   -mm/-nn/-rr endings (yemm, grinn, carr).
-% \section{Stress-shifting suffixes}
-%   -essem/-errem, -(e)nt, -(e)nç (cf. Stress); stress in compounds.
-% \section{Insertion and deletion}
-%   Linking -u- after -q (picquessem); epenthesis; any reduplication?
-% \section{Vowel alternations}
-%   Free vs checked vowels under suffixation; kw ~ k (voc voccar,
-%   bocq bocquar; cf. Phonemes).
-% \section{Sandhi and elision}
-%   Elision (l', n', d', m', j'); article + preposition contractions
-%   (dy, ag, ny; dell', all', nell', coll', sull', pall'); linking [ʀ]
-%   (cf. Non-rhoticity).
+The shape of a word may change when a suffix is added to it, or when it is joined to the word that follows. Most of these changes recur throughout the language, in verb endings, comparatives and derived words alike. This chapter brings them together. Those that belong to a single paradigm are described with it (Sections~\ref{sec:comparative-formation} and~\ref{sec:verb-irregularities}).
+
+\section{Final consonants}\label{sec:mp-final}
+\subsection{Fricatives}
+The voiced fricatives \phm{ð ʒ v} and the voiceless \phm{s} do not occur at the end of a word (Section~\ref{sec:phonotactics}). A stem ending in one of them has another sound when nothing follows, and the original consonant returns before a suffix that begins with a vowel.
+    \glphm{rað raðant | defas defassar}{raθ raˈðant | deˈfaz ˌde.faˈsar}{bicycle {cycle-\Prs.\Ptcp} | development develop}
+    \glphm{costosc costojar | erref errevour}{kɔˈstɔx ˌkɔ.stoˈʒar | ɛˈrɛf ˌɛ.reˈvur}{protection protect | rescue rescuer}
+The spelling shows the change in \orth{sc}, \orth{j} and \orth{f}, \orth{v}. In the other two pairs it does not: \orth{ð} is written throughout, and final \orth{-s} is always \phm{z}.
+
+Since \phm{θ z x} are also found before vowels, the final form of a word does not show how its stem ends. \bl{Costosc} has \phm{ʒ} before a vowel, but \bl{gavisc} `enjoyment' keeps its \phm{x}, and \bl{fatuous} `clumsy' keeps its \phm{z}. The form before a vowel must therefore be taken as basic. In the case of \phm{θ} the spelling shows the difference, since written \orth{th} remains \phm{θ} in every position, even between voiced sounds.
+    \glphm{gavisc gaviscenç | fatuous fatuosessem}{gaˈvɪx ˌga.viˈxɛnts | faˈtjuz ˌfa.tjoˈzɛ.sɛm}{enjoyment festivities | clumsy clumsier}
+    \glphm{mordeth mordether}{mɔrˈdɛθ ˌmɔr.deˈθɛr}{crusade colonial}
+
+\subsection{Final \phm{v}}\label{sec:mp-v}
+Final \phm{v} has two outcomes. It becomes \phm{f}, or it is lost and changes the vowel before it, which is then written with \orth{u}. The preceding vowel largely decides which (Table~\ref{tab:mp-v}). After \orth{o} the result is always \bl{-ou}, and after \orth{i} always \bl{-if}. After \orth{a} and \orth{e} both are found, and the outcome must be learnt.
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{l l l @{\hspace{2em}} l l l}
+        \multicolumn{3}{l}{\bl{-u}} & \multicolumn{3}{l}{\bl{-f}} \\
+        \hline
+        \bl{novar} & \bl{nou} & tie; knot & \bl{motivar} & \bl{motif} & justify; motive \\
+        \bl{provar} & \bl{prou} & prove; trial & \bl{stivar} & \bl{stif} & stuff; stuffing \\
+        \bl{gazovar} & \bl{gazou} & raid & \bl{livar} & \bl{lif} & tan \\
+        \bl{bavar} & \bl{bau} & bark & \bl{cavir} & \bl{caf} & get; gets \\
+        \bl{lavar} & \bl{lau} & praise & \bl{sauvar} & \bl{sauf} & save; safe \\
+        \bl{abrevar} & \bl{abreu} & soak; soaking & \bl{errevir} & \bl{erref} & rescue \\
+        \hline
+    \end{tabular}
+    \caption{Stems in \phm{v} before a vowel and at the end of a word}
+    \label{tab:mp-v}
+\end{table}
+The same alternation is found in adjectives and their comparatives.
+    \glphm{blau blavessem | braf bravessem}{blo blaˈvɛ.sɛm | braf braˈvɛ.sɛm}{blue bluer | brave braver}
+
+\subsection{Final \phm{t} and \phm{d}}
+A number of stems ending in \bl{-rd}, \bl{-ld}, \bl{-nd} and vocalic \bl{-gd} or \bl{-id} have \phm{t} at the end of the word.
+    \glphm{tart tardir | quelt queldar | sgart sgardar}{tart tarˈdɪr | kwɛlt kwɛlˈdar | sgart sgarˈdar}{late slow | dinner dine | view watch}
+Others are \bl{alant} `arrival', \bl{alandar} `arrive'; \bl{launt} `slip', \bl{laundar} `slip, stumble'; \bl{stent} `extent', \bl{stendir} `stretch'; \bl{accort} `agreement', \bl{accordar} `agree'; \bl{vert} `green', \bl{verdir} `turn green'; \bl{freit} `cold', \bl{freidour} `chill'; and \bl{vogt} `empty', \bl{vogdar} `to empty'. Present participles behave in the same way in the comparative (\bl{-nt}, \bl{-ndessem}). Unlike the changes above, this one belongs to particular words. The phonotactics allow a final \phm{d}, which is kept in \bl{sculd} \phm{xɪld} `obligation' and \bl{stoccad} \phm{stɔˈkad} `lobby', and many other stems have \phm{t} throughout.
+    \glphm{mort mortal | hast hastous}{mɔrt mɔrˈtal | hast hasˈtuz}{dead fatal | haste quick}
+
+\section{Spelling before a suffix}\label{sec:mp-spelling}
+Several letters change before a suffix that begins with a vowel, in order to keep the sound of the stem (Table~\ref{tab:mp-spelling}). The changes are the same in verbs, comparatives and derived nouns and adjectives.
+\begin{table}[ht]
+    \centering\small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{l l l >{\raggedright\arraybackslash}p{0.5\textwidth}}
+        final & becomes & before & examples \\
+        \hline
+        \orth{ç} & \orth{c} & \orth{e i} & \bl{lavaç}, \bl{lavacessem} `(more) wasteful'; \bl{commarç} `trade', \bl{commarcer} \\
+        \orth{c} & \orth{ch} & \orth{e i} & \bl{sec} `dry', \bl{sechir} `to dry'; \bl{fic} `fig', \bl{ficher} `fig tree' \\
+        \orth{q} & \orth{qu} & any vowel & \bl{picq}, \bl{picquessem} `small(er)'; \bl{collocq}, \bl{collocquar} `converse' \\
+        vocalic \orth{g} & \orth{gh} & any vowel & \bl{droug} `contribution', \bl{droughar} `join in' \\
+        \orth{e} & \orth{ey} & any vowel & \bl{idone}, \bl{idoneyessem} `(more) suitable' \\
+        \hline
+    \end{tabular}
+    \caption{Changes of spelling before a vowel}
+    \label{tab:mp-spelling}
+\end{table}
+    \glphm{droug droughar | fic ficher}{druj druˈjar | fɪk fiˈkɛr}{contribution {join in} | fig {fig tree}}
+Before \orth{a o u}, \orth{ç} is kept (\bl{faç} `do!', \bl{façað}) and \orth{c} needs no change. The first two rules concern spelling alone. In the case of \orth{q}, the sound changes as well (Section~\ref{sec:mp-insertion}).
+
+\section{Vowels before a suffix}\label{sec:mp-vowels}
+\subsection{Free and checked vowels}
+The letters \orth{e i o u} have a different sound in a free and in a checked position (Section~\ref{sec:orth-vowels}). A single final consonant moves into the next syllable when a vowel follows it, and the vowel before it would then become free. Words differ in what happens next. In some, the vowel changes from \mbox{\phm{ɛ ɪ ɔ}} to \mbox{\phm{e i o}}.
+    \glphm{fin final | parol parolar | figur figurar}{fɪn fiˈnal | paˈrɔl ˌpa.roˈlar | fiˈgɪr ˌfi.giˈrar}{end final | word speak | figure imagine}
+In others the consonant is doubled in writing, and the vowel is unchanged.
+    \glphm{convoc convoccar | nom nommau | zachet zachettað}{kɔnˈvɔk ˌkɔn.vɔˈkar | nɔm nɔˈmo | zaˈkɛt ˌza.kɛˈtaθ}{invitation invite | name {name-\Pst} | glue {glue-\Pst.\Ptcp}}
+The choice depends mostly on the ending of the stem, but this is a tendency with exceptions and not a rule. Stems in \bl{-on}, \bl{-oc}, \bl{-ot}, \bl{-el} and \bl{-et} nearly always double their consonant: \bl{porçon} `portion', \bl{porçonnar} `share out'; \bl{martel} `hammer', \bl{martellar} `to hammer'; \bl{zachet} `glue', \bl{zachettar} `to glue'. An exception is \bl{troc} `swap', \bl{trocar}. Those in \bl{-ur}, \bl{-ir} and \bl{-in} usually do not: \bl{mesur} `measure', \bl{mesurar}; \bl{desir} `desire', \bl{desirar}; \bl{cocin} `kitchen', \bl{cocinar} `to cook'; but \bl{gardin} `garden', \bl{gardinner} `gardener'. With other endings, such as \bl{-ol} and \bl{-ar}, both are found: \bl{parol}, \bl{parolar}, but \bl{sar} `net', \bl{sarrar}. A double \orth{ss} is also needed to write \phm{s} between vowels, whatever the vowel (\bl{pas} `step', \bl{passar} `pass').
+
+A vowel before two different consonants remains checked, and does not change (\bl{hast}, \bl{hastous} \phm{hasˈtuz} `quick').
+
+\subsection{Other changes}
+Adjectives in \bl{-ous} have \bl{-os-} \phm{oz} in the comparative, and before the suffix \bl{-tað}, which then begins with \bl{st}.
+    \glphm{coðelous coðelostað}{ˌko.ðeˈluz koˌðe.loˈstaθ}{careful caution}
+Likewise \bl{curiostað} `curiosity', \bl{ingeniostað} `creativity' and \bl{morostað} `gloom'. Before a suffix, \orth{ou} may correspond to \orth{ov} (Section~\ref{sec:mp-v}).
+
+Verbs have further alternations of their own. In some, the stem vowel is broken or fronted when it is stressed (\bl{colar} `flow', \bl{coul}; \bl{venir} `come', \bl{vien}), and some have i-mutation in the present (\bl{cavir}, \bl{caif}). These are listed in Section~\ref{sec:verb-irregularities}.
+
+\section{Syllabic consonants}\label{sec:mp-syllabic}
+\subsection{Before a consonant}
+Syllabic \phm{r̩}, \phm{n̩} and \phm{m̩} are found at the end of a word after a consonant. They stay syllabic before a suffix or second element that begins with a consonant.
+    \glphm{baðr baðrment | hapr haprman}{ˈba.ðr̩ ˌba.ðr̩ˈmɛnt | ˈha.pr̩ ˌha.pr̩ˈman}{instrument ensemble | groceries greengrocer}
+
+\subsection{Before a vowel}
+Before a vowel the consonant begins the following syllable, and the word is no longer than it was before.
+    \glphm{phasm phasmet | traiscn traiscneu}{ˈfa.zm̩ faˈzmɛt | ˈtrex.n̩ trexˈnau}{video clip | lag {lag-\First\Pl.\Sbjv}}
+Syllabic \bl{-r} has three outcomes. In one group of words it is simply \phm{r}.
+    \glphm{autr autrað | lettr lettranç | jundr jundressem}{ˈotr̩ oˈtraθ | lɛtr̩ lɛˈtrants | ˈʒɪn.dr̩ ʒɪnˈdrɛ.sɛm}{other changed | letter handwriting | junior {more junior}}
+In a second group an original \phm{l} reappears.
+    \glphm{stabr stablessem | boucr bouclant | sengr senglessem}{ˈstab.r̩ staˈblɛ.sɛm | ˈbuk.r̩ buˈklant | ˈsɛn.gr̩ sɛnˈglɛ.sɛm}{steady steadier | loop {loop-\Prs.\Ptcp} | simple simpler}
+The second group includes the adjectives in \bl{-abr} and \bl{-ibr}, and a number of other words in which the \bl{-r} follows \bl{b}, \bl{v}, \bl{c} or \bl{g}: \bl{spingr} `pin', \bl{spinglar}; \bl{grivr} `sieve', \bl{grivlar}; \bl{covaucr} `lid', \bl{covauclir} `cover'. Not every word of that shape belongs to it (\bl{livr} `book', \bl{livrer} `bookseller'; \bl{sacr} `sacred', \bl{sacrar} `consecrate'). After \bl{t}, \bl{d}, \bl{th} and \bl{ð} the \bl{-r} never gives way to an \bl{l}.
+
+In the third pattern a full vowel appears before the \bl{r}. This is the rule in most comparatives, where the suffix is \bl{-errem} (Section~\ref{sec:comparative-formation}), and is found nowhere else.
+    \glphm{nuvr nuverrem | diçr dicerrem}{ˈnɪv.r̩ niˈvɛ.rɛm | ˈdɪts.r̩ diˈtsɛ.rɛm}{fresh fresher | great greater}
+
+\subsection{\bl{-br} before \bl{-tað}}
+Nouns in \bl{-tað} from adjectives in \bl{-br} have \bl{-bil-}: \bl{possibr} `possible', \bl{possibiltað}; \bl{plausibr} `likely', \bl{plausibiltað}; \bl{capabr} `competent', \bl{capabiltað} `ability'; \bl{stabr}, \bl{stabiltað}; \bl{febr} `weak', \bl{febiltað} `weakness'. The stress is on the suffix: \bl{irruniscabiltað} \phm{ɪˌri.niˌxa.bɪlˈtaθ} `contradiction'. After other consonants the \bl{-r} is unchanged, as in \bl{allagrtað} `happiness'.
+
+\subsection{In verb endings}
+The endings \bl{-m} and \bl{-n} are syllabic after a consonant. They reject the stress onto the stem, so that these forms have the same stress as the singular: \bl{cantn} \phm{ˈkan.tn̩}, \bl{cant} \phm{kant}. A stem that ends in the same consonant is written with a hyphen between the two (\bl{yem-m} \phm{ˈjɛm.m̩}, \bl{grin-n} \phm{ˈgrɪn.n̩}), as is the infinitive \bl{car-r} \phm{ˈkar.r̩} `seek'. See Section~\ref{sec:verb-endings}.
+
+\section{Stress}\label{sec:mp-stress}
+\subsection{Under suffixation}
+Because stress is final (Section~\ref{sec:stress}), nearly every suffix draws it away from the stem, and secondary stress is assigned afresh from the beginning of the new word.
+    \glphm{parol parolar parolment}{paˈrɔl ˌpa.roˈlar ˌpa.rɔlˈmɛnt}{word speak parliament}
+    \glphm{porrujon porrujonnant}{ˌpɔ.riˈʒɔn ˌpɔ.ri.ʒɔˈnant}{balcony {protrude-\Prs.\Ptcp}}
+The exceptions are the syllabic verb endings, the comparative suffixes \bl{-essem} and \bl{-errem}, and \bl{-(e)nt} and \bl{-(e)nç} in verbs of the \bl{-r} conjugation. These last may differ from the same endings in other verbs by stress alone.
+    \glphm{pascr pascent | valir valent}{ˈpa.xr̩ ˈpa.xɛnt | vaˈlɪr vaˈlɛnt}{eat {eat-\Prs.\Ptcp} | {be worth} {{be worth}-\Prs.\Ptcp}}
+Penultimate stress belongs to the participle proper. A form that has become an adjective or a noun in its own right has the regular final stress.
+    \glphm{attenent | connoscent nascenç}{aˈte.nɛnt | ˌkɔ.noˈxɛnt naˈxɛnts}{{try-\Prs.\Ptcp} | aware birth}
+
+\subsection{In compounds}
+A compound has its main stress on the last element. The first element keeps a secondary stress, even when it is next to the main stress, as does not happen within a simple word.
+    \glphm{lançbal cofrsac ðesmbal}{ˌlantsˈbal ˌkɔfr̩ˈsak ˌðɛz.m̩ˈbal}{lineball backpack dodgeball}
+The same is true of a word used as a prefix, as in \bl{outrvolau} \phm{ˌutr̩.voˈlo} `overshot'. Older compounds that are no longer felt as such are stressed like simple words: \bl{laçogl} \phm{laˈtsɔjl} (from \bl{laçar} `catch' and \bl{ogl} `eye').
+
+\section{Insertion and loss}\label{sec:mp-insertion}
+\begin{itemize}
+    \item \textbf{\phm{w} after \bl{-q}.} Words written with final \orth{-q} insert \phm{w} before a vowel: \bl{picq} \phm{pɪk}, \bl{picquessem} \phm{pɪˈkwɛ.sɛm}; \bl{coq} `cockerel', \bl{coquet} \phm{koˈkwɛt}; \bl{jalicq} `waistcoat', \bl{jalicquazur} \phm{ˌʒa.li.kwaˈzɪr}. The \phm{w} belonged to the word itself in older pronunciation, and is a true part of the stem. Words in \orth{-c} never have it (\bl{voc}, \bl{voccar} against \bl{bocq}, \bl{bocquar}; Section~\ref{sec:phonemes}).
+    \item \textbf{\phm{j} between vowels.} A stem in a vowel takes \phm{j} before a suffix. After final \orth{-e} this is written \orth{y} (\bl{idoneyessem}). After the digraphs in \orth{-y} it is not written separately: \bl{ray} \phm{re}, \bl{rayon} \phm{reˈjɔn} `sunbeam'; \bl{foy} \phm{fɔj}, \bl{foyer} \phm{fɔˈjɛr} `hearth'; \bl{ney} \phm{ni}, \bl{neyað} \phm{niˈjaθ} `snowed'.
+    \item \textbf{Loss of \phm{i} before \phm{j}.} In verbs in \bl{-eyar} the unstressed \phm{i} may be dropped, with \phm{j} following the consonant directly: \bl{enveyau} \phm{ɛnˈvjo} `envied' beside \bl{conteyau} \phm{ˌkɔn.tiˈjo} `counted'. This is not quite a rule, but it depends strongly on the length of the word. When the full form would have four syllables or more, the \phm{i} is usually lost (\bl{patronneyau} \phm{ˌpa.trɔˈnjo} `visited'), and when it would have two, it is usually kept (\bl{leyar} \phm{liˈjar} `raise'). Words of three syllables vary. The two patterns may meet in one verb: \bl{desveyar} \phm{ˌdɛs.viˈjar} `swerve', but future \bl{desveyara} \phm{ˌdɛz.vjaˈra}. Some speakers drop the \phm{i} even in a word as short as \bl{neyar} `snow', and a few keep it even in long ones.
+    \item \textbf{\phm{d} in futures.} An inserted \bl{d} is found in shortened futures after \bl{n}, such as \bl{tendra} (\bl{tenir} `hold') and \bl{vendra} (\bl{venir} `come'; Section~\ref{sec:verb-irregularities}).
+    \item \textbf{Loss of \phm{d}.} Conversely, a stem-final \bl{d} after \bl{n} is lost before endings (\bl{attendr}, \bl{attenoy}).
+    \item \textbf{Single for double consonants.} A double consonant is written single before the ending \bl{-n} (\bl{quottar}, \bl{quotn}).
+\end{itemize}
+
+Borlish has no productive reduplication. Repetition of a syllable is found only in imitative words such as \bl{cocoro} `cock-a-doodle-doo' (Section~\ref{sec:onomatopoeia}).
+
+\section{Between words}\label{sec:mp-sandhi}
+\subsection{Elision}
+A few very common monosyllables lose their vowel before a word beginning with a vowel, a silent \orth{h} or the semivowel \orth{y}, and are written joined to it with an apostrophe. Others have a longer form in the same position (Table~\ref{tab:mp-elision}).
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{l l l l}
+        & before a consonant & before a vowel & described in \\
+        \hline
+        article & \bl{y} & \bl{l'} & Section~\ref{sec:def-article} \\
+        subject pronouns & \bl{jo}; \bl{le}, \bl{la}, \bl{lo} & \bl{j'}; \bl{l'} & Section~\ref{sec:subject-pronouns} \\
+        object pronouns & \bl{me}, \bl{te}, \bl{se}; \bl{le}, \bl{la}, \bl{lo} & \bl{m'}, \bl{t'}, \bl{s'}; \bl{l'} & Section~\ref{sec:object-pronouns} \\
+        negator & \bl{no} & \bl{n'} & Section~\ref{sec:neg-no} \\
+        prepositions & \bl{de}, \bl{ne} & \bl{d'}, \bl{n'} & Section~\ref{sec:core-prepositions} \\
+        possessives & \bl{my}, \bl{ty}, \bl{sy} & \bl{mell'}, \bl{tell'}, \bl{sell'} & Section~\ref{sec:possessives} \\
+        `and' & \bl{e} & \bl{eð} & Section~\ref{sec:coordinating-conj} \\
+        `whether' & \bl{ou} & \bl{ouð} & Section~\ref{sec:indirect-questions} \\
+        \hline
+    \end{tabular}
+    \caption{Words with a special form before a vowel}
+    \label{tab:mp-elision}
+\end{table}
+    \glsen{J'er un pom sgranfeyant.}{ʒɛr ɪn pɔm ˌsgran.fiˈjant}{{\First\Sg=\Cop.\Ipfv} {\Indf} apple {crunch-\Prs.\Ptcp}}{I was munching on an apple.}
+Different words may fall together. \bl{L'} is the article or any of three pronouns, and \bl{n'} is `in' in \bl{n'Istr Boral} `in Borland' and `not' in \bl{n'a} `has not'. The pronouns \bl{ðe}, \bl{nos} and \bl{vos} are never shortened. The shorter forms add no syllable to the word they are joined to. Those with a vowel of their own do, and are counted in placing the secondary stress: \bl{nell'evier} \phm{ˌnɛ.leˈvjɛr} `in the sink'.
+
+\subsection{Contraction}
+Two unstressed words may also be fused. The preposition with the article is the commonest case (\bl{a} + \bl{y} \bl{ag}, \bl{de} + \bl{y} \bl{dy}, \bl{ne} + \bl{y} \bl{ny}; before a vowel \bl{all'}, \bl{dell'}, \bl{nell'}, \bl{coll'}, \bl{sull'} and others; Section~\ref{sec:art-contraction}). The others involve the copula: \bl{jo's}, \bl{le's}, \bl{no's} in the present, \bl{j'er}, \bl{la'r}, \bl{no'r} in the past, and the colloquial inverted forms \bl{sco}, \bl{stu} and \bl{zy} (Section~\ref{sec:subject-pronouns}).
+
+\subsection{\bl{Ig} and \bl{l'ig}}
+After a word ending in a vowel sound, \bl{ig} has an optional by-form \bl{l'ig}, which avoids a hiatus (Section~\ref{sec:dem-without-art}).
+
+\subsection{Linking \phm{r}}
+A final \phm{r} is not heard as a consonant before another consonant or a pause, but returns before a vowel in the next word, as in \bl{l'hour uncos} \pht{lʊː‿ ʀɪŋˈkɔz} (Section~\ref{sec:allophony}). Within a word it returns in the same way before a suffix: \bl{figur}, \bl{figurar}.

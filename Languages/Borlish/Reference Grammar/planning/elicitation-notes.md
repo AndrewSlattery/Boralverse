@@ -124,7 +124,7 @@ The original note follows: `pronouns.tex` §Imperatives and `tam.tex` §Commands
     - **The user: keep *meglfair* 'improve' and *meglfacçon* 'improvement'** as extant remnants of the obsolete *megl*.
 13. **Past counterfactual: imperfect or pluperfect subjunctive?** (E24, E54.)
     - Both answers put the **simple imperfect subjunctive** in the *if* clause: *Ða jo saveus, jo volois ig venir*; *Ða tu me lo rovaus, jo volois te lo digr*.
-    - `tam.tex` §Conditional (line 310) gives the **pluperfect subjunctive** *aus* + participle instead, with corpus examples: *Ða l'aus un curtel frivol cossirabr posseïð…*, *…ða y scon femn aus dottr menað*.
+    - `tam.tex` §Conditional (line 310) gives the **pluperfect subjunctive** *aus* + participle instead, with corpus examples: *Ða l'aus un curtel frivol cossirabr posseïð…*, *…ða y scon femn aus dottr menað*. (Both were changed to the simple form on 2026-12-31.)
     - ? Both may be grammatical, perhaps with the pluperfect more literary or more clearly anterior. **Decision needed** before §Conditional is revised. E71 asks.
     - **E61–E62 (user):** physical possessions one can hold take *a*, more abstract possession perhaps *de*; **body parts take *a***, and "any example in the notes that uses *de* might be worth fixing".
     - **Applied 2026-10-13 (user-approved):** *de* → *a* for body parts and owned objects:
@@ -261,6 +261,180 @@ The original note follows: `pronouns.tex` §Imperatives and `tam.tex` §Commands
 
 ---
 
+## Answers to the chapter checks
+
+The user's answers to the `% CHECK:` comments, given in chat. Each one has been written into its chapter and the comment removed.
+
+**Word Classes and Morphophonology (2026-12-31)**
+- ✔ A **noun in apposition** (*majon livr*) can't be treated like an adjective: no degree word, no comparative. *zar* 'serious' is simply an adjective; the lexicon's part of speech was wrong and has been corrected (n → adj).
+- ✔ **Infinitives** can't generally take an article. An infinitive **phrase** can be a subject, with its object and a demoted subject:
+  - *Scoclet pascr me ren allagr.* 'Eating chocolate makes me happy.'
+  - *Meyon un segr mariðar mesteyau my maðr.* 'Me marrying a man upset my mother.' (First given as *Un segr meyon mariðar…*; revised by the user: "we put the object after the demoted subject pronoun in all cases, matching the relative clause behaviour.")
+  - *Par Marc un segr mariðar mesteyau my maðr.* 'Marc marrying a man upset my mother.' A noun subject is demoted into a *par* phrase.
+  - ? *Un segr mariðar par Marc…*: "I *think* [this] would also be licit" (user).
+- ✔ Written ***th*** stays /θ/ even between voiced sounds (*mordether* /ˌmɔr.deˈθɛr/). A verb in *-thar* or *-thir*, once coined, would be another example.
+- ✔ **Doubling** of a final consonant is a tendency with exceptions. ***cardonnar*** /ˌkar.dɔˈnar/ replaces *cardonar* in Scaunç, the corpus and output 164.2 and 169.1.
+- ✔ *-r* never goes back to *-l-* after *t, d, th, ð*.
+- ✔ **Penultimate stress** belongs to true *-r* participles. Forms that have become adjectives or nouns (*connoscent, insorgent, nascenç*) have final stress. *attenent* is /aˈte.nɛnt/ (corrected in S29740 and output 211.3).
+- ✔ Loss of /i/ in ***-eyar*** verbs is a strong pattern and not quite a rule: usual in long words, unusual in short ones, variable at three syllables. Some speakers drop it even in *neyar*, and a few keep it even in long words.
+
+**Nouns (2026-12-31)**
+- ✔ ***gent*** and ***costoscment*** always take a plural verb. Other nouns for groups of people are singular as a body, and plural for the members or after *toð*. One pair of trousers, scales etc. is singular.
+- ✔ Many nouns with plural agreement are translated by English mass nouns (S14839 *Sceyen zurç…*, S7005 *Yeðrot… scanoirn*, S12784 *Y lan… se coun*, S33822 *bon astuç son rar*).
+- ✔ **Parts of things take *de*** (Conflict 11): *y rostr de my creðon*, corrected from *a* in S20187, C1939, output 118.2 and the lexicon. *a* can mean 'attached to', so *y nastr a my sac* stays.
+- ✔ **Material** (E239): a strong tendency for *ne* with hard materials and *de* with soft ones (cloth, paper). **Leather takes *ne***, unlike other clothing materials (user, second thoughts). Corrected to *ne*: *emblemat ne veðr* (S21742, C2073, output 135.1), *arc starchið ne pieðr* (S34136, C3083). C2938 now has *bal dur ne cogr* and *mur ligs ne pieðr*, and *jubon de cogr* became *jubon ne cogr* (S9316, C864, C1118, output 16.4).
+
+**Pronouns, Adjectives and Numerals (2026-12-31)**
+- ✔ **Negative commands**: verb + pronoun + *noc* is normal for the third person too (*Dig lo noc a alcun hom*, C216; *Descon luy noc*, C1780). *skig* + infinitive is also normal, but "a bit informal or signage-ese".
+- ✔ **Adjective position regularised**: *vegl, joun, bel, gran, picq* before the noun, *derran* after it. Changed in C33, C44, C349, C369, C493, C638, C691, C769, C831, C868, C2072, C2511, C2622, C2674 and C2675 (with Scaunç, output and lexicon copies). *Joun* 'early' stays after its noun (*Avril joun*, *aubon joun*).
+  - C2357 is now *un bel princes apassionnað* (*Lo nos fornisc d'un bel princes apassionnað*).
+- ✔ 2024 is read *dou mil veint catr*. C1283 *dou mil myriad* → *dou mil murðon*.
+- ✔ **Powers of a myriad, 10^(4n)** (first put off, then settled later the same day): two multipliers before *murðon*, ***gran*** (×10⁴) and ***keur*** (×10⁸, 'thick; rife' < Latin *crēber*; not yet written up or in the `.db`). So 10⁸ *gran murðon* (already in 187.5 and 196.1), 10¹² *keur murðon*, 10¹⁶ *gran keur murðon*. *Murðon* is said once, after the last group of myriads: 72,3456,7890 is *settant dou gran trent catr cent cinquant seg murðon settant ogt cent nonant*. The same words are the dime modifiers, so *keur* also fills the 10⁸ gap opposite *magr* 'scant' (10⁻⁸). Written up in `numerals.tex` §Powers of a myriad.
+- ✔ **Ordinals above 'tenth'** are regular in *-em*, with *ç* → *c* (*docem, trecem*), and only the last part of a compound changes (*veint-primer*). 'Hundredth' is *centem*, also for the fraction (lexicon *centessem* → *centem*).
+- ✔ **Centuries always take the cardinal.** Corrected from ordinals in C388, C638, C1529 (*nouf*), C1668 (*deg*), C1850, C1870, C2454, C2701, C2762 (from *veintessem*) and C2843, with their copies.
+- ✔ 'Swim' is ***naðar***, and *najar* is only 'sail' (see E103). C1256 *lontan par najar* 'a long way to swim' → *naðar*.
+
+**Verb Morphology and Tense (2026-12-31)**
+- ✔ **Stress and i-mutation combine** in *venir, tenir, denir*: "just the former gives *-ie-*; just the latter gives *-ei-*", and both give *-i-*. So subjunctive *vin, veinau, veinað, vinn*; *tin, teinau, teinað, tinn*; *din, deinau, deinað, dinn*. *Tenau a…* → ***teinau a…*** (C2291, C2372, with Scaunç, output 156.1 and 165.4, and the lexicon).
+- ✔ **Irregular paradigms** filled in by the user in `irregular-verbs.md` and set out in the Verb Tables appendix. Corpus forms brought into line:
+  - *stoura* → ***storra*** (C1580, C1894, C2193, C2259, output 74.4, 113.1, 147.2, 152.3, lexicon *banfoy quïr*).
+  - *Deð lour gevou* → ***Dayað** lour gevou* (C1350, output 46.4). The interjection *deð apar* 'come on!' (C605, C635, Scaunç 6703, lexicon) stays: *deð* is an obsolete imperative of *dar*.
+  - *valeurn* → ***valoirn*** (C2745, output 215.4, lexicon; the user had already corrected Scaunç).
+- ✔ **'For' a length of time**: the present for what is still going on, the perfect for what hasn't happened (with *tras, par, posc*), and always the present with *cay*. *Cay* is invariable as a preposition, and agrees as a main verb.
+- ✔ ***aus/fos* + participle** is for real anterior senses. A counterfactual *if* clause has the simple form: C2856 *ða y scon femn aus dottr menað a nascenç* → ***menaus dottr a nascenç*** (output 226.1).
+  - C787 = C1041 *Ða l'aus un curtel frivol cossirabr posseïð* → *Ða la **posseyeus** un curtel frivol cossirabr* (output 9.1).
+- ✔ ***sta* + present participle** is 'be' + adjective. C277 *sta affauðant* → ***er affauðant***.
+- ✔ ***volir* never means 'want'**. The user, musing: *poðir* might take a noun object, "be capable of" (*poð un dos ancour de gouth [complir]*), "which may generalise to other auxiliaries like *volir*", which "would still mostly express futurity; something like 'will [have]' or 'will [become]'". Search of the corpus and Scaunç:
+  - *volir* 'will be': *volent y rey* (C2732), *le vole y rey* (C2863), *cojan alcot volen y cançon* (C2184).
+  - *volir* 'will have': *tu vel ðe sein a pog belem bressem* (C1633, with a clause: 'you'd have them be a bit shorter'); *oç jamay voluð par Rudolf* (C3036).
+  - *volir* 'will sell': C519, now *Ðe **noun** un coval…*.
+  - *poðir* with an adjective: *ja pos ragostant* (C1894). No noun object found.
+- ✔ ***yembr a*** + infinitive is 'manage to' (C521).
+- ✔ ***stimar*** takes the subjunctive. C1271 *masquira va parallel* → ***vay*** (output 36.1).
+- ✔ **Same-subject complements of saying and thinking**: the infinitive is the norm. A finite clause is possible but heavier, for emphasis or clarity (finite examples: E57 *Le dis le fo ja paut*, *La scavoy la vole ac yembr*).
+
+**Copulas, Voice and Adverbs (2026-12-31)**
+- ✔ ***poðir* + noun** 'be capable of' is good in informal speech, when the missing verb is obvious: *La poð un dos ancour de gouth*.
+- ✔ ***volir* is negated with *nolir***, even with no infinitive: C519 *Ðe voun noc* → ***noun***; C809 = C1063 *Nos voum noc sy volary…* → ***noum*** (output 10.3).
+- ✔ ***orruðar* takes the subjunctive**: C2333 *m'orruð ig stou* → ***stouf*** (output 161.1).
+- ✔ **The singular imperative is the indicative** outside the closed set: C2425 *Din noc divertið* → ***Dien noc*** (output 176.4, lexicon).
+- ✔ **Future of *volir***: stem *voldr-*. The user was unsure whether to call it rare or non-existent; it is given as rare. *nolir* is parallel (*noldr-*).
+- ✔ **Pronoun + *sceir***: the pronoun is the object, "There is her, always hanging out" (*La scey tojorn quondant*). First person *Me scey tojorn quondant*.
+- ✔ ***deïr* and *eir***: auxiliary *deïr* is "rather formal and literary, and mostly absent from speech", while 'have to' *eir* is "avoided in formal writing". Rules (*deïr*) versus circumstances (*eir*) "is definitely a real inclination, too".
+- ✔ ***va noc* + infinitive** is the only construction, without *a*, and means 'don't have to'. *A* removed from C2022 (output 129.2) and C2440 (output 182.2, lexicon). 'Mustn't' is ***stou noc***: C192 → *Te stou noc – te stou noc un monc sedugr!*
+- ✔ **Agentive pronouns** also give the agent of a passive (*Roun er seyon gournað*, C2848; *la nil se cavir meyon gehennað*, C2332).
+- ✔ ***cos* follows the adjective it modifies.** *Cos enter outr foutuð* (C697) has a participle.
+- ✔ ***yert*** "just means 'along a vertical path'. Context disambiguates if necessary."
+- ✔ Two checks answered from the sources: *e* is *eð* before the semivowel *y-* (Scaunç *spars eð yemal*, *Dublin eð Yorvic*), and the question particle *ou* is the old conjunction 'or' (lexicon *ou*², Latin *aut*).
+
+**Prepositions, Numerals, Particles, Negation and Answers (2026-12-31)**
+- ✔ ***mejan***, never *meyan*, "an old form that was amended". Changed in 18 corpus lines, Scaunç, output 250.6 and the lexicon.
+- ✔ **Prepositions in questions**: putting the preposition first is standard, literary and formal. Stranding it as the corresponding adverb (*Cal bourg parsisceu tu dessur?*, C880) is colloquial, and "considered incorrect by sticklers". This revises E11, E49 and E150.
+- ✔ **Transport**: *par* 'by means of', *ne* 'riding, travelling in'. C2656 *un lonc veyaç par convey* → ***ne convey*** (output 194.1).
+- ✔ **All prepositions can be stranded.** The adverbs of *ne*, *por* and *pre* are ***entarn***, ***por*** and ***paravant***.
+- ✔ ***murðon de*** is usual with units of measurement, and elsewhere means "myriads of X" ('millions of people' against 'two million people').
+- ✔ The 10⁻⁴ multiplier is ***petty*** (*deg petty polç*).
+- ✔ C331 *je Sambað nos porreu* → ***porreu nos***.
+- ✔ **Preverbal *no*** is not used with ordinary verbs. The user named *star*, *aïr* and sometimes *poðir*. ? *sceir* was not named, but takes *no* in the user's own answers (E05, E214) and throughout the corpus, so it has been kept. C1383 *jo no dey* → ***jo dey noc*** (output 50.1).
+- ***no* or *noc* with *poðir*** (Scaunç, 2026-12-31). The user's instinct is that *no* is old-fashioned.
+  - *noc*: 34 tokens. *no*: 11, counting the source of *no spou*.
+  - Impersonal with *se*: *no* 5 (S7593, S7871, S15696, S21946, S27390), *noc* 3 (S2858, S11858, S15295).
+  - 'Can only', with *for*: *no* 4 (S12987, S15696, S21940, S24161), *noc* 1 (S4325).
+  - Otherwise: *no* 3, *noc* 30. Two of the three are in Marian Siegert's letters of 1725–56 (S13633, S13645). The third is a modern dictionary example, *Jo no poð lou affaçar* (S12652, C1362).
+- ✔ 'Maybe' as an answer is ***Parcanç***.
+- ✔ C3091 *Nos deyeu sveilar* → ***Nos vam sveilar*** (output 254.3, lexicon).
+- The corpus was brought into line with Scaunç in two places: C631 *sy grandessem victoir* → ***sy maissem victoir*** (S6676), and C2862 *long ig* → ***lonc ig*** (S31116).
+
+**Relative Clauses and Comparison (2026-12-31)**
+- ✔ **No *ig* relatives:** *\*y domn ig hamt cas coster* is not possible.
+- ✔ **Demonstratives as relative words** (the *(oc)* of E134 and E151): any of ***oc, ec, oç, eç*** may introduce a participial relative. It is optional, commonest after a comma, and "somewhat more formal/writerly". It agrees in number with the head. The proximates are the default, and the distals are used when the head "is considered to be distal".
+  - Distal examples in Scaunç: S23544 *Sr Leighton, oç asseyent oppos*, S23890 *un accommission oç visant* (the Failed Crusade), S31785 *y soutien de David I de Guineð, oç broucað*, S32788 *Y gent dy havan, eç remeyant*, S33163 *toð entað eç smargent*, S31104 *y terrentað … oç intermanent Rurtagn*.
+  - Plural *ec* with a collective singular: S31880 *sy pouvlanç ec prepondrant* (compare the plural verb in C2930 *Sy pouvlanç teyen*).
+- ✔ **No resumptive pronouns** in relative clauses.
+- ✔ **'Than'** is *a*, but ***sur*** before *ig* (*boncoppessem sur ig l'aus hougr*). C2347 *consolandessem sur ouç* → ***all'ouç*** (output 163.1). C2582 *angostessem sur y mien* → ***ag mien*** (output 201.2, lexicon).
+- ✔ **'Less' + adjective** is ***a bas*** after it. Participles take ***men***: *L'oc livr es captant men all'oç* 'This book is less interesting than that one'. ✔ *men* follows a participle used as an adjective. Before one it modifies the verb, as in *heir men connuð* (S11626): see the next block.
+- ✔ **'As X as possible'** has the base form. C614 *equallessem com possibr* → ***equal com possibr*** (Scaunç S6481).
+- ✔ **Superlative after a possessive:** with its own article after the noun, without one before it. C1712 *sy fraðr postiressem* → ***sy fraðr y postiressem*** (output 91.1).
+- ✔ **'The more …, the less …'** with a subject: *Moutessem la leye, men la dorme* 'The more she read, the less she slept'. No inversion.
+- ✔ **'Far too':** NP + *demay sad*, adjective + *sad demay*. ✔ So *kes raspað demay sad* (S19643) is 'far too much grated cheese', and *kes raspað **sad demay*** would be 'cheese that is far too grated' (confirmed by the user).
+- ✔ The stray /ɛz/ in the transcription of *Cal bourg parsisceu tu dessur?* is gone (S9521, output 18.4).
+
+**Information Structure and Word Formation, first part (2026-12-31)**
+- ✔ ***Men* with a participle:** the user on *L'oc livr es men captant all'oç*: it "would mean 'this book is (current) not interesting [people] as much as that one is'", that is, it forces "a participial reading of *captant* from *captar*, rather than a merely adjectival reading".
+- ✔ **Right dislocation of an object,** with a clitic in the clause, is fine in speech: *Jo l'ay vis, l'oç lasc*. Left dislocation out of a subordinate clause "seems fine": *L'oç lasc, jo crey ig Marc l'a vis* (my sentence, accepted).
+- ✔ ***For* 'only' and *no*:** *no* is required with *star, er, aïr, sceir* (*Jo no's for hom*, *no sta for un fancy*), and left out with other verbs (*Jo convoccau for Sarah*). *Poðir* is "also prone to put *no* back on", though it is optional.
+- ✔ ***Soul* with a command** is 'just, do no more than this': *Soul issaugheð y paðel*.
+- ✔ ***L'ec bojay (ne voncir) accataust vos ou?*** 'Was it you who bought…': fronting the object leaves *vos* directly before *ou*, so *vos* is questioned. The spelling *acat-* was outdated: all forms of *accatar* now have ***accat-*** (9 sentences in Scaunç, 10 lines in the corpus, 3 in the lexicon, and output 6.3, 38.4, 53.1, 80.4, 125.4).
+- ✔ **Clefts of place:** *Ne Rom feim nos acconnosc* or *Ne Rom sta yon nos feim acconnosc* 'It was in Rome that we met' ("I think").
+- ✔ **Productive suffixes:** *-our, -er, -eyar, -astr, -ry, -oir, -aç*, "and at least also *-feyar*". *-art* "may be productive too (cf. *xyronnart*)". *-ir* (type 2) for change-of-state and motion verbs "should also be productive, I think".
+- ✔ **Nouns from verbs:** *-ment* is a result or system. *-açon* "most prototypically makes 'actions'", but also takes physical things more readily (*hamtaçon*, *machinaçon*).
+  - From *ubicqfeyar*: ***ubicqfeyanç*** "the process or activity of marketing things"; ***ubicqfeyaçon*** "the act/action of causing something to be widely talked about".
+- ✔ ***-our* usually requires a verb.** *Grabattour* and *lampionnour* are "rare exceptions".
+  - ? *Sobottar* 'to transmit over radio' "should exist", with ***sobottour*** as the regular agent noun. If *sobotter* existed, it "might mean a radio repairman, or someone else who works in radio tech but not someone who transmits". *Sobottar* and *sobottour* were added to the lexicon on 2026-12-31, and *sobotter* was not.
+- ✔ **'Thievery'** is ***volry***: C809 = C1063 *sy volary outrscac* → ***sy volry outrscac*** (Scaunç S8753, output 10.3, with the IPA).
+- ✔ ***-er* and *-ous* adjectives:** 'relation' against 'quality' "is definitely at most a rule of thumb" (*moðer*, *gaster*).
+
+**Word Formation, second part (2026-12-31)**
+The user accepted my suggestions except where their words are quoted.
+- ✔ **Potential in *-br*:** type 2 has *-iscabr* (*irruniscabr*, *compliscabr*, *pestriscabr*). An *-r* verb adds *-br* after a vowel or *g* (*intradugbr*, *innogbr*), loses *v* (*imparsoubr*), and has *-ibr* after *d, t* (***pardibr, abattibr***). *-ndr* has learned *-nsibr* (*comprensibr, defensibr*).
+- ✔ **Type 2 verbs with no object** need no *se*: *starchisc y corp* against *l'eðegl … starchiscent*, *lo sechisceus*, *unisc coll'oç nouç*. This holds for the verbs from adjectives and *unir*. *Closir* and *quïr* are type 2 as well, but do need *se* (Voice chapter).
+- ✔ **A new verb 'to make X'**, "at least as rules of thumb": *-feyar* 'make X'; *-eyar* on adjectives in *-al* and on nouns for an activity; *-ar* 'use X'; *-ir* (type 2) 'become X'.
+- ✔ ***Re-* and *r-*** before a vowel: "*r-* is no longer productive, while *re-* is" (the reverse of my suggestion).
+- ✔ ***Par-*** was alive in Middle Borlish (*parvar, parcorrir*), and is not used for new words now.
+- ✔ **Noun + noun with the head last** "should in any case be either old or a newish unnativised calque". ***Lignclað, lignclaðroum* and *hadesclað*** are "very early coinages" and "very outdated": removed from the lexicon on 2026-12-31.
+- ✔ **Phrasal compounds:** adjectives go outside (*un novel boist a glaç*, *un boist a glaç nou*). *Derran* can go inside (*lorry disq derran a CMM*) "because it's somewhat of a determiner". Stress on the last word. Bare noun, *a* and *de* types are all free.
+- ✔ **Light-verb nouns** have no article. 'I'm very afraid' is ***J'ay magn hougr***, and 'Pay close attention' is ***Da cur fort***.
+- ✔ **Hyphen:** a phrase or clause used as one word; two equal parts; a prefix on a name or period; compound ordinals.
+- ✔ ***Alleyar*** is inherited. Its etymology in the lexicon no longer goes through Old French.
+- ✔ **Recent loans** have native stress, keep final *-i* as *-y*, and usually drop other final vowels. *K* and *th* are kept.
+- ✔ **Cities:** *a* is the default. *Ne* is "uncommon and marked for meaning 'somewhere within (the city)'".
+
+**Register, Address and Names (2026-12-31)**
+The user accepted my suggestions except where their words are quoted. These were the last `% CHECK:` comments.
+- ✔ ***Tu* and *vos* now** ("sounds about right, at least for the modern period"): colleagues of equal standing use *tu*, and *vos* to a superior. Adults say *tu* to children, and children *vos* to adults outside the family.
+- ✔ ***Tu* and *vos* a century ago:** "work colleagues would probably have used *vos*, confining *tu* to one's most intimate friends and even those only in private or in social (as opposed to professional) spaces (pubs, not church or work)".
+- ✔ ***Tuottar*** is "to call *tu*", and ***vosottar*** "to call *vos*" (user, 2026-12-31). Both are in the lexicon.
+- ✔ **Letters, opening:** *Bon Segr*, *Bon Domn*, *Bon Leutour* 'Good/Kind Reader'. *Bel Domn* "was the traditional one for women but is outdated".
+- ✔ **Letters, closing:** *Thein vostr*, *Thein y humblessem*, *Vostr*, *Benaul mien*, *Benaul y mungandessem*, "and others". The chapter's translation of *mungandessem* ('most respectful') is mine, from *mungar* 'honour, commemorate'.
+- ✔ **Article with titles:** always with *Emperour* and *Duc*, usually with *Prinç*; never with *Segr, Domn, Yam* or saints; *Rey* and *Pap* vary, and are commoner without. *Com Emperour Roger I* (corpus) has none.
+- ✔ **Rulers' numerals** are read as long ordinals after the name: *Marc V* is *Marc cinquem*.
+- ✔ **Short names:** cut from either end (*Laum*, *Theo*), "alongside reduplication and onset-replacement: Johan > Jojo; Michael > Mic (> Bic)". No *-ot, -et, -in*.
+- ✔ **Capitals** "everywhere on proper-noun-based adjectives", old posts included. ***Romannesc*** has the capital only for 'of a style reminiscent of or originating in Rome' and for the Romantic period and Wars. In the senses 'romantic', 'popular' and 'quaint' it is *romannesc* (*stoir romannesc*, *music romannesc temporane*). Applied to Scaunç, the posts, the corpus and the lexicon (*Borallesc, Anglesc, Alpin, Chrestan, Dorogner, Martian, Polonnesc*).
+- ✔ ***Theudesc* and *Brittesc*** "throughout". *Teudesc, Brittanesc, Brittannesc* are gone.
+- ✔ ***Hougr*** "was amended from older *hoir*". It is /huj.r̩/ [hu.jɐ]. The 1SG of *abhorrir* 'abhor' is ***J'abhougr***, "showing stressed vowel change from *o* to *ou* and i-mutation". S25147 had *J'abhoir* (corrected with output 167.4, corpus and lexicon).
+- ✔ ***A Ausbagn*** for *n'Ausbagn* in S13594. *L'ambit n'Ausbagn* (S26422), 'somewhere within', stays.
+- ✔ ***Boutoir*** 'vector space', from *bout* with *-oir*: added to the lexicon.
+
+**Basic Vocabulary appendix (2026-12-31)**
+Drafted from the lexicon: 207 items with IPA. Checked by the user, who approved the pronunciations.
+- 120 of the pronunciations are attested in Scaunç or the chapters. The other 87 are derived from the spelling rules in the Orthography and Phonology chapters.
+- ✔ 'Smell' (notice a smell) is ***sentir***, also 'feel' (user, 2026-12-31). *Aïr fler* is 'give off a smell' (*Y roum enter au fler a cendr*).
+- ✔ 'There' is ***ig*** (user). *La* with *star* is existential 'there is' (*Ja sta la un band de figl*, C538; C100, C682 and about 15 more), now described in the Copulas chapter. A few sentences have *la* as an adverb of place (*La costroyeurn ðe…*, C1816; *autortað allaçar la*, C2003).
+- ✔ The list has *novel* for 'new'; *nou* is in the lexicon as adjective and adverb.
+- Added to the lexicon the same day: *leutour* 'reader'; *Brittesc, Cambresc, Cantesc, Cornovan, Damvaðesc, Dannesc, Fransc, Londresc, Norresc, Portingal, Theudesc, Vascon* (the demonyms named in the Register chapter that had no entry); *Romannesc* 'Roman, Romantic' under *romannesc*.
+- 160 more names of places and peoples were added on 2026-12-31, glossed from the translations in the corpus.
+
+***Nou* and *novel* (2026-12-31)**
+- ✔ "Only *nou* can be used pre-participially as an adverb" (user). The corpus agrees: 8 examples of *nou* (*nou-redoit*, *nou scenað*, *nou yent*, *nou stablið* twice, *nou unið*, *nou sovran*, *nou mariðað*) and none of *novel* in 57.
+- *My dois nou yent* and *y fabr nou scenað* look like a noun with a following adjective, but *nou* belongs to the participle.
+- As an adjective before the noun, *novel* outnumbers *nou* by about 50 to 5. The five are *republic, muncef, monarch, Borgogn republican, fanglanç*, all in expository prose. *Nou* is also usual in names (*Nou Provenç, Nou Mont, Nou Sar Urban, Nou Leudong, Nou Universtað*), but there are *Novel Enterpris Navarran*, *Magl Urban Novel* and *Novel Londr*.
+- After the noun: *un boist a glaç nou* (user). *Novel* follows only *uncos* and in *l'an novel* and *Magl Urban Novel*.
+- The comparative is *novessem* (*y barstant novessem de Morac*, C725). 'News' is always *novel*.
+- ? The difference in meaning, that adjectival *nou* is chiefly for newly founded states, towns and institutions, is inferred from few examples.
+
+**Glossed Texts appendix (2026-12-31)**
+Five texts from Scaunç, shortened in places: the Lord's Prayer, *A Door, Once Opened* (28.1), *Vellisqment: Ixion* (166.1), *Farrago a Pot Cypriot* (54.1), Dunclothe (220.1). Not yet read by the user.
+- ? 28.1 has *Vel jo te mostrar* beside *Soð vos* to the same customer. Should it be *vos mostrar*? (The line is left out of the appendix.)
+- ? 54.1 has *raccalder* for *raccaldar*, and *y carn se molfin* with a singular subject. (Both are left out.)
+- ? 166.1 has *cos lejar* for *cos leger* 'slightly'. (Left out.)
+- ? *Soð vos ac por…?* is an inverted yes--no question without *ou* (28.1 and C381), against the rule in the Sentence Types chapter. Described as literary.
+- ? The imperative *don* 'give' in the prayer: is it from an old verb *donar*? *Donar* is not in the lexicon.
+- *Siempr* 'for ever' (the prayer; *derran siempr*, Scaunç line 3136) is not in the lexicon either.
+- ? The recipe's title, *Farrago a Pot Cypriot*, is from post 113.1, which introduces a recipe with the same cheese from the same book. 54.1 has only the English title.
+- ? The prayer is transcribed /ˈnɔstʀi/ for *nossy*, against /nɔˈsi/ elsewhere. The appendix has /nɔˈsi/.
+
+---
+
 ## The Simple Clause
 
 - **User, in chat (2026-10-18), on optional inversion:** inversion after an integrated time phrase (*Posc cay prinvir porreu nos…*; the literary C389 *Y moment apen ig …, ignitaurn y tijon usual*) is "getting into the weeds of facultative/optional inversions. These can get rather literary or formal, and are more possible with intransitive main verbs or auxiliaries." The verb–subject order of *pre vienn y flottisc* (S12672) is "something about *venir*, one of a small class of verbs whose optional inversions are rather more common than average".
@@ -272,7 +446,7 @@ The original note follows: `pronouns.tex` §Imperatives and `tam.tex` §Commands
 - **Settles:**
   - ✔ A fronted time adverb makes the subject follow the finite verb: *Yer accatau Marc*.
   - ✔ When the adverb is set off by a pause (comma), there is no inversion: *Yer, Marc accatau*.
-  - ? Together with wh-questions (*Hour alcot es tu…*), fronted objects (*l'ec bojay … acataust vos ou?*) and *Nuvr so jo…*, this is a **verb-second** pattern. An integrated fronted constituent triggers inversion; a dislocated one doesn't. Polar questions don't invert (E03), which fits.
+  - ? Together with wh-questions (*Hour alcot es tu…*), fronted objects (*l'ec bojay … accataust vos ou?*) and *Nuvr so jo…*, this is a **verb-second** pattern. An integrated fronted constituent triggers inversion; a dislocated one doesn't. Polar questions don't invert (E03), which fits.
   - ✔ *novel* precedes the noun here (*un novel ketr*).
   - ✔ *ketr a tag* 'teapot': N + *a* + N compound (lit. 'kettle for tea').
 - **Follow-up:** Does a **pronoun** subject invert too? (→ E38 *On Sundays we eat at my grandmother's.*)
@@ -371,13 +545,13 @@ The original note follows: `pronouns.tex` §Imperatives and `tam.tex` §Commands
 - **Follow-up:** E231 (a posture verb after a fronted place phrase).
 
 ### E231 · On the hill stood an old castle.  (the opening of a story)
-- **Borlish:** *Sur y collin sceye un veil castel.* ("using the 'there is' copula"; "more specifically pose-like": *Sur y collin parmane un veil castel.*)
-- **IPA:** /sir i kɔˈlɪn xiˈje ɪn vil kaˈstɛl/
+- **Borlish:** *Sur y collin sceye un vegl castel.* ("using the 'there is' copula"; "more specifically pose-like": *Sur y collin parmane un vegl castel.*)
+- **IPA:** /sir i kɔˈlɪn xiˈje ɪn vijl kaˈstɛl/
 - **Gloss:** on DEF hill there.be-IPFV INDF old castle
 - **Settles:**
   - ✔ 'Stood' in a scene-setting sentence is the existential ***sceir*** (imperfect *sceye*), which always has its noun phrase after it, so the fronted place phrase is followed by verb–subject order.
   - ✔ For a more posture-like reading the user chose ***parmanir*** 'persist, linger, remain', not a verb meaning 'stand'. It inverts in the same way. *parmane* is read here as the imperfect 3SG, on the pattern of *venir* → *vene*.
-  - ? The answer does not show whether subject–verb order (*Sur y collin un veil castel parmane*) is possible, or which verb is the plain 'stand' (posture class, E226).
+  - ? The answer does not show whether subject–verb order (*Sur y collin un vegl castel parmane*) is possible, or which verb is the plain 'stand' (posture class, E226).
 - **Follow-up:** a true posture verb ('lie', 'sit') after a fronted place phrase, with both orders.
 
 ## Questions & Commands
@@ -472,7 +646,7 @@ The original note follows: `pronouns.tex` §Imperatives and `tam.tex` §Commands
 - **IPA:** /vjɛn ak/
 - **Gloss:** come here
 - **Settles:**
-  - ✔ The 2SG imperative of *venir* is the indicative *vien*, not the subjunctive *vin*. The plural is the subjunctive *vinað*.
+  - ✔ The 2SG imperative of *venir* is the indicative *vien*, not the subjunctive *vin*. The plural is the subjunctive *veinað* (first given as *vinað*; corrected by the user on 2026-12-31).
   - ✔ The general rule (see Conflict 2): the singular imperative is the indicative; a closed set of verbs uses the subjunctive in the singular; plural commands are subjunctive.
 - **Answered (user, 2026-10-12):** the closed set is *sey* (*star*), *ay* (*aïr*), *faç* (*fair*), *saif* (*savir*), *remain* (*remanir*). *eir* uses the indicative *va*.
 
@@ -540,7 +714,7 @@ The original note follows: `pronouns.tex` §Imperatives and `tam.tex` §Commands
 - **Gloss:** how.much INDF beautiful house
 - **Settles:**
   - ✔ An exclamative 'what a …!' is ***alcot*** 'how much' + an indefinite NP.
-  - ✔ ***bel*** goes before the noun, like *veil* and *novel* (see *Adjectives*).
+  - ✔ ***bel*** goes before the noun, like *vegl* and *novel* (see *Adjectives*).
 - **Follow-up:** Does *alcot* also take a bare adjective ('how tall!'), and does the subject invert after it? (→ E78)
 
 ### E59 · Would you like tea or coffee?  (to a guest)
@@ -677,7 +851,7 @@ The original note follows: `pronouns.tex` §Imperatives and `tam.tex` §Commands
 
 ### E164 · Who are you waiting for?  (to Halina)
 - **Borlish:** *Cu es tu attenent?* (polite *…soð vos…*; for 'Who are you writing for?': *Por cu es tu scaunt?*)
-- **IPA:** /ki ɛz ti ˌa.teˈnɛnt/  ·  /pɔr ki ɛz ti xaˈunt/
+- **IPA:** /ki ɛz ti aˈte.nɛnt/  ·  /pɔr ki ɛz ti xaˈunt/
 - **Gloss:** who be.2SG 2SG wait-PRS.PTCP
 - **Settles:**
   - ✔ ***attendr*** 'wait for' is **transitive**: *Cu* is a direct object.
@@ -1150,12 +1324,12 @@ See *Information Structure*. A cleft uses *l'un* + a participial relative with t
   - ✔ 'Miss (a train)' is *kiglar*.
 
 ### E136 · Walking home, I met an old friend.
-- **Borlish:** *Ne repaðr faint (a pie), j'encontrau un veil amig.*
-- **IPA:** /ne reˈpa.ðr̩ fent (a pje) | ˌʒɛn.kɔnˈtro ɪn vil aˈmaj/
+- **Borlish:** *Ne repaðr faint (a pie), j'encontrau un vegl amig.*
+- **IPA:** /ne reˈpa.ðr̩ fent (a pje) | ˌʒɛn.kɔnˈtro ɪn vijl aˈmaj/
 - **Gloss:** in homecoming do-PRS.PTCP (on foot) | 1SG=meet.PST INDF old friend
 - **Settles:**
   - ✔ A **participial adjunct** of time is *ne* + present participle phrase (*ne repaðr faint* 'while going home'). The main clause keeps subject–verb order after it.
-  - ✔ 'Old (long-standing) friend' has ***veil*** before the noun.
+  - ✔ 'Old (long-standing) friend' has ***vegl*** before the noun.
   - ✔ 'On foot' is *a pie*; 'meet' is *encontrar*.
 
 ### E156 · Ana likes apples, and Tom pears.
@@ -1270,11 +1444,11 @@ See *Information Structure*. A cleft uses *l'un* + a participial relative with t
 - **Follow-up:** a generic 'you' with a finite verb (→ E77).
 
 ### E69 · This is the oldest bridge in the city.
-- **Borlish:** *L'oc es y pont y veilessem ny citað.*
-- **IPA:** /lɔk ɛz i pɔnt i viˈlɛ.sɛm ni tsiˈtaθ/
+- **Borlish:** *L'oc es y pont y veglessem ny citað.*
+- **IPA:** /lɔk ɛz i pɔnt i vijˈlɛ.sɛm ni tsiˈtaθ/
 - **Gloss:** DEF=PROX.SG be DEF bridge DEF old.CMPR in.DEF city
 - **Settles:**
-  - ✔ The **superlative** follows the noun with its own article (*y pont y veilessem*), even for prenominal *veil*.
+  - ✔ The **superlative** follows the noun with its own article (*y pont y veglessem*), even for prenominal *vegl*.
   - ✔ The domain is ***ne*** 'in' (*ny citað*).
 
 ### E95 · He is as old as my father.
@@ -1733,13 +1907,13 @@ Existential *sceir* under negation: see E05. Experiencer *stovir* with an *a*-ph
   - ✔ The imperfect of *orruðar* is the regular **orruða**, which settles irregular-verbs Q23 (Conflict 18). *parisce* is the imperfect of *parir* (ir2).
 
 ### E103 · — Can you swim? — Yes, I can.  (to Halina)
-- **Borlish:** *Tu sa najar ou? Ja, j'oc sa.* (also *Tu poð… j'oc poð*, "if it's about permission or opportunity, rather than knowing how to")
-- **IPA:** /ti sa naˈʒar u | ʒa ʒɔk sa/
+- **Borlish:** *Tu sa naðar ou? Ja, j'oc sa.* (first given with *najar*, corrected by the user on 2026-12-31; also *Tu poð… j'oc poð*, "if it's about permission or opportunity, rather than knowing how to")
+- **IPA:** /ti sa naˈðar u | ʒa ʒɔk sa/
 - **Gloss:** 2SG know swim.INF Q | yes 1SG=PROX.SG know
 - **Settles:**
   - ✔ A learned ability is ***savir* + infinitive**. *poðir* is for permission or opportunity.
   - ✔ The short answer keeps the modal with ***oc*** as its object (*j'oc sa*, *j'oc poð*), like *j'oc fey* (E84).
-  - ✔ 'Swim' is *najar* ('sail, travel by water' in the .db).
+  - ✔ 'Swim' is *naðar*. (*najar* is 'sail, travel by water'.)
 
 ### E106 · He seems to know you.
 - **Borlish:** *Le parisc te connoscr.* (also *Orruð (ig) le te connosc.*, "same distinction as before")
@@ -1884,11 +2058,11 @@ Present after *ða* for a future condition, and the *volir* future: see E08. *vi
   - ✔ 'When' with a past event is ***candon*** + preterite.
 
 ### E107 · She wouldn't tell me her name.  (she refused)
-- **Borlish:** *La nole sy nom me digr.* (also *La noleu sy nom me digr.*, "usual difference between imperfect and preterite, depending on whether it's a description or an event")
+- **Borlish:** *La nole sy nom me digr.* (also *La noloy sy nom me digr.*, first given as *noleu*, "usual difference between imperfect and preterite, depending on whether it's a description or an event")
 - **IPA:** /la noˈle si nɔm me ˈdaj.r̩/  ·  /la noˈlau…/
 - **Gloss:** 3SG.F refuse.IPFV 3SG.POSS name 1SG.OBL say.INF
 - **Settles:**
-  - ✔ A past refusal is ***nolir*** + infinitive, in either the **imperfect** *nole* (description) or the **preterite** ***noleu*** (event). So *nolir* has a preterite.
+  - ✔ A past refusal is ***nolir*** + infinitive, in either the **imperfect** *nole* (description) or the **preterite** ***noloy*** (event). So *nolir* has a preterite. (*noleu* → *noloy* in the user's paradigm, 2026-12-31.)
   - ✔ In the infinitive phrase the object noun phrase comes first, then the clitic, then the infinitive (*sy nom me digr*).
 
 ### E124 · I doubt that he knows.
@@ -2048,7 +2222,7 @@ New or confirmed forms (also entered in `irregular-verbs.md`):
 - *denir* preterite **denoy** (E28; Q21 settled).
 - *digr* 'say' preterite 1SG **dis** (E29).
 - *decidr* PST.PTCP **decis**; *fragndr* PST.PTCP **fragnt** (E25, E30).
-- 2SG imperatives: *venir* **vien** (indicative; plural *vinað* is subjunctive, E34); *toccar* **toc** (E35). See Conflict 2.
+- 2SG imperatives: *venir* **vien** (indicative; plural *veinað* is subjunctive, E34); *toccar* **toc** (E35). See Conflict 2.
 - *sgardar* preterite 3PL **sgardaurn** (E36).
 - *pascr* 1PL present **pascm** (E38). **All *-r* verbs:** present plural *-m, -ð, -n* (user, 2026-10-12; Conflict 10).
 - Closed set with a subjunctive 2SG imperative: *sey, ay, faç, saif, remain*; *eir* → **va** (Conflict 2).
@@ -2069,7 +2243,7 @@ New or confirmed forms (also entered in `irregular-verbs.md`):
 - E81–E90: *admirar* 1SG **admir**; *laurar* 3SG **laur**; 1PL subjunctive imperatives **fayau**, **vayau**; *rompr* preterite **rompoy**; *parsir* PST.PTCP **parsið** (with *star*); *disceir* preterite **disceu**; *nolir* 3PL **noun**; *aïðar* future 3PL **aïðaraun**; *veir* imperative **vey**; *dormir* PRS.PTCP **dorment**; *parir* imperfect **parisce**; *orruðar* imperfect **orruða** (Q23); *convoccar* preterite **convoccau**.
 - E91–E100: *peðir* preterite **peðeu**; *attendr* IPFV.SBJV **attenois**; *promettr* preterite **promis**; *ovrir* preterite **ovroy** (user correction); *mordr* preterite **mordoy**; *eir* subjunctive 2SG **vay**, 2PL **vayað**; *closir* imperative **closisc**, 2PL **closiscað**; *teir* imperfect 3PL **teyen**; *sceir* imperfect 3PL **sceyen**; *souvr* PST.PTCP **soluð**; *accordar* 3PL **accordn** (user correction of *accort*), PRS.PTCP **accordant**.
 - Q24 (user, 2026-10-13): *p* is kept before *-oy* (*rompoy*, *interrompoy*, *tarrompoy*; corpus retconned, Conflict 21). *d* after *n* is usually lost (*penoy*, *attenoy*, *descenoy*). *vendoy* was an artefact of obsolete *vendr*, retconned to *vençar* (Conflict 22).
-- E101–E110: *s'entrovar* 1SG **entrou**; *entrar* preterite 1SG **entrau**; *er* contracted **'r**; *najar* INF; *kerellar* SBJV 1PL **kerelleu**; *desirar* imperfect **desira**; *parir* present 3SG **parisc**; *orruðar* present 3SG **orruð**; *nolir* imperfect **nole**, preterite **noleu** (new); *apportar* imperative **apport**; *stovir* PRS.PTCP **stovent**.
+- E101–E110: *s'entrovar* 1SG **entrou**; *entrar* preterite 1SG **entrau**; *er* contracted **'r**; *naðar* INF; *kerellar* SBJV 1PL **kerelleu**; *desirar* imperfect **desira**; *parir* present 3SG **parisc**; *orruðar* present 3SG **orruð**; *nolir* imperfect **nole**, preterite **noleu** (new); *apportar* imperative **apport**; *stovir* PRS.PTCP **stovent**.
 - E111–E120: *er* NEG 3PL **no'rn**; *dar* IPFV 3PL **dan**, PRS.PTCP **dant**; *scoutar* IPFV 3PL **scoutan**, PRS.PTCP **scoutant**; *closir* preterite **closisceu**; *cantar* 3SG **cant**; *eir* preterite **eu**; *remanir* 1SG **remain** (Q22), PRS.PTCP **remanent**; *veir* preterite **vis**.
 - E121–E130: *orruðar* 3SG **orruð** + SBJV **ay**; *doutar* 1SG **dout**; *oyir* preterite **oyeu**; *quaucar* SBJV **quauc**; *kiglar* FUT **kiglara**; *surcair* preterite **surcou** (Q19 evidence); *pascr* preterite **pau**; *star* FUT **sera**; *yembr* PST.PTCP **yent** (with *star*).
 - E131–E140: *cair* preterite **cou** (Q19); *rompr* preterite **rompoy**; *volir* 1PL **voum**; *remanir* future 1PL **remandreu**; *fair* future 1PL **farreu**, PRS.PTCP **faint**; *trencar* PST.PTCP **trencað**; *decidr* PST.PTCP **deciduð**; *encontrar* preterite **encontrau**; *cossirar* 3PL **cossirn**; *landar* PST.PTCP **landað**; *criar* PST.PTCP **criað**; *visitar* 3PL **visitn**.
@@ -2265,13 +2439,13 @@ Also in this batch: pronoun after *a* 'than' is disjunctive (E04); pronoun order
 ## Nouns & the Noun Phrase
 
 ### E15 · My mother's three old cats sleep all day.
-- **Borlish:** *Y tre veil cat a my maðr dormn toð y jorn.*
-- **IPA:** /i tre vil kat a mi ˈma.ðr̩ ˈdɔr.mn̩ tɔθ i ʒɔrn/
+- **Borlish:** *Y tre vegl cat a my maðr dormn toð y jorn.*
+- **IPA:** /i tre vijl kat a mi ˈma.ðr̩ ˈdɔr.mn̩ tɔθ i ʒɔrn/
 - **Gloss:** DEF three old cat to 1SG.POSS mother sleep-3PL all DEF day
 - **Settles:**
   - ✔ NP order: ART + NUM + ADJ + N + possessor phrase.
   - ✔ The article stays with a numeral (*y tre*).
-  - ✔ *veil* 'old' goes **before** the noun.
+  - ✔ *vegl* 'old' goes **before** the noun.
   - ✔ A human possessor is marked with ***a*** (*a my maðr*), not *de*. Compare predicative *fo stað a Marco* 'had been Marco's'.
   - ✔ 'All day' is *toð y jorn*.
 - **Follow-up:**
@@ -2415,15 +2589,15 @@ Also in this batch: pronoun after *a* 'than' is disjunctive (E04); pronoun order
 - Nothing was found in the vault or the claims file. Left alone: `Corpus/archive/pre-2022 notes.txt` (frozen) and `planning/verb-tokens.tsv` (a dated harvest).
 - The postnominal list above is kept as a record of what changed.
 
-Prenominal adjectives so far: *novel* (decided), *veil* (E15), *bel* (E58).
+Prenominal adjectives so far: *novel* (decided), *vegl* (E15), *bel* (E58).
 
 ### E168 · She bought a big red apple and a nice old house.
-- **Borlish:** *L'accatau un gran pom roug eð un bon veil majon.*
-- **IPA:** /la.kaˈto ɪn gran pɔm rɔjg ɛθ ɪn bɔn vil maˈʒɔn/
+- **Borlish:** *L'accatau un gran pom roug eð un bon vegl majon.*
+- **IPA:** /la.kaˈto ɪn gran pɔm rɔjg ɛθ ɪn bɔn vijl maˈʒɔn/
 - **Gloss:** 3SG.F=buy.PST INDF big apple red and INDF good old house
 - **Settles:**
   - ✔ **Size** (*gran*) goes before the noun, and **colour** (*roug*) after it.
-  - ✔ Two evaluative and age adjectives **stack prenominally**: *bon veil majon* (*bon* before *veil*). *veil* 'old (long-standing)' is prenominal, as in E136.
+  - ✔ Two evaluative and age adjectives **stack prenominally**: *bon vegl majon* (*bon* before *vegl*). *vegl* 'old (long-standing)' is prenominal, as in E136.
   - ✔ ***eð*** is the form of *e* 'and' **before a vowel** (here *un*; E169 *eð y*). The corpus agrees: *eð* + a vowel about 260 times, + a consonant only 5.
 
 ### E182 · She has a beautiful little white cat and a very expensive car.
@@ -2438,7 +2612,7 @@ Prenominal adjectives so far: *novel* (decided), *veil* (E15), *bel* (E58).
 
 ### E229 · He is proud of his son, but afraid of dogs.
 - **Borlish:** *Le's fier de sell'heir, ma l'a hougr de can.* (submitted with *hier*, a typo for *heir*: user, Conflict 37)
-- **IPA:** /lɛz fjɛr de sɛˈlir | ma la hɔjr de kan/
+- **IPA:** /lɛz fjɛr de sɛˈlir | ma la ˈhuj.r̩ de kan/
 - **Gloss:** 3SG.M=be proud of 3SG.POSS-DEF=son | but 3SG.M=have fear of dog
 - **Settles:**
   - ✔ *fier* 'proud' takes ***de***.
@@ -2601,7 +2775,7 @@ Prenominal adjectives so far: *novel* (decided), *veil* (E15), *bel* (E58).
 ## Numerals
 
 - 'In 1066' is *d'an 1066* (E41).
-- **User, in chat (2026-10-18):** "10000 is a myriad, in Borlish a *murðon* (Merch *mirthon*). The next powers of 10 are *deg murðon*, *cent murðon*, *mil murðon*. I haven't settled on what comes next." So 10⁵ *deg murðon*, 10⁶ *cent murðon*, 10⁷ *mil murðon*. 
+- **User, in chat (2026-10-18):** "10000 is a myriad, in Borlish a *murðon* (Merch *mirthon*). The next powers of 10 are *deg murðon*, *cent murðon*, *mil murðon*. I haven't settled on what comes next." (Settled 2026-12-31: *gran murðon*, *keur murðon*; see "Answers to the chapter checks".) So 10⁵ *deg murðon*, 10⁶ *cent murðon*, 10⁷ *mil murðon*. 
 - **User, in chat (2026-10-18), on mixed numbers:** 12345 is read "1 *murðon* 23 *cent* 45", i.e. *un murðon veint tre cent carant cinq*; 12045 is "usually read as 1 *murðon* 2 *mil* 45", *un murðon dou mil carant cinq* (the thousands reading again when the hundreds place is zero). Still open: ordinals above 'tenth'.
 - Centuries take the cardinal after *siecr* (*ny siecr quinç*, *y preu demeg dy siecr novoç*); millennia take the short ordinal before the noun (*ny preu demeg dy scon millenner*). From the corpus, 2026-10-18.
 - E63 *My granmaðr fo nað d'an 1931*: 'was born' is *fo* + adjective ***nað***. Years are read as hundreds, *novoç cent trent un*, or in full, *mil nouf cent trent un*. 'Thirty-one' is *trent un*.
@@ -2715,7 +2889,7 @@ Prenominal adjectives so far: *novel* (decided), *veil* (E15), *bel* (E58).
 - **Settles:**
   - ✔ 1,250,000 is ***cent veint cinq murðon*** '125 myriads', written ***125,0000*** in groups of four. A count of myriads above a hundred is read like any other number.
   - ✔ 'Had N inhabitants' is either *y pouvlanç … teyen N* 'the population numbered N', or existential *sceyen N hom ny citað* 'there were N people in the city'. *sceir* agrees with its plural NP (imperfect 3PL **sceyen**).
-  - ✔ *teyen* is 3PL because ***pouvlanç* 'population' is a plurale tantum** (user, 2026-10-18). The corpus agrees: *Sy pouvlanç teyen…* (C2930), *Y pouvlanç celtesc … no son…* (C1751). C1325 had *ant un pouvlanç teint pres trey murðon*; the user: the *un* "should probably not" be there. **Applied:** *un* removed in S12176, C1325 and output 43.1 (matches a regeneration; `manifest.tsv` row copied). The `.db` now marks *pouvlanç* `\ue plural only`, and *cavel* `\ue plural` 'hair' with a second sense `\ue singular` 'a hair, strand of hair' (user). Script `pouvlanc_fix.py`.
+  - ✔ *teyen* is 3PL because ***pouvlanç* 'population' is a plurale tantum** (user, 2026-10-18). The corpus agrees: *Sy pouvlanç teyen…* (C2930), *Y pouvlanç Celtesc … no son…* (C1751). C1325 had *ant un pouvlanç teint pres trey murðon*; the user: the *un* "should probably not" be there. **Applied:** *un* removed in S12176, C1325 and output 43.1 (matches a regeneration; `manifest.tsv` row copied). The `.db` now marks *pouvlanç* `\ue plural only`, and *cavel* `\ue plural` 'hair' with a second sense `\ue singular` 'a hair, strand of hair' (user). Script `pouvlanc_fix.py`.
   - ? The year was written in figures, so its reading is still open. By the rule that a zero hundreds place is read in thousands it should be *dou mil veint catr*. Compare *novoç cent ogtant catr* (1984, `numerals.tex`).
   - ✔ *D'an* + year 'in (the year)', as in `numerals.tex`.
 - **Follow-up:** the reading of a year like 2008 or 2024, and the 'number' verb with a singular collective subject.
@@ -2874,7 +3048,7 @@ New words and senses that came up in answers, for the `.db`:
 - ***cascun***: note distributive *a cascun* 'each' (E99).
 - ~~***vençar***: add *vendicāre* to the etymology.~~ **Done 2026-10-13:** `\et Middle Borlish < Vulgar Latin vendicāre “sell”.` *vendr* is obsolete and has no entry (Conflict 22).
 - ***recarr***: note the irregular PST.PTCP ***recas*** (E110; corpus about 10×).
-- ***najar***: add 'swim' (E103).
+- ~~***najar***: add 'swim' (E103).~~ Not needed: 'swim' is *naðar* (user, 2026-12-31).
 - ***dessur*** (adv) 'about it' (E104): a usage note.
 - ~~*querel-* / *kerel-*~~: **done** (Conflict 24).
 - ***scagler*** 'ladder' (E117): **not in the .db.**

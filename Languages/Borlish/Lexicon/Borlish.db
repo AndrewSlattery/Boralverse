@@ -195,6 +195,17 @@
 
 \et Latin
 
+\lx aboliçon
+\ps n
+
+\ge annulment
+\ge cancellation
+\ge decay
+\ge withering away
+\ge sublimation
+
+\et Latin abolitiō < abolēscō "I gradually perish, I shrivel up"
+
 \lx abolir
 \ps ir2 v
 
@@ -300,10 +311,25 @@
 \ge butter up
 \ge chat up
 
+\ps v rfl
+
+\ge drink
+\ge booze
+\ge tipple
+
 \xv M'orruða l'ouger er nos abrevant auvorn.
 \xe I thought the host gave us lots to drink.
 
 \et from Old Borlish abrevar "to water", likely borrowed from Old French synonymous abrever in Old French. This is a metathetic variant of abevrer, which descends from Vulgar Latin abbiberō "I water" (which the Old Borlish may alternatively reflect directly), a derivative of Classical bibō "I drink". The word's association with alcohol and social gatherings shows influence from slang term abrevað "tipsy, squiffy, somewhat drunk", literally "watered".
+
+\se abreu
+\ps n
+
+\ge drenching
+\ge soaking
+\ge waterlogging
+
+\et deverbal noun from abrevar "soak, drench"
 
 \se abrevað
 \ps adj
@@ -1262,6 +1288,11 @@
 
 \mn je
 
+\lx Adriaç
+\ps n
+
+\ge Adriatic
+
 \lx adult
 \ps adj
 
@@ -1553,6 +1584,11 @@
 \ge inside
 
 \et Old Borlish
+
+\lx Afric
+\ps n
+
+\ge Africa
 
 \lx afuit
 \ps n
@@ -1940,6 +1976,16 @@
 
 \mn haun
 
+\lx Albion
+\ps n
+
+\ge Albion
+
+\lx Albourg
+\ps n
+
+\ge Alburgh
+
 \lx alcant
 \ps adv
 
@@ -2184,7 +2230,7 @@
 \ge agree
 \ge partner
 
-\et Old Borlish < Old French alier < Latin alligō
+\et Old Borlish < Latin alligō
 
 \se alley
 \ps n
@@ -2302,7 +2348,7 @@
 
 \et Old Borlish < Old French < Vascon < Arabic
 
-\lx alpin
+\lx Alpin
 \ps adj
 
 \ge alpine
@@ -2425,6 +2471,11 @@
 \ge post office
 
 \mn accaç
+
+\lx Ambrosia
+\ps n
+
+\ge Ambrosia
 
 \lx amiabiltað
 \ps n
@@ -2625,6 +2676,16 @@
 
 \ge in the year
 
+\se d'an maissem
+\ps adv
+
+\ge in most years
+\ge for the most part
+\ge predominantly
+
+\et idiom, literally "in the greater year(s)"
+\mn maissem
+
 \lx anarchy
 \ps n
 
@@ -2710,6 +2771,11 @@
 
 \mn veg
 
+\lx Andalus
+\ps n
+
+\ge Andalus
+
 \lx andron
 \ps n
 
@@ -2726,12 +2792,17 @@
 
 \et Old Borlish < Latin
 
-\lx anglesc
+\lx Anglesc
 \ps adj
 
 \ge English
 
 \et Old Borlish < Old English
+
+\lx Anglont
+\ps n
+
+\ge Angland
 
 \lx angoist
 \ps n
@@ -2750,6 +2821,13 @@
 \ge anxious
 
 \et Old Borlish, from angoist
+
+\lx angol
+\ps n
+
+\ge angle (geometry)
+
+\et learned borrowing from Latin angulus "angle, corner"
 
 \lx angost
 \ps adj
@@ -2978,6 +3056,20 @@
 
 \et Middle Borlish < Latin
 
+\lx Antioch
+\ps n
+
+\ge Antioch
+
+\et Latin Antiochīa
+
+\se Antiochan
+\ps adj
+
+\ge Antiochine
+
+\et adjective from Antioch
+
 \lx antir
 \ps adj
 
@@ -2986,6 +3078,11 @@
 \ge more senior
 
 \et 10C, from Old Borlish anteȝr, anterr "earlier, preceding", from Latin anterior "further ahead, previous", comparative of ante "before". Use for age attested from 14C, displacing sindr and jundr (< senior, iūnior). Use as a noun for "older person, senior" from 15C.
+
+\lx Anvers
+\ps n
+
+\ge Antwerp
 
 \lx Aost
 \ps n
@@ -3383,6 +3480,11 @@
 
 \et Middle Borlish < Latin
 
+\lx Aquitain
+\ps n
+
+\ge Aquitaine
+
 \lx ar
 \ps n
 
@@ -3391,6 +3493,11 @@
 
 \et Latin
 
+\lx Arabic
+\ps adj
+
+\ge Arabic
+
 \lx aragn
 \ps n
 
@@ -3398,6 +3505,11 @@
 \ge lanky
 
 \et Latin
+
+\lx Aragon
+\ps n
+
+\ge Aragon
 
 \lx arbalest
 \ps n
@@ -3844,6 +3956,22 @@
 
 \et noun derivation from arveiðrous "random"
 
+\lx as
+\ps n
+
+\ge smallest unit of currency
+
+\et Latin as
+
+\se as derran
+\ps n
+
+\ge glimmer of hope
+\ge last chance
+
+\et literally "final as", the proverbial smallest unit of currency < Latin as. Adjective < Latin dēretrānus "furthest back"
+\mn derran
+
 \lx asc
 \ps n
 
@@ -3962,6 +4090,11 @@
 \ge assure
 
 \et verbal derivation from scur "safe, secure".
+
+\lx Asia
+\ps n
+
+\ge Asia
 
 \lx askouð
 \ps n
@@ -4325,6 +4458,11 @@
 
 \et early Middle Borlish, borrowed via Vascon from Arabic الثريا • al-thurayyā "the Pleiades" (traditionally "the little many"), probably through translations of Arabic astronomical tables. The seasonal sense comes from the same almanac tradition, referring to the season when the Pleiades set at dawn. The poetic sense of distant lights is early modern, transferred to glittering jewels shortly thereafter. The jocular sense, which alludes to the seven daughters of Atlas, dates from the slang of high society in the early nineteenth century.
 
+\lx Atlantic
+\ps adj
+
+\ge Atlantic
+
 \lx atmospher
 \ps n
 
@@ -4417,6 +4555,16 @@
 \et Old Borlish < Latin attentō "I try", later associated with attendr "wait; try"
 \mn attendr
 
+\lx attorrenç
+\ps n
+
+\ge roasting
+\ge tan
+\ge suntan
+
+\et noun from attorrir "roast" < Latin torreō "I scorch, burn, parch"
+\mn attorrir
+
 \lx attorrir
 \ps ir1 v
 
@@ -4491,6 +4639,39 @@
 \ge bird
 
 \et Old Borlish < Old French < Latin
+
+\lx aucer
+\ps n
+
+\ue obsolete
+\ge towline
+\ge hawser
+
+\et Middle Borlish borrowing from Old French auciere (compare Italian alzaia), from Vulgar Latin helciāria "towrope", derived via Latin helcium "towing harness" from Ancient Greek ἕλκω • hélkō "I pull, haul".
+
+\se aucer e ðigl
+\ps interj
+
+\ge cast off
+\ge shove off
+\ge all aboard
+\ge 23 skidoo
+\ge scram
+\ge beat it
+\ge vamoose
+
+\ps n
+\ge Irish exit
+\ge French leave
+\ge clean break
+\ge cutting the cord
+\ge burning one's bridges
+
+\xv L'ouger es entrant donc façau aucer e ðigl.
+\xe The landlord's coming so let's 23 skidoo.
+
+\et early modern Borlish, literally "towline and plank". The phrase caught on in the youth slang of port cities at the turn of the twentieth century. The nominal sense of an abrupt, unceremonious exit dates from the same period, and the figurative sense of cutting ties or burning one's bridges followed some decades later.
+\mn ðigl
 
 \lx aucoum
 \ps n
@@ -4581,7 +4762,7 @@
 \ge shoplifting
 \ge pilfering
 
-\xv Toð sy beller vienn ac par meyan de merm poll'auf.
+\xv Toð sy beller vienn ac par mejan de merm poll'auf.
 \xe He gets us all his sweets through the five-finger discount.
 
 \et Middle Borlish cellarmen's jargon, literally "a cut for the elves", from merm "reduction, leakage" and auf "elf, fairy". The Folk were the usual scapegoats for small, unexplained losses about the house. The commercial sense of shrinkage is early modern, and the shoplifting slang dates from the early twentieth century.
@@ -4671,6 +4852,11 @@
 \ge PC
 
 \et clipped from earlier augrimour.
+
+\lx Augsbourg
+\ps n
+
+\ge Augsburg
 
 \lx augtar
 \ps ar v
@@ -4768,6 +4954,11 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \ge east
 
 \et Old Borlish < Latin
+
+\lx Ausbagn
+\ps n
+
+\ge Axbane
 
 \lx ausnaç
 \ps adj
@@ -5158,6 +5349,13 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 
 \et from Middle Borlish aversion "opposition, resistance", seemingly the confluence of the two Latin roots āvertō "I turn away, repulse" and non-classical advertō "I oppose, fight against" (a backformation from adversārius "opponent"). In the last sense used especially for Collusion-supported movements through the twentieth century in regions dominated by Ubiquitous administration.
 
+\lx Avethor
+\ps n
+
+\ge Amazon river
+
+\et Latin (Via) Avēthōra < Middle Welsh aweddwfr "running (fresh) water"
+
 \lx avid
 \ps adj
 
@@ -5176,6 +5374,11 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \ge enthusiasm
 
 \et Middle Borlish < Latin
+
+\lx Avignon
+\ps n
+
+\ge Avignon
 
 \lx avoccaçon
 \ps n
@@ -5481,6 +5684,11 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \et Old Borlish < Latin
 \mn bagn
 
+\lx Bahassassin
+\ps n
+
+\ge Bahassassin
+
 \lx bajar
 \ps ar v
 
@@ -5642,7 +5850,7 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \ge pack up camp
 \ge pack
 
-\xv Nos voum partir je Maucr, donc toð je Mart stoura banfoy quïr.
+\xv Nos voum partir je Maucr, donc toð je Mart storra banfoy quïr.
 \xe We'll leave on Wednesday, so we need all Tuesday to pack.
 
 \et Literally “to extinguish (the) campfire”, refers by metonymy to the entire disassembly of a campsite, or more generally to any preparation made for a journey.
@@ -5672,6 +5880,17 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \ge uncivilised
 
 \et Middle Borlish < Latin
+
+\lx Barcelon
+\ps n
+
+\ge Barcelon
+
+\lx Bardovic
+\ps n
+
+\ge Bardwick
+\ge Bardowick
 
 \lx bargader
 \ps n
@@ -5985,6 +6204,12 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 
 \et Middle Borlish < onomatopoeia
 
+\lx Bavarn
+\ps n
+
+\ge Bavarn
+\ge Bavaria
+
 \lx bdella
 \ps n
 
@@ -6088,6 +6313,16 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \ge nativity
 
 \et borrowed in the last sense from Portingale or Leon belèm "crib, Nativity scene" in Middle Borlish, a metonymic usage of Belèm "Bethlehem" (from Hebrew via Latin Bethlehēmum). Extension to general "scene, tableau" is mostly particular to Borlish.
+
+\lx Belgrad
+\ps n
+
+\ge Belgrade
+
+\se Belgradian
+\ps adj
+
+\ge of Belgrade
 
 \lx beller
 \ps n
@@ -6256,6 +6491,11 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 
 \et Middle Borlish < Latin
 
+\lx Berlin
+\ps n
+
+\ge Berlin
+
 \lx bers
 \ps n
 
@@ -6308,6 +6548,15 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 
 \et Old Borlish < Old English
 
+\lx beuscastr
+\ps adj
+
+\ge beastly
+\ge monstrous
+
+\et slightly irregular pejorative derivation from beuscr "beast" < Latin bēlua "wild animal"
+\mn beuscr
+
 \lx beuscr
 \ps n
 
@@ -6355,6 +6604,29 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 \ge paper money
 
 \et Middle Borlish < Saxon
+
+\lx beyandovachin
+\ps n
+
+\ge twenty-eight parrot
+\ge Australian ringneck
+\ge chatterbox
+\ge motormouth
+\ge windbag
+\ge gasbag
+\ge broken record
+\ge Johnny one-note
+\ge monomaniac
+\ge bore
+\ge loudmouth
+\ge blabbermouth
+\ge big mouth
+\ge leaky sieve
+
+\xv Y beyandovachin ny ficher me sveilaurn prell'aubon.
+\xe The twenty-eight parrots in the fig tree woke me before dawn.
+
+\et eighteenth-century borrowing from Bāsan [Indonesian] beyan dowachin, a compound of beyan "parakeet, parrot" and the borrowed coastal Nungamic [Noongar] dowarhin "twenty-eight parrot". The bird reached Europe through the Indian Ocean and Borune exotic-bird trade as a prized, notoriously loud parlour and menagerie pet. Nineteenth-century Borlish extended the word to an incessant chatterbox and to a broken record from the parrot's piercing, tirelessly repeated three-note call. The sense of an indiscreet blurter-out of private affairs dates from the early twentieth century.
 
 \lx beyol
 \ps n
@@ -7003,7 +7275,7 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge see
 \ge hey
 
-\xv Or bon, tenau a le javigar.
+\xv Or bon, teinau a lo javigar.
 \xe Alright, let's keep searching.
 
 \et phrase comprising or "well, however" and bon "good, correct".
@@ -7083,12 +7355,21 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \mn beudar
 
-\lx borallesc
+\lx Borallesc
 \ps adj
 
 \ge Borlish
 
 \et Old Borlish < Vulgar Latin
+
+\lx bordon
+\ps n
+
+\ge bumblebee
+\ge drone (music)
+\ge ostinato
+
+\et from Old French bordon < Frankish burdō < Classical German busdō "beetle, grub"
 
 \lx borel
 \ps n
@@ -7112,6 +7393,11 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \xe The minister called her an idiot on live TV.
 
 \et disputed. The word is seen from the early Middle Borlish period with indeterminate meaning. Possibly a diminutive from an unattested *bour "peasant", which would have been borrowed from Old English (ġe)būr "farmer". Otherwise, perhaps a direct descendant from Latin puerīlis "youthful; childish". However, both explanations require somewhat irregular sound changes.
+
+\lx Borgogn
+\ps n
+
+\ge Burgundy
 
 \lx borjon
 \ps n
@@ -7197,6 +7483,15 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \xe I got up on the table and fired my gun into the air.
 
 \et clipping of armbos, arm bos "boss weapon", folk-etymological borrowing (after arm "weapon") from Dutch armbósz "gun, (originally) crossbow". This is itself adapted from earlier forms such as arbalst under the influence of arm "arm (limb)", and these forms reflect Medieval Latin arbalista "crossbow".
+
+\se bos de paum
+\ps n
+
+\ge pistol
+\ge handgun
+
+\et literally "gun of the palm"
+\mn paum
 
 \lx bosaç
 \ps n
@@ -7418,6 +7713,19 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \et Middle Borlish < Dutch
 
+\se boutoir
+\ps n
+
+\ge vector space
+
+\et place derivation from bout "vector"
+
+\lx Boxa
+\ps n
+
+\ge Boxa
+\ge Novi Sad
+
 \lx braç
 \ps n
 
@@ -7491,6 +7799,11 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge brass
 \ge brazen
 
+\lx Brasil
+\ps n
+
+\ge Brasil
+
 \lx bravur
 \ps n
 
@@ -7513,6 +7826,16 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge varnish
 
 \et Old Borlish < Old Norrish < Classical German
+
+\lx Bremen
+\ps n
+
+\ge Bremen
+
+\lx Brethin
+\ps n
+
+\ge Brethin
 
 \lx brevier
 \ps n
@@ -7591,6 +7914,18 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \et Old Borlish < Vulgar Latin; clipped from earlier arbriscel, from a presumed Vulgar Latin arboriscellus "small tree-like plant".
 
+\lx Brittan
+\ps n
+
+\ge Britain
+
+\lx Brittesc
+\ps adj
+
+\ge British
+
+\et adjective from Brittan
+
 \lx bro
 \ps n
 
@@ -7625,7 +7960,7 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge balderdash
 \ge poppycock
 
-\xv Jo vay noc a l'ec broðoquin scoutar.
+\xv Jo vay noc l'ec broðoquin scoutar.
 \xe I don't have to listen to this bullshit.
 
 \et fourteenth century with various spellings, originally meaning "the language of non-Borlish speakers on Borland, especially of the northern Norrish speakers". Both Norrish and English languages had been spoken for several centuries on the north and west of the island, respectively. The word is presumed to be an adaptation of the Borland Norrish phrase broð oc vin "bread and wine" (the alternative broðr oc ven "brother and friend" is considered less plausible).
@@ -7691,6 +8026,15 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \et Old English
 
+\se broucabr
+\ps adj
+
+\ge attainable
+\ge obtainable
+\ge to be had
+
+\et potential derivative of broucar "enjoy, have"
+
 \se broucanç
 \ps n
 
@@ -7715,6 +8059,11 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge betray
 
 \et Old French
+
+\lx Brug
+\ps n
+
+\ge Bruges
 
 \lx brunstan
 \ps n
@@ -8193,7 +8542,7 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge be
 \ge occur
 
-\xv Caye trencaç yon jo venoy primer n'Ausbagn.
+\xv Caye trencaç yon jo venoy primer a Ausbagn.
 \xe It was freezing when I first came to Axbane.
 
 \et Old Borlish < Latin
@@ -8410,6 +8759,19 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \et collocation first used in the eighteenth century, from cambr "bedroom" and pijon "rent". 
 \mn pijon
+
+\lx Cambresc
+\ps adj
+
+\ge Welsh
+\ge Cambrick
+
+\et adjective from Cambry
+
+\lx Cambry
+\ps n
+
+\ge Wales
 
 \lx camfon
 \ps n
@@ -8728,6 +9090,18 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \et Old Borlish < Latin
 
+\lx Cantesc
+\ps adj
+
+\ge Kentish
+
+\et adjective from Cantuer
+
+\lx Cantuer
+\ps n
+
+\ge Kent
+
 \lx canvaskel
 \ps n
 
@@ -8814,6 +9188,16 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge section
 
 \et 10C in Old Borlish caveparol, cauparol "chapter" (possibly influenced by Mediæval Latin capitulum), calque of Old English heafodword "chapter" (lit. "headword", East Anglian folk-etymological variant of heafodweard "headguard"). Senses referring to a point in a sequence attested from early 16C.
+
+\lx Cappatia
+\ps n
+
+\ge Cappatia
+
+\se Cappaçan
+\ps adj
+
+\ge Cappatian
 
 \lx captanç
 \ps n
@@ -9065,6 +9449,12 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \mn bou
 
+\lx Carniol
+\ps n
+
+\ge Crain
+\ge Carniola
+
 \lx carnoval
 \ps n
 
@@ -9197,6 +9587,11 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge optimism
 
 \et Old Borlish < Latin
+
+\lx Carthag
+\ps n
+
+\ge Carthage
 
 \lx cartograph
 \ps n
@@ -9491,6 +9886,16 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \xe His stepfather is a wicked man.
 
 \et directly from Old Borlish catiu "wretched, pitiable", from Latin captīvus "captive, imprisoned". The semantic shift to immorality (with parallels in e.g. Norman caitiff "cowardly" or Portingale cativo "child" < "puny, scrawny") occurred through the transition to Middle Borlish, motivated by the theological notion of wrongdoers being "captives of sin, or of the devil". The applications to weather and to children are both attested from the early modern period.
+
+\lx Cathay
+\ps n
+
+\ge Cathay
+
+\se Cathayan
+\ps adj
+
+\ge Cathayan
 
 \lx cathedral
 \ps n
@@ -10005,7 +10410,7 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et Old Borlish < Latin
 
-\se centessem
+\se centem
 \ps n
 
 \ge hundredth
@@ -10013,7 +10418,7 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge per cent
 \ge percent
 
-\et from cent "hundred" and the ordinal suffix -essem.
+\et from cent "hundred" and the ordinal suffix -em.
 
 \lx centr
 \ps n
@@ -10213,12 +10618,19 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et Middle Borlish < Latin < Ancient Greek
 
-\lx chrestan
+\lx Chrestan
 \ps n
 
 \ge Christian
 
 \et Old Borlish < Latin
+
+\se Chrestantað
+\ps n
+
+\ge Christendom
+
+\et noun from Chrestan "Christian"
 
 \lx chronic
 \ps n
@@ -10482,6 +10894,14 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et Old Borlish < Latin
 
+\se Vegl Citað
+\ps n
+
+\ge Old Town
+
+\et literally "old city"
+\mn vegl
+
 \lx civil
 \ps adj
 
@@ -10514,7 +10934,26 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge nail
 \ge pin
 
-\et Old Borlish < Latin
+\et Old Borlish < Latin clāvis
+
+\se cla ny gaheç
+\ps n
+
+\ge catch-22
+\ge double bind
+\ge runaround
+\ge red-tape
+\ge paper chase
+\ge chicken-and-egg problem
+\ge bootstrap
+\ge deadlock
+\ge circular dependency
+
+\xv Y novel paugral d'ascuranç es un vray cla ny gaheç.
+\xe The new licensing clause is a real catch-22.
+
+\et early modern Borlish idiom, literally "key in the lockbox". The administrative sense of a bureaucratic runaround arose in the eighteenth century with the proliferation of civil offices and guild paperwork. In the twentieth century it was adopted into logicians' writing on methodics for deadlock and circular dependency.
+\mn gaheç
 
 \lx clacqment
 \ps n
@@ -10786,6 +11225,18 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et from Old Borlish clou /klu(v)/ "clove (of garlic)", borrowed from synonymous clufu in Old English. The meaning was extended to other portions of things in the Middle Borlish period; in the phrase clou politic "political party" it is attested from the seventeenth century.
 
+\lx clous
+\ps n
+
+\ge he-cat
+\ge tomcat
+\ge tom
+\ge brawler
+\ge bruiser
+\ge ruffian
+
+\et connected to Frise clás and Willem clós, either from a hypocorism of Nicholas or a clipped cognate of Willem hacklós "disobedient"
+
 \lx cluinar
 \ps ar v
 
@@ -11029,6 +11480,13 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge ladle
 
 \et Old Borlish < Latin
+
+\se coglerre
+\ps n
+
+\ge spoonful
+
+\et measure noun from cogler "spoon" with the suffix -e (compare forcotte "forkful")
 
 \lx coglir
 \ps ir1 v
@@ -11644,6 +12102,15 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et Old Borlish, from Latin commercium "trade, commerce".
 
+\se commarcer
+\ps adj
+
+\ge commercial
+\ge trade
+\ge mercantile
+
+\et adjective from commarç "trade, commerce"
+
 \lx commarçar
 \ps ar v
 
@@ -11697,6 +12164,13 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge ample
 
 \et Latin
+
+\se commodtað
+\ps n
+
+\ge convenience
+
+\et noun from commod "comfortable, convenient"
 
 \se incommod
 \ps adj
@@ -12111,6 +12585,14 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et Old Borlish < Latin
 
+\se comptant
+\ps n
+
+\ge consequential
+\ge someone who matters
+
+\et present participle of comptar "matter, be of consequence"
+
 \lx comtað
 \ps n
 
@@ -12142,6 +12624,8 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \ge conquest
 \ge takeover
+\ge romantic conquest
+\ge sexual conquest
 
 \et Old Borlish < Latin
 
@@ -12283,6 +12767,25 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge sentence
 
 \et Latin condemnatio, noun from condamnar "condemn"
+
+\se condamnment a metal
+\ps n
+
+\ge penal servitude
+\ge twenty-five to life
+\ge life sentence
+\ge whole-life tariff
+\ge lifetime ban
+\ge permanent expulsion
+\ge hard labour
+\ge drudgery
+\ge ball and chain
+
+\xv Y justicer luy dau condamnment a metal por y kevlar.
+\xe The judge gave her twenty-five to life for the heist.
+
+\et Middle Borlish law, calqued from Roman damnātiō ad metalla "condemnation to the mines", with metal "metal" rendering Classical Latin metallum "mine, quarry; metal". In modern use the phrase is widely reinterpreted as referring to prison bars. After judicial reform in the eighteenth and nineteenth centuries, it became the standard term for a court's maximum sentence. The sense of a lifetime ban in guilds and sports arose in the late nineteenth century, and the colloquial sense of endless drudgery followed in the twentieth.
+\mn metal
 
 \lx condensar
 \ps ar v
@@ -12784,6 +13287,13 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et participle of consolar
 
+\lx Constantinopr
+\ps n
+
+\ge Constantinople
+
+\et learned borrowing from Latin Constantīnopolis
+
 \lx consul
 \ps n
 
@@ -13047,6 +13557,14 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge replacing
 
 \et Old Borlish < Latin
+
+\se contr grað
+\ps adv
+
+\ge unwillingly
+
+\et from contr "against" < Latin contra + grað "will" < Latin grātus
+\mn grað
 
 \lx contradigr
 \ps r v
@@ -13427,6 +13945,11 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \ge in mourning
 
+\lx Cordova
+\ps n
+
+\ge Cordova
+
 \lx corf
 \ps n
 
@@ -13469,6 +13992,18 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge horn
 
 \et Old Borlish < Latin
+
+\lx Cornou
+\ps n
+
+\ge Kernow
+
+\lx Cornovan
+\ps adj
+
+\ge Kernovan
+
+\et adjective from Cornou
 
 \lx coroc
 \ps n
@@ -13588,6 +14123,15 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \et Old Borlish < Latin
 \mn corrir
 
+\lx correptar
+\ps ar v
+
+\ge occupy
+\ge usurp
+\ge supplant
+
+\et early modern, from Latin corripiō "I take violently"
+
 \lx correspondr
 \ps r v
 
@@ -13667,6 +14211,8 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \ge build infrastructure
 \ge develop
+\ge forge (a relationship, an alliance)
+\ge cultivate (a relationship, an alliance)
 
 \xv Nos corrogau alcheðr l'oc treborth.
 \xe We're redeveloping this seaside resort.
@@ -13771,6 +14317,12 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge courier
 
 \et Old Borlish < Latin
+
+\lx Corsc
+\ps n
+
+\ge Corse
+\ge Corsica
 
 \lx cort
 \hm 1
@@ -14716,6 +15268,13 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et past participle of crescr
 
+\lx Cret
+\ps n
+
+\ge Crete
+
+\et Latin Crēta
+
 \lx creut
 \ps n
 
@@ -14910,6 +15469,12 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge free
 
 \et from Old Borlish crose etc. "hollow, dug out", past participle of moribund verb crour "to dig, to hollow out", from Latin corrōdō "I gnaw, I eat away at". Compare semi-learned verb corrodr "to corrode, to worsen" from the same root.
+
+\lx Crovatia
+\ps n
+
+\ge Crovatia
+\ge Croatia
 
 \lx cru
 \ps adj
@@ -15238,6 +15803,14 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \mn glacir
 
+\se cur tesqual
+\ps n
+
+\ge first aid
+
+\et from cur "attention, concern" < Latin cūra "care", and tesqual "in practice, in the field, in the wild" < Latin tesqua "wilderness"
+\mn tesqual
+
 \se cur tornar deur
 \ps ar v
 
@@ -15455,6 +16028,30 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et Middle Borlish < Latin
 
+\lx Damvað
+\ps n
+
+\ge Damvath
+
+\lx Damvaðesc
+\ps adj
+
+\ge of Damvath
+\ge from Damvath
+
+\et adjective from Damvað
+
+\lx Danau
+\ps n
+
+\ge Danaw
+\ge Danube
+
+\se Danavan
+\ps adj
+
+\ge of the Danaw
+
 \lx ðanc
 \ps n
 
@@ -15464,6 +16061,16 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge swarm
 
 \et Old Borlish < Old English
+
+\lx Danmarc
+\ps n
+
+\ge Denmark
+
+\lx Dannesc
+\ps adj
+
+\ge Danish
 
 \lx danney
 \ps n
@@ -16609,6 +17216,15 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 
 \et 8C in Old Borlish deredre "behind" (adverb), either directly from Vulgar Latin dēretrō or derived from Old Borlish redre (modern reðr). Replaced in its original spatial sense by ados by 16C.
 
+\se dereðr de longessem
+\ps adv
+
+\ge in the long run
+\ge eventually
+
+\et literally "on the other side of longer", from Late Latin dē retrō "from behind" and Latin longissimus "longest"
+\mn lonc
+
 \lx derijon
 \ps n
 
@@ -17017,6 +17633,16 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \et Middle Borlish < Latin
 \mn jogntur
 
+\lx desjoivrar
+\ps ar v
+
+\ge defrost
+\ge de-ice
+\ge remove noise (from data)
+
+\et from joivr "frost, cold weather; noise, static" < Old French < possibly Frankish gibara
+\mn joivr
+
 \lx desjovar
 \ps ar v
 
@@ -17238,6 +17864,15 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \xe Me storra i vin y tabr despondr pre nos pascau.
 
 \et descending from Old Borlish desponre "distribute, set out" or reborrowed during the Middle Borlish period from its source in Latin dispōnō "I arrange". The latter senses, likely influenced by cognates in other Romance languages, are intransitive and used with preposition de "of, from".
+
+\se despondr de go
+\ps r v
+
+\ge have the last laugh
+\ge be vindicated
+
+\et Borlish despondr de "to avail oneself of" and slang go "smugness, spiteful satisfaction", from a cant form descending ultimately from Latin gaudium "joy"
+\mn go
 
 \lx desracinar
 \ps ar v
@@ -17793,7 +18428,7 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge beam
 \ge log
 
-\et Old Borlish < Old Norrish
+\et Old Borlish < Old Norrish þilja
 
 \lx diglar
 \ps ar v
@@ -17941,6 +18576,11 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge digest
 
 \et Middle Borlish dijarr "parse, classify, sort out; digest, stomach", a borrowing from Latin dīgerō "I disseminate, disperse, arrange" altered by analogy with now-archaic verb enjarr "to eat".
+
+\lx Dijon
+\ps n
+
+\ge Dijon
 
 \lx diligent
 \ps adj
@@ -18154,7 +18794,7 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge record
 \ge vinyl disc
 
-\xv Tu a lorry derran disq a CMM oïð: “Soll'Autr Stel” ou?
+\xv Tu a lorry disq derran a CMM oïð: “Soll'Autr Stel” ou?
 \xe Have you heard their latest record “Beneath New Stars”?
 
 \et from disq "disc" and CMM, an initialism for catener a mitigor muriac "chained muriac mitigor" (commonly shortened to un CMM).
@@ -18328,6 +18968,7 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge duplicate
 \ge repeat
 \ge copy
+\ge line (a garment)
 
 \et Old Borlish < Latin
 
@@ -18387,6 +19028,12 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge haunt
 
 \et from Vulgar Latin adoccō "I till, harrow", an extension of the synonymous occō in Classical Latin. The verb gains its emotional senses in the sixteenth century.
+
+\lx Docçan
+\ps adj
+
+\ge Doccian
+\ge Occitan
 
 \lx doctrin
 \ps n
@@ -18807,12 +19454,12 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge Devon
 \ge Cornwall
 
-\xv Y preu havan y nogt passað la ne tar Brittanesc es Iscom, a Dorogn.
+\xv Y preu havan y nogt passað la ne tar Brittesc es Iscom, a Dorogn.
 \xe The first British harbour we'll spend the night at is Iscom in Devon.
 
 \et 12C in Old Borlish as Doroȝne "Devon", from earlier Donnoȝna, from Latin Dumnonia "land of the Dumnonii", from Classical British duβn "deep" (related to Cambrick dwvn). Compare French Dourogne, Leon Domnòix.
 
-\se dorogner
+\se Dorogner
 \ps adj
 
 \ge from Devon
@@ -19148,6 +19795,11 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 
 \et Old Borlish
 
+\lx Drengoçan
+\ps adj
+
+\ge Drengot
+
 \lx droc
 \ps n
 
@@ -19348,6 +20000,11 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 
 \et Old Borlish < Middle Dutch < Classical German
 
+\lx Duncloð
+\ps n
+
+\ge Dunclothe
+
 \lx dur
 \ps adj
 
@@ -19366,6 +20023,43 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge volume
 
 \et Old Borlish
+
+\lx duramn
+\ps n
+
+\ge heartwood
+
+\et directly via Old Borlish from Latin dūrāmen "hardened wood, heartwood" (from dūrus "hard").
+
+\se duramnesc
+\ps adj
+
+\ge heartwood
+\ge of heartwood
+\ge solid
+\ge unveneered
+\ge unplated
+\ge full-grain
+\ge twenty-four carat
+\ge sterling
+\ge bona fide
+\ge first-water
+\ge unalloyed
+\ge arrant
+\ge thoroughgoing
+\ge consummate
+\ge dyed-in-the-wool
+\ge through-and-through
+\ge true
+\ge incorruptible
+\ge staunch
+\ge zealous
+\ge fanatical
+
+\xv Y racont seyon nos teissuð surcaye de broðoquin duramnesc.
+\xe The story she told us was twenty-four-carat bullshit.
+
+\et Middle Borlish, adjectival derivation from duramn "heartwood". Originally a joiners' and shipwrights' term, the word's senses expanded through seventeenth-century workshops to wares of any single high-quality material. The figurative senses relating to character arose in the nineteenth century, and at first were exclusively approving; the dismissive senses are attested only from the 1970s.
 
 \lx durant
 \ps prep
@@ -19883,6 +20577,16 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 
 \et Middle Borlish, location derivative of egrtumn "illness, ailment, sickness".
 
+\lx Egypt
+\ps n
+
+\ge Egypt
+
+\se Egypçan
+\ps adj
+
+\ge Egyptian
+
 \lx eiðel
 \ps n
 
@@ -19976,6 +20680,13 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge eliminate
 
 \et Middle Borlish < Latin
+
+\lx Elmenau
+\ps n
+
+\ue with definite article
+\ge Elmenaw
+\ge Ilmenau
 
 \lx elocquar
 \ps ar v
@@ -21534,6 +22245,11 @@ Cognate with Borlish speut "free, unfettered, clear", the word épu reflects Old
 \ge gallivant
 \ge adventure
 
+\lx Essax
+\ps n
+
+\ge Essex
+
 \lx est
 \ps n
 
@@ -21606,6 +22322,16 @@ Cognate with Borlish speut "free, unfettered, clear", the word épu reflects Old
 
 \et from 9C as Old Borlish (s')evrar and variants, a verbal derivation from evr "drunk, inebriated" (modern eur).
 \mn eur
+
+\lx Europ
+\ps n
+
+\ge Europe
+
+\se European
+\ps adj
+
+\ge European
 
 \lx eutað
 \ps n
@@ -22628,6 +23354,14 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 
 \et Old Borlish < Latin
 
+\se refassar
+\ps ar v
+
+\ge change (a baby's nappy)
+\ge reswaddle
+
+\et from fassar "swaddle"
+
 \lx fast
 \ps adj
 
@@ -23039,6 +23773,22 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 
 \et Old Borlish < Old French < Classical German
 
+\se feu de Saðorn
+\ps n
+
+\ge Saturn return
+\ge climacteric
+\ge critical age
+\ge perilous year
+\ge the 27 Club
+\ge quarter-life crisis
+
+\xv L'actour parnommað egreu ny feu de Saðorn posc sy tarç lasc.
+\xe The renowned actor joined the 27 Club after his third film.
+
+\et Middle Borlish astrological term, literally "fief of Saturn". Originally rendering Latin domicilium Sāturnī "Saturn's domicile", the phrase came to denote Saturn's first circuit after birth. In early modern medicine and folklore, the notion merged with the classical doctrine of climacteric years. Nineteenth-century biographers and critics applied the phrase to promising poets, composers and actors cut down before thirty after a rash of such deaths in the 1870s, and twentieth-century arts journalism popularised this usage. The milder sense of a quarter-life crisis dates from the late twentieth century.
+\mn Saðorn
+
 \lx feudal
 \ps adj
 
@@ -23379,6 +24129,16 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 \et past participle of figr "set down, place down, lay" used also as the past participle of figr a "finish, finish off, complete, stop" (where perhaps fis la would be more regular). In the sense of having run out of something, the word is seen from the sixteenth century; in the last senses it is seen from the seventeenth.
 \mn figr
 
+\lx fiskel
+\ps n
+
+\ge seal (pinniped)
+\ge novice
+\ge rookie
+\ge delightfully eager learner or hobbyist
+
+\et Middle Borlish dialect fixel, fiskel; second element from Old English seolh/Old Norrish selr "seal"; first element disputed, possibly Old Norrish fiskr "fish" or vík "bay, inlet"
+
 \lx fissar
 \ps ar v
 
@@ -23501,6 +24261,16 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 \ge light
 
 \et Old Borlish < Latin
+
+\lx Flandr
+\ps n
+
+\ge Flanders
+
+\se Flamesc
+\ps adj
+
+\ge Flemish
 
 \lx flannar
 \ps ar v
@@ -23935,6 +24705,10 @@ The liqueur sense is a genericisation of the early 19C Fleus d'Arcabil mixer; th
 \ge founder
 \ge originator
 \ge creator
+
+\ps adj
+
+\ge founding
 
 \et agentive derivation from fondar
 
@@ -24762,6 +25536,21 @@ The liqueur sense is a genericisation of the early 19C Fleus d'Arcabil mixer; th
 
 \et Middle Borlish < Welsh
 
+\lx Franç
+\ps n
+
+\ge France
+
+\lx Frankesc
+\ps adj
+
+\ge Frankish
+
+\lx Fransc
+\ps adj
+
+\ge French
+
 \lx frastr
 \ps n
 
@@ -25221,6 +26010,11 @@ The liqueur sense is a genericisation of the early 19C Fleus d'Arcabil mixer; th
 
 \mn follar
 
+\lx Furlagn
+\ps n
+
+\ge Furlain
+
 \lx furtif
 \ps adj
 
@@ -25408,6 +26202,11 @@ The liqueur sense is a genericisation of the early 19C Fleus d'Arcabil mixer; th
 \et Old Borlish
 \mn gajol
 
+\lx Gal
+\ps n
+
+\ge Gaul
+
 \lx galant
 \ps adj
 
@@ -25495,6 +26294,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Old Borlish < Old French < Classical German
 
+\lx Gant
+\ps n
+
+\ge Ghent
+
 \lx gap
 \ps n
 
@@ -25569,6 +26373,16 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge splutter
 
 \et Old Borlish < Old French onomatopoeia
+
+\lx garracou
+\ps n
+
+\ge ninepins
+\ge skittles
+\ge bowling
+\ge household of brothers
+
+\et 19C, Tecamaw [Māori] ga rácou "the wooden poles"
 
 \lx gas
 \ps n
@@ -25837,6 +26651,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Old Borlish < Latin
 
+\lx Genef
+\ps n
+
+\ge Geneva
+
 \lx generaçon
 \ps n
 
@@ -25989,6 +26808,16 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et backformation from geoscopic "worldwide".
 
+\lx German
+\ps adj
+
+\ge German
+
+\lx Germanic
+\ps adj
+
+\ge Germanic
+
 \lx gespar
 \ps ar v
 
@@ -26082,7 +26911,7 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge minutiae
 \ge intricacies
 
-\xv Din noc divertið par gevrment.
+\xv Dien noc divertið par gevrment.
 \xe Don't be distracted by minutiae.
 
 \et derivation with the gestalt suffix -ment < Latin -mentum from the noun gevr "electrical wire". In metaphorical use the term is seen from the mid-twentieth century.
@@ -26360,6 +27189,15 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Old Borlish < Larin
 
+\lx go
+\ps n
+
+\ue slang
+\ge smugness
+\ge spiteful satisfaction
+
+\et from a cant form descending ultimately from Latin gaudium "joy"
+
 \lx goðam
 \ps n
 
@@ -26387,6 +27225,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge underpass
 
 \et late Middle Borlish borrowing from Norman gothove /goˈðuv/ "tunnel, passageway", via Vascon godova /ˌgo.ðuvɐ/ from Welsh gυoðva "burrow, warren; tunnel" (locative derivation of gυoð "mole"). Extended to "chimney, flue" across nearby languages (cf. Merch folk-etymological gothrow).
+
+\lx Golfhaun
+\ps n
+
+\ge Gulfhaven
 
 \lx gollet
 \ps n
@@ -26516,6 +27359,21 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Italian < Arabic
 
+\lx Gourjat
+\ps n
+
+\ge Gurjat
+\ge Gujarat
+
+\se Gourjatic
+\ps adj
+
+\ge Gurjat
+\ge of Gurjat
+\ge Gujarati
+
+\et adjective from Gourjat
+
 \lx gournanç
 \ps n
 
@@ -26642,7 +27500,7 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge lunch counter
 \ge snack bar
 
-\xv J'acatau dou quignou de nossy govondry.
+\xv J'accatau dou quignou de nossy govondry.
 \xe I bought two pastries from our canteen.
 
 \et Middle Borlish govonry "inn, eatery", place derivation from now-obsolete govon "innkeeper, barkeeper". This appears to descend directly from Latin caupō "tradesman, innkeeper". It specialisation to small eateries and counters within organisations takes place first in a military context during the eighteenth century.
@@ -26707,7 +27565,7 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge count for something
 \ge be worth it
 
-\xv L'ec corrovað valeurn y gra vraseyant alcot?
+\xv L'ec corrovað valoirn y gra vraseyant alcot?
 \xe How well did the novices rise to the occasion?
 
 \et idiom attested from as early as the fifteenth century in Kigman's poetry, literally "to be worth (the) importance".
@@ -27010,6 +27868,16 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge circle
 
 \et Middle Borlish < Latin
+
+\lx Greç
+\ps n
+
+\ge Greece
+
+\se Grec
+\ps adj
+
+\ge Greek
 
 \lx greffour
 \ps n
@@ -27418,12 +28286,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Middle Borlish diminutive of haç "bundle", borrowed in nautical use from synonymous haç in Vascon. This reflects Latin fascis "packet, package; burden, load".
 
-\lx hadesclað
+\lx Hadramot
 \ps n
 
-\ge plutonium
-
-\et compound of hades 'the underworld' and clað
+\ge Hadramot
+\ge Hadhramaut
 
 \lx hafr
 \ps n
@@ -27505,6 +28372,12 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \mn pascr
 
+\lx Haliç
+\ps n
+
+\ge Halich
+\ge Galicia
+
 \lx halter
 \ps n
 
@@ -27561,6 +28434,12 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et from hamblot "hamlet, village" with the pejorative suffix -aç.
 \mn hamblot
+
+\lx Hambourg
+\ps n
+
+\ge Hamburgh
+\ge Hamburg
 
 \lx hamtar
 \ps ar v
@@ -27778,6 +28657,16 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Middle Borlish < Middle French < Arabic
 
+\lx Hasiny
+\ps n
+
+\ge Hasiny
+
+\se Hasinic
+\ps adj
+
+\ge Hasinic
+
 \lx hasmar
 \ps ar v
 
@@ -27939,6 +28828,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Old Borlish
 
+\lx Haukirç
+\ps n
+
+\ge Haukirch
+
 \lx haun
 \ps n
 
@@ -27946,6 +28840,12 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge haven
 
 \et Old Borlish, borrowed from Old Norrish hǫfn "harbour".
+
+\lx Hausan
+\ps adj
+
+\ge Hausan
+\ge Hausa
 
 \lx haust
 \ps n
@@ -28097,6 +28997,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge numbing agent
 
 \et Middle Borlish < Latin
+
+\lx Hebreu
+\ps adj
+
+\ge Hebrew
 
 \lx heilant
 \ps n
@@ -28352,6 +29257,23 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et from Old Borlish hiu "form, appearance", borrowed from Old English hiew "shape, appearance, colour". Specialisation to the appearance and comportment of people occurred in the Middle Borlish period.
 
+\lx heum
+\ps n
+
+\ge helmet
+\ge headphones
+
+\et French
+
+\se heum sonnour
+\ps n
+
+\ge headphones
+\ge over-ear headphones
+
+\et from heum "helmet; headphones" (from French) and sonnar "to make a sound"
+\mn sonnar
+
 \lx hey
 \ps n
 
@@ -28409,6 +29331,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \xe We locked eyes, his face set and unreadable.
 
 \et borrowed directly via Scholastic Latin from Greek ἱερατικός • hieratikós "priestly", from the root ῐ̔ερός • hĭerós "sacred". In extended use from the seventeenth century, in parallel with other languages like Vascon, presumably in reference to the stereotypical manner and bearing of priests.
+
+\lx Hind
+\ps n
+
+\ge India
 
 \lx histoir
 \ps n
@@ -28571,6 +29498,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge lecture
 
 \et Old Borlish < Latin < Ancient Greek
+
+\lx Hongary
+\ps n
+
+\ge Hungary
 
 \lx honour
 \ps n
@@ -29194,6 +30126,14 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \et compound "twin i"
 \mn jammel
 
+\lx Ibadin
+\ps adj
+
+\ge Ibadine
+\ge Ibadi
+
+\et after Abdullah ibn Ibad, for whom the Ibadine branch of Islam is named
+
 \lx icon
 \ps n
 
@@ -29204,6 +30144,14 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge screen
 
 \et Middle Borlish < Latin < Ancient Greek
+
+\lx icosaedr
+\ps n
+
+\ge icosahedron
+\ge d20
+
+\et 15C, via Latin īcosaedrum from Greek εἰκοσάεδρον • eikosáedron
 
 \lx id
 \ps n
@@ -29490,6 +30438,13 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge embodiment
 
 \et Middle Borlish < Latin
+
+\lx Imamat
+\ps n
+
+\ge imamate
+
+\et from Arabic imām "imam"
 
 \lx imascry
 \ps n
@@ -29784,6 +30739,7 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \ge in the wild
 \ge in real life
+\ge in practice
 
 \et 17C, from Scholastic Latin in tesquō with its modern meaning, literally "in the wasteland, in the deserts". Used originally in natural theory to contrast with older in experientiā "in an experimental setting", coopted into general use across several European languages by the late 19C.
 
@@ -30736,6 +31692,16 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et Middle Borlish < Latin
 
+\lx Irðon
+\ps n
+
+\ge Ireland
+
+\se Irðonnesc
+\ps adj
+
+\ge Irish
+
 \lx iris
 \ps n
 
@@ -30821,6 +31787,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \et Compound i scon "second i"
 \mn i
 \mn scon
+
+\lx Islamesc
+\ps adj
+
+\ge Islamic
 
 \lx issambr
 \ps n
@@ -30980,6 +31951,16 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 
 \et noun form istrar "isolate"
 
+\lx Istr Boral
+\ps n
+
+\ge Borland
+
+\lx Italy
+\ps n
+
+\ge Italy
+
 \lx ivan
 \ps n
 
@@ -31000,6 +31981,11 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge handcraft
 
 \et Old Borlish < Old English
+
+\lx Ivry
+\ps n
+
+\ge Ivry
 
 \lx ja
 \ps adv
@@ -31216,7 +32202,7 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \ge receiver
 \ge transmitter
 
-\xv Ty jahesment es angostessem sur y mien.
+\xv Ty jahesment es angostessem ag mien.
 \xe Your TV set is thinner than mine.
 
 \et borrowed from Vascon jahesment "contraption", a derivative of jahès "harness, rig". This in turn was borrowed from Arabic جَهَاز • jahāz "gear, utensil", from a root meaning "to prepare". Specialisation to devices such as telephone or radio sets was first applied to steeplepost equipment around the turn of the 19th century.
@@ -31424,6 +32410,15 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 
 \et Middle Borlish borrowing alongside janual from Scholastic Latin iānuālitās "hindsight".
 
+\lx Janus
+\ps n
+
+\ge Neptune
+
+\et Latin Iānus "Janus"
+
+\sd Planets
+
 \lx Janver
 \ps n
 
@@ -31564,6 +32559,22 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 
 \et Old Borlish < Latin
 
+\lx Jen
+\ps n
+
+\ge Jeans
+\ge Genoa
+
+\se Jennesc
+\ps adj
+
+\ge Jeanish
+
+\lx Jerusalem
+\ps n
+
+\ge Jerusalem
+
 \lx jeun
 \ps n
 
@@ -31646,14 +32657,6 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 \ge guard
 
 \et Italian < Crovatian
-
-\lx joðr
-\ps n
-
-\ge giant
-\ge jotun
-
-\et Old Borlish < Old Norrish
 
 \lx jogndr
 \ps r v
@@ -31859,6 +32862,14 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 
 \et Middle Borlish < Latin iōta
 
+\lx jotr
+\ps n
+
+\ge giant
+\ge jotun
+
+\et Old Borlish < Old Norrish jotunn
+
 \lx jou
 \ps n
 
@@ -31977,6 +32988,15 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 \ge gemsmith
 
 \et Middle Borlish < Old French
+
+\lx jovanç
+\ps n
+
+\ge yoking
+\ge bijection
+
+\et noun from jovar "to yoke", from jou "yoke" < Latin jugum "yoke"
+\mn jovar
 
 \lx jovar
 \ps ar v
@@ -32236,6 +33256,12 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 
 \et Old Borlish < Latin
 
+\lx Kelt
+\ps n
+
+\ge Kelt
+\ge Celt
+
 \lx kembang
 \ps n
 
@@ -32247,7 +33273,7 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 \ge one-hit wonder
 \ge nine days' wonder
 
-\xv Cay saçon a kembang ou deut ag joivr ben ag veil occas?
+\xv Cay saçon a kembang ou deut ag joivr ben ag vegl occas?
 \xe Is it firework season due to the cold or to late sunsets?
 
 \et sixteenth century, via Welsh and other European and N African accounts of the Great Borunesk [Borneo] Meeting of 1517. A borrowing of Bāsan [Indonesian] kembang "flower", presumably clipped from the compound kembangapi "flower-fire", itself a calque of hanabi in Nivoner [Japanese]. The final sense appears in an isolated use in the seventeenth-century epic poem Dottr d'Athen "Daughters of Athens", and regularly since the 1970s.
@@ -32390,6 +33416,29 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 \ge urge
 
 \et 9C from Old Borlish kestar, quastar "to search for" (primarily in northern dialects), from Late Latin quæstō "I seek, I pursue", from past participle quæstus of Latin quærō "I seek". Modern sense in use from 13C; sense of "to look for" displaced by similar verb carr.
+
+\lx keur
+\ps adj
+
+\ge thick
+\ge rife
+\ge abundant
+\ge frequent
+\ge common
+\ge crowded
+\ge packed
+\ge dense
+
+\et Latin crēber "thick, numerous, abundant"
+
+\lx keurtumn
+\ps n
+
+\ge thickness
+\ge pitch (music)
+
+\et noun from keur "thick", from Latin crēber "thick, numerous, abundant"
+\mn keur
 
 \lx keuxeyant
 \ps adj
@@ -32547,6 +33596,34 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \et Welsh < Irish
 
 \sd Corporals
+
+\lx killoquet
+\ps n
+
+\ge flagon
+\ge carboy
+\ge twenty-sixer
+\ge two-six
+\ge fifth
+\ge binge
+\ge bender
+\ge tear
+\ge spree
+\ge fair whack
+\ge hefty slug
+\ge considerable amount
+\ge liquid courage
+\ge Dutch courage
+\ge nerve
+\ge grit
+\ge audacity
+\ge mettle
+\ge bottle
+
+\xv My fraðr apportau un killoquet de brandvin por y fest.
+\xe My brother brought a twenty-sixer of brandy for the party.
+
+\et sixteenth-century, southern Borlish borrowing from Devoner [Cornish] killyoqueð "gander; long-necked bottle" (from killyok "cock, rooster" and gweð "goose"), brought to Pentrose by Devoner merchants and settlers, with the ending adapted to the Borlish diminutive -et. By the eighteenth century the term referred to the standard full-sized spirits bottle, and with the advent of dime [metric] measures in the nineteenth century it was redefined as a quarter of a tabre (twenty-five dime ounces [673.5 mL]). The drinking-spree sense arose in nineteenth-century tavern slang for emptying a whole bottle in one sitting, and the sense of a hefty amount grew from it shortly thereafter. The senses of liquid courage and, by extension, general nerve and audacity date from the early twentieth century.
 
 \lx kinæd
 \ps n
@@ -33249,6 +34326,11 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \et Middle Borlish, a borrowing from Latin latus "side, flank". Originally used in geometry, and extended to the arithmetic usage by analogy to the example of a square's area and side-length. Senses referring to metaphorical sudden boundaries are attested from the eighteenth century.
 
+\lx Latin
+\ps adj
+
+\ge Latin
+
 \lx lau
 \ps n
 
@@ -33584,6 +34666,13 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \et Old Borlish < Latin
 
+\se leutour
+\ps n
+
+\ge reader
+
+\et agentive noun from leir "read"
+
 \lx lejar
 \ps ar v
 
@@ -33857,6 +34946,11 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \et Middle Borlish < Latin
 
+\lx Libya
+\ps n
+
+\ge Libya
+
 \lx licol
 \ps n
 
@@ -33974,20 +35068,6 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \ge call
 \ge phone
-
-\lx lignclað
-\ps n
-
-\ge vector
-
-\et calque from Welsh dewnylín 'line-stuff' 
-
-\lx lignclaðroum
-\ps n
-
-\ge vector space
-
-\et compound of lignclaðroum 'vector space'
 
 \lx ligs
 \ps adj
@@ -34129,6 +35209,11 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \mn plat
 
+\lx Lisbon
+\ps n
+
+\ge Lisbon
+
 \lx literatur
 \ps n
 
@@ -34137,6 +35222,18 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \ge body of books
 
 \et Middle Borlish < Latin
+
+\lx Lithou
+\ps n
+
+\ge Lithow
+\ge Lithuania
+
+\se Lithovan
+\ps adj
+
+\ge Lithowan
+\ge Lithuanian
 
 \lx livað
 \ps adj
@@ -34355,6 +35452,11 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \et 9C, in Old Borlish loitar "to lease", from Latin locitō with the same meaning.
 
+\lx Lombard
+\ps adj
+
+\ge Lombard
+
 \lx lon
 \ps prep
 
@@ -34362,6 +35464,14 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \ge lacking
 
 \et Old Borlish loin "away from", descending from Latin adverb longē "from far off, far away, for a long time".
+
+\se lon cart
+\ps adv
+
+\ge a quarter to (the hour)
+
+\et literally "less a quarter"
+\mn cart2
 
 \lx lonc
 \ps prep
@@ -34384,6 +35494,19 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \ge duration
 
 \et Latin longitūdō or formed in Old Borlish
+
+\lx Londr
+\ps n
+
+\ge London
+
+\lx Londresc
+\ps adj
+
+\ge of London
+\ge from London
+
+\et adjective from Londr
 
 \lx longinq
 \ps adj
@@ -34552,6 +35675,25 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \et Old Borlish < Old English
 
+\lx lotug
+\ps n
+
+\ge lettuce
+\ge ruff
+\ge frill
+\ge ruffle
+\ge flounce
+\ge manchette
+\ge finger guard
+\ge killjoy
+\ge spoilsport
+\ge wet blanket
+
+\xv Y laprot aun toð y lotug paut.
+\xe The rabbits have eaten all the lettuce.
+
+\et Direct descendant via Old Borlish laitug from Latin lactūca "lettuce". The expected modern form is *laitug /leˈtaj/; the irregular vowel is usually blamed on contact with early Saxon lodika "lettuce", though fringe positions postulate a Borland Kelt love "vegetable" from synonymous lubī in Classical Kelt. The ruff and frill senses are early sixteenth-century; by the nineteenth century these were extended to the paper frill on a cutlet. Using the word for other finger guards probably originated among street food vendors. The killjoy sense is early modern and began as "passion-killer", from the old medical belief that lettuce cools desire, and was later reinforced by the image of a ruff-clad moralist.
+
 \lx lou
 \ps pron
 
@@ -34682,7 +35824,7 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \ge okonomiyaki
 \ge pajeon
 
-\xv Nos acataum trenc a lox dy stal ant un canougf a fais blau.
+\xv Nos accataum trenc a lox dy stal ant un canougf a fais blau.
 \xe We bought pizza from the stall with a blue-striped awning.
 
 \et borrowed into Borlish in the twentieth century via for instance Saxon lox, Napolitan losse, Awrish [Hungarian] locs /lokʃ/ and Greek λώξη • lṓxē "pizza, etc." from a metathetic variant of Armeniac լաւշկի • lōški "lavash, pitta, small flatbread". The word is applied widely, although without modification it refers prototypically to slices of thin bread with a sauce, cheese and vegetables.
@@ -34863,6 +36005,14 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \xe My sex life has nothing to do with the murder.
 
 \et idiom first attested in the fifteenth century, literally "to be playing at" and likely derived via the sense "to be participating in (some activity)", using the present participle of luïr "to play".
+
+\lx Lumbrig
+\ps n
+
+\ge Lumbridge
+\ge Lüneburg
+
+\et from Saxon Lümbrügh, with the ending -brig "-bridge" as in Gambrig, Launembrig. The Saxon name is attested as Luniburc in the tenth century; its second element was originally burg "castle, walled town", later replaced by brügh "bridge".
 
 \lx lumner
 \ps n
@@ -35182,6 +36332,11 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \et babytalk form from maðr 'mother'
 
+\lx Madray
+\ps n
+
+\ge Madray
+
 \lx madrugoir
 \ps n
 
@@ -35217,6 +36372,12 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \ge servant girl
 
 \et 11C, as Old Borlish maidn, maȝð, borrowed from Old English mæġden "girl, young woman", with later semantic shift likely influenced by English "maid", although pressure from native doncel "girl" (< Latin domnicella) perhaps contributed.
+
+\lx Magdebourg
+\ps n
+
+\ge Magdeburgh
+\ge Maidburg
 
 \lx magl
 \ps n
@@ -35883,7 +37044,7 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \ge sun belt
 \ge banana-growing region
 
-\xv Ðe aurn cogmað fait ag manneç mauser mivocan.
+\xv Ðe aurn cogmað fait ag manneç mauser Mivocan.
 \xe They had gone on holiday in the sun belt of Mivock.
 
 \et literally "banana-ish lands", from somewhat archaic manneç "realm, lands, domain" (chosen for alliteration) and mauser, a productive adjectival extension of maus "banana, plantain".
@@ -36144,6 +37305,16 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 
 \et Old Borlish < Late Latin
 
+\lx Marclont
+\ps n
+
+\ge Markland
+
+\se Markesc
+\ps adj
+
+\ge Merch
+
 \lx mariðaç
 \ps n
 
@@ -36188,6 +37359,11 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 
 \et Latin maritimus
 
+\lx Marmeronist
+\ps adj
+
+\ge Marmeronist
+
 \lx marrenquon
 \ps n
 
@@ -36202,6 +37378,22 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \xe I didn't have any nightmares for a while.
 
 \et pleonastic compound of Old Borlish marr and enquon, both meaning "nightmare". The former is a loan either from Old French or from a German language, while the latter descends from Latin incubō "nightmare". The extension of this word to other malevolent demonic figures is seen from the sixteenth century.
+
+\lx Mars
+\ps n
+
+\ge Mars
+
+\lx Marsegl
+\ps n
+
+\ge Marsella
+\ge Marseille
+
+\se Marseglan
+\ps adj
+
+\ge of Marsella
 
 \lx marsoin
 \ps n
@@ -36272,7 +37464,7 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 
 \et Old Borlish
 
-\lx martian
+\lx Martian
 \ps adj
 
 \ge Martian
@@ -36313,6 +37505,11 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \ge ranch
 
 \et Old Borlish < Latin
+
+\lx Mascic
+\ps n
+
+\ge Mashick
 
 \lx mascr
 \ps adj
@@ -36400,6 +37597,11 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \ge genre of fiction
 
 \et Portingale
+
+\lx Masrecq
+\ps n
+
+\ge Masreck
 
 \lx massar
 \ps ar v
@@ -36616,6 +37818,12 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \et Old Borlish < Latin
 
 \sd Months
+
+\lx Mayorca
+\ps n
+
+\ge Mayurca
+\ge Majorca
 
 \lx mecchiat
 \ps n
@@ -37072,6 +38280,11 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 
 \et Old Borlish < Latin
 
+\lx Mercur
+\ps n
+
+\ge Mercury
+
 \lx meritar
 \ps ar v
 
@@ -37334,7 +38547,7 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \ge metal
 \ge metallic
 
-\et Middle Borlish < Latin
+\et Middle Borlish < Latin metallum
 
 \lx metamorphos
 \ps n
@@ -37741,6 +38954,11 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 
 \et Old Borlish < Latin
 
+\lx Miterran
+\ps n
+
+\ge Middlesea
+
 \lx mitigor
 \ps n
 
@@ -37748,6 +38966,11 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \ge ethene
 
 \et direct borrowing of Latin mītigōr "ripener", after its ability to ripen fruits.
+
+\lx Mivoc
+\ps n
+
+\ge Mivock
 
 \lx mixallar
 \ps ar v
@@ -38413,12 +39636,27 @@ More tempting might be Arabic مَنْهُوك • (manhūk) "exhasuted, spent",
 
 \et Middle Borlish < Latin
 
+\lx Morrac
+\ps n
+
+\ge Morrack
+
+\se Morracan
+\ps adj
+
+\ge Morrack
+
 \lx morrig
 \ps n
 
 \ge aunt
 
 \et Old Borlish < Old English
+
+\lx Morrou
+\ps adj
+
+\ge Morrove
 
 \lx mort
 \ps adj
@@ -38494,6 +39732,12 @@ More tempting might be Arabic مَنْهُوك • (manhūk) "exhasuted, spent",
 \ge moth
 
 \et Old Borlish < Latin
+
+\lx Moscat
+\ps n
+
+\ge Moscat
+\ge Muscat
 
 \lx moscr
 \ps n
@@ -38939,6 +40183,13 @@ Extension to perspective began in sixteenth-century Italian revitalist painting;
 
 \et Middle Borlish < Medieval Latin
 
+\se musicour
+\ps n
+
+\ge musician
+
+\et agentive derivation from music
+
 \lx mut
 \ps adj
 
@@ -38979,6 +40230,11 @@ Extension to perspective began in sixteenth-century Italian revitalist painting;
 \ge my
 
 \et Old Borlish < Latin
+
+\lx Mystra
+\ps n
+
+\ge Mystra
 
 \lx mythos
 \ps n
@@ -39063,6 +40319,11 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 \ge born
 
 \et Old Borlish < Latin
+
+\lx Nadacou
+\ps n
+
+\ge Nadacow
 
 \lx naðal
 \ps n
@@ -39208,6 +40469,11 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 \xe Her son's incurred too much debt.
 
 \et Middle Borlish, borrowed from medical Latin nancīscō "I contract (an illness)", a non-deponent variant of Classical nancīscor "I encounter, stumble on". The word is seen in non-medical contexts from the eighteenth century.
+
+\lx Nappesc
+\ps adj
+
+\ge Nappe
 
 \lx narc
 \ps adj
@@ -39443,6 +40709,25 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 
 \et Old Borlish < Old English
 
+\lx navagal
+\ps n
+
+\ge ballroom
+\ge gala hall
+
+\et univerbation of naf a gal "nave for galas", from naf "nave" and gal "gala"
+\mn naf
+
+\lx Navarr
+\ps n
+
+\ge Navarre
+
+\se Navarran
+\ps adj
+
+\ge Navarrese
+
 \lx nazir
 \ps n
 
@@ -39592,7 +40877,7 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 \ge green snowfall
 \ge first snowfall of the year
 
-\xv Y preu osc borallesc dy Grant Morenç a 1519 fis loy ne Damvað a mesur dy neyanç vert.
+\xv Y preu osc Borallesc dy Grant Morenç a 1519 fis loy ne Damvað a mesur dy neyanç vert.
 \xe The first Borlish victim of the 1519 Great Dying was in Damvað during the green snowfall.
 
 \et phrase attested since at least 1292, literally "green snowfall", from neyanç "snowfall" and vert < Latin viridis "green, lively". Refers to the first snowfall of the year (on or after the first of March); years with a green snowfall are generally considered unlucky, as a symptom of a long and bitter preceding winter.
@@ -39736,6 +41021,11 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 \ge synthesis
 
 \et Old Borlish neȝjonment "bookbinding", presumably a faux derivation from unattested *neȝjon, neȝsion < Latin nexiō "tying together, fastening", nominalisation of nectō "I bind, tie, fasten".
+
+\lx Nil
+\ps n
+
+\ge Nile
 
 \lx nimb
 \ps n
@@ -40182,6 +41472,12 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 
 \et Old Borlish < Old English
 
+\lx Norðhumbr
+\ps n
+
+\ge Northumber
+\ge Northumbria
+
 \lx normal
 \ps adj
 
@@ -40208,6 +41504,21 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 \ge bringing to a norm
 
 \et Middle Borlish < Latin
+
+\lx Norman
+\ps adj
+
+\ge Norman
+
+\lx Normandy
+\ps n
+
+\ge Normandy
+
+\lx Norresc
+\ps adj
+
+\ge Norrish
 
 \lx norvest
 \ps n
@@ -40344,6 +41655,18 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 \ge cluster
 
 \et Old Borlish, from synonymous Latin nōdus "knot, tangle".
+
+\lx nou
+\ps adj
+
+\ge new
+
+\ps adv
+
+\ge newly
+\ge new-
+
+\et Old Borlish < Latin novus
 
 \lx nouç
 \ps n
@@ -40943,6 +42266,14 @@ The second sense is seen from as early as the sixteenth century; the last only i
 \ge killing
 
 \et Old Borlish < Latin
+
+\lx occombir
+\ps ir2 v
+
+\ge be killed
+\ge orgasm
+
+\et Latin occumbō "I sink down; I fall and die"
 
 \lx occorrir
 \ps ir1 v
@@ -41675,6 +43006,21 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge storm zone
 \ge stormy weather
 \ge thunderstorm
+
+\lx oracr
+\ps n
+
+\ge oracle
+\ge seer
+\ge prophet
+
+\ps interj
+
+\ge snap
+\ge jinx
+\ge ninjaed
+
+\et from Latin. The interjection is late 20C slang use of the noun.
 
 \lx oransc
 \ps n
@@ -42417,6 +43763,15 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \mn outr
 \mn caum
 
+\lx outrjanual
+\ps adj
+
+\ge trans-Neptunian
+
+\et from outr- "beyond" < Latin ultrā and Janus "Neptune" < Latin Iānus "Janus"
+\mn outr
+\mn Janus
+
 \lx outrley
 \ps n
 
@@ -42801,6 +44156,30 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge built-in
 
 \et Old Borlish < Latin
+
+\lx pagomenal
+\ps n
+
+\ge epagomenal day
+\ge intercalary day
+\ge leap day
+\ge February 29th
+\ge extension
+\ge grace period
+\ge moratorium
+\ge reprieve
+\ge stay of execution
+\ge breather
+\ge borrowed time
+\ge overtime
+\ge extra time
+\ge stoppage time
+\ge injury time
+
+\xv My sour e sy femn se mariðaurn je Pagomenal.
+\xe My sister and her wife married on February 29th.
+
+\et Middle Borlish, borrowed from Medieval Latin pagomenal, a neuter noun from the adjective epagomenālis with aphæresis of the initial vowel (compare pistol "letter, missive" < post-Classical pistola < epistola). The Latin adjective derives from Ancient Greek αἱ ἐπαγόμεναι (ἡμέραι) • hai epagómenai (hēmérai) "the brought-in days", the intercalary days at the close of the Egyptian year. Early modern Borlish extended the word to any deadline extension or grace period, and thence in the eighteenth and nineteenth centuries to a reprieve or stay of execution. The sports sense of overtime or stoppage time arose in the late nineteenth century alongside the codification of timed team games.
 
 \lx pagrmen
 \ps n
@@ -43187,6 +44566,8 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge supreme
 \ge primary
 \ge most important
+\ge liege
+\ge suzerain
 
 \et a borrowing from Old French, a univerbation of par amont "by upward", from Latin per "through" and ad montem "to a mountain; upwards".
 
@@ -43339,6 +44720,14 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et Old Borlish < Latin
 
+\se pardr contr
+\ps r v
+
+\ge lose (something) to (someone)
+
+\et literally "lose against"
+\mn contr
+
 \lx pardurar
 \ps ar v
 
@@ -43475,6 +44864,16 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge look
 
 \et noun from parir "appear, seem"
+
+\lx Paris
+\ps n
+
+\ge Paris
+
+\se Parijan
+\ps adj
+
+\ge Parisian
 
 \lx parlocar
 \ps ar v
@@ -44400,6 +45799,14 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \et originally dialect—either from povr 'poor person' or Paul. Alternatively cognate to Portingale chapa < *plapa
 \mn povr
 
+\lx paxel
+\ps n
+
+\ge pole or cane for supporting a plant
+\ge beanpole (person)
+
+\et horticulture, from Latin pāxilla "peg, pin", diminutive of pālus "stake, post"
+
 \lx pe
 \ps n
 
@@ -44964,6 +46371,11 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge endlessness
 
 \et Middle Borlish < Latin
+
+\lx Pers
+\ps n
+
+\ge Persia
 
 \lx personal
 \ps adj
@@ -45597,6 +47009,13 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et Middle Borlish < Latin
 
+\lx pisel
+\ps n
+
+\ge pea
+
+\et Vulgar Latin pisellum, diminutive of Latin pisum "pea"
+
 \lx piseyar
 \ps ar v
 
@@ -45625,6 +47044,13 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge communication
 
 \et Middle Borlish, reflecting post-Classical Latin pistola "epistle, written decree", aphæretic form of synonymous epistola (< Ancient Greek).
+
+\se pistol d'amour
+\ps n
+
+\ge love letter
+
+\mn amour
 
 \lx pittoresq
 \ps adj
@@ -45701,6 +47127,8 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge site
 \ge location
 \ge scene
+\ge post
+\ge position (of employment)
 
 \et noun from plaçar "to place"
 
@@ -45768,6 +47196,14 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge plane
 
 \et Old Borlish < Latin
+
+\lx planeç
+\ps n
+
+\ge plain
+\ge plains
+
+\et from Latin plānitiēs "flat surface, plain"
 
 \lx planet
 \ps n
@@ -46190,6 +47626,11 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et Old Borlish < Vulgar Latin < Late Latin
 
+\lx Pluton
+\ps n
+
+\ge Pluto
+
 \lx poçon
 \ps n
 
@@ -46533,7 +47974,12 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \et Middle Borlish
 \mn pollen
 
-\lx polonnesc
+\lx Pologn
+\ps n
+
+\ge Poland
+
+\lx Polonnesc
 \ps adj
 
 \ge Polish
@@ -46620,6 +48066,14 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et Old Borlish < Latin
 
+\se Pont dy Sal
+\ps n
+
+\ge the Bridge of Salt
+
+\et literally "bridge of the salt", a landmark in Lumbrig completed by 1326
+\mn sal
+
 \lx por
 \ps prep
 
@@ -46627,6 +48081,15 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge in order to
 
 \et Old Borlish < Latin
+
+\lx porc
+\ps n
+
+\ge pig
+\ge hog
+\ge pork
+
+\et Old Borlish < Latin porcus
 
 \lx porçon
 \ps n
@@ -46671,6 +48134,7 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge allocate
 \ge hand out
 \ge divide
+\ge partition (territory)
 
 \xv Y graðleur porçonaurn y mansc seyon coglt pall'eç joun orphan.
 \xe The volunteers shared the food they had collected with the orphans here.
@@ -46823,6 +48287,11 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et Old Borlish < Old French
 \mn port
+
+\lx Portingal
+\ps adj
+
+\ge Portingale
 
 \lx portrait
 \ps n
@@ -47151,6 +48620,11 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge anomalous
 
 \et Middle Borlish
+
+\lx Praug
+\ps n
+
+\ge Prague
 
 \lx prax
 \ps n
@@ -47641,7 +49115,7 @@ Meaning "ski", a clipping of sci praxitel "sculptor's ski" (shaped for low-frict
 \ge primary
 \ge principal
 
-\xv Caye trencaç yon jo venoy primer n'Ausbagn.
+\xv Caye trencaç yon jo venoy primer a Ausbagn.
 \xe It was freezing when I first came to Axbane.
 
 \et Old Borlish < Latin
@@ -48077,6 +49551,21 @@ Meaning "ski", a clipping of sci praxitel "sculptor's ski" (shaped for low-frict
 
 \et Old Borlish < Latin
 
+\lx Provenç
+\ps n
+
+\ge Provence
+
+\se Provençal
+\ps adj
+
+\ge Provincial
+
+\se Nou Provenç
+\ps n
+
+\ge New Provence
+
 \lx provinç
 \ps n
 
@@ -48240,6 +49729,15 @@ Meaning "ski", a clipping of sci praxitel "sculptor's ski" (shaped for low-frict
 \ge prostitute
 
 \et Old Borlish < Latin
+
+\se puttaneyar
+\ps ar v
+
+\ge wench
+\ge whore around
+\ge womanise
+
+\et verbal derivation from puttan "whore" with the suffix -eyar
 
 \lx puy
 \ps n
@@ -48944,6 +50442,13 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 
 \et originally in the third sense, borrowed in the Middle Borlish period from Italian quottare "to be accounted for (in a budget); of a transaction, to succeed" presumably via some financial or trade connection. The Italian is a derivative of Latin quot "how much"—compare the synonymous descendant alcot in Borlish. Generalisation to the first sense occurs from the seventeenth century (and partially displaces existing entrar "go in"); in mathematics it is seen in 1834; the slang sense seems to date back only to the 1980s.
 
+\se quottabr
+\ps adj
+
+\ge affordable
+
+\et potential derivative of quottar "be affordable"
+
 \lx raccaldaç
 \ps n
 
@@ -49299,6 +50804,17 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 
 \et Middle Borlish, verbal derivative of ranc "row, ordered line; rank, caste". Extension from the verb to senses involving arrangements other than into literal rows is seen in the early modern period; in the printing sense it appears in the sixteenth century.
 \mn ranc
+
+\lx rancour
+\ps n
+
+\ge resentment
+\ge bitterness
+\ge spite
+\ge animus
+\ge malice
+
+\et Latin rancor
 
 \lx randy
 \ps n
@@ -50280,6 +51796,13 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \et Old Borlish < Latin
 \mn regn
 
+\se regnour
+\ps n
+
+\ge ruler
+
+\et agentive from regnar "reign, rule"
+
 \lx regnbou
 \ps n
 
@@ -50594,6 +52117,20 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge distant
 
 \et Middle Borlish < Latin
+
+\lx remuðar
+\ps ar v
+
+\ge jiggle
+\ge shake
+
+\ps v rfl
+
+\ge wriggle
+\ge wag
+
+\et from re- and muðar "moult, change" < Latin mūtō "I move, alter"
+\mn muðar
 
 \lx renarrar
 \ps ar v
@@ -51015,6 +52552,8 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge hold back
 \ge reserve
 \ge retain
+\ge save (words, effort)
+\ge spare
 
 \et Old Borlish < Latin
 
@@ -51203,6 +52742,17 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge repeat
 
 \et via Old Borlish reouvre from Latin revolvō "I unroll, repeat", from volvō "I roll, tumble".
+
+\lx revalorar
+\ps ar v
+
+\ge revalue
+\ge exchange (currency)
+\ge convert (currency)
+\ge borrow (mathematics)
+
+\et verb from valour "value", from Late Latin valor, from Classical Latin valeō "I am worth"
+\mn valour
 
 \lx revectar
 \ps ar v
@@ -51404,7 +52954,7 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge terrace
 \ge esplanade
 
-\xv Nos erau flannant lonc y rif, ig carnt yon beller acatar.
+\xv Nos erau flannant lonc y rif, ig carnt yon beller accatar.
 \xe We were walking down the strand, looking to buy sweets.
 
 \et uncomplicated descendant via Old Borlish rif from Latin rīpa "riverbank, seashore". By the Middle Borlish period we see a clear semantic separation between sandy play "beach, bay" and stony rif, although some place names like Volandry (from dialect volan "gull" and rif "beach") fail to fit this dichotomy.
@@ -51532,6 +53082,14 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 
 \et Latin rixa
 
+\lx rixallot
+\ps n
+
+\ge sirocco
+\ge warm breeze
+
+\et via Vascon from Morrove Arabic رِيح شَلُوق • ríḥ shalúq "sirocco wind"
+
 \lx rob
 \ps n
 
@@ -51645,6 +53203,16 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 
 \et Old Borlish < Medieval Latin
 
+\lx Rom
+\ps n
+
+\ge Rome
+
+\lx Roman
+\ps adj
+
+\ge Roman
+
 \lx romanç
 \ps n
 
@@ -51672,13 +53240,19 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \lx romannesc
 \ps adj
 
-\ge Roman
 \ge romantic
 \ge civilised
 \ge popular
 \ge quaint
 
-\et 10C in rumanesc etc. "of the Roman peoples" (of Borland, Italy, Iberia, and France), from roman "Roman" + -esc (< Germanic -iskas). By late 11C used for popular or folk works (as opposed to Classical/ecclesiastical Latin); by 17C "quaint, old-fashioned, charming", with more positive senses returning in the late 18C with the Romantic Revival of the Long Peace.
+\et 10C in rumanesc etc. "of the Roman peoples" (of Borland, Italy, Iberia, and France), from Roman "Roman" + -esc (< Germanic -iskas). By late 11C used for popular or folk works (as opposed to Classical/ecclesiastical Latin); by 17C "quaint, old-fashioned, charming", with more positive senses returning in the late 18C with the Romantic Revival of the Long Peace.
+
+\se Romannesc
+\ps adj
+\ue of Rome, the Romantic period or the Romantic Wars
+
+\ge Roman
+\ge Romantic
 
 \lx romany
 \ps n
@@ -51809,7 +53383,7 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge point
 \ge tip
 
-\xv Y rostr a my creðon es coroccað.
+\xv Y rostr de my creðon es coroccað.
 \xe The tip of my pencil has snapped.
 
 \et an uncomplicated descendant from Latin rōstrum "bill, beak, snout, muzzle; prow". The latter meanings are thought to derive from the anatomical senses of the Latin word. Extension from boats to other vehicles and then into metaphorical usage occurred during the Middle Borlish period.
@@ -51881,6 +53455,12 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge utility space
 
 \mn occajon
+
+\lx Roun
+\ps n
+
+\ge Roun
+\ge Rouen
 
 \lx rous
 \ps adj
@@ -52331,7 +53911,7 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge Saturday
 \ge Saturn
 
-\et Old Borlish < Latin
+\et Old Borlish < Latin Sāturnus
 
 \sd Planets
 \sd Weekdays
@@ -52545,7 +54125,7 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge magnanimous
 \ge charitable
 
-\xv J'abhoir cont de heros saluberrem.
+\xv J'abhougr cont de heros saluberrem.
 \xe I despise tales of virtuous heroes.
 
 \et Middle Borlish, borrowed directly from Latin salūber "healthy, beneficial". The terms has been applied to moral goodness almost from the moment of its first attestation in Borlish. In the monetary sense the word has been used since the eighteenth century.
@@ -52698,6 +54278,11 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 
 \et Old Borlish < Latin
 
+\lx Santrafeu
+\ps n
+
+\ge Santrafew
+
 \lx saphir
 \ps n
 
@@ -52742,6 +54327,12 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 \ge tomb
 
 \et Old Borlish < Latin < Ancient Greek
+
+\lx Sardegn
+\ps n
+
+\ge Sardine
+\ge Sardinia
 
 \lx sarf
 \ps n
@@ -53062,6 +54653,11 @@ The word itself is a borrowing from Old French sarrazin "Muslim, Saracen" reflec
 
 \et Middle Borlish, from savour
 
+\lx Savoy
+\ps n
+
+\ge Savoy
+
 \lx sax
 \ps n
 
@@ -53073,6 +54669,16 @@ The word itself is a borrowing from Old French sarrazin "Muslim, Saracen" reflec
 \xe Scientists predict an asteroid impact in 2026.
 
 \et 1813, a borrowing from Latin saxum "stone, rock", used as a calque from synonymous tsa'ra in Mashick Arabic. The term was originally used to describe the various apparently-pointlike bodies in the cisjovial ring, which at that time were being discovered by telescope. The first celestial body this word was applied to, Ixion [Ceres], is now known to be spherical under gravity and so is no longer considered to be a sax. In modern usage saxes include comets, although knowledge of comets dates back to antiquity.
+
+\lx Saxon
+\ps adj
+
+\ge Saxon
+
+\lx Saxony
+\ps n
+
+\ge Saxony
 
 \lx sbay
 \ps n
@@ -54019,6 +55625,16 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge district
 
 \et Old Borlish < Old English 
+
+\lx Scin
+\ps n
+
+\ge China
+
+\se Scinesc
+\ps adj
+
+\ge Chinese
 
 \lx sciotar
 \ps ar v
@@ -55066,6 +56682,7 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ps ir1 v
 
 \ge feel
+\ge smell
 
 \et Middle Borlish < Latin
 
@@ -55216,6 +56833,11 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge bring to light
 
 \et from des- and sevelir
+
+\lx Severn
+\ps n
+
+\ge Severn
 
 \lx seviel
 \ps n
@@ -55560,6 +57182,16 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge older
 
 \et Old Borlish < Latin
+
+\lx sindrein
+\ps n
+
+\ue literary or poetic
+\ge old age
+\ge dotage
+
+\et from archaic sindr "elder" < Latin senior and ending -ein "period of years" < Latin -ennium
+\mn sindr
 
 \lx sine sanguine
 \ps adj
@@ -55947,6 +57579,22 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge radio
 
 \et Attested in Borlish from 1904. The technology having been invented in Hasiny, the word was borrowed indirectly (probably via Vascon) from Hasinic Welsh sobotał "signal, message". This in turn comes from Jaughta çobota "smoke; message", after the practice of sending signals via smoke.
+
+\lx sobottar
+\ps ar v
+
+\ge broadcast
+\ge transmit by radio
+
+\et verb from sobot "radio"
+\mn sobot
+
+\se sobottour
+\ps n
+
+\ge broadcaster
+
+\et agentive derivation from sobottar
 
 \lx soçavau
 \ps n
@@ -56501,6 +58149,14 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 
 \et Old English
 
+\lx sonnar
+\ps ar v
+
+\ge make a sound
+
+\et verb from son "sound, noise"
+\mn son
+
 \lx sont
 \hm 1
 \ps adj
@@ -56636,6 +58292,11 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge drunk
 
 \et Old Borlish < Medieval Latin 
+
+\lx Sothbar
+\ps n
+
+\ge Southbar
 
 \lx sou
 \ps prep
@@ -56841,6 +58502,9 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge propose
 \ge suggest
 \ge suppose
+\ge argue
+\ge contend
+\ge put forward
 
 \et Old Borlish, modelled after Latin summittō "I place beneath, put forth, submit", synchronically sou- "under" + mettr "put".
 \mn mettr
@@ -57436,6 +59100,16 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge scary
 
 \et present participle of spagir "frighten"
+
+\lx Spagn
+\ps n
+
+\ge Spain
+
+\se Spagnart
+\ps adj
+
+\ge Spanish
 
 \lx spaiðar
 \ps ar v
@@ -58077,6 +59751,13 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 
 \et Old Borlish < Latin
 
+\lx Stadbond
+\ps n
+
+\ge Stadbund
+\ge North Collision
+\ge Corvine Concert
+
 \lx staddenzan
 \ps n
 
@@ -58101,6 +59782,12 @@ Often in the phrase step ny scagl a natur "part of the natural order of things, 
 \ge shelf
 
 \et Old Borlish < Old English
+
+\lx Stamboul
+\ps n
+
+\ge Stamboul
+\ge Istanbul
 
 \lx stan
 \ps n
@@ -58379,6 +60066,14 @@ Extension to generic "repairman" and "meddler" was likely current around Damvath
 \ge echelon
 
 \et Old Borlish, borrowed from Old English.
+
+\se step de man
+\ps n
+
+\ge leg-up
+
+\et literally "step of hand"
+\mn man
 
 \lx stereom
 \ps n
@@ -59008,6 +60703,11 @@ Extension to generic "repairman" and "meddler" was likely current around Damvath
 
 \et via Old Borlish sui, suicle "soot" from synonymous sūdia, sūdicula in Insular Latin (compare French suie, Welsh huðygl, both meaning "soot"). In the more general uses the word is attested from the fifteenth century; the botanical senses date in writing to the seventeenth.
 
+\lx Sultberg
+\ps n
+
+\ge Sültberg
+
 \lx sumir
 \ps ir1 v
 
@@ -59621,6 +61321,26 @@ The transfer of the name from Egyptian mythology to general folktales is the fau
 
 \et first attested 14C as esvocar "call forth, summon", either directly taken/calqued from Latin ēvocō "I lure, entice, summon" or a synchronic derivation from voccar "call, ask for, beckon".
 
+\lx svongar
+\ps ar v
+
+\ue dialect
+\ge cut (hair)
+
+\et via Old Borlish isvong "haircut" from synonymous Old English efesung
+
+\lx svonget
+\ps n
+
+\ge cut
+\ge haircut
+\ge hairdo
+\ge hairstyle
+\ge coiffure
+
+\et noun from dialect verb svongar "cut (hair)", via Old Borlish isvong "haircut" from synonymous Old English efesung
+\mn svongar
+
 \lx sy
 \ps pron
 \hm 1
@@ -59810,6 +61530,11 @@ The transfer of the name from Egyptian mythology to general folktales is the fau
 \ge stump
 
 \et unknown, possibly Latin taxeus "made of yew".
+
+\lx Taisca
+\ps n
+
+\ge Taisha
 
 \lx taisson
 \ps n
@@ -60215,6 +61940,14 @@ The disused adjective dagr "secret, hidden, unknown" comes via Old Borlish daȝl
 
 \mn annonçar
 
+\se tarsc convoccour
+\ps n
+
+\ge invitation
+\ge invitation card
+
+\mn convoccar
+
 \se tarsc d'accat
 \ps n
 
@@ -60404,6 +62137,16 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et verbal derivative of taus "cost, price, rate"
 \mn taus
+
+\lx Tavancy
+\ps n
+
+\ge Tavancy
+
+\se Tavancin
+\ps adj
+
+\ge Tavancine
 
 \lx te
 \hm 1
@@ -60808,6 +62551,11 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et learned borrowing from Latin terminus "boundary, limit, end"; doublet of inherited tarmn.
 
+\lx terraçment
+\ps n
+
+\ge terrace
+
 \lx terran
 \ps adj
 
@@ -60895,8 +62643,12 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge genuine
 \ge life-size
 \ge to scale
+\ge in practice
+\ge in the field
+\ge in the wild
 
-\et Middle Borlish < Scholastic Latin
+\et Middle Borlish < Scholastic Latin. The latter senses are related to the phrase in tesquo "in the wild, in practice".
+\mn in tesquo
 
 \lx test
 \ps n
@@ -61210,6 +62962,12 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et phrase meaning "without will", attested from the Old Borlish period. Extension to happenstances and mistakes is seen from the early modern period.
 
+\lx Theudesc
+\ps adj
+
+\ge German
+\ge Dutch
+
 \lx thral
 \ps n
 
@@ -61495,6 +63253,21 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Old Borlish < Latin
 
+\lx topan
+\ps n
+
+\ge cannon
+\ge bombard
+\ge artillery
+\ge someone or something exciting, energetic or unpredictable
+
+\ps n
+
+\ue slang (Damvath, dated, in-group)
+\ge gay man
+
+\et late Middle Borlish, originally a derivative of Turk top "(cannon)ball"
+
 \lx tor
 \ps adv
 
@@ -61699,6 +63472,11 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge mow
 
 \et Old Borlish < Latin
+
+\lx Toscan
+\ps adj
+
+\ge Tuscan
 
 \lx toscivr
 \ps n
@@ -62396,7 +64174,7 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge sarcastic
 \ge ironic
 
-\xv Caye trencaç yon jo venoy primer n'Ausbagn.
+\xv Caye trencaç yon jo venoy primer a Ausbagn.
 \xe It was freezing when I first came to Axbane.
 
 \et adjectival derivation from trencar "cut, slice".
@@ -62568,6 +64346,11 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Latin tribus
 
+\lx Triest
+\ps n
+
+\ge Trieste
+
 \lx triomph
 \ps n
 
@@ -62718,6 +64501,16 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Old Borlish
 
+\lx trottour
+\ps n
+
+\ge tourist
+\ge day-tripper
+\ge holidaymaker
+
+\et agentive from trot "walk, stroll; day-trip", via Old French and Old Dutch from Classical German truttō "I tread, trample"
+\mn trot
+
 \lx trovar
 \ps ar v
 
@@ -62772,6 +64565,13 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge thou
 
 \et Old Borlish < Latin
+
+\se tuottar
+\ps ar v
+
+\ge call tu
+
+\et verb from tu
 
 \lx tuðour
 \ps n
@@ -62856,6 +64656,11 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Middle Borlish < Medieval Latin < Ancient Greek
 
+\lx Tyrrhen
+\ps adj
+
+\ge Tyrrhene
+
 \lx ubicq
 \ps adj
 
@@ -62912,6 +64717,32 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \xe I would like to hire a babysitter.
 
 \et nineteenth-century borrowing from Italian udomintello "nursemaid, wet nurse", which is an adaptation of earlier and synonymous Furlain udomitel; the insertion of -n- is thought to be by analogy with other household words from the Latin words domus "house", dominus "master, lord". In turn, the Furlain is taken from neighbouring Crovatian udomiteł "foster parent, adoptive parent", an agentive derivation of udomiti "to shelter, give home to".
+
+\lx ugçon
+\ps n
+
+\ge matins
+\ge nocturns
+\ge vigils
+\ge pre-dawn
+\ge dark before dawn
+\ge dead of morning
+\ge stand-to
+\ge reveille
+\ge dawn muster
+\ge dawn raid
+\ge oh dark thirty
+\ge ungodly hour
+\ge unearthly hour
+\ge nadir
+\ge low ebb
+\ge bleakest hour
+\ge dark hour
+
+\xv Nos vam sveilar all'ugçon por l'aðendr dy preu convey quottar.
+\xe We have to wake up at oh dark thirty to catch the first train.
+
+\et Old Borlish uȝçon, uȝtson "matins, nocturns", borrowed from Old English compound ūhtsang of ūhta "pre-dawn twilight" and sang "chant". From the monastic service chanted before sunrise, Middle Borlish broadened the word to the hours themselves. Garrisons and field armies borrowed the term in the early modern period. Soldiers' slang carried ugçon into civilian Borlish in the early twentieth century (particularly after the end of the Millstone War in 1908). The figurative sense draws on the older poetic imagery and dates from the nineteenth century.
 
 \lx ugnlac
 \ps n
@@ -62979,6 +64810,12 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge combine
 
 \et Middle Borlish < Latin
+
+\lx Ungotia
+\ps n
+
+\ge Ungotia
+\ge Zanzibar
 
 \lx unic
 \ps adj
@@ -63406,6 +65243,12 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et originally in the last senses, from a diminutive of Old Borlish uai "legal contract; salary, wage", from synonymous wadium in Medieval Latin (compare gage in Old French). This comes from Frankish wadi "stake, pledge", which is related to English "wedding". The word was displaced in its original sense by parsou "wage, rate; worth, value".
 
+\lx Valac
+\ps n
+
+\ge Valack
+\ge Wallachia
+
 \lx valcq
 \ps n
 
@@ -63691,6 +65534,13 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Old Borlish < Old English
 
+\lx vardroboir
+\ps n
+
+\ge cloakroom
+
+\et place derivative from vardrob- "wardrobe" with the suffix -oir
+
 \lx vareç
 \ps n
 
@@ -63839,6 +65689,16 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Old Borlish < Latin
 
+\lx Vascon
+\ps adj
+
+\ge Vascon
+
+\lx Vascony
+\ps n
+
+\ge Vascony
+
 \lx vasir
 \ps n
 
@@ -63858,6 +65718,12 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \xe The vizier continued accruing influence.
 
 \et borrowed from Arabic وَزِير • wazīr "vizier, minister", literally "carrier". The word entered Borlish in the late medieval period, originally restricted to accounts of foreign courts and to the game of chess; use for diplomats in general and by extension puppetmasters in other contexts is seen from the seventeenth century.
+
+\lx Vask
+\ps adj
+
+\ge Vask
+\ge Basque
 
 \lx vason
 \ps n
@@ -64433,7 +66299,7 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \ge come
 
-\xv Caye trencaç yon jo venoy primer n'Ausbagn.
+\xv Caye trencaç yon jo venoy primer a Ausbagn.
 \xe It was freezing when I first came to Axbane.
 
 \et Old French < Latin
@@ -64442,6 +66308,12 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ps ir1 v
 
 \ge have just
+
+\lx Venis
+\ps n
+
+\ge Venise
+\ge Venice
 
 \lx venjar
 \ps ar v
@@ -64741,6 +66613,11 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Latin vespertinus
 
+\lx Vessax
+\ps n
+
+\ge Wessex
+
 \lx vesson
 \ps n
 
@@ -64942,6 +66819,16 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Old Borlish < Latin
 
+\lx Viðor
+\ps n
+
+\ge Vithor
+
+\lx Vien
+\ps n
+
+\ge Vienna
+
 \lx Viendr
 \ps n
 
@@ -65022,6 +66909,11 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge tentacle
 
 \et Old Borlish < Vulgar Latin
+
+\lx Vigo
+\ps n
+
+\ge Vigo
 
 \lx vigt
 \ps n
@@ -65148,6 +67040,14 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge winemaker
 
 \et Middle Borlish < Middle French
+
+\lx vintedos
+\ps n
+
+\ge vintedos
+\ge mariner's octave
+
+\et borrowing from Doccian [Occitan] vintidós "twenty-two"
 
 \lx viol
 \ps n
@@ -65810,6 +67710,13 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 
 \mn meðes
 
+\se vosottar
+\ps ar v
+
+\ge call vos
+
+\et verb from vos
+
 \lx voscon
 \ps pron
 
@@ -66245,6 +68152,11 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \ge prayer
 
 \et noun from vuscar "wish"
+
+\lx Waranesc
+\ps adj
+
+\ge Warnine
 
 \lx xanthal
 \ps n
@@ -66718,6 +68630,12 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \et Old Borlish, an extension of yon "where" < Latin ubicumque "wherever" by analogy to words like calscon "whichever" < Latin quāliscumque "of whatever quality".
 \mn yon
 
+\lx Yorvic
+\ps n
+
+\ge Yorwick
+\ge York
+
 \lx youdar
 \ps ar v
 
@@ -66822,6 +68740,11 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \et Middle Borlish, from zamic
 \mn zamic
 
+\lx Zampanagar
+\ps n
+
+\ge Zampanagar
+
 \lx zantr
 \ps n
 
@@ -66847,7 +68770,7 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \et Italian < Zahid Russian
 
 \lx zar
-\ps n
+\ps adj
 
 \ge serious
 \ge committed
@@ -67050,6 +68973,29 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \ge belt
 
 \et Latin < Ancient Greek
+
+\lx zonoliger
+\ps n
+
+\ge lady of the house
+\ge chatelaine
+\ge mistress of the household
+\ge house keys
+\ge key-belt
+\ge model housekeeper
+\ge paragon of domesticity
+\ge Proverbs 31 woman
+\ge domestic perfectionist
+\ge neat freak
+\ge stickler
+\ge martinet
+\ge fussbudget
+\ge doctrinaire
+
+\xv Sy bel maðr keyot un prefacçon ig la sey un zonoliger.
+\xe Her mother-in-law expects her to be a Proverbs 31 woman.
+
+\et early modern Borlish, borrowed from classicising Latin zōnuligera "(of a woman) wearing the little girdle", from zōnula "little belt, waist-band" (diminutive of zōna "girdle, belt", from Ancient Greek ζώνη • zṓnē) and -gera (from gerō "I bear, wear"). The term was coined in Revitalist estate writing on the model of classical epithets like clāviger "key-bearer" and by the eighteenth century had transferred metonymically to the waistband itself. During the moralistic Modest Arrangement of the early nineteenth century, conduct manuals and sermons elevated zonoliger to the ideal of a virtuous, capable model housekeeper. After the Household Renovation of a few decades later, the term lost some of its strict gender association and shifted to a teasing label for a domestic perfectionist, and in the twentieth century it broadened further to matters outside the household.
 
 \lx zortlasc
 \ps n

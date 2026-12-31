@@ -118,7 +118,7 @@ Section numbers are the questionnaire's. The topic labels are short summaries, n
 
 ## 5 Lexicon
 - [ ] 5.1 Structured fields: kinship, colour, body parts, cooking, others → *Lexical Fields*
-- [ ] 5.2 Basic vocabulary (207 items) → *Basic Vocabulary* appendix
+- [x] 5.2 Basic vocabulary (207 items) → *Basic Vocabulary* appendix
 
 ## Beyond the questionnaire
 Covered by the plan but not by the questionnaire: *Orthography*, *Register, Address and Names*, *Verb Tables*, *From Vulgar Latin to Borlish*, *Glossed Texts*.

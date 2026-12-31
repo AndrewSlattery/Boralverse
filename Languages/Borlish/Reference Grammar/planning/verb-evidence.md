@@ -29,7 +29,7 @@ Patterns that stand out across the classes. All are open to correction.
 
 | non-finite | endings |
 |---|---|
-| infinitive | *ar* 111 (acatar, accatar)<br>*~iar* 1 (monfiar)<br>*~dr* 1 (vendr) |
+| infinitive | *ar* 111 (accatar, accatar)<br>*~iar* 1 (monfiar)<br>*~dr* 1 (vendr) |
 | present participle | *ant* 74 (abrevant, alleyant)<br>*ettongandessem* 1 (rascettongandessem)<br>*~iant* 1 (roglfiant)<br>*~isant* 1 (debriscellisant) |
 | past participle | *að* 57 (adornað, ajoutað)<br>*ant* 4 (augtant, benoçant)<br>*ø* 2 (cors, saut)<br>*~iað* 1 (teurfiað) |
 | potential (-abr) | *abr* 2 (benoçabr, broucabr)<br>*~iabr* 1 (confiabr) |
@@ -37,7 +37,7 @@ Patterns that stand out across the classes. All are open to correction.
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL | person unknown |
 |---|---|---|---|---|---|---|---|
 | present | *ø* 9 (am, cossir)<br>*~ug* 1 (ploug)<br>*~* 1 (sucq)<br>+1 more | *ø* 5 (ajoutaç, am) | *ø* 3 (brouc, jolley) | *au* 4 (corrogau, depostau)<br>*u* 1 (stu) | *að* 2 (ignorað, souspectað) | *n* 12 (affirmn, amn)<br>*~in* 2 (mestein, ubicqfein)<br>*aust* 1 (blasmaust) | *ant* 1 (follant) |
-| preterite | *au* 16 (acatau, ascovau)<br>*~uvau* 1 (trouvau) | *au* 3 (bajau, hoccovau) | *au* 11 (accatau, coutoccau)<br>*avau* 1 (rescavau) | *aum* 20 (accataum, alandaum)<br>*au* 1 (souvolau) | *aust* 2 (acataust, kiglaust) | *aurn* 12 (accataurn, colombaurn) | *au* 30 (ablegau, acavau) |
+| preterite | *au* 16 (accatau, ascovau)<br>*~uvau* 1 (trouvau) | *au* 3 (bajau, hoccovau) | *au* 11 (accatau, coutoccau)<br>*avau* 1 (rescavau) | *aum* 20 (accataum, alandaum)<br>*au* 1 (souvolau) | *aust* 2 (accataust, kiglaust) | *aurn* 12 (accataurn, colombaurn) | *au* 30 (ablegau, acavau) |
 | imperfect | *a* 7 (ama, azia) |  | *a* 5 (porta, quotta) | *au* 1 (conteyau)<br>*e* 1 (orruðe) |  | *an* 7 (echovan, gliðan) | *a* 10 (azia, dema)<br>*e* 2 (orruðe)<br>*eð* 1 (issaugheð) |
 | future |  |  |  |  |  | *araun* 1 (portaraun) | *ara* 3 (commandara, desveyara)<br>*oura* 1 (stoura) |
 | subjunctive |  |  |  | *eu* 5 (enombreu, quisteu)<br>*heu* 1 (vancheu) | *eð* 4 (augrimeð, cargeð) |  |  |
@@ -73,7 +73,7 @@ Patterns that stand out across the classes. All are open to correction.
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL | person unknown |
 |---|---|---|---|---|---|---|---|
-| present | *~u* 1 (stou)<br>*~ir* 1 (abhoir) |  | *ø* 1 (parman) | *eu* 1 (condoceu) |  | *~inn* 1 (remainn) |  |
+| present | *~u* 1 (stou)<br>*~ougr* 1 (abhougr) |  | *ø* 1 (parman) | *eu* 1 (condoceu) |  | *~inn* 1 (remainn) |  |
 | preterite | *eu* 5 (addoceu, cogleu)<br>*lmau* 1 (calmau)<br>*oy* 1 (parmanoy) |  | *oy* 2 (ovroy, tenoy)<br>*eu* 1 (peðeu) | *eum* 1 (receveum) |  | *eurn* 1 (receveurn) | *oy* 2 (denoy, ovroy)<br>*yeu* 2 (soureyeu, souseyeu)<br>*eu* 2 (deleu, sorteu)<br>+1 more |
 | imperfect | *e* 2 (horre, sente)<br>*ye* 1 (asseye) | *e* 1 (dorme) | *e* 1 (intermane) | *au* 1 (corrau)<br>*yau* 1 (asseyau) |  | *en* 2 (harmonen, remanen) | *e* 5 (abrange, contene)<br>*ye* 1 (asseye)<br>*ir* 1 (salir) |
 | future |  |  |  |  |  |  | *dra* 2 (intermandra, tendra)<br>*rra* 1 (derra)<br>*~ura* 1 (stoura) |
@@ -290,7 +290,7 @@ Possibly missing from the lexicon, spelled differently there, or irregular. Grou
 - **befall**: *caye* (befall-ipf, S30571)
 - **brink**: *beut* (brink.ptcp.pst, S9149)
 - **can**: *sceu* (can.pst, S17690); *sceu* (can.pst, S19385); *sceu* (can.pst, S23844); *sceu* (can.pst, S32656); *sceus* (can.sbj.ipf, S23953)
-- **card**: *cardonar* (card-inf, S24870)
+- **card**: *cardonnar* (card-inf, S24870)
 - **come**: *revin* (come.back.sbj, S12521); *terraun* (come.to-fut.3p, S17343)
 - **comeback**: *reloy* (comeback.pst, S27269)
 - **compose**: *componoy* (compose-pst, S15752)

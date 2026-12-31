@@ -64,7 +64,7 @@ A: That should be "no sta", yeah.
 | present | **ay** | **a** | **a** | **eu** | **eð** | **aun** |
 | imperfect | **aye** | **aye** | **aye** | **ayau** | **ayað** | **ayen** |
 | preterite | **au** | **au** | **au** | **aum** | aust | **aurn** |
-| future | array? | **arra** | **arra** | **arreu** | **arreð** | arraun |
+| future | array | **arra** | **arra** | **arreu** | **arreð** | arraun |
 | pres. subjunctive | **ay** | **ay** | **ay** | ayau | ayað | **ain** |
 | impf. subjunctive | **aus** | **aus** | **aus** | ausseu | ausseð | **ausn** |
 | imperative | — | **ay** | — | ayau | ayað | — |
@@ -84,12 +84,12 @@ A: Yes, that's correct.
 | present | **vay** | **va** | **va** | **vam** | **vað** | **van** |
 | imperfect | **eye** | **eye** | **eye** | **eyau** | eyað | eyen |
 | preterite | **eu** | **eu** | **eu** | **eum** | eust | **eurn** |
-| future | erray? | **erra** | **erra** | **erreu** | **erreð** | erraun |
+| future | erray | **erra** | **erra** | **erreu** | **erreð** | erraun |
 | pres. subjunctive | vay | vay | vay | vayau | vayað | vain |
-| impf. subjunctive | eus? | eus? | eus? | eusseu? | eusseð? | eusn? |
+| impf. subjunctive | eus | eus | eus | eusseu | eusseð | eusn |
 | imperative | — | **va** | — | vayau | vayað | — |
 
-Non-finite: infinitive **eir**, present participle **eint**, past participle **eið / eut**.
+Non-finite: infinitive **eir**, present participle **eint**, past participle **eut**.
 
 - *eus* is guessed from *Benjamin apponoy ja oc eus* 'Benjamin supposed it was just as well' (C738). I'm not sure that's this verb.
 A: Correct!
@@ -111,7 +111,7 @@ A: Ah, eið is a relic of previous iterations. We should resolve them all to eut
 | impf. subjunctive | feis | feis | feis | feisseu | feisseð | feisn |
 | imperative | — | **faç** | — | **façau** | **façað** | — |
 
-Non-finite: infinitive **fair**, present participle **faint / fayent**, past participle **fait**.
+Non-finite: infinitive **fair**, present participle **faint**, past participle **fait**.
 
 - The imperfect **faye** is from *tout com la faye deur við plusour* 'just like she used to' (C586).
 - **Q8.** *Tandem ðe pardoirn nis e fegrn repaðr* (S14811) has **fegrn** for *feirn*. Is that a slip?
@@ -123,30 +123,31 @@ A: Should be faint; I've fixed the fayent in Scaunç.
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
-| present | **da** | **da** | **da** | dau? | dað? | daun? |
-| imperfect | da? | da? | da? | dau? | dað? | **dan** |
-| preterite | **dau** | **dau** | **dau** | daum? | daust? | **daurn** |
-| future | darray? | darra? | darra? | darreu? | darreð? | darraun? |
-| pres. subjunctive | **day** | **day** | **day** | deu? | **deð / dayað** | dain? |
-| impf. subjunctive | daus? | daus? | daus? | dausseu? | dausseð? | dausn? |
-| imperative | — | **da** | — | deu? | **deð / dayað** | — |
+| present | **da** | **da** | **da** | dau | dað | daun |
+| imperfect | da | da | da | dau | dað | **dan** |
+| preterite | **dau** | **dau** | **dau** | daum | daust | **daurn** |
+| future | daray | dara | dara | dareu | dareð | daraun |
+| pres. subjunctive | **day** | **day** | **day** | dayau | **dayað** | dain |
+| impf. subjunctive | daus | daus | daus | dausseu | dausseð | dausn |
+| imperative | — | **da** | — | dayau | **dayað** | — |
 
 Non-finite: infinitive **dar**, present participle **dant**, past participle **dað**.
 
 - On the regular *-ar* pattern, the present and imperfect of *dar* would mostly coincide (*da, dau, dað*). The present plural is especially uncertain; the 3PL can't be *dn*.
 - The 2SG imperative **da** is confirmed by elicitation E02 (*Da lo mey!*, 2026-10-12). It is the indicative form, not the subjunctive *day*, so the imperative is not simply "= present subjunctive" for *dar* (see `elicitation-notes.md`, Conflicts).
 - **Q10.** Is the 2PL subjunctive/imperative **deð** (*Deð apar*, C605; S12521) or **dayað** (*Dayað mey lengaç*, C717)?
+A (user's table, 2026-12-31): ***dayað***. C1350 was retconned; *deð apar* keeps *deð*, an obsolete imperative.
 
 ## poðir 'can' (*ir1 v*)
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
 | present | **poð** | **poð** | **poð** | **poum** | **pouð** | **poun** |
-| imperfect | **poðe** | **poðe** | **poðe** | **poðau** | poðað? | **poðen** |
+| imperfect | **poðe** | **poðe** | **poðe** | **poðau** | poðað | **poðen** |
 | preterite | **sceu** | **sceu** | **sceu** | **sceum** | **sceust** | **sceurn** |
 | future | **porray** | **porra** | **porra** | **porreu** | **porreð** | **porraun** |
 | pres. subjunctive | **pos** | **pos** | **pos** | **posseu** | **posseð** | **posn** |
-| impf. subjunctive | **sceus** | **sceus** | **sceus** | sceusseu? | sceusseð? | sceusn? |
+| impf. subjunctive | **sceus** | **sceus** | **sceus** | sceusseu | sceusseð | sceusn |
 
 Non-finite: infinitive **poðir**, present participle **poðent**, past participle **scið**.
 
@@ -159,19 +160,21 @@ Non-finite: infinitive **poðir**, present participle **poðent**, past particip
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
-| present | **val** | **val** | **val** | valeu? | valeð? | **vaun** |
-| imperfect | **vale** | **vale** | **vale** | valau? | valað? | valen? |
-| preterite | valeu? | valeu? | valeu? | valeum? | valeust? | **valeurn** |
-| future | ___ | ___ | ___ | ___ | ___ | ___ |
-| pres. subjunctive | **vail** | **vail** | **vail** | vailau? | vailað? | vailn? |
-| impf. subjunctive | **valois** | **valois** | **valois** | valoisseu? | valoisseð? | valoisn? |
+| present | **val** | **val** | **val** | valeu | valeð | **vaun** |
+| imperfect | **vale** | **vale** | **vale** | valau | valað | valen |
+| preterite | valoy | valoy | valoy | valoim | valoist | **valoirn** |
+| future | valdray | valdra | valdra | valdreu | valdreð | valdraun |
+| pres. subjunctive | **vail** | **vail** | **vail** | vailau | vailað | vailn |
+| impf. subjunctive | **valois** | **valois** | **valois** | valoisseu | valoisseð | valoisn |
 
 Non-finite: infinitive **valir**, present participle **valent**, past participle **valuð**.
 
 - The verb usually has an oblique experiencer and a postverbal subject (*Nos vaun saget forgar…?* 'Are titanium arrowheads worth it [to us]?', S23881), so the 1st and 2nd person forms may rarely be needed.
 - E159 confirms the impersonal use with an infinitive: *Te val requïr* 'You ought to rest'.
 - **Q13.** What is the future: *valdra*, *vaudra*, or something else? (Compare *tenir* → *tendra*.)
+A (user's table, 2026-12-31): ***valdra***.
 - **Q14.** The imperfect subjunctive *valois* has the *-oi-* stem, but the preterite 3PL is *valeurn*. Is the preterite *valoy, valoim, valoist, valoirn* or *valeu…*?
+A (user's table, 2026-12-31): ***valoy … valoirn***. C2745 *valeurn* was retconned.
 
 ## stovir 'be needed, be wanted' (*ir1 v*)
 
@@ -179,15 +182,16 @@ Non-finite: infinitive **valir**, present participle **valent**, past participle
 |---|---|---|---|---|---|---|
 | present | — | — | **stou** | — | — | **stoun** |
 | imperfect | — | — | **stove** | — | — | **stoven** |
-| preterite | — | — | ___ | — | — | ___ |
-| future | — | — | **storra / stoura** | — | — | ___ |
-| pres. subjunctive | — | — | ___ | — | — | ___ |
-| impf. subjunctive | — | — | ___ | — | — | ___ |
+| preterite | — | — | stoveu | — | — | stoveurn |
+| future | — | — | **storra** | — | — | storraun |
+| pres. subjunctive | — | — | stouf | — | — | stouvn |
+| impf. subjunctive | — | — | stoveus | — | — | stoveusn |
 
-Non-finite: infinitive **stovir**, present participle **stovent**, past participle ___.
+Non-finite: infinitive **stovir**, present participle **stovent**, past participle stovuð.
 
 - I've marked the 1st and 2nd person as non-existent because the grammatical subject is always the thing needed. Fill them in if they do exist.
 - **Q15.** Future **storra** (S28358, C2556) or **stoura** (S15604, S23106)?
+A (user's table, 2026-12-31): ***storra***. The four *stoura* were retconned.
 - E110 (2026-10-13): *L'oç me stovent es…* confirms the PRS.PTCP **stovent**, with an oblique experiencer.
 
 ## deïr 'owe; must' (*ir1 v*)
@@ -195,29 +199,30 @@ Non-finite: infinitive **stovir**, present participle **stovent**, past particip
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
 | present | **dey** | **dey** | **dey** | **deyeu** | **deyeð** | **dein** |
-| imperfect | **deye** | **deye** | **deye** | deyau? | deyað? | deyen? |
-| preterite | ___ | ___ | ___ | ___ | ___ | ___ |
-| future | derray? | **derra** | **derra** | derreu? | derreð? | derraun? |
-| pres. subjunctive | ___ | ___ | ___ | ___ | ___ | ___ |
-| impf. subjunctive | ___ | ___ | ___ | ___ | ___ | ___ |
+| imperfect | **deye** | **deye** | **deye** | deyau | deyað | deyen |
+| preterite | deyeu | deyeu | deyeu | deyeum | deyeust | deyeurn |
+| future | derray | **derra** | **derra** | derreu | derreð | derraun |
+| pres. subjunctive | dey | dey | dey | deyau | deyað | dein |
+| impf. subjunctive | deyeus | deyeus | deyeus | deyeusseu | deyeusseð | deyeusn |
 
 Non-finite: infinitive **deïr**, present participle **deyent**, past participle **deut**. Potential **deïbr**.
 
 - **Q16.** *deïr* and *eir* both mean 'have to'. How do they differ (strength, register, obligation vs necessity)?
+A (2026-12-31): mainly in register. Auxiliary *deïr* is formal and literary, and *eir* 'have to' is avoided in formal writing. *deïr* also leans towards rules, and *eir* towards circumstances.
 
 ## savir 'know' (*ir1 v*)
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
 | present | **say** | **sa** | **sa** | **saveu** | **saveð** | **saun** |
-| imperfect | **save** | **save** | **save** | savau? | savað? | **saven** |
-| preterite | **saveu** | **saveu** | **saveu** | saveum? | saveust? | saveurn? |
-| future | sauray? | saura? | saura? | saureu? | saureð? | **sauraun** |
+| imperfect | **save** | **save** | **save** | savau | savað | **saven** |
+| preterite | **saveu** | **saveu** | **saveu** | saveum | saveust | saveurn |
+| future | sauray | saura | saura | saureu | saureð | **sauraun** |
 | pres. subjunctive | **saif** | **saif** | **saif** | **saivau** | **saivað** | **saivn** |
-| impf. subjunctive | **saveus** | **saveus** | **saveus** | saveusseu? | saveusseð? | saveusn? |
+| impf. subjunctive | **saveus** | **saveus** | **saveus** | saveusseu | saveusseð | saveusn |
 | imperative | — | **saif** | — | **saivau** | **saivað** | — |
 
-Non-finite: infinitive **savir**, present participle savent?, past participle **saut**.
+Non-finite: infinitive **savir**, present participle savent, past participle **saut**.
 
 - The subjunctive stem *saiv-* is i-mutated, like *cavir* → *caif* (*saivað ig j'ay my gant jait* 'know that my gauntlet is cast', C312).
 - Elicitation 2026-10-12: E22 *Jo crey noc ig le saif y vertað* has the subjunctive **saif**, and E24 *Ða jo saveus* has the imperfect subjunctive **saveus**.
@@ -232,43 +237,46 @@ Non-finite: infinitive **savir**, present participle savent?, past participle **
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
 | present | **vil** | **vil** | **vil** | **voum** | **vouð** | **voun** |
-| imperfect | **vole** | **vole** | **vole** | volau? | volað? | **volen** |
-| preterite | ___ | ___ | ___ | ___ | ___ | ___ |
+| imperfect | **vole** | **vole** | **vole** | volau | volað | **volen** |
+| preterite | voloy | voloy | voloy | voloim | voloist | voloirn |
+| future (rare) | voldray | voldra | voldra | voldreu | voldreð | voldraun |
 | pres. subjunctive | **vel** | **vel** | **vel** | **veleu** | **veleð** | **veln** |
-| impf. subjunctive | **volois** | **volois** | **volois** | voloisseu? | voloisseð? | **voloisn** |
+| impf. subjunctive | **volois** | **volois** | **volois** | voloisseu | voloisseð | **voloisn** |
 
-Non-finite: infinitive **volir**, present participle **volent**, past participle ___.
+Non-finite: infinitive **volir**, present participle **volent**, past participle voluð.
 
 - The 2PL subjunctive **veleð** + infinitive is the polite command to a stranger: *Veleð asseïr, domn* 'Please sit down, madam' (E45).
 
 - **Q18.** Does *volir* have a preterite (and past participle), or is it defective like an auxiliary? Can it still mean 'want' as a main verb?
+A (user's table, 2026-12-31): it has a preterite *voloy* and a participle *voluð*, but it cannot mean 'want'.
 
 ## nolir 'won't' (*ir1 v*)
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
-| present | **nil** | **nil** | **nil** | noum? | **nouð** | **noun** (E87) |
-| imperfect | **nole** | **nole** | **nole** | **nolau** | nolað? | **nolen** |
-| preterite | noleu | noleu | **noleu** (E107) | noleum? | noleust? | noleurn? |
-| pres. subjunctive | **nel** | **nel** | **nel** | **neleu** | **neleð** | neln? |
-| impf. subjunctive | **nolois** | **nolois** | **nolois** | noloisseu? | noloisseð? | noloisn? |
+| present | **nil** | **nil** | **nil** | noum | **nouð** | **noun** (E87) |
+| imperfect | **nole** | **nole** | **nole** | **nolau** | nolað  | **nolen** |
+| preterite | noloy | noloy | **noloy** (E107) | noloim | noloist | noloirn |
+| future (rare) | noldray | noldra | noldra | noldreu | noldreð | noldraun |
+| pres. subjunctive | **nel** | **nel** | **nel** | **neleu** | **neleð** | neln |
+| impf. subjunctive | **nolois** | **nolois** | **nolois** | noloisseu | noloisseð | noloisn |
 
 Non-finite: infinitive **nolir**, present participle **nolent**.
 
-- E107 (2026-10-13): *La noleu sy nom me digr* 'She wouldn't (refused to) tell me her name', an event; the imperfect *nole* is used for a description. So *nolir* has a preterite.
+- E107 (2026-10-13): *La noloy sy nom me digr* (first given as *noleu*) 'She wouldn't (refused to) tell me her name', an event; the imperfect *nole* is used for a description. So *nolir* has a preterite.
 
 ## cair 'fall; happen; (copular) be' (*r v*)
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
 | present | **cay** | **cay** | **cay** | **caim** | **caið** | **cain** |
-| imperfect | **caye** | **caye** | **caye** | cayau? | cayað? | **cayen** |
-| preterite | **cou** | **cou** | **cou** (E131) | ___ | ___ | courn? |
-| future | carray? | **carra** | **carra** | carreu? | carreð? | carraun? |
-| pres. subjunctive | cay? | cay? | cay? | ___ | ___ | cain? |
-| impf. subjunctive | **cous** | **cous** | **cous** | cousseu? | cousseð? | cousn? |
+| imperfect | **caye** | **caye** | **caye** | cayau | cayað | **cayen** |
+| preterite | **cou** | **cou** | **cou** (E131) | coum | coust | courn |
+| future | carray | **carra** | **carra** | carreu | carreð | carraun |
+| pres. subjunctive | cay | cay | cay | cayau | cayað | cain |
+| impf. subjunctive | **cous** | **cous** | **cous** | cousseu | cousseð | cousn |
 
-Non-finite: infinitive **cair**, present participle **caint**, past participle ___.
+Non-finite: infinitive **cair**, present participle **caint**, past participle cout.
 
 - *coum* and *courn* in the corpus belong to *cavir* 'get', not to *cair*.
 - Elicitation E18 (2026-10-12): the user gives **cous** as the imperfect subjunctive (*Degnant ig cous tart*), and *cay tart* 'it is late (in the day)'.
@@ -282,14 +290,14 @@ A (elicitation E131, 2026-10-17): ***cou*** (*Le cou des y scagler*). The corpus
 |---|---|---|---|---|---|---|
 | present | — | — | **scey** | — | — | **scein** |
 | imperfect | — | — | **sceye** | — | — | **sceyen** |
-| preterite | — | — | ___ | — | — | ___ |
+| preterite | — | — | sceu | — | — | sceurn |
 | future | — | — | **scerra** | — | — | **scerraun** |
-| pres. subjunctive | — | — | ___ | — | — | ___ |
-| impf. subjunctive | — | — | sceus? | — | — | **sceusn** |
+| pres. subjunctive | — | — | scey | — | — | scein |
+| impf. subjunctive | — | — | sceus | — | — | **sceusn** |
 
 Non-finite: infinitive **sceir**, present participle **sceint**, past participle **sceut** (*No'r sceut alcun sign de við…*, C867).
 
-- *sceir* agrees with the following noun phrase (*Sceyen a coul fix chrestan…*), so only 3rd-person forms are needed.
+- *sceir* agrees with the following noun phrase (*Sceyen a coul fix Chrestan…*), so only 3rd-person forms are needed. A pronoun is an object clitic instead: *La scey tojorn quondant*, *Me scey tojorn quondant* (user, 2026-12-31).
 - E98 (2026-10-13): *Sceyen atorn de veint hom ig* (the user's correction of *scein*) confirms the imperfect 3PL **sceyen**.
 - **Q20.** *Degnant ig sceusn ragost comportant ny region…* 'Although similar stews existed in the region…' (C1354) has **sceusn**. So the imperfect subjunctive of *sceir* is identical to that of *poðir* (*sceus*, *sceusn*). Is that intended, or should one of them change?
 
@@ -297,12 +305,13 @@ Non-finite: infinitive **sceir**, present participle **sceint**, past participle
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
-| present | **dien** | **dien** | **dien** | deneu? | deneð? | **dienn** |
-| imperfect | dene? | dene? | dene? | denau? | denað? | denen? |
-| preterite | **denoy** | **denoy** | **denoy** | denoim? | denoist? | **denoirn** |
-| future | dendray? | dendra? | dendra? | dendreu? | dendreð? | dendraun? |
-| pres. subjunctive | **din** | **din** | **din** | denau? | denað? | **dinn** |
-| impf. subjunctive | ___ | ___ | ___ | ___ | ___ | ___ |
+| present | **dien** | **dien** | **dien** | deneu | deneð | **dienn** |
+| imperfect | dene | dene | dene | denau | denað | denen |
+| preterite | **denoy** | **denoy** | **denoy** | denoim | denoist | **denoirn** |
+| future | dendray | dendra | dendra | dendreu | dendreð | dendraun |
+| pres. subjunctive | **din** | **din** | **din** | deinau | deinað | **dinn** |
+| impf. subjunctive | denois | denois | denois | denoisseu | denoisseð | denoisn |
+| imperative | — | **dien** | — | deinau | deinað | — |
 
 Non-finite: infinitive **denir**, present participle **denent** (E216, *cay sombr denent*), past participle **denuð**.
 
@@ -314,14 +323,15 @@ Non-finite: infinitive **denir**, present participle **denent** (E216, *cay somb
 
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL |
 |---|---|---|---|---|---|---|
-| present | **remain** (E118) | **reman** | **reman** | remaneu? | remaneð? | **remainn** |
-| imperfect | **remane** | **remane** | **remane** | remanau? | remanað? | **remanen** |
-| preterite | **remaneu** | **remaneu** | **remaneu** | ___ | ___ | ___ |
-| future | remandray? | remandra? | remandra? | **remandreu** (E132) | ___ | ___ |
-| pres. subjunctive | **remain** | **remain** | **remain** | remanau? | remanað? | remainn? |
-| imperative | — | **remain** | — | ___ | ___ | — |
+| present | **remain** (E118) | **reman** | **reman** | remaneu | remaneð | **remainn** |
+| imperfect | **remane** | **remane** | **remane** | remanau | remanað | **remanen** |
+| preterite | **remaneu** | **remaneu** | **remaneu** | remaneum | remaneust | remaneurn |
+| future | remandray | remandra | remandra | **remandreu** (E132) | remandreð | remandraun |
+| pres. subjunctive | **remain** | **remain** | **remain** | remainau | remainað | remainn |
+| impf. subjunctive | remaneus | remaneus | remaneus | remaneusseu | remaneusseð | remaneusn |
+| imperative | — | **remain** | — | remainau | remainað | — |
 
-Non-finite: infinitive **remanir**, present participle **remanent**, past participle ___.
+Non-finite: infinitive **remanir**, present participle **remanent**, past participle remanuð.
 
 - **Q22.** Is the 1SG present *reman* or the i-mutated *remain*? The verb chapter says i-mutation affects 1SG/3PL present in some verbs.
 A (elicitation E118, 2026-10-17): ***remain*** (*Jo remain ac fin je Viendr*), i-mutated like the 3PL.

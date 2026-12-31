@@ -5,7 +5,12 @@
 
 % --- Font & Language ---
 \usepackage{fontspec}
-\setmainfont{Charis SIL} % Or Doulos SIL / Gentium Plus
+% Loaded by file name so that XeTeX always uses the TeX distribution's copy
+% (package charissil, v6+). Older copies installed in Windows under the same
+% name, such as v4.106, have broken small capitals, which the glosses need.
+\defaultfontfeatures[CharisSIL]{Extension=.ttf, UprightFont=*-Regular,
+  BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic}
+\setmainfont{CharisSIL} % Or Doulos SIL / Gentium Plus
 \usepackage{polyglossia}
 \setdefaultlanguage{english}
 
@@ -61,11 +66,12 @@
 \newleipzig{pot}{pot}{potential}
 
 % --- Example Custom Command for IPA Transcription ---
-\newfontfamily\ipa{Charis SIL}
+\newfontfamily\ipa{CharisSIL}
 \newcommand{\pht}[1]{[{\ipa #1}]}
 \newcommand{\phm}[1]{/{\ipa #1}/}
 
 \usepackage{caption}
+\usepackage{longtable} % For the Basic Vocabulary appendix
 
 \newcommand{\obs}{\textsuperscript{\textdagger}}
 \newcommand{\bl}[1]{\emph{#1}}

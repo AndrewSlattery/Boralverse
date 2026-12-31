@@ -4,7 +4,7 @@ borlish: Flandr
 place:
   - "[[Gaul]]"
 ---
-Flanders (Borlish **Flandr**; adjective *flamesc*, Flemish) is a region on the northern coast of [[Gaul]], across the [[Rustigh Strait]] from the south coast of [[Borland]]. It lies between [[Normandy]] to the west and [[Willemy]] to the east, and in the eighteenth century it formed part of Norman [[Kent]].
+Flanders (Borlish **Flandr**; adjective *Flamesc*, Flemish) is a region on the northern coast of [[Gaul]], across the [[Rustigh Strait]] from the south coast of [[Borland]]. It lies between [[Normandy]] to the west and [[Willemy]] to the east, and in the eighteenth century it formed part of Norman [[Kent]].
 
 ## History
 ### Medieval Flanders

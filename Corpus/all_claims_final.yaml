@@ -20275,7 +20275,7 @@ claims:
 - entry: 132.5
   title: Dime measures
   category: terminology
-  claim: 'Standard dime modifiers include: great (10⁴), tithe (10⁻¹), petty (10⁻⁴), and scant (10⁻⁸).'
+  claim: 'Standard dime modifiers include: rife (10⁸), great (10⁴), tithe (10⁻¹), petty (10⁻⁴), and scant (10⁻⁸).'
   entities:
   - name: dime measures
     type: concept

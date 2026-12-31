@@ -1,21 +1,111 @@
 % !TEX root = ../b-rg.tex
 \chapter{Word Classes}\label{ch:word-classes}
-\stub
 
-% --- Planned sections ---
-% A map of the parts of speech and the criteria that tell them apart, with
-% forward references to the chapters that treat each in detail
-% (Lingua questionnaire 1.16).
-% \section{Criteria}
-%   With no nominal inflection, classes are told apart mainly by
-%   distribution and by what inflection they do take: verbs conjugate,
-%   adjectives form comparatives, pronouns keep case.
-% \section{Open classes}
-%   Nouns, verbs (-ar, -r, -ir 1, -ir 2), adjectives, adverbs.
-% \section{Closed classes}
-%   Article, demonstratives and quantifiers, pronouns, numerals,
-%   prepositions, conjunctions, question words, particles, interjections
-%   (cf. the \ps values used in the lexicon).
-% \section{Borderline cases}
-%   Participles between verb and adjective; bare adjectives used as
-%   adverbs; oc/ec/oç/eç as determiner vs pronoun.
+This chapter is a map of the parts of speech. It says how each is recognised and where it is described in full. Half of the words in the lexicon are nouns, a quarter are verbs and about a sixth adjectives. The remaining classes are small, but contain most of the commonest words.
+
+\section{Criteria}\label{sec:wc-criteria}
+Borlish has little inflection outside the verb. Nouns do not mark number, gender or case, and adjectives do not agree, so that the form of a word seldom shows its class. Three kinds of evidence are used instead: the inflection a word has, if any; the words it combines with; and its place in the clause (Table~\ref{tab:word-classes}).
+\begin{table}[ht]
+    \centering\small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{l >{\raggedright\arraybackslash}p{0.31\textwidth} >{\raggedright\arraybackslash}p{0.42\textwidth}}
+        class & inflection & typical position \\
+        \hline
+        verb & person, tense and mood; participles and infinitive & second in the main clause, or last in a non-finite phrase \\
+        noun & none & after a determiner or preposition \\
+        adjective & comparative & after a noun or a copula; after \bl{magn} `very' or \bl{tan} `so' \\
+        adverb & none, or that of an adjective & with a verb, adjective or whole clause \\
+        pronoun & person and case; gender in the third person singular & in place of a whole noun phrase \\
+        determiner & number, in the demonstratives & first in the noun phrase \\
+        preposition & none, but some fuse with the article & before a noun phrase \\
+        \hline
+    \end{tabular}
+    \caption{Criteria for the main word classes}
+    \label{tab:word-classes}
+\end{table}
+The verb is the only class that can be recognised by its endings alone. For the others, position is the surer guide. In the following pair, \bl{stuðant} is a noun in the first sentence, where it follows the article and is the subject of a plural verb, and a participle in the second, where it follows the copula and has a complement of its own.
+    \glsen{Y stuðant parsiscen.}{i stiˈðant ˌpar.siˈxɛn}{{\Def} student {learn-\Ipfv.\Third\Pl}}{The students were learning.}
+    \glsen{Jo's stuðant vars theorist denir.}{ʒɔz stiˈðant varz θawˈrɪst deˈnɪr}{{\First\Sg=be} {study-\Prs.\Ptcp} towards scientist {become-\Inf}}{I'm studying to be a scientist.}
+
+\section{Open classes}\label{sec:open-classes}
+New words are freely added to four classes: nouns, verbs, adjectives and adverbs.
+
+\subsection{Nouns}
+A noun (Chapter~\ref{ch:nouns}) heads a noun phrase. It can follow the article \bl{y} or a demonstrative, and be modified by an adjective or a relative clause. Number is shown by the determiner or the verb, not by the noun itself (Section~\ref{sec:noun-number}). Proper names are nouns that are definite in themselves. Those of people and most places have no article (Section~\ref{sec:def-article}; Chapter~\ref{ch:register-names}).
+
+\subsection{Verbs}
+Verbs (Chapter~\ref{ch:verb-morphology}) are the only words that take person endings. They fall into four conjugations, named after their infinitives: \bl{-ar}, by far the largest, \bl{-r}, and two types of \bl{-ir} (Section~\ref{sec:conjugations}). New verbs normally join the first.
+
+A few subgroups differ in syntax rather than form:
+\begin{itemize}
+    \item the copulas \bl{star}, \bl{er}, \bl{interman} and \bl{denir}, which take a predicate (Chapter~\ref{ch:copulas});
+    \item the auxiliaries \bl{aïr}, \bl{star} and \bl{volir}, used in compound tenses (Chapter~\ref{ch:tam});
+    \item the modal verbs, such as \bl{poðir} `can' and \bl{deïr} `must', which take a bare infinitive (Section~\ref{sec:modals});
+    \item impersonal verbs, such as \bl{stovir} `be needed', whose experiencer is an object (Section~\ref{sec:obligation});
+    \item reflexive verbs, which always occur with \bl{se}, or have a sense of their own with it (Section~\ref{sec:reflexive}).
+\end{itemize}
+
+\subsection{Adjectives}
+An adjective (Chapter~\ref{ch:adjectives}) usually follows its noun, and forms a comparative in \bl{-essem} or \bl{-errem} (Section~\ref{sec:comparative-formation}). It can be modified by degree words such as \bl{magn} `very', \bl{tan} `so' and \bl{demay} `too much'. The same tests set a true adjective apart from a noun in apposition, as in \bl{majon livr} `library' (`house book'). Such a noun has no comparative, and cannot be modified by a degree word in its turn.
+
+\subsection{Adverbs}
+Adverbs (Chapter~\ref{ch:adverbs}) are a mixed class. Those of manner are mostly adjectives, either unchanged or marked with \bl{cos}, and so can be formed at will. Adverbs of time, place and degree are for the most part fixed words. An adverb does not change its form, and most can stand in more than one place in the clause (Section~\ref{sec:adverb-position}).
+
+\section{Closed classes}\label{sec:closed-classes}
+The other classes have few members, which can be listed.
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l >{\raggedright\arraybackslash}p{0.45\textwidth} l}
+    articles & \bl{y}, \bl{un} & Chapter~\ref{ch:determiners} \\
+    demonstratives & \bl{oc}, \bl{ec}, \bl{oç}, \bl{eç} & Section~\ref{sec:dem-number} \\
+    quantifiers & \bl{toð} `all', \bl{casc} `each', \bl{alcun} `any', \bl{necun} `no', \bl{plusour} `several' & Section~\ref{sec:quantifiers} \\
+    pronouns & \bl{jo}, \bl{tu}, \bl{le}, \bl{mey}, \bl{meyon}, \bl{mien}, \bl{se} & Chapter~\ref{ch:pronouns} \\
+    question words & \bl{cu} `who', \bl{cal} `what, which', \bl{yon} `where', \bl{cant} `when', \bl{comoscon} `how', \bl{cascif} `why' & Section~\ref{sec:content-questions} \\
+    numerals & \bl{un}, \bl{dou}, \bl{tre}; \bl{preu} `first' & Chapter~\ref{ch:numerals} \\
+    prepositions & \bl{a}, \bl{de}, \bl{ne}, \bl{con}, \bl{por}, \bl{lon} & Chapter~\ref{ch:prepositions} \\
+    conjunctions & \bl{e}, \bl{ma}, \bl{ben}; \bl{ig}, \bl{ða}, \bl{dec} & Chapter~\ref{ch:particles} \\
+    negators & \bl{no}, \bl{noc} & Chapter~\ref{ch:negation} \\
+    particles & \bl{cos}, \bl{ou} & Sections~\ref{sec:cos} and~\ref{sec:particle-ou} \\
+    interjections & \bl{hau} `hey', \bl{ja} `yes', \bl{vazdara} & Section~\ref{sec:interjections} \\
+\end{tabular}
+\end{center}
+Pronouns keep the only traces of case and gender in the language: \bl{le}, \bl{la} and \bl{lo} are distinct as subjects and as direct objects, and most persons have a separate disjunctive form (Section~\ref{sec:disjunctive}). The label \emph{particle} is kept for two words that belong to no other class and have a grammatical function only, \bl{cos}, which turns an adjective into an adverb, and \bl{ou}, which marks a question. Interjections stand outside the clause. They are closed only loosely, as new ones are often made from other words.
+
+\section{Words in more than one class}\label{sec:multiple-classes}
+Since so few classes have endings of their own, many words pass from one to another without any change of form. The following are the commonest patterns.
+
+\subsection{Nouns and adjectives}
+Names of materials are used both as nouns and as adjectives: \bl{bosc} `wood; wooden', \bl{aur} `gold; golden'. Some other words have a sense in each class, such as \bl{novel} `new; news', \bl{mort} `dead; death' and \bl{agr} `sharp; acid'. In addition, any adjective can stand alone with the article, `the \ldots{} one(s)', without becoming a noun in its own right (Section~\ref{sec:adj-nouns}).
+
+\subsection{Adjectives and adverbs}
+Many adjectives modify a verb directly.
+    \glsen{Jo me landau y visaç raut.}{ʒo me lanˈdo i viˈzats rot}{{\First\Sg} {\First\Sg.\Obl} {wash-\Pst} {\Def} face quick}{I quickly washed my face.}
+These are treated as adjectives with an adverbial use, and not as separate words, because the use is regular and the comparative is shared (Sections~\ref{sec:adv-formation} and~\ref{sec:cmpr-other}).
+
+\subsection{Participles}
+A participle is a form of the verb, but it has the distribution of an adjective: it follows a noun or a copula, takes degree words and has a comparative (Section~\ref{sec:adj-participles}).
+    \glsen{Ty sour es parnommað.}{ti sur ɛz ˌpar.nɔˈmaθ}{{\Second\Sg.\Poss} sister be {celebrate-\Pst.\Ptcp}}{Your sister is renowned.}
+When it has an object, an agent or an adverbial of its own, it is verbal, and the phrase is a relative clause (Chapter~\ref{ch:relative-clauses}).
+    \glsen{un hom raðant ag los}{ɪn ɔm raˈðant ɛj lɔz}{{\Indf} person {cycle-\Prs.\Ptcp} {at.\Def} pavement}{someone cycling on the pavement}
+Some participles have also become nouns, among them \bl{stuðant} `student' and \bl{nou mariðað} `newlyweds'.
+
+\subsection{Infinitives}
+The infinitive is likewise both verb and noun. It keeps its own object, which comes before it, and stands as the complement of a verb or preposition (Section~\ref{sec:complement-clauses}). A whole infinitive phrase, with its object and even its subject, may also be the subject of a sentence (Section~\ref{sec:infinitive-subject}). But the infinitive does not generally take an article or an adjective. Where a full noun is needed, a separate word is used: \bl{autranç} `difference, change' beside \bl{autrar} `change', \bl{defas} `development' beside \bl{defassar} `develop' (Chapter~\ref{ch:word-formation}).
+
+\subsection{Demonstratives}
+\bl{Oc}, \bl{ec}, \bl{oç} and \bl{eç} are both determiners and pronouns. Before a noun they usually follow the article (\bl{l'oc livr} `this book'), and the same combination without a noun is the ordinary demonstrative pronoun (\bl{l'oc} `this one'). Without the article they have special uses of each kind, as a literary object pronoun and as an indefinite plural determiner (Section~\ref{sec:dem-without-art}), and they may introduce a relative clause (Section~\ref{sec:dem-relatives}). \bl{Oc} is also the pro-form for a predicate, and in \bl{oc fair} `do so' for a whole verb phrase.
+
+\subsection{Function words}
+Several short words have more than one function. The senses are related, but they behave differently and are described separately.
+\begin{itemize}
+    \item \bl{Un} is the numeral `one', the indefinite article, and, with \bl{y}, a pronoun: \bl{l'un} `the one, one of them' (Section~\ref{sec:indef-article}).
+    \item \bl{Magn} is `many, much' before a noun and `very' before an adjective.
+    \item \bl{Tan} is `so' before an adjective, `as much, as many' before a noun, and the first half of the equative \bl{tan \ldots{} com}.
+    \item \bl{Ig} is the general complementiser `that', and an adverb `there; to it' standing for \bl{a} with a pronoun (Section~\ref{sec:prep-adverbs}).
+    \item \bl{Con}, \bl{doutr} and \bl{posc} are prepositions that can also stand without an object, as adverbs. \bl{Lonc} is an adjective `long' and a preposition `along; according to'.
+    \item \bl{Ða} `if', \bl{pre} `before', \bl{posc} `after' and others introduce a clause or, in many cases, an infinitive or a noun (Section~\ref{sec:adverbial-clauses}).
+\end{itemize}
+    \glsen{magn vivirc | magn voluð}{mɛjn viˈvirk | mɛjn voˈlɪθ}{much leeway | very sexy}{much leeway | very sexy}
+    \glsen{un deðal pagnt ig}{ɪn deˈðal pɛjnt aj}{{\Indf} thimble {attach.\Pst.\Ptcp} there}{a thimble attached to it}
+    \glsen{lonc y seucq}{lɔnk i sawk}{along {\Def} footpath}{along the path}
+Words formed from one class to another with a suffix are described in Chapter~\ref{ch:word-formation}.
