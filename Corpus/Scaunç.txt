@@ -58,8 +58,8 @@ tort dell'ivan /ˌtɔʀt deliˈvan/ [ˌtɔːdɪlɪˈvaŋ] Christmas pie*
 
 < Old Borlish torte del ifan “child's pie” (first attested 10C), from Latin torta panis “twisted bread” and īnfāns, īnfāntem “child, infant”.
 
-Y justiçour absoloirn my grandmaðr poll'oç delit a blasmant.
-/i ˌʒɪstiˈtsuʀ ˌabsoˈlojʀn̩ mi gʀandˈmaðʀ̩ poˌlɔts deˈlɪt a blaˈsmant/
+Y justiçour absoloirn my granmaðr poll'oç delit a blasmant.
+/i ˌʒɪstiˈtsuʀ ˌabsoˈlojʀn̩ mi gʀanˈmaðʀ̩ poˌlɔts deˈlɪt a blaˈsmant/
 [i ˌʒɪstɪˈtsʊː‿ˌʀabzʊˈlɔjɐŋ mi gʀɐmˈmaðɐ pʊˌlɔs dɪˈlɪt a blɐˈzmant]
 The judges found my grandmother innocent of blasphemy.
 
@@ -117,14 +117,14 @@ It would be nice to give them a day off for free.
 
 7th Lexember
 
-trocar entr /tʀoˈkaʀ ɛntʀ̩/ [tʀʊˈkɐː‿ʀɛntɐ] to reciprocate, to repay, to retaliate
+trocar entrig /tʀoˈkaʀ ɛnˈtʀaj/ [tʀʊˈkɐː‿ʀɪnˈtʀaj] to reciprocate, to repay, to retaliate
 
-< “to trade between”. Preposition from Latin inter “between, among”; verb possibly from an Old Borlish trocar “to trade”, either an alternation of torcar < Latin torqueō “I twist, bend”, or more likely from Old Spanish trocar via Old French, of uncertain origin.
+< “to trade between”. Adverb entrig “between” from the preposition entr (< Latin inter) and ig “there” (< Latin ibi); verb possibly from an Old Borlish trocar “to trade”, either an alternation of torcar < Latin torqueō “I twist, bend”, or more likely from Old Spanish trocar via Old French, of uncertain origin.
 
-Ða meðes nos poðau lou fornir d'aïðanç, ðe trocausn noc entr tardessem. 
+Ða meðes nos poðau lou fornir d'aïðanç, ðe trocausn noc entrig tardessem. 
 Even if we provided them with aid, they would not reciprocate later.
-/ða meˈðɛz nɔz poˈðo lu fɔʀˈnɪʀ dɛjiˈðants | ðe tʀoˈkosn̩ nɔk ɛntʀ̩ taʀˈdɛsɛm/
-[ða mɪˈðɛz nɔz pʊˈðo lu fʊːˈnɪː dɛjˈðants | ðe tʀʊˈkosn̩ nɔ‿gɛntɐ tɐːˈdɛsm̩]
+/ða meˈðɛz nɔz poˈðo lu fɔʀˈnɪʀ dɛjiˈðants | ðe tʀoˈkosn̩ nɔk ɛnˈtʀaj taʀˈdɛsɛm/
+[ða mɪˈðɛz nɔz pʊˈðo lu fʊːˈnɪː dɛjˈðants | ðe tʀʊˈkosn̩ nɔ‿gɪnˈtʀaj tɐːˈdɛsm̩]
 
 ##
 
@@ -177,15 +177,15 @@ There's no point asking him for a wedding present, he's so miserly!
 
 11th Lexember
 
-scadom pisað /xiˈtɔm piˈzaθ/ [çɪˈtɔm pɪˈzaθ] tomato sauce, purée
+scadom pisað /xaˈdɔm piˈzaθ/ [xɐˈdɔm pɪˈzaθ] tomato sauce, purée
 
 First word from Moorish Arabic (arab moresc) شطم <sheit·om> “tomato”, itself from the Classical Nahuatl (nawat normal) for “tomato”, scitomatl. Second word the past participle of pisar “crush, grind”, from Latin pīnsō “I beat, pound”.
 
-A Portingal fo un novel method, ant carn aromað ne saus de scitom pisað.
+A Portingal fo un novel method, ant carn aromað ne saus de scadom pisað.
 
 In Portingale there was a new recipe, with spiced meat in a tomato sauce.
 
-/a ˌlɪsˈtɛjn fo ɪn meˈθɔd noˈvɛl | ant ˈkaʀn ˌaʀoˈmaθ ne ˈsoz de xiˈtɔm piˈzaθ/
+/a ˌlɪsˈtɛjn fo ɪn meˈθɔd noˈvɛl | ant ˈkaʀn ˌaʀoˈmaθ ne ˈsoz de xaˈdɔm piˈzaθ/
 
 [ɐ ˌlɪsˈtɛjn fo m̩ mɪˈθɔd nʊˈvɛl | ɐŋ ˈkɐːn ˌaʀʊˈmaθ nɪ ˈsoz dɪ çɪˈtɔm pɪˈzaθ]
 
@@ -262,14 +262,14 @@ Surely sitting on the chair like that is uncomfortable.
 
 17th Lexember
 
-nohas /noˈhaz/ [nʊˈxaz] (of economics) right-wing, conservative
+cuivrmenter /ˌkajvʀ̩mɛnˈtɛʀ/ [ˌkajvɐmɪnˈtɛː] (of economics) right-wing, conservative
 
-< 1751, from Arabic نحاس (nuḥās) with the same sense, and originally “copper”. Inspired by the Copper faction in the court of Malik Hisham Al-Rashid (reigned 1601-1610) of Libya, who petitioned against the poor reforms he oversaw. The Copper, and their opposition, the Tin, took their names from the two principal colours of the Libyan banner at the time, which was quartered into two black, one white, and one orange field. These two terms – nohas and casdir – were borrowed into various European languages through the success of the Vascon writer David Bensaíd's treatise on statecraft The Three Cities, which was translated into over twenty languages. Compare for example French nouase, kasdir.
+< 1751, adjective from cuivrment “copperplate”, a derivation of cuivr “copper” which has its political sense as a calque of Arabic نحاس (nuḥās), with the same sense, and originally “copper”. Inspired by the Copper faction in the court of Malik Hisham Al-Rashid (reigned 1601-1610) of Libya, who petitioned against the poor reforms he oversaw. The Copper, and their opposition, the Tin, took their names from the two principal colours of the Libyan banner at the time, which was quartered into two black, one white, and one orange field. These two terms – Arabic nuḥās and qaṣdīr – were borrowed or calqued into various European languages through the success of the Vascon writer David Bensaíd's treatise on statecraft The Three Cities, which was translated into over twenty languages. Compare for example French nouase, kasdir.
 
-Stou y Duc coy l'eç nohas parmy sull'administraçon d'autortað may accarr.
+Stou y Duc coy l'eç cuivrmenter parmy sull'administraçon d'autortað may accarr.
 The Duke must stop the right-wing in his regime gaining more influence.
-/stu i ˈdɪk cɔj ˌlɛts noˈhaz paʀˈmi siladˌministʀaˈtsɔn ˌdotɔʀˈtaθ me aˈkaʀ/
-[stu i ˈdɪk cɔj ˌlɛs nʊˈxaz pɐːˈmi silɐdˌministʀɐˈtsɔn ˌdotɔːˈtaθ me ɐˈkɐː] 
+/stu i ˈdɪk cɔj ˌlɛts ˌkajvʀ̩mɛnˈtɛʀ paʀˈmi siladˌministʀaˈtsɔn ˌdotɔʀˈtaθ me aˈkaʀ/
+[stu i ˈdɪk cɔj ˌlɛs ˌkajvɐmɪnˈtɛː pɐːˈmi silɐdˌministʀɐˈtsɔn ˌdotɔːˈtaθ me ɐˈkɐː] 
 
 ##
 
@@ -316,10 +316,10 @@ desir escapat /deˈzɪʀ ˌɛskaˈpat/ [dɪˈzɪː‿ˌʀɛskɐˈpat] desire for
 
 < phrase from 18C, literally “adventure want”; the first word is a deverbal (from at least 8C) of desirar “to want, desire”, from Latin dēsīderō “I want, wish for”. The second word is a 17C borrowing from Vascon escapat “adventure” < “escape, breakout”, past participle of escapar “to escape”. This in turn comes from Vulgar Latin excappō “I escape”, literally “I go out of the cloak” (ex cappō).
 
-Sy maðr creye l'ig sy desir escapat sceus la coïr d'un marið trovar.
+Sy maðr creye l'ig sy desir escapat sceus la coïr d'un yoc trovar.
 Her mother believed her wanderlust might stop her finding a husband.
-/si ˈmaðʀ̩ kʀiˈje laj ˌsi deˈzɪʀ ˌɛskaˈpat ˈxawz la koˈjɪʀ dɪn maˈʀɪθ tʀoˈvaʀ/
-[sɪ ˈmaðɐ kʀɪˈje laj ˌsi dɪˈzɪː‿ˌʀɛskɐˈpat ˈxawz la kʊˈjɪː dɪm mɐˈʀɪθ tʀʊˈvɐː]
+/si ˈmaðʀ̩ kʀiˈje laj ˌsi deˈzɪʀ ˌɛskaˈpat ˈxawz la koˈjɪʀ dɪn ˈjɔk tʀoˈvaʀ/
+[sɪ ˈmaðɐ kʀɪˈje laj ˌsi dɪˈzɪː‿ˌʀɛskɐˈpat ˈxawz la kʊˈjɪː dɪn ˈʝɔk tʀʊˈvɐː]
 
 ##
 
@@ -368,16 +368,16 @@ Please don't tell me anything – I've not yet read the fourth book in the serie
 
 25th Lexember
 
-jonnovar zucarrað /ˌʒonoˈvaʀ zikaˈʀaθ/ [ˌʒonʊˈvɐː ˌzikɐˈʀaθ] candied butterflies
+jonnovar çucarrað /ˌʒonoˈvaʀ tsikaˈʀaθ/ [ˌʒonʊˈvɐː ˌtsikɐˈʀaθ] candied butterflies
 
-< first word from Old Borlish ȝenhovar and similar forms, from Old Welsh gwenhwyfar “white spirit”, possibly via an Old English form *ġenovare, though this is disputed. Equivalent to English names Guinevere, Jennifer. Second word the past participle of zucarrar “to sugar, to sweeten”, from zucar “sugar”, coming via Old Italian zuccharo from Arabic سُكَّر‎ (sukkar).
+< first word from Old Borlish ȝenhovar and similar forms, from Old Welsh gwenhwyfar “white spirit”, possibly via an Old English form *ġenovare, though this is disputed. Equivalent to English names Guinevere, Jennifer. Second word the past participle of çucarrar “to sugar, to sweeten”, from çucar “sugar”, coming via Old Italian zuccharo from Arabic سُكَّر‎ (sukkar).
 
 A type of sweet, shaped pastry spiced with cinnamon or nutmeg, traditionally in the form of butterflies. From early Borlish symbols of rebirth, associated originally with the winter solstice but now linked strongly to Christmas Day.
 
-Scan noc y jonnovar zucarrað ancour – nos despardreu ec fam.
+Scan noc y jonnovar çucarrað ancour – nos despardreu ec fam.
 Don't bring out the candied butterflies yet – we'll ruin our appetites.
-/ˈxan nɔk i ˌʒonoˈvaʀ zikaˈʀaθ anˈkuʀ ‖ nɔz ˌdɛspaʀˈdʀaw ɛk ˈfam/
-[ˈxan nɔk i ˌʒonʊˈvɐː ˌzikɐˈʀaθ ɐŋˈkʊː ‖ nɔz ˌdɛspɐːˈdʀaw ɛg ˈfam]
+/ˈxan nɔk i ˌʒonoˈvaʀ tsikaˈʀaθ anˈkuʀ ‖ nɔz ˌdɛspaʀˈdʀaw ɛk ˈfam/
+[ˈxan nɔk i ˌʒonʊˈvɐː ˌtsikɐˈʀaθ ɐŋˈkʊː ‖ nɔz ˌdɛspɐːˈdʀaw ɛg ˈfam]
 
 ##
 
@@ -417,10 +417,10 @@ jeunar /ʒawˈnaʀ/ [ʒɐwˈnɐː] to fast, to not eat
 
 < from Old Borlish ieunar, from Latin ieiūnō “I fast”. Synchronically analysable as jeun “fast” + verbal -ar. With prefix des- < Latin dis-, we have desjeun “breakfast”, desjeunar “to have breakfast”.
 
-Nos som jeunant y jorn, ma colluïsc mey a masquet pos occas vars un grant quelt.
+Nos som jeunant y jorn, ma colluïsc mey a masquet pos occas vars un gran quelt.
 We're fasting during the day, but come with me to mosque after sunset for a big dinner.
-/nɔz ˈsɔm ʒawˈnant i ˈʒɔʀn | ma ˌkɔlaˈjɪx mi a masˈkwɛt pɔz oˈkaz vaʀz ɪn ˌgʀant ˈkwɛlt/
-[nɔz ˈsɔm ʒɐwˈnan‿tɪ ˈʒɔːn | ma ˌkɔlɐˈjɪç mi a mɐsˈkwɛt pɔz ʊˈkaz vɐːz ɪŋ ˌgʀant ˈkwɛlt]
+/nɔz ˈsɔm ʒawˈnant i ˈʒɔʀn | ma ˌkɔlaˈjɪx mi a masˈkwɛt pɔz oˈkaz vaʀz ɪn ˌgʀan ˈkwɛlt/
+[nɔz ˈsɔm ʒɐwˈnan‿tɪ ˈʒɔːn | ma ˌkɔlɐˈjɪç mi a mɐsˈkwɛt pɔz ʊˈkaz vɐːz ɪŋ ˌgʀaŋ ˈkwɛlt]
 
 ##
 
@@ -460,10 +460,10 @@ disq a CMM /ˈdɪsk a ˌtse ɛm ˈɛm/ [ˈdɪsk ɐ ˌtseʔɪˈmɛm] record, viny
 
 < first word attested 18C, borrowed from French disque “disc”, from Latin discus “discus, dish”. Second word an initialism for catener a mitigor muriac “chained muriac mitigor*”. Catener “polymer” is a direct borrowing of Latin catēnārius “of a chain”, referring to the molecular structure thereof; mitigor** is likewise from mītigōr “ripener”, after its ability to ripen fruits; muriac*** is from muriacus “briny”.
 
-A tu lorry disq derran a CMM oïð : “Soll'Autr Stel” ?
+Tu a lorry disq derran a CMM oïð : “Soll'Autr Stel” ou ?
 Have you heard their latest record “Beneath New Stars”?
-/ˌa ti lɔˈʀi ˈdɪsk deˈʀan a ˌtse ɛm ˈɛm oˈjɪθ | soˈlotʀ̩ ˈstɛl/
-[ˌati lʊˈʀi ˈdɪsk dɪˈʀan ɐ ˌtseʔɪˈmɛm ʊˈjɪθ | sʊˈlotɐ ˈstɛl]
+/ti ˌa lɔˈʀi ˈdɪsk deˈʀan a ˌtse ɛm ˈɛm oˈjɪθ | soˈlotʀ̩ ˈstɛl u/
+[ˌtja lʊˈʀi ˈdɪsk dɪˈʀan ɐ ˌtseʔɪˈmɛm ʊˈjɪθ | sʊˈlotɐ ˈstɛl u]
 
 *polyvinyl chloride (PVC).
 **ethene.
@@ -595,9 +595,9 @@ compagn /komˈpɛjn/ journeyman, tradesman, associate
 
 A journeyman is one who has completed an apprenticeship and is employed by a master tradesman. May refer more generally to any competent but undistinguished member of a trade, or even to the rank-and-file members of a given guild or society.
 
-Y grant atelier sta un tapeçment de laboriostur; compagn agen a casc tabr.
+Y gran atelier sta un tapeçment de laboriostur; compagn agen a casc tabr.
 The great workshop was a hive of industry, journeymen working a every table.
-/i ˈgʀant ˌateˈljɛʀ sta ɪn ˌtapɛtsˈmɛnt de laˌboʀjosˈtɪʀ | kɔmˈpɛjn aˈʒɛn a ˌkax ˈtabʀ̩/
+/i ˈgʀan ˌateˈljɛʀ sta ɪn ˌtapɛtsˈmɛnt de laˌboʀjosˈtɪʀ | kɔmˈpɛjn aˈʒɛn a ˌkax ˈtabʀ̩/
 
 ##
 
@@ -1098,9 +1098,9 @@ First few paragraphs from L'Étranger, by Albert Camus. The original French may 
 
 L'oc jorn, mama es mort. Ben parcanç yer, jo say noc. Lonc y parol campaner meyon receut dell'edifiç : .maðr partið. .a sevelir souscen. .humour condolendessem. L'oç signfy nien, alor. L'oc pos star yer.
 
-L'edifiç a hom vegl se situ a Goday, a novant stadion de Damvað. Jo montaray sur y vectoir l'hour dou e j'hiembray l'edifiç ag ralley. Cossy jo farray surveil toð y nogt e soulor y repaðr tardessem a souscen. J'ay dou jorn crous rovað de my caf e stant y contingent le poðe noc me privar den. Toð mod le parisce noc allagr, donc j'ay dit meðes : “A mey la no's falt.” ; le no's respos. Apres j'ay saut noc deïr lo digr. Luy val y sorc me beudar, a loy. Lon hougr le lo farra souscen doutr, candon le me verra a cordogl. Oy meðes, tout es un pog com ða mama no sey mort. Posc nos arreu la sevelið, malgrað, lo sera un affer prent, oc a digr robað d'un accostur reallessem.
+L'edifiç a hom vegl se situ a Goday, a novant stadion de Damvað. Jo montaray sur y vectoir l'hour dou e j'hiembray l'edifiç ag ralley. Cossy jo farray surveil toð y nogt e soulor y repaðr tardessem a souscen. J'ay dou jorn crous rovað de my caf e stant y contingent le poðe noc me privar den. Toð mod le parisce noc allagr, donc j'ay dit meðes : “A mey no scey falt.” ; le no's respos. Apres j'ay saut noc deïr lo digr. Luy val y sorc me beudar, a loy. Lon hougr le lo farra souscen doutr, candon le me verra a cordogl. Oy meðes, tout es un pog com ða mama no sey mort. Posc nos arreu la sevelið, malgrað, lo sera un affer prent, oc a digr robað d'un accostur reallessem.
 
-Jo so montað sur y vectoir l'hour dou. Caye magn calt. J'ay repasc fait ag tarn cas Celest, par usual. Casc gent ayen tendreç bempart por mey, e Celest a me dit : “O n'a maðr for l'un.”. Cant jo parte, ðe aun me colluïð vars y port. Jo so hastað com picq n'y fugnt complir, car all'hour final me fale pausar cas Emmanuel por le me prest y capel plat e manc neir. Sull'yam follau y sougl deur plusour monð.
+Jo so montað sur y vectoir l'hour dou. Caye magn calt. J'ay repasc fait ag tarn cas Celest, par usual. Casc gent ayen tendreç bempart por mey, e Celest a me dit : “O n'a maðr for l'un.”. Cant jo parte, ðe aun me colluïð vars y port. Jo so hastað com picq n'y fugnt complir, car all'hour final me fale pausar cas Emmanuel por le me prest y capel plat e manc neir. Sull'yam follau y sougl deur plusour meis.
 
 Jo so cors fin a pie mettr ag vectoir. L'oc hast, l'oc porsief meðes, fus accougl certan coll'ec rouð peyaçant, oc puð a foyail montant, no dign oc lumner rebondiscent dy rout e dy ciel, desig tout j'ay m'assovið. A mesur dy sojorn pres enter so jo dormið. Cant apres j'ay sveilað, jo sta pressað a cost d'un soldart ; luy a m'entrovað a souriar ða j'er venuð de lontan. Jo n'ay dit for : “Vray.”, desirant besogn plu aïr de parolar.
 
@@ -1116,7 +1116,7 @@ J'ay dit : “Oc, surveilour.”
 
 Le's continuað con : “Vos comprenð l'au ec bon amig, ec gent de sull'eld con ig la poðe amanç communal aïr, eç d'autr annað. Vos soð joun demay e l'aus star annoyað con vos soul.
 
-Cossy sta l'oç. Candon la hamta cas mey, mama passa eç hour ne me gasant lon viscr. Atorn y preu semman all'edifiç, la plora cos frequent. Ma just mama n'au ancour s'ig habituað. Posc plusour monð, la fos plorað ða la'r emmenað dell'edifiç. All'oc, tant, a la s'habituað. Por ig parmy n'ay jo apen la vis a mesur dell'annað derran. E tan dec la veir usaus my Sol enter ; lon ig contenent, y defy por y vectoir yembr, y moneð contar, eð y dou hour fallent ag sojorn passar.
+Cossy sta l'oç. Candon la hamta cas mey, mama passa eç hour ne me gasant lon viscr. Atorn y preu semman all'edifiç, la plora cos frequent. Ma just mama n'au ancour s'ig habituað. Posc plusour meis, la fos plorað ða la'r emmenað dell'edifiç. All'oc, tant, a la s'habituað. Por ig parmy n'ay jo apen la vis a mesur dell'annað derran. E tan dec la veir usaus my Sol enter ; lon ig contenent, y defy por y vectoir yembr, y moneð contar, eð y dou hour fallent ag sojorn passar.
 
 Y surveilour a ancour me parolar, ma jo luy dona plu magn cur. Soulor l'a me dit : “Or, jo figur ig vos veleð desirar vossy maðr veir ?”
 
@@ -1124,7 +1124,7 @@ J'ay me leyað lon alcun respos e l'a me menað vars y port. L'eç scagl descend
 
 “Nos eu la fis ne nossy picq mortuer. Por ig l'eç autr n'ain angoist may. Candon casc edifiçour fol y sougl, eç autr dienn tis par dou ben trey jorn. Certan l'oç forc novel trevagl por toð gent.”
 
-Nos eu un gardin trasað oyon la sta magn segr vegl, dignt a picq cougl. Ðe son tait tandic nos approismau. Portant, reðr nos, lorry collocq son relançað. Ðe sceusn apparir com parrochet cloistað, sou manton gros. Y surveilour es stoppað avant y port d'un picq immoubr.
+Nos eu un gardin trasað oyon sceyen magn segr vegl, dignt a picq cougl. Ðe son tait tandic nos approismau. Portant, reðr nos, lorry collocq son relançað. Ðe sceusn apparir com parrochet cloistað, sou manton gros. Y surveilour es stoppað avant y port d'un picq immoubr.
 
 “Ac vos laisc jo, Segr Morsaut. Ða vos fal uncos de mey, vos porreð me trovar ne my cambr. Nos suggereu vossy maðr sevelir l'hour deg all'aubon. Nos creim vos farreð surveil jusc ig cossy, com vos vouð desirar. Uncos final : vossy maðr, lonc sull'amig, a parið y desir declarar an seviel religious. J'ay l'ec tal arrancað den, ma jo desira vos addocir den.”
 
@@ -1213,7 +1213,7 @@ Y Preyer “Nossy Paðr” - The Lord's Prayer
 In the modern day, this is one of the most widely-used translations of the Lord's Prayer in Borlish churches, coming from a popular sixteenth-century Bible translation.
 
 Nossy Paðr stant ne ciel
-/ˈnɔstʀ‿i ˈpaðʀ̩ ˈstant ne ˈtsjɛl/
+/nɔˈsi ˈpaðʀ̩ ˈstant ne ˈtsjɛl/
 sagntfiað sey ty nom.
 /sɛjntˈfjaθ ˈsi ti ˈnɔm/
 Vin ty reyaum, advin ty grað
@@ -1221,9 +1221,9 @@ Vin ty reyaum, advin ty grað
 cossy ne tar e ne ciel.
 /koˈsi ne ˈtaʀ e ne ˈtsjɛl/
 Don nos l'oc jorn nossy pan cottidian
-/ˈdɔn nɔz lɔk ˈʒɔʀn ˈnɔstʀ‿i ˈpan ˌkotiˈdjan/
+/ˈdɔn nɔz lɔk ˈʒɔʀn nɔˈsi ˈpan ˌkotiˈdjan/
 e pardon nos nossy deut*
-/a paʀˈdɔn nɔz ˈnɔstʀ‿i ˈdawt/
+/a paʀˈdɔn nɔz nɔˈsi ˈdawt/
 com nos lou pardau nos deyent.
 /kɔm ˈnɔz lu paʀˈdo nɔz diˈjɛnt/
 E dug nos noc vars tentaçon
@@ -1268,7 +1268,7 @@ cainç a ney d'aost /ˈkents a ˈni daˈɔst/ fortuitous coincidence, once-in-a-
 
 Nossy nuçal ant regnbou doblað ny ciel sta un cainç a ney d'aost.
 Our wedding having a double rainbow in the sky was a happy coincidence.
-/ˈnɔstʀ i niˈtsal ant ʀijmˈbu doˈblaθ ni ˈtsjɛl sta ɪn ˈkents a ˈni daˈɔst/
+/nɔˈsi niˈtsal ant ʀijmˈbu doˈblaθ ni ˈtsjɛl sta ɪn ˈkents a ˈni daˈɔst/
 
 ##
 
@@ -1599,8 +1599,8 @@ also kestour beggar, panhandler
 
 < 9C from Old Borlish kestar, quastar “to search for” (primarily in northern dialects), from Late Latin quæstō “I seek, I pursue”, from past participle quæstus of Latin quærō “I seek”. Modern sense in use from 13C; sense of “to look for” displaced by similar verb carr.
 
-Ne spien ðe dinn noc kestant la sey calscon, sy paðr au un majon caut a Londr.
-/ne ˈspjɛn ðe ˈdɪnn nɔk keˈstant la ˌsi kalˈxɔn | si ˈpaðʀ‿o ɪn maˈʒɔn kot a ˈlɔndʀ̩/
+Ne spien ðe dinn noc kestant scey calscon, sy paðr au un majon caut a Londr.
+/ne ˈspjɛn ðe ˈdɪnn nɔk keˈstant ˌxi kalˈxɔn | si ˈpaðʀ‿o ɪn maˈʒɔn kot a ˈlɔndʀ̩/
 So that they wouldn't be ruined no matter what, his father bought a London house.
 
 ##
@@ -1647,8 +1647,8 @@ by extension (16C) person in charge, manager
 
 < attested 12C with this sense, from the past participle of assignar “to set, to task (someone) with”, from Latin assīgnō “I appoint, I assign”. Form probably borrowed from Old French assigner with the same meaning.
 
-Pos un hom asmuth me dar vars l'assignað ?
-/pɔz ɪn ˈɔm azˈmɪθ me ˈdaʀ vaʀz ˌla.sajˈnaθ/
+Un hom pos asmuth me dar vars l'assignað ou ?
+/ɪn ˈɔm pɔz azˈmɪθ me ˈdaʀ vaʀz ˌla.sajˈnaθ u/
 Could someone direct me to the person in charge?
 
 ##
@@ -1756,7 +1756,7 @@ The important thing is you're alive and not on fire.
 
 extract from Borlish author Carl Havatr's Identað Partenent “A Question of Identity”, published 1981 by Œcumen Azur and translated into English 1986 by Joseph Cook.
 
-L'eç ogl a Luc Osgaut vain cos sot tras y lumner nievrous all'oc fest. Ac afont cay sombr, plen d'ombr, e calt demay comoscon - alor jamay broucau jo allagr un jalicq portant. La no m'es colour aðief.
+L'eç ogl a Luc Osgaut vain cos sot tras y lumner nievrous all'oc fest. Ac afont cay sombr, plen d'ombr, e calt demay comoscon - alor jamay broucau jo allagr un jalicq portant. No me scey colour aðief.
 Lucas Osgood's eyes are soft and foolish in the gauze-light at the party. It's dim in here - shadowy - and a trifle too warm, but then I never did like wearing a jalick suit [tuxedo]. Not enough colour for me.
 
 Le's segr magnfiant, ant visaç lon alcun cur l'oc jorn toð cas ; ne spiant exact vos porreð l'eç folt veir a cost de sull'ogl, un lign entaccant veir sy laur parlocant. Y soury dað es idiot cos minutious.
@@ -1768,7 +1768,7 @@ But I've suspected for a long time that Lucas Osgood is two people. He's been a 
 Por ig me pon jo ac, or.
 Which is why I'm here, really.
 
-Alcun hom sceurn jamay Osgaut faucar - alcun hom a y lacq idiot penetrað dessou. Parcanç la no's nien a trovar, l'oc es fort plausibr. Me parisc attendr es prouf dy soldart por collocquour ne Vanda, ma mey jo so pavr a Arcady, eð ac ageu nos un pog different. Brutal a bas, ne mejan certan toð cas.
+Alcun hom sceurn jamay Osgaut faucar - alcun hom a y lacq idiot penetrað dessou. Parcanç no scey nien a trovar, l'oc es fort plausibr. Me parisc attendr es prouf dy soldart por collocquour ne Vanda, ma mey jo so pavr a Arcady, eð ac ageu nos un pog different. Brutal a bas, ne mejan certan toð cas.
 Nobody's ever been able to crack Osgood – nobody's gotten under the idiot lacker. There might be nothing underneath, for all we know. I suspect it's a rite of passage for Vandham reporters, but I'm an Arcadian boy, and we do things a little differently here. Less brutally, at least in some ways.
 
 E jo so magn feliç, jo crey.
@@ -1844,11 +1844,11 @@ parlocar /ˌpaʀ.loˈkaʀ/ [ˌpɐː.lʊˈkɐː] to straddle, to be either side o
 
 < 15C, formed from prefix par- “by, through”, from Latin prefix per-, and from Latin locō “I put, I place”. Although no contemporary verb perlocō is attested, Scholastic Latin had by 1500 readopted it from these later compounds; cf. French parloquer, Vascon pellocar.
 
-Nos entraum ne Rhodos najant, y grant pigl eramn nos parlocant.
+Nos entraum ne Rhodos najant, y gran pigl eramn nos parlocant.
 
 We sailed into Rhodes, the great bronze legs on either side of us.
 
-/nɔz‿ɛnˈtʀom ne ʀoˈdoz naˈʒant | i gʀant ˈpajl eˈʀamn̩ nɔz ˌpaʀloˈkant/
+/nɔz‿ɛnˈtʀom ne ʀoˈdoz naˈʒant | i gʀan ˈpajl eˈʀamn̩ nɔz ˌpaʀloˈkant/
 
 ##
 
@@ -1927,7 +1927,7 @@ Y cainç dy semman sevent es nossy prou dy soldart.
 
 The events of the next week are our rite of passage.
 
-/i ˈkents di seˈman seˈvɛnt ɛz ˈnɔstʀ‿i ˈpʀu di sɔlˈdaʀt/
+/i ˈkents di seˈman seˈvɛnt ɛz nɔˈsi ˈpʀu di sɔlˈdaʀt/
 
 ##
 
@@ -2078,11 +2078,11 @@ also y laur frossar to purse/pucker one's lips
 
 < 12C frosçar “to wrinkle” (but presumably in use through Old Borlish), from Vulgar Latin frustiō “I disperse, I break into pieces”, from Latin frustum “piece, fragment”. Meaning possibly influenced by French froisser “to crumple”, from the same source.
 
-La remane for ec fougl frossað sur y tabr.
+Remane for ec fougl frossað sur y tabr.
 
 There were only some crumpled sheets left on the table.
 
-/la ˌʀe.maˈne ˌfɔʀ ɛk ˈfujl fʀoˈsaθ ˌsɪʀ i ˈta.bʀ̩/
+/ˌʀe.maˈne ˌfɔʀ ɛk ˈfujl fʀoˈsaθ ˌsɪʀ i ˈta.bʀ̩/
 
 ##
 
@@ -2173,11 +2173,11 @@ melle /meˈle/ high society, good company, the activities of the rich and powerf
 
 < Borrowed 15C from Middle French meslee “brawl, confused fight, mixture” variably as mesle, melley, etc. (whether the orthographic <s> which had already been lost in French pronunciation was ever pronounced in Boral is debated). The French itself from mesler “to mix”, from Vulgar Latin misculō, a variant of misceō “I mix”. Original sense of “brawl, tournament (especially one of hand-to-hand combat)” ameliorates to “social gathering, party (in particular, of the aristocracy)” by the late 17C. Modern sense probably influenced by Kentish melee, a later borrowing popular in London in the decades following the Democratic Wars and its independence.
 
-    Nascra l'ivan tost aðief por jo vel y melle rassistr l'oc saçon ?
+    L'ivan nascra tost aðief por jo vel y melle rassistr l'oc saçon ou ?
 
     Shall the baby arrive soon enough that I might rejoin society this season?
 
-    /naxˈʀa liˈvan tɔst aˈðjef pɔʀ ʒo ˈvɛl y meˈle ʀaˈsɪs.tʀ̩ lɔk saˈtsɔn/
+    /liˈvan naxˈʀa tɔst aˈðjef pɔʀ ʒo ˈvɛl y meˈle ʀaˈsɪs.tʀ̩ lɔk saˈtsɔn u/
 
 ##
 
@@ -2274,13 +2274,13 @@ His eyes are glimmering embers in shadow, lightening his whole face, and are mad
 E le volopn ec symbol de castað pur. Habit a monc, cavel cort ne boucr a sy tempr.
 And he is swathed in symbols of chastity. Monk's habit, short hair curling at his temples.
 
-L'ec rob seyon portað son grant demay toð plen de sostr, frossað a cegntur con un cort blanc novað – eð a cost dell'eç tarm ragottið pen un armilla, lugnt sou rayon.
+L'ec rob seyon portað son gran demay toð plen de sostr, frossað a cegntur con un cort blanc novað – eð a cost dell'eç tarm ragottið pen un armilla, lugnt sou rayon.
 The robes he wears are too large and abundant in fabric, bundled at the waist by a knotted white rope – and by the rope ends an hourchain hangs, gleaming in the sunlight.
 
 “J'ay magn oïð de vos,” dig Todor. Y hautour ag monc surcont sull'un par test ben may.
 “I have heard much about you,” Todor says. The monk is a good head taller than him.
 
-“Eð vos ?” rou y monc. Accis par nimb aurfiað, l'a aer povr, humbr, bel – e prohibið.
+“Vos eð ou ?” rou y monc. Accis par nimb aurfiað, l'a aer povr, humbr, bel – e prohibið.
 “You have?” the monk asks. Haloed in gold, he looks poor, humble, beautiful – and forbidden.
 
 Todor crey noc uncos attragndessem cossy jamay veir sy við enter.
@@ -2308,7 +2308,7 @@ e.g. sour antir elder sister; cf. fraðr postir younger brother
 
 ig inclus /ˌaj ɪnˈklɪz/ including, comprising, for example
 
-< 17C, literally “there included”, from ig “there” (now being overtaken by la < illāc “that way”), from Latin ibi “there” via Old Borlish iy, ii, and inclus, past participle of now-archaic inclur “to include”, semi-learned borrowing from Latin inclūdō “I confine”.
+< 17C, literally “there included”, from ig “there”, from Latin ibi “there” via Old Borlish iy, ii, and inclus, past participle of now-archaic inclur “to include”, semi-learned borrowing from Latin inclūdō “I confine”.
 *
     Degnant ig cous noit la'r tout neir portant, ig inclus gant e capel.
 
@@ -2628,9 +2628,9 @@ Novomondan /ˌno.vo.mɔnˈdan/ Novomundane, of the New World
 
     Borlish and Merch translations from 1 Corinthians. These lines were used as the forenote for (and inspired the title of) Elsebeth Sneider's 1795 work Through a Black Mirror, usually cited as the original parachthon romance.
 
-Oy veim nos par spegl n'oscurtað ; la cossy verreu nos visaç a visaç. Oy connosc jo ne part ; la cossy lo connoscray jo com so jo connuð.
+Oy veim nos par spegl n'oscurtað ; lor cossy verreu nos visaç a visaç. Oy connosc jo ne part ; lor cossy lo connoscray jo com so jo connuð.
 
-/ɔj ˈvim nɔz paʀ ˈspil no.xɪʀˈtaθ | la koˈsi veˌʀaw nɔz viˈzats a viˈzats ‖ ɔj koˈnɔx ʒo ne ˈpaʀt | la koˈsi lo ˌko.noˈxʀe ʒo kɔm ˈso ʒo koˈnɪθ/
+/ɔj ˈvim nɔz paʀ ˈspil no.xɪʀˈtaθ | lɔʀ koˈsi veˌʀaw nɔz viˈzats a viˈzats ‖ ɔj koˈnɔx ʒo ne ˈpaʀt | lɔʀ koˈsi lo ˌko.noˈxʀe ʒo kɔm ˈso ʒo koˈnɪθ/
 
 Thogh seeth we now as by a black mirre, yet shalth we ben in sight yathre. Thogh know I now but by deals, yet shall I know all as am I knoun to God.
 
@@ -2724,11 +2724,11 @@ also beautiful person
 
 < Old Borlish vorpeȝl, voupil “fox” via a northern dialect form demonstrating the general [ʎ > j] change, attested by early 13C. The Old Borlish from a Vulgar Latin diminutive vurpiculus < Latin vulpes “fox, cunning”. The errant [r] presumably a result of early dissimilation. Used of people for erudition from 17C, for appearance from 19C.
 
-    Eð vos y japot trovað la l'eç vorpeg irromen apar ?
+    Vos eð y japot trovað yon l'eç vorpeg irromen apar ou ?
 
     Did you find the hole through which those foxes were breaking in?
 
-    /ɛθ ˈvɔz i ʒaˈpɔt tʀoˈvaθ la ˌi.tsi vɔʀˈpi ˌi.ʀoˈmɛn aˈpaʀ/
+    /ˈvɔz ɛθ i ʒaˈpɔt tʀoˈvaθ jɔn ˌi.tsi vɔʀˈpi ˌi.ʀoˈmɛn aˈpaʀ u/
 
 ##
 
@@ -2760,7 +2760,7 @@ If only that were true.  “I'm really not.”
 La soupirau, pariscent a pognt d'uncos digr, ma se taçoy.
 She sighed, seeming about to say something, but chose not to.
 
-Ðe follaurn y sougl kieð ; Marc fey verroil ag port ados. Candon ðe yemoy la oyon l'ec segr eð ec domn stan a asmuth sevrar—e posc ðe ascuraurn ig Magret e Willaum se parteurn toð idone e con poliðeç maxim—Anna se pos a ortegl e bascau raut, cast, sy gien.
+Ðe follaurn y sougl kieð ; Marc fey verroil ag port ados. Candon ðe yemoy yon l'ec segr eð ec domn stan a asmuth sevrar—e posc ðe ascuraurn ig Magret e Willaum se parteurn toð idone e con poliðeç maxim—Anna se pos a ortegl e bascau raut, cast, sy gien.
 They let themselves in quietly, Mark locking the door behind them.  When they reached the place where the men and women went their separate way—and after they'd seen that Daisy and William parted with no funny business—Anna rose up on her toes and quickly, chastely, kissed his cheek.
 
 La'r partið pall'oç scagl domn pre Marc sceus y façon decidr de sy reaction.
@@ -2790,7 +2790,7 @@ cortisment /ˌkɔʀ.tɪsˈmɛnt/ [ˌkɔː.tɪzˈmɛn(t)] courtship, dating
 
 < 16C, nominal derivation from cortisar “to court, to woo”, a borrowing of the French synonym courtiser, and modelled on Boral cort “court” (or perhaps directly from Italian corteggiare, whence the French). In any case, a verb from Latin cohors “courtyard”, referring to courtly chivalry.
 
-    Vos fal seg monð, ben un annað meðes, por cortisment idone.
+    Vos fal seg meis, ben un annað meðes, por cortisment idone.
 
     You need six months, or even a year, for an entirely proper courtship.
 
@@ -2840,11 +2840,11 @@ mesveir /mɛsˈviʀ/ [mɪzˈvi.jɐ] to miss, to ignore, to not see, to be incorr
 
 < transparently mes- “badly” < Old English mis- via Old Borlish (retaining its sense), plus veir “to see” which descends from Latin videō “I see”. Cognate with French mévoir “to not understand”.
 
-    Port un grant capel ben nos te mesverreu nell'aucoum.
+    Port un gran capel ben nos te mesverreu nell'aucoum.
 
     Wear a big hat or we won't see you in the crowd.
 
-    /ˈpɔʀt ɪn ˈgʀant kaˈpɛl bɛn ˈnɔz te ˌmɛs.veˈʀaw ne.loˈkum/
+    /ˈpɔʀt ɪn ˈgʀan kaˈpɛl bɛn ˈnɔz te ˌmɛs.veˈʀaw ne.loˈkum/
 
 ##
 
@@ -2855,13 +2855,13 @@ mesveir /mɛsˈviʀ/ [mɪzˈvi.jɐ] to miss, to ignore, to not see, to be incorr
 L'oc commenç con sarf dar a desjeun—y soul repast tojorn paut cas lou.
 It started with serving at breakfast—the one meal that they always took at home.
 
-Poll'oç stove just se pondr a cost y platabac com vas de grant hautour particuler, ma se poðe noc vayar apart nell'eç cogtaçon personal e retenuð, por noc un hom mesveir ant man leyað an autr tay, ben form visaç commettr.
+Poll'oç stove just se pondr a cost y platabac com vas de gran hautour particuler, ma se poðe noc vayar apart nell'eç cogtaçon personal e retenuð, por noc un hom mesveir ant man leyað an autr tay, ben form visaç commettr.
 That was mostly a matter of standing by the sideboard like a particularly large vase, but you couldn't drift off into your own private thoughts, lest you miss someone signaling for more tea, or commit a facial expression.
 
 Seveurn l'hour d'accarenç, des y desjeun ne haut er emmenað e fin all'apprestment dy repastin.
 Next came the calling hours, from just after the upstairs breakfast was cleared to a bit before tea-time.
 
-Dalvan cos usual parmis all'eç armað de l'oc stent passar asseyent ne hal d'agent e respir prendent un pog, sauf cas y bon Domn au fait reconnuð a accarent ig la'r Recevent, oc avenent noc moutessem a un veg par monð.
+Dalvan cos usual parmis all'eç armað de l'oc stent passar asseyent ne hal d'agent e respir prendent un pog, sauf cas y bon Domn au fait reconnuð a accarent ig la'r Recevent, oc avenent noc moutessem a un veg par meis.
 At Dalvane, those times of day were usually when you got to sit in the servants' hall and catch your breath a bit, unless her ladyship had put out word that she was In Reception to callers, which didn't happen above once a month or so.
 
 Melle a Gaunt sta enter destegnt, ant collanç incoïbr de tarsc annonç e de convoc a prendr.
@@ -2958,7 +2958,7 @@ She sighed. “He doesn't like the way things are changing, and that's a fact. H
 Fair ig voos e Willaum dað sarf a tabr—le strayau par lo prefair de vos, stant y contingent, ma le desirau y mont com lo sta pre y var. Val vos ig comprenað.”
 Having you and William waiting at table—he was wrong to expect it of you, in the circumstances, but he wanted it to be as it was before the war. Surely you can understand that.”
 
-Fred luy sgardau. Veg derran oyon l'au attis a Godman explanar, Fred au se tait por y grant bempart d'ig seyon desirað digr. Ac le vole noc fair cossy.
+Fred luy sgardau. Veg derran oyon l'au attis a Godman explanar, Fred au se tait por y gran bempart d'ig seyon desirað digr. Ac le vole noc fair cossy.
 Fred looked at her. The last time she'd tried to make excuses for Goodman, he'd bitten back most of what he wanted to say. He wasn't going to do that now.
 
 “Sey yað un hom soul nell'oc majon,” dis le plat, “stant soffrið par y var men a Godman, jo poð noc savir cu sera l'oc. Certan noc mey. Ben Hasting.”
@@ -2970,7 +2970,7 @@ Fred looked at her. The last time she'd tried to make excuses for Goodman, he'd 
 “Jo n'ay l'hour por sy figuraçon realisar n'y mont stoppant sur far,” continu Fred. “Ða meðes jo lo desira—e j'ig clam cos honest faus.”
 “I don't have time to indulge his fantasies about stopping the world in its tracks,” Fred went on. “Even if I wanted to—which, to be frank, I don't.
 
-Desirað vos savir cal er jo faint, y moment la Godman fey sy picraug inutr poll'oç fest crevoscr ?“ L'attis alcun respos.
+Vos desirað savir cal er jo faint, y moment yon Godman fey sy picraug inutr poll'oç fest crevoscr ou ?“ L'attis alcun respos.
 Do you want to know what I was doing, when Goodman was having a temper tantrum about the dinner party?” He didn't wait for an answer.
 
 "J'attene a camin trovar por ascurar ig Hasting yem aubon lon stant denuð sull'occisour meðes.”
@@ -2984,9 +2984,9 @@ a catr man /a ˈka.tʀ̩ ˈman/ [ɐˌkatˈman] together, jointly, in collaborati
 
 < literally “at four hands”, referring to the joint work of two people. First attested 17C in the writing of philosopher Lambort Darrian at the New School in Vithor, in his treatises on the nature of altruism, sharing and good works. Borrowed as Normand a quat mains, Danish firheandervis (among others).
 
-    Par dezein (fin a 1411), Natagl e sy marið Joseph regnaurn a catr man.
+    Par dezein (fin a 1411), Natagl e sell'yoc Joseph regnaurn a catr man.
 
-    /ˌpaʀ deˈzin | ˈfi.na kaˈtɔʀts tsɛnt ˈɔnts | naˈtɛjl e si maˈʀiθ ʒoˈzɛf ʀiˈno.ʀn̩ a ˈka.tʀ̩ ˈman/
+    /ˌpaʀ deˈzin | ˈfi.na kaˈtɔʀts tsɛnt ˈɔnts | naˈtɛjl e sɛˈljɔk ʒoˈzɛf ʀiˈno.ʀn̩ a ˈka.tʀ̩ ˈman/
 
     For a decade (until 1411), Natalia ruled alongside her husband Joseph.
 
@@ -3000,11 +3000,11 @@ that is, a discrete part of a governmental administration, or more recently of a
 
 < 11C, from Old Borlish menester, from Old French menistere, borrowed from Latin ministerium “ministry, employment” (and by 13C remodelled on the Latin). Extended from the original sense of “office run by somebody appointed directly by the monarch” to general governmental administration in 18C.
 
-    Sa tu cascif tell'yam acceptau noc empley ag Minister por Famigl ?
+    Tu sa cascif tell'yam acceptau noc empley ag Minister por Famigl ou ?
 
     Do you know why your uncle didn't accept a job at the Ministry for Family?
 
-    / ˈsa ti kaˈxɪf ˌte.liˈjam ˌak.tsɛpˈto nɔk ɛmˈpli ɛj ˌmi.niˈstɛʀ pɔʀ faˈmajl/
+    / ti ˈsa kaˈxɪf ˌte.liˈjam ˌak.tsɛpˈto nɔk ɛmˈpli ɛj ˌmi.niˈstɛʀ pɔʀ faˈmajl u/
 
 —-
 
@@ -3096,7 +3096,7 @@ First, he has to withdraw as much money as possible.
 Le possey y cla a Hector, e tandic y borser le men dessou vars y cambr tesoir de Hector, le parform pesar a haut vois commet a fin, parolant ag segr noc envoluð –
 He has Hector's key, and when the teller takes him down to Hector's vault, he pretends to think aloud the whole way, talking at the uninterested man –
 
-sy grant ojanç por Hector explanant, proclamant ig l'arra un picq retorsion idiosyncras ne toll'aur a Hector parsount.
+sy gran ojanç por Hector explanant, proclamant ig l'arra un picq retorsion idiosyncras ne toll'aur a Hector parsount.
 explaining how much he hates Hector, and how pointlessly spending all Hector's money will be his own personal little revenge.
 
 pog signfiant oc Hector volois noc reclamar ða Paul er vray conjuraçonnant novant orlosc a caðen n'adamantin accatar coll'aur ; y remarcabr es y sgart luy lançað dy borser cant le part, untal pietað a biasc.
@@ -3316,7 +3316,7 @@ Well – the ferry is technically still at port, but the queues for stamps and s
 Lon dout, y vascel arra se deshormejað pre Sr Treman porra sy carc e masctig coglir.
 No doubt they'll have unmoored before Mr Tremane can collect her luggage and ticket.
 
-“Crerreð vos nos meritau un hostel sur mar, Treman ?” Macaria a s'aðelið n'Anglesc, toð cas, ða meðes y gendr local reman cos sporadic incomprensibr.
+“Vos crerreð nos meritau un hostel sur mar ou, Treman ?” Macaria a s'aðelið n'Anglesc, toð cas, ða meðes y gendr local reman cos sporadic incomprensibr.
 “Do you suppose we merit a sea-front hotel, Tremane?” Macaria's English is improving, at least, although the local variety is still occasionally incomprehensible.
 
 Contrig, sy capabiltað ne Cambresc no's provað in tesquo, eð oy porra la l'oç humiglaçon particuler repoussar ag crevoscr.
@@ -3417,10 +3417,10 @@ What he was doing now was no better than what Mr. Bocuz had threatened to expose
 Y quanga vel certan le desmettr ða l'aye catoum pront d'ig seyon appos tojorn, Matheu partenent – ma l'oc sey fort raçon aðief por ig le l'occy.
 The quanga would surely sack him if he had proof in hand of what he'd always suspected about Mathew – but for this, he might very well murder him.
 
-Toð ig fis a cost, luy fale tan s'entrovar : er Gou Makei ne realtað y patrician attendent ?
+Toð ig fis a cost, luy fale tan s'entrovar : Gou Makei er ne realtað y patrician attendent ou ?
 Besides that, there was the question of whether Lady Mackay was, in fact, expecting the gentleman.
 
-Ða la'r oc, volois la noc luy digr la yon se situa sy cambr ?
+Ða la'r oc, la nolois luy digr yon se situa sy cambr ou ?
 If she were, wouldn't she have told him where her bedroom was?
 
 Gou Makei se creye starc – e Matheu stima y domn pos un bon defis leyar por loit contr un joun domn de bel figleç calscon, ða ðe surcourn con rasc e cavel remorcað – ma pos la l'un leyar por loit contr un segr adult ?
@@ -3523,7 +3523,7 @@ that is, someone who is on holiday
 Dy tarn y camin torque, passant doutr y forsc e l'ec apothecary, doutr ec nou de majon e de farm. Cos final, Tomaş trovau Andŗey asseyent sur picq tombr ag tarm dy bourg, y ciel sgardant haut. Y deskeðant sta l'ig l'aloud d'Andŗey se situa a sy cost a plaç d'a sy man.
 The path from the tavern snaked past the forge and the herbalists, past clusters of houses and farmland. Finally, Tomaş found Andŗey sitting on a small hill at the edge of town, looking up at the sky. The troubling thing was that Andŗey's lute was by his side instead of in his hands.
 
-Pre poðe Tomaş parolar, Andŗey tornau luy spiar, e la sta uncos pogntous e rendent tait ne sull'ogl. Sou y fosc meðes, Tomaş n'aye alcun defy ne l'acier ag massoir d'Andŗey ben l'ort de sy menton veint.
+Pre poðe Tomaş parolar, Andŗey tornau luy spiar, e sceye uncos pogntous e rendent tait ne sull'ogl. Sou y fosc meðes, Tomaş n'aye alcun defy ne l'acier ag massoir d'Andŗey ben l'ort de sy menton veint.
 Before Tomaş could speak, Andŗey turned to look at him, and there was something sharp and silencing in his eyes. Even in the darkness, Tomaş had no trouble seeing the steely set to Andŗey's jaw, the lift of his chin. 
 
 “Jo crey deïr te digr ig jo's t'amoraçað,” dis Andŗey, e con tan Tomaş sta condoit a l'eç pousson de sy cour rendr stabr, ðe luy scapaurn comoscon slançant. “Me compt noc ða scey un part de tey, oc y bempart usant meðes, ancour Alexia amant ; saivað ig j'ay my gant jait dessou. Ða jamay te dis jo noc ig mell'auror e mell'occas son y tien, jo sceus noc me pardonnar.”
@@ -3555,11 +3555,11 @@ in formal writing to shun, to not acknowledge
 
 < 12C in Old Borlish desmetre “to send away, to reject”, modelled after Latin dīmittō “I dismiss”, from dis- “apart, away” and mittō “I send, I release”. Senses of shunning from 14C in religious contexts and 16C more generally. Modern meaning from 19C, replacing laiscar “to leave, to let go”.
 
-    Horreð vos ðe veln vos desmettr ða vos lou refusað ?
+    Vos horreð ðe veln vos desmettr ða vos lou refusað ou ?
 
     Are you scared they'll fire you if you refuse?
 
-    /hoˈʀɛθ vɔz ðe ˈvɛ.ln̩ ˌvɔz dɛsˈmɛ.tʀ̩  ða ˈvɔz lu ˌʀe.fiˈzaθ/
+    /vɔz hoˈʀɛθ ðe ˈvɛ.ln̩ ˌvɔz dɛsˈmɛ.tʀ̩  ða ˈvɔz lu ˌʀe.fiˈzaθ u/
 
 ##
 
@@ -3698,7 +3698,7 @@ In the diagrams of his assistant, the Lithowan Marion Hartman (more commonly kno
 Cossy y nouç casel es y preu edifiç soucasel stant descovart.
 This makes the kernel the first subcase construct [organelle] to be discovered.
 
-La no's largeç a collocq sur y nouç casel jusc y paç lonc ag fin dy siecr ogtoç, parlocað dy Decadenç Belgradian eð y Deshormejanç Mendevan.
+No scey largeç a collocq sur y nouç casel jusc y paç lonc ag fin dy siecr ogtoç, parlocað dy Decadenç Belgradian eð y Deshormejanç Mendevan.
 There is little discussion of the kernel until the long peace at the end of the eighteenth century, amidst the Decadence of Belgrade and the Mendevan Unmooring.
 
 Par surcresc, inconnuð es l'hom preu apponent ig ny nouç assey y lengaç vital a Desselut, ma l'idea au y maglur scholastic parvas cos enter (dy Vetomund toð cas) pre annað 1813.
@@ -3787,11 +3787,11 @@ largeç /laʀˈgɛts/ a large quantity, much, plenty
 
 < 13C, a late Old Borlish derivation of adjective larc, larg “broad, large, (dialect) many” with nominal ending -eç. The adjective from Latin largus “abundant, plentiful”; the ending from Latin suffix -itia, denoting condition or property.
 
-    L'oc quil a largeç de roum la porreu nos dou dormir afont.
+    L'oc quil a largeç de roum yon porreu nos dou dormir afont.
 
     There is plenty of room in this bed for us both to sleep in it.
 
-    /lɔk ˈkwɪl a laʀˈgɛts de ˈʀum la poˈʀaw nɔz ˈdu dɔʀˈmɪʀ aˈfɔnt/
+    /lɔk ˈkwɪl a laʀˈgɛts de ˈʀum jɔn poˈʀaw nɔz ˈdu dɔʀˈmɪʀ aˈfɔnt/
 
 ##
 
@@ -3826,7 +3826,7 @@ and par surcresc in addition, moreover, furthermore (from 16C, probably influenc
 
 < 11C in Old Borlish sovrcrescre et al. “to overflow, to outgrow”, from sovr-/sur- “over” < Latin super- and crescre “to grow” < Latin crēscō “I increase, I grow”. Mostly displaced in the literal senses of overflowing by the end of the seventeenth century, with sovrar “to surpass, to overtake” < Latin superō “I surmount, I rise over” moving into this semantic space.
 
-    Par surcresc, je Sambað porreu nos toð y surcrescent pascr.
+    Par surcresc, je Saðorn porreu nos toð y surcrescent pascr.
 
     Moreover, on Saturday we can eat all the leftovers.
 
@@ -3855,7 +3855,7 @@ parvar /paʀˈvaʀ/ [pɐːˈvɐː] to percolate, to spread throughout, to infuse
 “Or vazdara jo pieð ne Tartary.
 "Oh, kindly fuck off to Tartary.
 
-Bravessem ne Scin, ne Cathay—yonoscon ec monð slognað, sou ciel la alcun hom porra vossy parollaç zucarrað oïr,
+Bravessem ne Scin, ne Cathay—yonoscon ec meis slognað, sou ciel yon alcun hom porra vossy parollaç çucarrað oïr,
 Even better, to China or Cathay—somewhere months away, a land where none can understand your fucking candied words,
 
 vossell'ec suggestion jonnovar me torquent e me tirant e m'ammenant vars me fornir coll'annihilaçon a my mesur!
@@ -3867,10 +3867,10 @@ You have forged the world around me into a mapbook, all inscribed with false sig
 por vel jo vossell'ec camin cadarað sevir e vossell'ec conjuraçon accommettr!
 that I might follow your distilled pathways and undertake your designs!
 
-Un semman may soul dell'oc foltað e jo volois my sour meðes, my neuç occir ; erað vos desirant ig jo me suicy toð cas final ?
+Un semman may soul dell'oc foltað e jo volois my sour meðes, my neuç occir ; vos erað desirant ig jo me suicy toð cas final ou ?
 One week more of this madness and I should have killed my own sister, my niece; was I meant to take my own life in the end?
 
-Ben creyað vos m'aïr anim corros tan aðief ig jo pos me resouvr all'ersteigon de vossy mal?
+Ben vos creyað m'aïr anim corros tan aðief ig jo pos me resouvr all'ersteigon de vossy mal ou?
 Or did you believe you had so thoroughly corroded my soul that I could endure the ersteigung [apex, crest, sforzando] of your evil?”
 
 ##
@@ -4002,7 +4002,7 @@ that is, a deceptively easy or appealing decision or series of decisions, which 
 
     taken from The Latin Republics: Jewels under Tyrian Standards by Jacob Trelaune, published 1902 by the Yievle Brethin Primers and translated into Borlish when it was republished in the 1940s.
 
-Malgrað, piratary spas graç all'Abanc Novomondan ne 1471 eð all'Ascendanç Vascon coherent. A Marsegl, la stan gazou frequent aðief por ig plusour ageurn com ða y citað fos occupað ; donc y risc fuyeurn heilant vars scurtað certanessem.
+Malgrað, piratary spas graç all'Abanc Novomondan ne 1471 eð all'Ascendanç Vascon coherent. A Marsegl, sceyen gazou frequent aðief por ig plusour ageurn com ða y citað fos occupað ; donc y risc fuyeurn heilant vars scurtað certanessem.
 However, piracy thrived with the Novomundane landfall in 1471 and the accompanying Ascendancy of Vascony. In Marsella, the raiding became so frequent that many behaved as though the city were occupied, the wealthy fleeing to safer pastures inland.
 
 L'eç rekest por aïðanç stant fait a Rudolf VIII remaneurn plurem lon respos. Por cartað, le'r parcanç divertið pall'oç conflict Bavarian continu, ma cos usual nos dirreu y joun rey er just curant for a luy (ben a cost de luy, a sell'amour nombrous) eð a festeul spendent sur lac.
@@ -4023,7 +4023,7 @@ abanc /aˈbank/ [ɐˈbaŋk] landing, landfall, arrival
 
     Our ferry will make landfall in two more hours.
 
-    /ˈnɔstʀ‿i fɛʀˈxɪp koˈʀa aˈbank pɔx ˈdu uʀ ˈme/
+    /nɔˈsi fɛʀˈxɪp koˈʀa aˈbank pɔx ˈdu uʀ ˈme/
 
 ##
 
@@ -4135,7 +4135,7 @@ parsan /paʀˈsan/ [pɐːˈsan] recovery, healing
 
 < from 12C Old Borlish parsan “cure, act of healing”, deverbal noun from parsanar “to cure, to heal (someone)”—this later shifts to intransitive “to get better, to recover” and probably pulls the noun along with it. This verb is a direct descendant of Latin persānō “I heal (someone) thoroughly or completely”, intensive form of sānō “I heal, I cure”; see also sānus > san “healthy”.
 
-    Por y lign de Natagl e Joseph, oy no fo la spien a parsan.
+    Por y lign de Natagl e Joseph, oy no sceye spien a parsan.
 
     For Natalia and Joseph's line, there was now no hope of recovery.
 
@@ -4328,7 +4328,7 @@ Nonetheless, Zoë Pentross found she couldn't take a seat without inserting hers
 A loy la tene pos, appenent sur y pladisc, cla portant ne man scert e vin Empordan (bon cos ajoutant) ne man distr.
 Instead she remained standing at the bar, keys in her left hand and a gratifyingly-good Empordan wine in her right.
 
-“Soð vos ac por l'avent dy novel Rey a Nadacou veir ?” Un segr haut e slanc colluïsc Zoe sur y pladisc, remplisc peðent all'hontarn con saluð.
+“Vos soð ac por l'avent dy novel Rey a Nadacou veir ou ?” Un segr haut e slanc colluïsc Zoe sur y pladisc, remplisc peðent all'hontarn con saluð.
 “Are you here to see the new King arrive in Nadacow?” A tall, slender man joined Zoe at the bar, signalling the tender for a refill.
 
 ##
@@ -4441,7 +4441,7 @@ that is, to make (someone) thankful or pleased
 
 < first attested 13C but presumably extant in early Old Borlish, from Vulgar Latin adiuvitō, derived from iuvō “I help, I save”. Probably at some point a semi-learned form due to the lack of lenition.
 
-    Rey Aðelouf soloy y var contr y Cantesc por sy sou-nobr ajoutar.
+    Rey Aðelouf soloy y var contr y Cantuesc por sy sou-nobr ajoutar.
 
     King Athelwolf declared war on the Kentish to gratify the noble families.
 
@@ -4459,11 +4459,11 @@ also Dorogner from Devon, from Cornwall
 
 < 12C in Old Borlish as Doroȝne “Devon”, from earlier Donnoȝna, itself from Latin Dumnonia “land of the Dumnonii”, referring to the British group resident there in Roman times. The Latin comes from the Classical British root duβn “deep”, related to Cambrick dwvn “deep”. See also French Dourogne, Leon Domnòix with the same sense.
 
-    Y preu havan y nogt passað la ne tar Brittesc es Iscom, a Dorogn.
+    Y preu havan y nogt passað ig ne tar Brittesc es Iscom, a Dorogn.
 
     The first British harbour we'll spend the night at is Iscom in Devon.
 
-    /i ˈpʀaw haˈvan i ˈnɔjt paˈsaθ la ne ˈtaʀ bʀiˈtɛx ɛz iˈxɔm a doˈʀɔjn/
+    /i ˈpʀaw haˈvan i ˈnɔjt paˈsaθ aj ne ˈtaʀ bʀiˈtɛx ɛz iˈxɔm a doˈʀɔjn/
 
 ##
 
@@ -4529,7 +4529,7 @@ and the developing steeple-mesh allowing people everywhere to communicate far mo
 Toð cas final, romanç parachthon partenent, y dezein milloy dy siecr novoç sta untal nazir.
 In any case, when it comes to parachthon romance, the middle of the nineteenth century was somewhat of a nadir.
 
-Posc meðes au Europ parsan fait e fo l'abondanç general dell'eç annað Atelier soluð grant, y form fo destarrið pall'ort de stoir masquira.
+Posc meðes au Europ parsan fait e fo l'abondanç general dell'eç annað Atelier soluð gran, y form fo destarrið pall'ort de stoir masquira.
 Even once Europe had recovered and the general prosperity of the Workshop decades had truly got going, the genre was displaced by the rise of masquira fiction.
 
 ##
@@ -4568,11 +4568,11 @@ y plurem /i ˈpli.ʀɛm/ [ɪ ˈpli.ʀɪm] for the most part, particularly, espec
 
 < 14C in Middle Borlish i plurm “mostly” (various spellings), literally “the greatest amount”. The determiner from Old Borlish ðe “the”, from Latin ille “that”, probably via a vulgar form īle. The noun is a direct descendant of Latin adjective plūrimus “the most, very many”, suppletive superlative form of multus “many” (modern Boral mout “often”).
 
-    J'am noc y plurem raðar a Ausçagm ; la son tombr demay.
+    J'am noc y plurem raðar a Ausçagm ; scein tombr demay.
 
     I don't for the most part like cycling in Ausçagm; it's too hilly.
 
-    /ˈʒam nɔk i ˈpliʀɛm ʀaˈðaʀ a ozˈbɛjn | la sɔn ˈtɔm.bʀ̩ deˈme/
+    /ˈʒam nɔk i ˈpliʀɛm ʀaˈðaʀ a ozˈbɛjn | xin ˈtɔm.bʀ̩ deˈme/
 
 ##
 
@@ -4645,11 +4645,11 @@ prosequent /ˌpʀo.zeˈkwɛnt/ descendant, progeny, something proceeding from a 
 
 < 15C in various European languages, from Scholastic Latin prōsequēns “following, escorting, accompanying”, from prō- “forward, in front” + sequor “I follow, I pursue”. Use extended to harmony in music by 18C, and soon after to supporters of a cause or person.
 
-    Sell'abiltað ne clavir es grant aðief por prosequent fair, e bogr tan may.
+    Sell'abiltað ne clavir es gran aðief por prosequent fair, e bogr tan may.
 
     His keyboard-playing ability is good enough to accompany, and no better.
 
-    /seˌla.bɪlˈtaθ ne klaˈvɪʀ ɛz ˈgʀant aˈðjɛf pɔʀ ˌpʀo.zeˈkwɛnt fɛʀ | e ˈlɔn tan ˈme/
+    /seˌla.bɪlˈtaθ ne klaˈvɪʀ ɛz ˈgʀan aˈðjɛf pɔʀ ˌpʀo.zeˈkwɛnt fɛʀ | e ˈlɔn tan ˈme/
 
 ##
 
@@ -4691,7 +4691,7 @@ dois /dɔjz/ touchpad, touchscreen, smartphone; in-universe English tach or slat
 
 < late 20C, clipping of ardois “slate, slab”, also “screen, display”, referring to touchscreens originally in the brandname TachArdois (evoking Greek τᾰχῠ́ς • takhús “swift, quick”) and the generic term ardois tactil “tactile slate”. The noun ardois is from Old Borlish ardoise, ardosc, ardesc “slate”, borrowed at various points from Old French ardoise < Late Latin ardesia, probably of Gaulish origin.
 
-    J'oyeu l'oç connart fatuous rompoy trey dois n'un monð.
+    J'oyeu l'oç connart fatuous rompoy trey dois n'un meis.
 
     I heard that clumsy idiot broke three tachs in one month.
 
@@ -4785,11 +4785,11 @@ coul tar /kul taʀ/ [kuː tɐː] landslide, rockslide, avalanche (both literally
 
 > 15C, literally “flow of earth”, from coul “flow” (now obsoleted by newer colanç), a deverbal of colar “to flow” < Latin cōlō “I strain, filter” plus tar “earth”, directly from Latin terra “ground, soil, dirt”. The word coul is nowadays used only in this expression and, lately, one-time formations such as coul livr “book-slide”, etc.
 
-    Posc je sy nascenç la's un coul tar desig plou lort.
+    Posc je sy nascenç sceye un coul tar desig plou lort.
 
     After his birthday there was a landslide due to heavy rain.
 
-    /pɔx ʒe si naˈxɛnts laz ɪn ˈkul ˈtaʀ deˈzaj ˈplu ˈlɔrt/
+    /pɔx ʒe si naˈxɛnts xiˈje ɪn ˈkul ˈtaʀ deˈzaj ˈplu ˈlɔrt/
 
 ##
 
@@ -4816,10 +4816,10 @@ cim forgað /ˈtsɪm fɔʀˈgaθ/ [ˌtsɪɱ.fʊːˈgaθ] seasoned expert, person
 De Roger e Carolin d'Avosc nascoirn ogt ivan, dont Adagle sta treyem.
 Roger and Caroline d'Avosche had eight children, and Adaillé was the third.
 
-Sy dou fraðr antir moroy com sugtour (un certan desig Scon Grant Morenç), tan com sy fraðr postir Peðr, e sy jounessem sour Anna.
+Sy dou fraðr antir moroy com sugtour (un certan desig Scon Gran Morenç), tan com sy fraðr postir Peðr, e sy jounessem sour Anna.
 Her two older brothers died in infancy (at least one in the Second Great Dying), as well as her younger brother Peter, and her youngest sister Anne.
 
-Cossy sta la durant y grant plurem ag jouneç l'heriter appos dy ducað.
+Cossy sta la durant y gran plurem ag jouneç l'heriter appos dy ducað.
 Thus she was for the great majority of her childhood the heir presumptive of the duchy.
 
 L'ec prefaction, toglað afont coll'ec condoçment de preu sy noðriç Elisa Arnoutszen (cosvour dy sanat parnommað)
@@ -4906,7 +4906,7 @@ cosvour /koˈsvuʀ/ [kʊzˈvʊː] cousin, relative, in general similar thing
 
     from the 1914 short lovetale Chargez-moy Garir (Command that I be Healed), written by longtime author and Millstone veteran (serving in the Second Medic Force of Valois) Honorine Maignard. She was the daughter of Grant-Jeu Lombard diplomat Audace Saviano, who was instrumental in the establishment of the Italian Concert in 1891.
 
-Lo no's dur a continuar soll'apres dy mort de sy marið.
+Lo no's dur a continuar soll'apres dy mort de sell'yoc.
 It isn't difficult to go on in the wake of her husband's death.
 
 Parveg sent Claire l'oç sey ne bon mont.
@@ -4921,7 +4921,7 @@ It should have burned her down to the ground.
 Ma a loy—a loy lo la refay.
 But instead—instead it remakes her.
 
-Y celebr Claire Robiquet pren martel por aïðar con y recostroinç, Auscapel stant cicatricið ja ancour pall'abat dy Grant Centuir, acr a farm laiscað crous, blazað ;
+Y celebr Claire Robiquet pren martel por aïðar con y recostroinç, Auscapel stant cicatricið ja ancour pall'abat dy Gran Centuir, acr a farm laiscað crous, blazað ;
 The illustrious Claire Robiquet steps up to help with the reconstruction,  scarred all over again by the Grand Army's fight, acres of farmland left a burned-out husk;
 
 e Claire se pon avant un grauf e resaif y signfianç d'un objectif aïr.
@@ -5122,11 +5122,11 @@ commarç /koˈmarts/ [kʊˈmɐːs] trade, commerce, exchange
 
 < first attested 10C in Old Borlish març “wares”, seen used as the equivalent of Old English ƿara “wares”. This comes from Latin merx “merchandise, commodity”. Abstract noun commarç < commercium may have had influence on the specific sound changes. Adjective marcer in use from 14C, with ending -er < Latin -ārius, which forms adjectives from nouns and verbs.
 
-    La sera març foyer ag marcað je Lun ne Haukirç.
+    Scerra març foyer ag marcað je Lun ne Haukirç.
 
     There will be small wares at the Monday market in Haukirch.
 
-    /la seˈra ˈmarts fɔˈjɛr ɛj marˈkaθ ʒe ˈlɪn ne hoˈkɪrts/
+    /xɛˈra ˈmarts fɔˈjɛr ɛj marˈkaθ ʒe ˈlɪn ne hoˈkɪrts/
 
 ##
 
@@ -5229,11 +5229,11 @@ variant in -s of -r conjugation (past participle spas)
 
 < 10C in Hostilian's Histories in reference to increase of territory. Straightforward derivation from Latin expandō “I spread out, expand, explain”, from ex- “out” and pandō “I spread, unfold”. Remote past forms in -oy by analogy with similar verbs.
 
-    Saveð vos cascif aug span ne gelant ?
+    Vos saveð cascif aug span ne gelant ou ?
 
     Do you know why water expands when it freezes?
 
-    /saˈvɛθ vɔz kaˈxɪf oj ˈspan ne ʒeˈlant/
+    /vɔz saˈvɛθ kaˈxɪf oj ˈspan ne ʒeˈlant u/
 
 ##
 
@@ -5244,7 +5244,7 @@ variant in -s of -r conjugation (past participle spas)
 “Lucas Marcuszen ?” dis Sr Barracat, posc l'ouçon de novel associað a Benjamin oïr.
 “Lucas Marcuszen?” Mr. Barracat said, when he heard Benjamin's choice for his new partner.
 
-“Bon trianç. Ma la's uncos vos valent savir pre decidr final.”
+“Bon trianç. Ma scey uncos vos valent savir pre decidr final.”
 “Good choice. But there is something you should know before making a final decision.”
 
 “Jo connosc deja le's Dannesc, bossir,” dis Benjamin. Certan des autr agent Vascon scanen reclam cas y naçon a Lucas,
@@ -5339,7 +5339,7 @@ manouvr /maˈnu.vr̩/ [mɐˈnu.vɐ] tactic, manœuvre, turn (of a game), act
 
     extract from the first chapter of the Borlish translation Hom ne Gahað e Diamant (Men of Jet and Diamond, or Dynnon o Vuhuð a Diamont in the original Cambrick) released in 1952 by the publishing arm of the Peujon Rous writing guild. The original masquira tale was published in 1890, but achieved little notoriety in Europe before the New Provincial film adaptation Blanc Sabaje (Jet White) in 1951.
 
-“Soð vos ac por l'avent dy novel Rey a Nadacou veir ?” Un hom haut e slanc colluïsc Zoe sur y pladisc, remplisc peðent all'hontarn con saluð.
+“Vos soð ac por l'avent dy novel Rey a Nadacou veir ou ?” Un hom haut e slanc colluïsc Zoe sur y pladisc, remplisc peðent all'hontarn con saluð.
 “Are you here to see the new King arrive in Nadacow?” A tall, slender man joins Zoe at the bar, signalling the tender for a refill.
 
 “Noc ig Sy Nobiltað veir, per se,” demorau Zoe, se sarvent dell'occajon por tornar avars e sy novel soiç sgardar fort. Cavel fosc e coutrað cort ; oc no stant usual parmy gent ant lonc caðen ancestral veunt proism, ma dy tegnt visacer val le pesar noc enter foran.
@@ -5432,7 +5432,7 @@ Still holding his glass of autune, Tristan strolled casually over to the polishe
 L'un cost rollant atras, le sorteu furtif e kieð e seveu y camin peyan corvant com picq ny verdur.
 Sliding one side open, he slipped out quietly and followed the gently winding cobblestone path into the greenery.
 
-Y nogt ac sta fresc gentil, e certan autr gent—par ec dou, grant part—ern tan flannant atorn, y bel gardin compos splorar.
+Y nogt ac sta fresc gentil, e certan autr gent—par ec dou, gran part—ern tan flannant atorn, y bel gardin compos splorar.
 It was a pleasantly cool night out, and a few other people—couples, mostly—were also strolling around exploring the beautifully landscaped gardens.
 
 Posc raut sgardant por ascurar alcun hom no fos cur particuler luy dant, le vayau vars un folker pot e, n'y cla seyon volað tostessem de Crahl des sy cromn,
@@ -5531,7 +5531,7 @@ In this way he taught Marcuccio, detailing the production of a book exactly like
 Sur y fougl dereðr, Ignazio scaus sy commant final : Et omnia hic scripta scribas illic—E tout ac scaut, scaureð vos afont.
 Upon the last page, Ignazio wrote his final instruction: Et omnia hic scripta scribas illic—And all that is written here, you shall write therein.
 
-Alor Marcuccio recevoy y livr, e studiau den. E posc monð larc retornau le a Ignazio, livr jammel ne sell'embraç.
+Alor Marcuccio recevoy y livr, e studiau den. E posc meis larc retornau le a Ignazio, livr jammel ne sell'embraç.
 And thus Marcuccio received the book, and studied from it. And after many months did he return to Ignazio, twin books in his arms.
 
 ##
@@ -5767,7 +5767,7 @@ At six he could almost always guarantee a seat on the Dusker, even if it was in 
 Certan un hour surrun vole le se habituar a sveilar tost diabr sou y ciel gris-aur a Tommarth e pre un trot freit e soltumesc vars y termin Kibbrogh.
 Surely at some point he would get used to waking up morbidly early to the grey-gold Tommarth sky and a chilly, lonely walk to the Kibbrogh stop.
 
-Challow appis ados e tirau des sy cromn sell'ardois ; la sta dey minut seyon usabr pre ðe parvenois Cathedral.
+Challow appis ados e tirau des sy cromn sell'ardois ; sceyen dey minut seyon usabr pre ðe parvenois Cathedral.
 Challow leant back and reached into his pocket for his slate; he had ten minutes to waste before they'd pull in at Cathedral.
 
 ##
@@ -5837,11 +5837,11 @@ atras /aˈtraz/ [ɐˈtʀaz] across (as an adverb), over, from one side to the ot
 
 < first seen as one word in 12C atras “across”, making it one of the last positional adverbs to enter common use—earlier a tras is attested with the same meaning. The root is from preposition tras “across”, from Latin trāns “across, beyond” (one of the few monosyllables in -s which is not the nominative of a noun, and so a rare example of final -s from Latin being retained into Boral).
 
-    Ja sta la un band de figl corrent atras.
+    Ja sceye un band de figl corrent atras.
 
     There was already a group of kids running to the other side.
 
-    /ˈʒa sta la ɪn ˈband de ˈfajl koˈrɛnt aˈtraz/
+    /ˈʒa xiˈje ɪn ˈband de ˈfajl koˈrɛnt aˈtraz/
 
 ##
 
@@ -5894,10 +5894,10 @@ folker /fɔlˈkɛr/ [fʊlˈkɛː] fern, bracken, thick brambles; countryside cov
 Renduð connuðessem pall'eç ouvr a Dufresne e Fayeda y dezein final de siecr settoç, l'oc apponment affirmau toð við aurn se formað ag moment de Creaçon.
 Popularised by the works of Dufresne and Fayeda in the last decade of the seventeenth century, this theory asserted that all life had formed at the moment of Creation.
 
-Lo parmaneu n'affirmant casc veunt prosequent crescoirn des gendr minuscr de lou (nommað zoia par Dufresne, valent noc oc broðiar con y benoç actual dy parol við unicasel descrint), lou meðes form minusclessem stant y generaçon grand-figl, et cetera.
+Lo parmaneu n'affirmant casc veunt prosequent crescoirn des gendr minuscr de lou (nommað zoia par Dufresne, valent noc oc broðiar con y benoç actual dy parol við unicasel descrint), lou meðes form minusclessem stant y generaçon granfigl, et cetera.
 It further stated that each successive generation grew from miniature versions of themselves (which Dufresne called zoia, not to be confused with our modern use of the term for one-case life), themselves containing yet-smaller forms for the grandchild generation, and so on.
 
-Figur temporane un form human piquessem afont ne casel sperm mostrant illustrn l'oc apponment l'un eð y creinç y dou l'ig un maðr no sta for hum y babe (semnað dy paðr) la aðoint.
+Figur temporane un form human piquessem afont ne casel sperm mostrant illustrn l'oc apponment l'un eð y creinç y dou l'ig un maðr no sta for hum yon y babe (semnað dy paðr) er aðoint.
 Contemporary diagrams showing a tiny human form inside a spermcase illustrate both this theory and the impression that the mother was merely the soil where the baby, planted by the father, grew.
 
 Eç attriboint, problem de predestinaçon innað coll'oc parceuçon—ma certan l'eç rendoirn l'apponment abhorrent ben heres ny domain Augsbourger—
@@ -5968,11 +5968,11 @@ zoia /zoˈja/ [zʊjˈja] microbe, microorganism; any of the one-celled forms of 
 
 < late 17C in translation of medical and biological texts, from Scholastic Latin zoia "microbe", originally a neuter plural but quickly used as a singular. The Latin formed from Greek *zoion (ζῷῐον /zo.i.on/), literally "small animal". For a period in the late 19C some attempted to restrict its use to microbes without kernel [nucleus] but this never caught on. Whether to include bdella [viruses] as zoia was more contentious, and is still inconsistent across modern languages.
 
-    Memorað vos y zoia cholera produgnt ?
+    Vos memorað y zoia cholera produgnt ou ?
 
     Do you remember which bacteria cause cholera?
 
-    /ˌme.moˈraθ vɔz i zoˈja ˌko.leˈra proˈdajnt/
+    /vɔz ˌme.moˈraθ i zoˈja ˌko.leˈra proˈdajnt u/
 
 ##
 
@@ -6077,7 +6077,7 @@ scencar /xɛnˈkar/ [çɪŋˈkɐː] to pour (out), to give or offer a drink, to 
 Cas final, posc toll'eç loit e combat, toð y calver e dolour, y majon livr de Faraje beut pog soluçon a Drico.
 In the end, after all the struggles and fighting, all the strife and pain, Faraje's library offers Driquo few answers.
 
-La no son nien ny majon oy for memoir—e tan gast de deyaç partið jaçol.
+No scein nien ny majon oy for memoir—e tan gast de deyaç partið jaçol.
 There is nothing in the library now but memories—and ghosts of duties long passed.
 
 Drico es stivað de noc savir, e stivaðessem de desirar savir.
@@ -6181,7 +6181,7 @@ A simpler example will demonstrate the principle. We have an intuitive idea of a
 Por l'oc mission costroir com cougl manifest, nos poum calscon de dou noçon ja noscon vis benoçar.
 To construct this function explicitly as a set, we may make use of either of two notions we have already seen.
 
-Primer, nos definisc ig mission son porçonment dy som W+X la afont casc porçon inclun un sodal exact des X.
+Primer, nos definisc ig mission son porçonment dy som W+X yon afont casc porçon inclun un sodal exact des X.
 First, we define functions to be partitions of the disjoint union W⊔X in which each part contains precisely one element of X.
 
 Cossy cogleu nos con un x ne X y cougl (voit, possibr!) de w ne W, suffignt ig w↦x.
@@ -6462,7 +6462,7 @@ Acujan stopped momentarily in surprise, then he pressed on.
 Monnir cogleu un scaumel dy tablaur eð ençau a lo movir lon solcið, ogl a Acujan pognant.
 Munir picked up a pen from his desk and started idly fidgeting with it, drawing Acujan's eye.
 
-“Es l'idea te venuð, ig j'ay cos sengr y sunt exact d'amigtað colleger ratiocinað, oc recas por tu ouvr y laboriosessem, eð ig cossy jo so stant tell'aðombracer cruel ?”
+“L'idea es te venuð, ig j'ay cos sengr y sunt exact d'amigtað colleger ratiocinað, oc recas por tu ouvr y laboriosessem, eð ig cossy jo so stant tell'aðombracer cruel ou ?”
 "Has it occurred to you that I've simply determined the precise level of camaraderie required for you to work most effectively, and have in this way been callously manipulating you?”
 
 “Lo fo, ne vertað,” sboccau Acujan. “Jo decideu l'oç m'attrag cos largecer.”
@@ -6544,13 +6544,13 @@ coglt /ˈkɔjlt/ [ˈkɔ.jlt] (literally) collected, composed, assorted; (of a pe
 
     in Borlish and English translation from L'Inclusion Deviante di Conti Polari (The Deviance Incorporation of Folk Tales), 1970 sociological work by Dr Tanasio Capretti, theologian and humanist at the University of Florence, which was published to mark the 120th anniversary of the Laic Declarations of Belgrade.
 
-Just comoscon y Dannesc attriboyeu tonneðr ag raug a Thor, cossy meðes poum nos figurar yonoscon venoirn y cont d'un grant centuir ben host cauç de gast, covallant e criant tras y stereom.
+Just comoscon y Dannesc attriboyeu tonneðr ag raug a Thor, cossy meðes poum nos figurar yonoscon venoirn y cont d'un gran centuir ben host cauç de gast, covallant e criant tras y stereom.
 Just as the Danes attributed thunder to the wrath of Thor, so too we can imagine whence came the tales of a great army or hunting party of ghosts, riding and shouting across the night sky.
 
 Y vent hurlant, val admettr, appariscn noc tan autr all'eç hurl de can cauçour.
 The howling winds, after all, sound not so different from the howls of hunting dogs.
 
-Entr hammel istrað a norð de Humbr e toun covart de ney Alpin, paregl son y suajon maternal dað a casc ivan candon oin ðe y Gran Cauç Ragnt (ben y Herlathing, ben y Wütendes Heer) passant dessur : remanir afont, ogl tornar, attendr outem de creir ðe no sin la.
+Entr hammel istrað a norð de Humbr e toun covart de ney Alpin, paregl son y suajon maternal dað a casc ivan candon oin ðe y Gran Cauç Ragnt (ben y Herlathing, ben y Wütendes Heer) passant dessur : remanir afont, ogl tornar, attendr outem de creir ðe no sin ig.
 From isolated hamlets north of the Humber to snow-blanketed Alpine villages, the motherly advice given to all children when they hear the Great Wild Hunt (or the Herlathing, or the Wütendes Heer) passing overheard is the same: stay inside, look away, do your best to pretend they aren't there.
 
 Scholer majortaðer reconnoscn oy y cont pouvr d'un cauç gaster divers aun un stemn unic d'antictað, n'Europ toð cas (y racont Lanhiaçan comportant son certan desjognt).
@@ -6635,11 +6635,11 @@ mamour /maˈmur/ [mɐˈmʊː] marble, (proscribed) chalk, gypsum; off-white, sli
 
 < from Old Borlish ma(r)mre, marmor “marble”, from Latin marmor sometimes with analogy to the masculine noun ending -or (that is, from word forms marmor or marmōrem respectively). Sporadic loss of the first <r> probably first occurred in the initial-stress variant (see also Maucr “Wednesday” < Mercurī) but had spread to the final-stress variant by 1000 N, by which time the latter was predominant.
 
-    Eð vos y grant ouvr ne mamour vis, oc fait de Lorenzo ?
+    Vos eð y gran ouvr ne mamour vis, oc fait de Lorenzo ou ?
 
     Have you seen the great marble sculpture, the one Lorenzo made?
 
-    /ˈɛθ vɔz i ˈgrant ˈu.vr̩ ne maˈmur vɪz | ɔk ˈfet de ˌlo.rɛnˈtso/
+    /vɔz ˈɛθ i ˈgran ˈu.vr̩ ne maˈmur vɪz | ɔk ˈfet de ˌlo.rɛnˈtso u/
 
 ##
 
@@ -6670,7 +6670,7 @@ Words send men to war, and words can stop a war, can turn a head, can break a he
 Ny conjuraçon parfait de parol assey forç, e l'un ant capabiltað total sur parol luïsc aðombracer dy Cort a Redrouth.
 Power lies in the perfect manipulation of the words, and the one whose mastery of words is complete dominates the Court at Redrouth.
 
-L'oc maistr no's Rey Jundreth, ni alcun dell'ambasctour zucarrað, ni baron a largeç de collocq.
+L'oc maistr no's Rey Jundreth, ni alcun dell'ambasctour çucarrað, ni baron a largeç de collocq.
 The master is not King Junderth, nor any of the silver-tongued diplomats, or verbose barons.
 
 Le's y Prinç Heriter Arthur, duellist e tarnaç, degnant alcun hom saif : l'oc es sy maissem victoir jusc oy.
@@ -6704,7 +6704,7 @@ deð apar /ˈdɛθ aˈpar/ [ˈde.ðɐˌpɐː] come on!, let's go!, please!; an e
 
 < attested since the Middle Borlish period, when it was straightforwardly the imperative of dar apar “to hand over, let go, release; to acquiesce”, literally “to give through”. The verb dar is directly from Latin dō “I give, offer”, while apar is an adverbial derivation from the preposition par < Latin per “through, by, during”. The verb had become obsolete outside this expression by the early nineteenth century, supplanted by expanded use of verbs like laiscar “to let go, drop, loosen”.
 
-    Deð apar e tu broucara my grand-aldr accarnt!
+    Deð apar e tu broucara my grandaldr accarnt!
 
     /ˈdɛθ aˈpar tu ˌbru.kaˈra mi granˈdal.dr̩ aˈka.rn̩t/
 
@@ -6752,11 +6752,11 @@ scaumel /xoˈmɛl/ [xʊˈmɛl] pen, stylus, writing implement; pipe, duct; whist
 
 < attested since the thirteenth century in early Middle Borlish scaumel /ʃauˈmɛl/ “reed pen, quill pen”. This comes from late Old Norman chaumel “reed, rush; reed pen” (modern chalmew “clarinet, pipe” with influence from more southerly forms), which reflects Late Latin calamellus “reed (pen)”, a diminutive of calamus “reed, cane, stalk, straw”. This in turn is a borrowing from Greek κᾰ́λᾰμος (kálamos) with the same sense, and so the Boral is cognate with calamon “aerial, antenna”, which is taken directly from the Greek. The non-writing senses date from the 17C and were probably absorbed from the French cognates on the continent.
 
-    Pos jo scaumel t'emprontar ? Mell'un es repars.
+    Jo pos scaumel t'emprontar ou ? Mell'un es repars.
 
     Could I borrow one of your pens? I've lost mine.
 
-    /ˈpɔz ʒo xoˈmɛl ˌtɛm.prɔnˈtar | meˈlɪn ɛz reˈparz/
+    /ʒo ˈpɔz xoˈmɛl ˌtɛm.prɔnˈtar u | meˈlɪn ɛz reˈparz/
 
 ##
 
@@ -6764,7 +6764,7 @@ scaumel /xoˈmɛl/ [xʊˈmɛl] pen, stylus, writing implement; pipe, duct; whist
 
     from Y Gið Scos por Ausbagn (The Secret Guide to Ausbagn), sold 1967 for 1⍚ in the Calder Museum of Health's leavingstore.
 
-Por sgart laðessem, Ausbagn ag siecr doç ados fay veraçter cort dy Jarlað Sothbaran ; a 1190 saut es Jarl Steign asseye l'annað enter ag bourg coster, y vegl majon a Heitriç tramettent ag fraðr jundr.
+Por sgart laðessem, Ausbagn ag siecr doç ados fay veraçter cort dy Jarlað Sothbaran ; a 1190 saut es Jarl Steign asseye l'annað enter ag bourg coster, y vegl majon a Heitriç tramettent ag fraðr postir.
 For context, the Ausbagn of the late twelfth century is the de facto seat of the County of Southbar; by 1190 Count Steven is known to have resided year-round in the coastal town, bequeathing the old house in Heitriç to his younger brother.
 
 Ausbagn se situant all'un cost dy Stuer Rustig surcou ant valour eðegler immens, cos militer e marcer y dou.
@@ -7530,7 +7530,7 @@ They lingered in the cracked vault, looking for clues.
 Brackil sveil ny forest, gien pos contr mos sec, uncos dur—un ranscel—sy peitrin appoussað afont.
 Brackil wakes up in the forest, his cheek against dry moss, something hard—a branch—digging into his chest.
 
-La son fougl e racin eð arp sou y man, sy deit fassað atorn. Allors dessur la son aucel kisiscent.
+Scein fougl e racin eð arp sou y man, sy deit fassað atorn. Allors dessur scein aucel kisiscent.
 There are leaves and roots and grass under his hands, winding into his fingers. Somewhere above him, there are birds, chirping.
 
 Posc un moment por ig allongar, eut de confujon eð un gendr cullig eð affauðað a thaum, le reu a faç haut, torchent cos fatuous por y ranscel deslocar des dessou.
@@ -7600,7 +7600,7 @@ You cannot have added too much cinnamon.
 
 fragment excerpted from the reference work Folk Cusdoms and Holidays oth North: a Compendium, published in 1876 by the Safford University Primers in Markland as an entry in a collaborative project spearheaded by the Rexam Indreck [non-profit] (Ymdreh Car Vantel) for outland sharing.
 
-…origin of the beloved candied butterflies, a staple of the Borland Revillon (the Winter Feast) and there called jonnovar zucarrað, has been much debated. They have from their earliest attested iterations on the island been generously spiced, with dalassine bark and zingerroot (cinnamon and ginger) being the most popular choices.
+…origin of the beloved candied butterflies, a staple of the Borland Revillon (the Winter Feast) and there called jonnovar çucarrað, has been much debated. They have from their earliest attested iterations on the island been generously spiced, with dalassine bark and zingerroot (cinnamon and ginger) being the most popular choices.
 
 Much as Borland—and many other places—might like to claim ownership of the concept of sugar-spiced cakebread, the basic recipe (though perhaps not the specific buttefly shape seen through winter and especially on Christ's Eve) in Europe predates even the import of sugar to the continent. Inchbread arrives in the twelfth century as ongoing warfare in the Levant brought inchroot and other goods west, often sweetened with honey.
 
@@ -7650,10 +7650,10 @@ Young robins were singing, stood on the branches.
 
 excerpted from Neyanç a Sagnt Stevan (Saint Stephen's Snowfall), a short story penned in 1980 by Borlish author Fuyo Jaðom, adapted from the tales he would tell his children when they were young.
 
-Havan son haut parmy loy outem por volour. Toð gent la son hastant, commovent e se peyaçant atorn.
+Havan son haut parmy loy outem por volour. Toð gent son ig hastant, commovent e se peyaçant atorn.
 Ports are one of the best places for thieves. Everyone there is in a hurry, bustling about and smacking into each other.
 
-La son y marcant desirant for repaðrir cas lou; maðr annoyað attenent a lorrell'ivan appreuçar.
+Scein y marcant desirant for repaðrir cas lou; maðr annoyað attenent a lorrell'ivan appreuçar.
 There are the tired businessmen just wanting to get home; harried mothers trying to corral their kids.
 
 Tant de diversion e sorc a assistr coin bempart a gent de cur demay dar ag vertað ig ðe vien de denir osc de rouvaç.
@@ -7665,7 +7665,7 @@ Most people.
 Nial sta treç annað eld, y joun trencsachet outem all'oc cost dy Becovin e cos enter outr foutuð.
 Nial was thirteen years old, the best youth pickpocket this side of the Becouin and totally, completely fucked.
 
-"Hau la," dis y segr sy vain pognant par mordaç inscapabr. L'aye son broscan eð ogl ricotant tandic le sgarda l'ig Nial attene a fugr ne varmant.
+"Hau no," dis y segr sy vain pognant par mordaç inscapabr. L'aye son broscan eð ogl ricotant tandic le sgarda l'ig Nial attene a fugr ne varmant.
 “Hey now,” said the man who held his wrist in an unbreakable grip. His accent was Brosick, and his eyes were laughing as Nial tried to squirm away.
 
 ##
@@ -7744,7 +7744,7 @@ So you'd get the book you wanted, I stayed at the shop until it arrived.
 
 excerpt in translation to Borlish from 1795 seminal work Durgh'nen Shorzen Shouer (Through a Black Mirror), written originally in Saxon (and translated into Borlish in 1802 as Par un Argent Neir) by Elsebeth Sneider and kickstarting the early parachthon craze for voidtale.
 
-Adagle lou scoutau noc cascun e follau afaç, e com effeit y tel metal rescau a biasc, y dou mitað paupieðr faint ny mur eð un roum fasc revelant la doutr.
+Adagle lou scoutau noc cascun e follau afaç, e com effeit y tel metal rescau a biasc, y dou mitað paupieðr faint ny mur eð un roum fasc revelant ig doutr.
 Adelaide ignored them all and stepped forward, and in reaction the metal slab split diagonally, the two halves sliding away and revealing a dark space beyond. 
 
 Tandic Herret eð y jammel se sgardaurn confus, l'entrau tras sougl, y bojay leyant haut por ig illuminar situað doutr y port cullig.
@@ -7753,10 +7753,10 @@ As Harriet and the twins shared looks of confusion, she stepped inside, lifting 
 Soulor sta Adagle pront comprenent. "No spou," murmurau la, ne l'entarn veint.
 Then Adelaide promptly understood. "Surely not," she muttered, as she saw the interior.
 
-L'intermane tout metal ligs: gendr colloir voutað, de form trelamner, con—vagscrit parcanç—sur y mur. Ny vesteul polið lontanessem la stan—
+L'intermane tout metal ligs: gendr colloir voutað, de form trelamner, con—vagscrit parcanç—sur y mur. Ny vesteul polið lontanessem sceyen—
 It was all smooth metal: a sort of vaulted corridor, triangular in shape, with—perhaps nameplates—on the walls. Further down the polished vestibule were—
 
-"No spou," redis la partenendessem, dec la vis ig la stant—tras y grant hal, posc l'eç tablaur stragn e scaðr vogt, la sta un fenestr.
+"No spou," redis la partenendessem, dec la vis ig sceint—tras y gran hal, posc l'eç tablaur stragn e scaðr vogt, sceye un fenestr.
 "Surely not," she said again more pointedly, as she saw what was there—across the large hall, past the odd tables and glass frames, there was a window.
 
 Un fenestr titan ant un vogt fosc doutr. Sauf ig vertaðer lo no sta fosc, noc enter.
@@ -8077,7 +8077,7 @@ continued excerpt from the Report towards a Normal Teaching for Children at Mant
 
     excerpt taken from Tarrouçon Saðer dy Theorist Heredical Lombardesc e Napollesc ny Doutr-Alp (Agricultural Innovations of the Lombard and Napolitan Heredical Theorists in the Utter Alpine), written in 1865 by farm alchemist Thaubrett of Crowmarsh, affiliated with the Institute for Supply in Axbane.
 
-Ma y majortað (catr part ne cinq, accordant lonc y narrað annual recentessem des l'Edifiç meðes) a zucar consunt n'Istr Boral es recoglt cos vecintaðer.
+Ma y majortað (catr part ne cinq, accordant lonc y narrað annual recentessem des l'Edifiç meðes) a çucar consunt n'Istr Boral es recoglt cos vecintaðer.
 But the majority (four parts in five, in accordance with the latest annual reports from the Institute itself) of sugar consumed on Borland is produced in the vicinity. 
 
 Toll'ec preu bustr tesmogn de gent scarob betraver nastiscent son ag siecr seç; a veir particuler y scaunç in experientia de theorist Willemesc Tewis Camigner, y natur douç e colour 'bilrod' seyon svoccað afont.
@@ -8086,7 +8086,7 @@ The first attestations of betraver syrup being produced are all in the sixteenth
 Scey pog evidenç de recoglenç commarcer d'ig noscon nommabr 'betraver tesqual' ne Willem durant y Rix Romannesc e l'interrouçon cohernt ny sar marcer.
 There is little evidence of commercial production of what we might call 'natural betraver' in Willem during the Romantic Wars and the concomitant disruption to the trade mesh. 
 
-Qualtað piour a doit ayent cloistau alcun ort a peðenç real vars l'oc matier. Par surcresc, stemn usual a betraf cavibr prell'accensment de Pentros ne dezein 1730 contene parcanç zucar lonc for un part n'ogtant, fort picquessem a doit.
+Qualtað piour a doit ayent cloistau alcun ort a peðenç real vars l'oc matier. Par surcresc, stemn usual a betraf cavibr prell'accensment de Pentros ne dezein 1730 contene parcanç çucar lonc for un part n'ogtant, fort picquessem a doit.
 Its inferiority as compared to cane hindered the growth of any real demand for the substance. Moreover, usual varieties of beet before the Pentrose survey of the 1730s would contain perhaps one part in eighty sugar, far lower than cane.
 
 ##
@@ -8275,10 +8275,10 @@ Etymology: in the first sense attested from the fourteenth century, a genericisa
 
 Meaning "ski" it is a clipping of earlier sci praxitel "sculptor's ski", originally referring to a specific type of ski shaped so as to experience less friction in turns. Finally, the sculptor Praxiteles' work on the nude female body inspired the late eighteenth-century varsity slang term, which spread into more widespread use in the following decades and survives in the language mostly as a self-consciously old-fashioned term.
 
-Saveð vos cal praxitel gravau y Macchine di Helio?
-/saˈvɛθ vɔz kal ˌprak.siˈtɛl graˈvo i ˌma.kiˈne di heˈljo/
-[sɐˈvɛθ vɔz kal ˌpʀak.sɪˈtɛl gʀɐˈvo i ˌma.kɪˈne di hɪˈljo]
-know-2p 2p which sculptor carve-pst def Macchine di Helio
+Vos saveð cal praxitel gravau y Macchine di Helio ou?
+/vɔz saˈvɛθ kal ˌprak.siˈtɛl graˈvo i ˌma.kiˈne di heˈljo u/
+[vɔz sɐˈvɛθ kal ˌpʀak.sɪˈtɛl gʀɐˈvo i ˌma.kɪˈne di hɪˈljo u]
+2p know-2p which sculptor carve-pst def Macchine di Helio q
 Do you know which sculptor carved the Machines of Helios?
 
 ##
@@ -8589,10 +8589,10 @@ Etymology: in the senses at (1), a descendant of Late Latin quaccola "quail" wit
 
 In the senses at (2), a descendant of Late Latin quāglum < coāgulum "milk curd", reinforced by Portingale or Leon quallo from traders in the Old Borlish period (explaining the retention of initial qu- where we would expect c-).
 
-Vail l'oç quagl star y quagl pascent?
-/vel lɔts kwɛjl star i kwɛjl ˈpa.xn̩t/
-[vel lɔs ˈkwɛ.jl stɐː‿ʀi ˈkwɛ.jl ˈpa.xɐn(t)]
-worth.sbj def=s.dt quail be0inf def curds eat-ptcp.prs
+Vail l'oç quagl star y quagl pascent ou?
+/vel lɔts kwɛjl star i kwɛjl ˈpa.xn̩t u/
+[vel lɔs ˈkwɛ.jl stɐː‿ʀi ˈkwɛ.jl ˈpa.xɐnt u]
+worth.sbj def=s.dt quail be0inf def curds eat-ptcp.prs q
 Should that quail be eating the curds?
 
 ##
@@ -8892,7 +8892,7 @@ extract from the 1919 sensation trevold Flaxen Hearts, early example of the genr
 Y lampionnour fo venuð e partið tras y jogntur vars Zanca de Molinero prell'hour yon y covalcat a connoscenç de Pomona ençau a vrimnar apart e lor collocq picquesseum sceurn ortellir ig ne cognit.
 The lamplighter had been and gone round the juncture onto Zanca de Molinero by the time Pomona's cavalcade of cognoscences began to wind down and smaller conversations managed to sidle in unnoticed. 
 
-Emilla sorgoy des sy hamarr denent incommodessem pres y fenestr, recomponoy l'eç kynous y fatuosessem ne sy spallot alað (cos recent rafayattað ne form voinaçaller sou y man de car Valeria, un denzan repaðrið d'un parrinment ne Napr l'ec barstant 'disimpecciabile' may cascun carnt), e captau y remarc de sy glovir Zoe…
+Emilla sorgoy des sy hamarr denent incommodessem pres y fenestr, recomponoy l'eç kynous y fatuosessem ne sy spallot alað (cos recent rafayattað ne form voinaçaller sou y man de car Valeria, un denzan repaðrið d'un parrinment ne Napr l'ec barstant 'disimpecciabile' may cascun carnt), e captau y remarc de sy glour Zoe…
 Emilla arose from her increasingly-uncomfortable seat by the window, rearranged the fiddliest parts of her winged shoulder pieces (recently retailored in the armourcloth style by her darling Valeria, a repatriate from an expedition to Naples in search of ever-more 'disimpecciabile' fashions), and caught the eye of her sister-in-law Zoe…
 
 ##
@@ -8979,7 +8979,7 @@ excerpt from The Story of Borland (Y Stoir d'Istr Boral), a school history textb
 Sceyen a coul fix Chrestan venent ag Dioces Boral (eð aval y Preu Reyaum d'Istr Boral) dell'eç annað tardessem ny siecr cinq e vars y siecr set cos fort.
 There was a steady influx of Christians into the Diocese of Boral (and later the First Kingdom of Borland) from the latter years of the fifth century, well into the seventh.
 
-Cos tost, larc parmy lou stan Chrestan Roman ben Keltesc meðes deslocað par y migraçon Germanic, jusc ig ny regn dy Pap Mercur II a 590N au Rom un envou particuler yent cas eðeglment por y picq reyaum, deyent temporane agir costojal contr un Sothbar starchessem.
+Cos tost, larc parmy lou stan Chrestan Roman ben Keltesc meðes deslocað par y migraçon Germannesc, jusc ig ny regn dy Pap Mercur II a 590N au Rom un envou particuler yent cas eðeglment por y picq reyaum, deyent temporane agir costojal contr un Sothbar starchessem.
 Early on, many of these were Roman or even Celtic Christians displaced by the Germanic migrations, and by the time of Pope Mercury II in 590N, Rome had taken a particular strategic influence in the small kingdom, which at the time was on the defensive against a stronger Southbar.
 
 Pre toð autr, y novel Reyaum er cossirað com un fragossau Chrestan vital yon Rom poðe missioner accaçar aust e vest por aïðanç dar ny proselytisment d'Albion e l'eiðel Dannesc.
@@ -9031,9 +9031,9 @@ jolleistr /ʒoˈlistr̩/ [ʒʊˈli.stɐ]
 
 Etymology: from Middle Borlish jolveisr "Revillon", itself from Old Borlish iolveisle with the same sense. Possibly influenced in form by Old French jolif "merry, joyful" (which may have been borrowed into southwestern dialects of Middle Borlish; attestations are alleged but uncertain). The source of the Old Borlish is in Norrish jólveizla "Yule feast", a transparent compound (cf. modern Horther veizel "banquet").
 
-Nos coum tout eurað par un grand jolleistr.
-/nɔz kum tut awˈraθ par ɪn grant ʒoˈlistr̩/
-[nɔz kum tut ɐwˈʀɑθ pɐːn gʀan(t) ʒʊˈli.stɐ]
+Nos coum tout eurað par un gran jolleistr.
+/nɔz kum tut awˈraθ par ɪn gran ʒoˈlistr̩/
+[nɔz kum tut ɐwˈʀɑθ pɐːn gʀan ʒʊˈli.stɐ]
 1s get.pst-1p all drunk by indef big jaunt
 We all got drunk during a big night out.
 
@@ -9126,9 +9126,9 @@ Etymology: adverbial expression first seen in early Modern Borlish, literally me
 
 The past participle galað from verb galar "to escort, accompany, take with one" (and also "to court, woo, step out with", its original sense) is a backformation from galant "courteous, chivalrous"; this is a borrowing from the homonymous Middle French, which derives from gale "pomp, festivity, mirth", of obscure origin.
 
-Jo n'ay tag beut par monð, ja galað.
-/ʒo ne tɛj bawt par mɔnθ | ʒa gaˈlaθ/
-[ʝo ne tɛj bawt pɐː mɔnθ | ʝa gɐˈlaθ]
+Jo n'ay tag beut par meis, ja galað.
+/ʒo ne tɛj bawt par miz | ʒa gaˈlaθ/
+[ʝo ne tɛj bawt pɐː miz | ʝa gɐˈlaθ]
 1s neg=have.1s tea brink.ptcp.pst through month | yet escort-ptcp.pst
 I haven't had tea in months, come to that.
 
@@ -9168,7 +9168,7 @@ Caye tan cæros prestabr yon vole Ludric toð novel de sy figl yembr.
 It was also a great opportunity for Ludrick to catch up with his children.
 
 "J'oy tu a un religion minour soluð," dis Ludric ag veðerrem dy figl.
-“I hear you’ve started a minor religion,” Ludrick said to his middle child.
+“I hear you’ve started a minor religion,” Ludrick said to his eldest child.
 
 Gevel se dau scoul e gembondau cant sy fraðr fragns a ricottanç gesper. "Jo nole ac cair," dis la. "J'er fabr visant—"
 Gevel pulled a face and groaned as her brother burst into breathless laughter. “I didn’t mean to,” she said. “I was aiming for drama—”
@@ -9463,7 +9463,7 @@ In this chapter we shall undertake an overview of the changes in instrumentation
 Reconnosc dant all'experiç de Monçating con y barð, commettreu nos parmy scaumel ag toriot.
 In light of Monçating's facility with the instrument, let us begin in the pipe family with the torriot.
 
-Pre y siecr novoç, l'eç (vangard dy) toriot e barð scaumel cosvour a ton mogn ayen cos usual un yevot sou dou doblanç eð un dureç limitað sad par y defait de lodrigneth modern vars jonc taglar.
+Pre y siecr novoç, l'eç (vangard dy) toriot e barð scaumel cosvour a ton mogn ayen cos usual un yevot sou dou doblanç eð un dureç limitað sad par y defait de lodrignað modern vars jonc taglar.
 Before the nineteenth century, the (precursors to the) torriot and similar low-pitched pipe instruments generally had a range of less than two doublings and the lack of modern reedmaking techniques severely limited their volume. 
 
 For posc l'yenç de forað pedal—adaptað des mechanism tarront par y peria nadasvarm Madrayan deur plusour dezein—poðen sofflour a toriot sy tac mogn parnommað acavar (e cos final y nom 'picq tonneðr' valir) tan e sell'yevot alto clar voutent.
@@ -9631,7 +9631,7 @@ Queen Natalia II of Borland abdicated on Revillon of 1894 as part of the politic
 
 Foods traditionally associated with the Revillon Feast include: 
 - the tort dell'ivan /ˈtɔʀt ˌde.liˈvan/ ("child's pie", in reference to the Christ child), a savoury dish often of lamb. The practice of scoring a cross into the lid and hiding a small wooden object inside (traditionally also a cross) is a later innovation, but compare the similar galette des rois seen on the continent. This name for the dish is attested as early as the tenth century in Old Borlish torte del ifan /tɔɾ.tə dɛl iˈfan/, although the modern recipe including lamb and potato is not seen in writing until the eighteenth century.
-- jonnovar zucarrað /ˌʒɔ.noˈvaʀ ˌzi.kaˈʀɑθ/ "candied butterflies", a sugar-spiced cakebread particular to the island which ever since their earliest iterations have been generously spiced (usually with dalassine bark and zingerroot). At this time of year they are formed into butterfly shapes, popularly thought to represent the metamorphosis of a dead winter into the new life of spring.
+- jonnovar çucarrað /ˌʒɔ.noˈvaʀ ˌtsi.kaˈʀɑθ/ "candied butterflies", a sugar-spiced cakebread particular to the island which ever since their earliest iterations have been generously spiced (usually with dalassine bark and zingerroot). At this time of year they are formed into butterfly shapes, popularly thought to represent the metamorphosis of a dead winter into the new life of spring.
 
 ##
 
@@ -9756,7 +9756,7 @@ The night market's motley stalls lit by smoky lamps and the sea-shattered moon w
 Azenar se tisseu pall'aucoum, colombant scur vars y canougf a fais blau dy vancry particuler nommað par sy cosvour nell'oç tarsc pres illeibr y nuverrem.
 Azenar weaved through the crowd, making a beeline for the blue-striped awning of the particular mariskery named in his cousin's latest nigh-illegible note.
 
-Necun dy conjuraçonnour a gifar roug prefait ben eç costojan descos la se mettoirn a vijon. 
+Necun dy conjuraçonnour a gifar roug prefait ben eç costojan ig descos se mettoirn a vijon. 
 Neither the expected red-shawled accomplice nor any tipped-off guards presented themselves.
 
 Sceye vray, portan, un farrago ragostant de fler a sal eð ougl ammonent cas mendrem un repasc valibr.
@@ -9959,7 +9959,7 @@ The armourcloth fashion (of women's dress decorated in the style of military uni
 
 excerpt in translation from Milda'h Ragner's 1954 popular history Grex Byd: Covarrod y Vawr Morwn (A Girdled World: The Great Borunesk Meeting)
 
-Veraçter, may a doç scourmer ny Phœbos sou mac Kellot saven Arabesc parolar un pog toð cas; l'eiðel commarcer Brittesc e Morracan ern surponent ne Gal e Spagn pres dou siecr all'oc hour.
+Veraçter, may a doç scourmer ny Phœbos sou mac Kellot saven Arabic parolar un pog toð cas; l'eiðel commarcer Brittesc e Morracan ern surponent ne Gal e Spagn pres dou siecr all'oc hour.
 In fact, more than a dozen crewmembers of mac Kellot's Phœbos had at least some Arabic; the British and Morrack mercantile domains had overlapped in Gaul and Spain for nearly two centuries at this point. 
 
 Dou parmy ben may lo scavoirn plen suet, neðan parolaurn—y caðarn a mission circoler par al-Hamid remane ja intradoit vars Latin, e l'aïða nauganç cos imparsoubr.
@@ -10052,7 +10052,7 @@ Saint Victor of Dunkirk, d. 1245 N
 
 extract in translation from late classical historian Robiaut Scarvon's 1952 textbook The Boral Province in the century after Hadrian (Y Provinç Boral par Siecr posc Hadrian).
 
-Lonc y façon la ageurn y Roman allors tras l'empir, l'eç traitment sagntað eð eç divintað ja existant a Istr Boral tradugsern ðe ny caglou e reforgaurn ðe ny jout dy pantheon Romannesc.
+Lonc y façon yon ageurn y Roman allors tras l'empir, l'eç traitment sagntað eð eç divintað ja existant a Istr Boral tradugsern ðe ny caglou e reforgaurn ðe ny jout dy pantheon Romannesc.
 Much as the Romans did across the rest of the empire, the pre-existing sacred practices and divinities on Borland were interpreted through the lens of and recast in the mould of the Roman pantheon.
 
 L'oc poðe font aïr des comport magn naðusc doujugher—com bustr, y veðerrem veneraçon por Nahalennia lonc y rimmot souðer eð auster all'istr, luy stant un deves de commarç e dell'occeyan, denoy incorporað de raçon inconnuð con y cult por Pluton e luy deves runið vars sy femn Proserpina.
@@ -10107,9 +10107,9 @@ quariçtovar /kwaˌrɪts.toˈvar/ [kwɐˌʀɪs.tʊˈvɐː]
 
 Etymology: nineteenth-century borrowing from Italian, either via the noun quarizzitovo or directly as the verb quarizzitovare (more likely; the stress of Boral quariçtou "sabotage, disruption" suggests it is an in-language deverbal derivation). This comes from Zahid Russian quaritstvo "intentional damage" via its use in military contexts during the Second German War.
 
-Y molin produg alcun zucar des insorgent lo quariçtovaurn.
-/i moˈlɪn proˈdaj alˈkɪn ziˈkar dɛz ˌin.sɔrˈgɛnt lo kwaˌrɪts.toˈvorn̩/
-[i mʊˈlɪn pʀʊˈdaj ˌa.gɪn zɪˈkɐː dɛz ˌin.sʊːˈgɛn lo kwɐˌʀɪs.tʊˈvoːn]
+Y molin produg alcun çucar des insorgent lo quariçtovaurn.
+/i moˈlɪn proˈdaj alˈkɪn tsiˈkar dɛz ˌin.sɔrˈgɛnt lo kwaˌrɪts.toˈvorn̩/
+[i mʊˈlɪn pʀʊˈdaj ˌa.gɪn tsɪˈkɐː dɛz ˌin.sʊːˈgɛn lo kwɐˌʀɪs.tʊˈvoːn]
 def mill make no sugar since rebel 3s.n.acc sabotage-pst.3p
 The mill hasn't produced any sugar since rebels sabotaged it.
 
@@ -10146,7 +10146,7 @@ Lord Josua, inevitably, was himself a controversial figure in Damvath society fo
 stant un ivan des y staddomain Cappatian,
 having been born in the Cappatian staddomain, 
 
-stant marið con un nobr ant caðen ancestral Waranesc (recent magn demay por pudour Vetomondan suffigr),
+stant mariðað con un nobr ant caðen ancestral Waranesc (recent magn demay por pudour Vetomondan suffigr),
 having married a noblewoman of Warnine descent (far too recently for Vetomundane sensibilities), 
 
 e final stant y barony de Haubrath tramis par sy cosvour scon stemn posc finisceu un calver legal un dezein vant (parmy provost y longessem disputað a histoir Borallesc).
@@ -10656,13 +10656,13 @@ excerpt in translation from the first chapter of Clarissa Bellamy's 1920 work A 
 "Frederick Walton, thein vostr," respos Frederick, y man offriscent. Y pogn de Cavendish sta sec e freit, luy man soccoðent cos starc lon skassar.
 "Frederick Walton, at your service," Frederick replied, extending his hand. Cavendish's grip was dry and cool, his handshake firm without being crushing.
 
-"Soð vos ac por gilaçar, Sr Walton, ben n'un tom particuler tenent all'idea?"
+"Ou soð vos ac por gilaçar, Sr Walton, ben n'un tom particuler tenent all'idea?"
 "Are you here to browse, Mr Walton, or did you have a particular volume in mind?"
 
 "Nien de tal apprestment," dis Frederick. "Jo so nuvr alandað des Goring e donc un novel misol a leir recarnt auvorn."
 "Nothing so planned," Frederick said. "I am recently arrived from Goring and in dire need of some new reading material."
 
-"Lor soð vos venuð ag bon varous," dis y livrer par un sourey plait. "Vel jo te mostrar ig noscon vençað."
+"Lor soð vos venuð ag bon varous," dis y livrer par un sourey plait. "Vel jo vos mostrar ig noscon vençað."
 "Then you've come to the right place," the bookseller said with a smile. "Let me show you what we have."
 
 ##
@@ -10808,10 +10808,10 @@ vessonary /ˌvɛ.so.naˈri/ [ˌvɛ.sʊ.nɐˈʀi]
 
 Etymology: from the late eighteenth century, a derivation of vesson "outfit, costume". This descends from Old Borlish vesçon "clothing, attire", from synonymous Insular Latin vestiō which is a Borland-specific derivative of vestis "garment, article of clothing". Extension to general collections of products is seen by the mid-twentieth century.
 
-A tu uncos sou y blau trovað nell'oç vessonary?
-/a ti ɪnˈkɔz su i blo troˈvaθ neˈlɔts ˌvɛ.so.naˈri/
-[a ti ɪŋˈkɔz su i blo tʁʊˈvaθ nɪˈlɔs ˌve.sʊ.nɐˈʀi]
-have-s 2s something under def blue find-ptcp in.def=s.dt catalogue
+Tu a uncos sou y blau trovað nell'oç vessonary ou?
+/ti a ɪnˈkɔz su i blo troˈvaθ neˈlɔts ˌvɛ.so.naˈri u/
+[tja ɪŋˈkɔz su i blo tʁʊˈvaθ nɪˈlɔs ˌve.sʊ.nɐˈʀi u]
+2s have-s something under def blue find-ptcp in.def=s.dt catalogue q
 Have you found anything cool in that catalogue?
 
 ##
@@ -10872,7 +10872,7 @@ Fredun al-Casmi (fl. 1516), captain of the Cynthia on its great journey westward
 
 extract in translation from Vitoria Queiros' 1998 quaterno Thirteen Inventions which Changed the World.
 
-Interim, nell'eç region la gent lou adoptan tostessem, y [tachygraph] surcourn carið cos stoniscent.
+Interim, nell'eç region yon gent lou adoptan tostessem, y [tachygraph] surcourn carið cos stoniscent.
 However, in those places where there was early adoption, the [tachygraph] proved astonishingly popular. 
 
 L'eç region prepondran citað fort appopulað e domain urban aðoinç rapid souvant.
@@ -11309,9 +11309,9 @@ fallout /faˈlut/
 
 Etymology: from Old Borlish falloft "windfall (both literally and metaphorically)", from Borland Old English feallovet "fruit that falls from trees in the wind", a compound of feallan "to fall" and ofett "fruit".
 
-Soð vos reusant aðief por surveur all'oc fallout?
-/sɔθ vɔz rawˈzant aˈðjɛf pɔr sɪrˈvawr aˈlɔk faˈlut/
-[ˈsɔvʊz ʀɐwˈzant ɐˈðjɛf pɔː sɪːˈvawɐ‿ʀɐˈlɔ fɐˈlut]
+Vos soð reusant aðief por surveur all'oc fallout ou?
+/vɔz sɔθ rawˈzant aˈðjɛf pɔr sɪrˈvawr aˈlɔk faˈlut u/
+[vʊˈsɔθ ʀɐwˈzant ɐˈðjɛf pɔː sɪːˈvawɐ‿ʀɐˈlɔ fɐˈlut u]
 Are you canny enough to survive this quest?
 
 ##
@@ -12110,10 +12110,10 @@ nervous /nɛrˈvuz/
 
 Etymology: from Middle Borlish nervous "sinewy; vigorous", borrowed from synonymous Latin nervōsus along with noun nerf < Latin nervus "nerve, sinew; vigour". The extension in meaning from "vigorous" to "bold" and then to "confident" had taken place by the start of the nineteenth century.
 
-Son ðe nervous d'issaur ny cors?
-/sɔn ðe nɛrˈvuz diˈsor ni kɔrz/
-[sɔn ðe nɛːˈvuz dɪˈsoː ni ˈkɔːz]
-be.3p 3p confident of-great.success in-def contest
+Ðe son nervous d'issaur ny cors ou?
+/ðe sɔn nɛrˈvuz diˈsor ni kɔrz u/
+[ðe sɔn nɛːˈvuz dɪˈsoː ni ˈkɔːz u]
+3p be.3p confident of-great.success in-def contest q
 Are they sure they'll win the contest?
 
 ##
@@ -12238,7 +12238,7 @@ Raymond al Mustafa (fl. 1750), mathematician who worked with Rachel Desslut on t
 
 excerpt in translation from Daughters of the Sea: The Northwestern Isles, written in 1956 by Merch author Challow Huddresfell.
 
-Nossy vecin all'aust n'aun jamay y pinnacr mont respanent acavar dy gent Breðon cas asteller e foyer.
+Nossy vecin all'aust n'aun jamay y pinnacr mont respanent acavar dy gent Brittesc cas asteller e foyer.
 Our neighbours to the east have never matched the globe-spanning workshop and household vanguard of the British.
 
 Nentamen, ða meðes par proximtað soul, y lengaç Anglesc son cos parmanent vanagl Borallesc adaptant de jaçol com y Mitað-Asc.
@@ -12442,7 +12442,7 @@ The balcony ran around the entire first storey of the palace, and Matthias had b
 L'aer sta fresc e clar, eð y porrujon sta pres vogt d'alcun hom.
 The air was fresh and clear, and the balcony was almost deserted.
 
-Caye freit demay por y plurem dell'host cas Escriva vinn sou y ciel ovart eð admirn la y sigt, e l'eç autr hom pog sur y porrujon stan haft demay ne collocq por y corp angost ne rob fosc parcevir dimeyant lonc y mur.
+Caye freit demay por y plurem dell'host cas Escriva vinn sou y ciel ovart eð admirn ig y sigt, e l'eç autr hom pog sur y porrujon stan haft demay ne collocq por y corp angost ne rob fosc parcevir dimeyant lonc y mur.
 It was too cold for most of the Escrivas' guests to stand out in the open air and admire the view, and the few other people on the balcony were too busy chatting to notice the slight body in dark robes edging along the wall.
 
 Lonc exact l'aðendr sceye un lumner blau e febr, ignau aðief a visibr apen, appariscent ny ciel norðer just dessur dy loffocq.
@@ -13110,8 +13110,8 @@ Next spring we can start over.
 
 Etymology: from Old Borlish ðescar "to feed, fatten up", inherited directly from synonymous Insular Latin adēscō (in more productive use than in Classical Latin). This is a derivative of noun ēsca "food, fodder, bait, fuel", from which we also have modern Boral esc "bait, lure". Extension from food to fuel and then to metaphorical use is attested early, from the twelfth century.
 
-Faç la noc gavir neðan sy soir ðescar.
-/fats la nɔk gaˈvɪr neˈðan si sɔjr ðɛˈxar/
+Faç la noc gavir neðan sy sogr ðescar.
+/fats la nɔk gaˈvɪr neˈðan si ˈsɔj.r̩ ðɛˈxar/
 [fas la nɔ gɐˈvɪː nɪˈðan si ˈsɔ.jɐ ðɪˈxɐː]
 do-sbj 3s.f.acc neg rejoice lest 3s sorrow feed-inf
 Making her have fun will only make her sadder.
@@ -13148,7 +13148,7 @@ The temporary pine roofing has been rather noticeable, and Father's talks with D
 L'oc idea aye apen pagrmen encostað pre toll'aucoum ediculat ern tijon svingant, e soulor Zocala venoy aval de sell'eç acraç ne moscon por y preu veg dell'oc annað.
 This idea had barely been set to parchment before the ediculate crowd were up in arms, and Zocala came downriver from her acreages by moshone [canoe] for the first time all year.
 
-Alcun de nos ayen ja y novel marið vis, sauf Paðr cant y nuçal gournar, ma Zocala sta soul l'oc veg.
+Alcun de nos ayen ja y novel yoc vis, sauf Paðr cant y nuçal gournar, ma Zocala sta soul l'oc veg.
 None of us have yet seen the new husband, except Father for the wedding, but she was this time alone.
 
 ##
@@ -13221,9 +13221,9 @@ taus /toz/ [toz]
 
 Etymology: from Old Borlish taus "tax, price", deverbal of taussar "to impose a tax on" borrowed from Old French and reflecting Latin taxō "I handle, charge, appraise, reckon" (compare modern French taux "level, amount, quantity" with an etymological respelling).
 
-Taus gran alcot es y molin rouð faint la?
-/toz gran alˈkɔt ɛz i moˈlɪn ruθ fent la/
-[toz gʀan ɐˈgɔt ɪz i mʊˈlɪn ʀuθ fen la]
+Taus gran alcot es y molin rouð faint ig?
+/toz gran alˈkɔt ɛz i moˈlɪn ruθ fent aj/
+[toz gʀan ɐˈgɔt ɪz i mʊˈlɪn ʀuθ fent aj]
 rate big how.much be.3s 3s mill wheel make-p.prs there
 At what rate does the factory make wheels?
 
@@ -13423,7 +13423,7 @@ ubictað /ˌi.bɪkˈtaθ/ [ˌi.bɪkˈtaθ]
 
 Etymology: late medieval borrowing from non-classical Latin ubīquitās "ubiquity", nominal derivation of ubīque "everywhere". Applied in philosophical contexts throughout the Latinate Vetomund from the sixteenth century, and used in particular for Ubiquity (originally as an insult) in 1848, in the translation of lady explorer Poshack Nerwaman's dismissive critique of political developments in Mashick [*Mexico].
 
-Ubictað ablegau mell'yam deur Ommad.
+Ubicqtað ablegau mell'yam deur Ommad.
 /ˌi.bɪkˈtaθ ˌa.bleˈgo mɛˈljam ˈdawr ɔˈmad/
 [ˌi.bɪkˈtaθ ˌa.blɪˈgo mɪˈljam ˈda.wɐʀ‿ʊˈmad]
 ubiquity expel-pst 3s.gen-uncle out.of Ommad
@@ -13441,7 +13441,7 @@ He has not taken to commerce as enthusiastically as you had hoped (or at least n
 ma sy tegnt visacer fouceur cos rumorað pariscn aïr impet dað an congeries a vençon fort san coll'eç forniscour usual.
 but his allegedly-charming features seem to have contributed to a string of advantageous deals with the usual suppliers.
 
-Tu nil ða j'ay bon scoc recevir n'oyent ig l'ec ensignment boscer poscvaran son neyant a se cavir accatað teint mitað dy taus meðes innajað la (no dign y dominanç de Hambourg sur troc lonc Elf);
+Tu nil ða j'ay bon scoc recevir n'oyent ig l'ec ensignment boscer poscvaran son neyant a se cavir accatað teint mitað dy taus meðes innajað ig (no dign y dominanç de Hambourg sur troc lonc Elf);
 You shall I expect be unsurprised to hear that the Potchware woodcarvings refuse to be bought at even half the cost of importing them (never mind Hamburgh's stanglehold on the Elbe);
 
 toð cas final j'acavau un conement de Crovatia stant enfoldesc particuler ig l'ec fosn y soul ouvr d'art connuð d'un gent remot n'Angelica, oc ayent nossy despart limitað an quantað supportabr.
@@ -13526,13 +13526,13 @@ Cristòf Unquenjica (fl. 1971), author of popular history text Going to Brasil, 
 
 translated recipe from 1880 mealbook Pasti Mezziterreni (Middlesea Meals), written by world-traveller Josforo Sant'Angelo.
 
-Primer dragm ougl raccaldar n'un frigsoir lað e tatover frigsar sur foy preuç un cart hour, mout toglað (fin a y mornç se crostn eð y carn se molfin).
+Primer dragm ougl raccaldar n'un frigsoir lað e tatover frigsar sur foy preuç un cart hour, mout toglað (fin a y mornç se crostn eð y carn se molfein).
 First heat some oil in a broad pan and fry the tattover over gentle fire for a quarter-hour, often stirred (until the pieces crispen and the flesh becomes soft).
 
 Bulb de ceul eð y pevr jarras affigr eð eç cocinar longhessem naðusc.
 Add in the stalk-onion bulb and the jarraspepper and cook a little longer.
 
-Mistur souseïr, ougl ancour raccalder ny frigsoir, eð y kes frigsar dessur jusc aure.
+Mistur souseïr, ougl ancour raccaldar ny frigsoir, eð y kes frigsar dessur jusc aure.
 Subside the mix and heat more oil in the pan, on which fry the cheese until golden.
 
 Tatover e kes condensar eð envouvr cos total tandic aromar con sal e pevr sec ne calscon quantað casc quemant.
@@ -13735,7 +13735,7 @@ Maya Tavares (fl. 1950), political theorist for the de Sarumptice Diplomatic Edi
 
 excerpt in translation from Lugnt Ros Sur Ont Lugnt (Rosy Dawn on Glittering Waves), written by amateur historian Descard Ausogn in 1929.
 
-L'ec gran accommission corrogationnal descrein y liesc Romannesc, con tan l'ec dezein nolen l'oç stikettanç accarr pre un siecr may.
+L'ec gran accommission corrogaçonnal descrein y liesc Romannesc, con tan l'ec dezein nolen l'oç stikettanç accarr pre un siecr may.
 These great infrastrusture projects characterise the Romantic period, although these decades would not gain that appellation for another century.
 
 L'oc nom es primer benoçað posc y Rix Democratic, candon y mitað nuverrem ny siecr settoç er stimað, lon raçonnabiltað, stant un final d'asc aure cas reloðeç e civiltað.
@@ -14044,13 +14044,13 @@ This will be no classic: come only for the views (of beautiful forests, and a be
 
 extract in translation from condensed study materials for the course Histoir Concorrent, s16: Mort, Vascel eð y Motion Celest, taught at the Vithor New School.
 
-Interim, valibr es prudenç fair neðan l'eðegl travodaðer starchiscent dy païsanry cas lorry segnour feudal mescomprendr com ða un planfianç abrangent dell'eç doujug grader n'Europ dy siecr seç.
+Interim, valibr es prudenç fair neðan l'eðegl travodaðer starchiscent dy païsanry cas lorry segnour feudal mescomprendr com ða un planfianç abrangent dell'eç doujug gradual n'Europ dy siecr seç.
 However, one should be careful not to construe the strengthening negotiating position of the peasantry with respect to their landlords as a broad levelling of the hierarchies of sixteenth-century Europe. 
 
 Ne loy plusour apportaurn autortað central (cos usual monarch, ma all'idea remainn y republic Latin—particuler Provenç—tan e l'eç patriarchat auster) veloç n'assaut y possenç degredient ag nobiltað vecin por poðir lorrell'un meðes condensar.
 In many places central authorities (usually monarchs, although bear in mind the Latin republics—in particular Provence—as well as the eastern patriarchates) took swift advantage of the local nobility's declining power in order to consolidate their own. 
 
-Com bustr, argutað es ig ne Rom l'oc proces menau colombant vars y Gran Fragnç e donc vars l'accession dy Triunvirato (may la den ny Capparol 13: Art e Theory Revitalist).
+Com bustr, argutað es ig ne Rom l'oc proces menau colombant vars y Gran Fragnç e donc vars l'accession dy Triunvirato (may ig den ny Capparol 13: Art e Theory Revitalist).
 For example, it has been argued that this process in Rome led directly to the Great Fracture and the accession of the Triunvirato (about which more in Section 13: Revitalist Art and Theory).
 
 ##
@@ -14071,16 +14071,16 @@ We've been in negotations since last week!
 
 ##
 
-59.3: doujug grader "hierarchy"
+59.3: doujug gradual "hierarchy"
 
-doujug grader /duˈʒaj graˈdɛr/ [dʊˈʝaj gʀɐˈdɛː]
+doujug gradual /duˈʒaj graˈdjal/ [dʊˈʝaj gʀɐˈdjal]
 - hierarchy, power structure, pecking order, ladder, an organisation of people or sometimes objects or concepts by rank
 
-Etymology: idiom seen from the fifteenth century, literally "web of ranks". The noun doujug "cobweb; network, system" was originally a northern dialect term from the phrase doun jug /dundʒəj/ "July's down feathers", while the adjective grader is a regular derivation from grad "rank, (noble) title, status", from Latin gradus "step, rank".
+Etymology: idiom seen from the fifteenth century, literally "web of ranks". The noun doujug "cobweb; network, system" was originally a northern dialect term from the phrase doun jug /dundʒəj/ "July's down feathers", while the adjective gradual "hierarchical" is from Latin graduālis, from gradus "step, rank", which is also the source of grad "rank, (noble) title, status".
 
-Innogbr son l'eç hautessem ny doujug grader.
-/ɪˈnɔj.br̩ sɔn lɛts hoˈtɛ.sɛm ni duˈʒaj graˈdɛr/
-[ɪˈnɔj.bɐ sɔn lɛs hʊˈtɛsɐm ni dʊˈʝaj gʀɐˈdɛː]
+Innogbr son l'eç hautessem ny doujug gradual.
+/ɪˈnɔj.br̩ sɔn lɛts hoˈtɛ.sɛm ni duˈʒaj graˈdjal/
+[ɪˈnɔj.bɐ sɔn lɛs hʊˈtɛsɐm ni dʊˈʝaj gʀɐˈdjal]
 un-harm-pot be.3p def=p.dt high-comp in-def web rank-adj
 The higher-ups in the hierarchy are untouchable.
 
@@ -14234,7 +14234,7 @@ Physician, Heal Thyself: The First Century of Santrafew (originally in Borlish a
 
 extract in translation from 1997 academic textbook Del Christianizamento dell'Isole Norroveste (On the Christianisation of the Northwestern Isles), written by historian of Middle-Age religion Dijaca Rofotto.
 
-Portan ða veleu nos l'annað aval de Wolfstan II de Norðumbr comprendr, nos deyeu sgart mettr a dou siecr amont, ag bon preu gazou viking sur y rimmot d'Albion e d'Irðon.
+Portan ða veleu nos l'annað aval de Wolfstan II de Norðhumbr comprendr, nos deyeu sgart mettr a dou siecr amont, ag bon preu gazou viking sur y rimmot d'Albion e d'Irðon.
 But to understand the final years of Wolfstan II of Northumber, we must look two centuries earlier, to the very first Viking raids on the shores of Albion and Ireland.
 
 Y racont d'ec gazou comportant sur bourg n'Istr Boral—e sur monastir cos particuler—ern quippe denuð notoir ubic prell'hour yon l'ec spanoirn vars y vest e Halgrive fo piglað ne stað de 824.
@@ -14243,7 +14243,7 @@ The tales of similar raids on Borland towns—and on monasteries in particular�
 Nentamen, y reyaum Anglesc aun s'apprestað a l'ec gazou (e cos final ec irrouçon) souvar par gra inequal jagerrrem.
 Nonetheless, the English kingdoms were prepared for these raids (and eventually, invasions) to vastly different degrees.
 
-Compareð y lot de Lincon Marchesc con ig de Yorvic Norðumbran: y primer cou jamay, e certan denoy y bourg starchið cos impilaðessem ne Marclont tras y dezein plusour candon l'aye veraçter benoç com y tarm de regn Dannesc.
+Compareð y lot de Lincon Marchesc con ig de Yorvic Norðhumbran: y primer cou jamay, e certan denoy y bourg starchið cos impilaðessem ne Marclont tras y dezein plusour candon l'aye veraçter benoç com y tarm de regn Dannesc.
 Compare the fates of Merch Lincon to Northumber Yorwick: the former never fell, and in fact became the most heavily-fortified town in Markland for the several decades it served as the de facto border of Danish rule.
 
 ##
@@ -14606,10 +14606,10 @@ fustagn /fiˈstɛjn/ [fɪˈstɛjn]
 
 Etymology: from Middle Borlish, borrowed from contemporary French fustagne "twilled, coarse fabric", from Medieval Latin fūstāneum or from some Romance cognate. The Latin is of uncertain origin, perhaps related to fūstis "stick, club".
 
-Port le jamay allors de fustagn?
-/pɔrt le ʒaˈme aˈlɔrz de fiˈstɛjn/
-[pɔːt le ʝɐˈme ɐˈlɔːz de fɪˈstɛjn]
-wear 3s.m ever otherwise of denim
+Le port jamay allors de fustagn ou?
+/le pɔrt ʒaˈme aˈlɔrz de fiˈstɛjn u/
+[le pɔːt ʝɐˈme ɐˈlɔːz de fɪˈstɛjn u]
+3s.m wear ever otherwise of denim q
 Does he wear anything but jeans?
 
 ##
@@ -14650,7 +14650,7 @@ In the fourth kingdom, the great castle rising like an oak from the city on the 
 Y pieðr dy cost heilander stan covart de mos pille, tandic y bris saler cola sur yarç boscer yeðrot portant.
 The stones of the land side were covered in thick moss, while the salt breeze streamed over trellises of ivy.
 
-Y fenestr meðes lughen con veðr zajadau ag colour—neðan y clartað—de smaraud.
+Y fenestr meðes lughen con veðr zajadau ag colour—neðan y clartað—de smaraut.
 Even the windows glittered with jackdaw glass the colour—if not the clarity—of emeralds.
 
 A starn dy mur citaðer naja cos lent y gamblas a sy paðr lonc y canal argent sceint just con y rout leyað, trencant a biasc cos artificial par y mersc paneller.
@@ -14821,7 +14821,7 @@ excerpt in translation from the January 2003 N scitation documents for the cours
 (δ) Yon trocaurn Vascony den poll'eç oransc eð autr frugt citron accarr stovent par y Decret Sandrin?
 (δ) Where did Vascony trade for the oranges and other citrus fruits required by the Sandrine Design?
 
-(ε) Cant an er poesy Vascon l'yamb a 5' exact primer benoçant la?
+(ε) Cant an er poesy Vascon l'yamb a 5' exact primer benoçant ig?
 (ε) When was the strict iamb 5' first used in Vascon poetry?
 
 ##
@@ -14996,10 +14996,10 @@ References
 
 abridged extract in translation from reference work Folk Customs and Holidays of the North: a Compendium, published in 1876 by Safford University Primers.
 
-Magn comoscon Istr Boral—tan e largeç allors—vel se contentar n'auteç declarar sull'idea de pan vastel aromað douç, y method sengr (ja pos oc no star lon y form a jonnovar faïð par Istr Boral) vien tostessem meðes all'innascment lað de zucar n'Europ.
+Magn comoscon Istr Boral—tan e largeç allors—vel se contentar n'auteç declarar sull'idea de pan vastel aromað douç, y method sengr (ja pos oc no star lon y form a jonnovar faïð par Istr Boral) vien tostessem meðes all'innascment lað de çucar n'Europ.
 Much as Borland—and many other places—might like to claim ownership of the concept of sugar-spiced cakebread, the basic recipe (though perhaps not Borland's preferred buttefly shape) predates even the mass import of sugar into Europe.
 
-Gingembrað apparisc ne siecr doç tandic abatment continu ag Masrecq augta gingembr eð autr març vars y vest, ec mout zucarrað par miel.
+Gingembrað apparisc ne siecr doç tandic abatment continu ag Masrecq augta gingembr eð autr març vars y vest, ec mout çucarrað par miel.
 Inchbread [1] arrives in the twelfth century as ongoing warfare in the Masreck [2] brought inchroot [3] and other goods west, often sweetened with honey.
 
 Postulað cos usual es ig jonnovar son y symbol primer de Naðal sur Istr Boral com un parsonfianç de metamorphos e de við alcheðr tandic y mont mort dell'yarn reflorisc vars y prinvir.
@@ -15289,7 +15289,7 @@ Lux Æterna: The First Century of Threshold Force, written in 2002 by Cawen ba D
 
 excerpt in translation from an 1813 letter sent by Dorothe Shock to her mother Johanne.
 
-Y bourgmer parman n'aiçar de camin ottem vars y vest la Lepcy—
+Y bourgmer parman n'aiçar de camin ottem vars y vest a Lepcy—
 The mayor continues to promise better roads out west to Lepzi—
 
 mocry es ig se poð noc l'aðendranç quottar entr ort eð occas e donc stou un noit incommod souvar ag casatabr solter d'Ossatz ant magð a cambr supportabr.
@@ -15528,7 +15528,7 @@ the extent of the depopulation is difficult to quantify but we read several good
 Destegnt particuler es l'un stuðant; y doncel avacau a bustr tesmogn suajoir effojar de fraðr trellinc, nað a Moul tor 915 N,
 Of particular note is one student; she managed to find convincing records of triplet brothers, born in Mull around 915 N,
 
-e svoccað alcheðr par referenç vars gazou Normant sur Marsella d'an 946 N.
+e svoccað alcheðr par referenç vars gazou Normant sur Marsegl d'an 946 N.
 and mentioned again in reference to a Norman raid of Marsella in 946 N.
 
 Decevent naðusc sta pog candidat sceurn l'aggressour Duncloð apportar n'assaut con alcun carn—
@@ -15693,7 +15693,7 @@ A polity named Burgundy was formed once more (now without a monarch) in the nine
 
 excerpt in translation from 1976 music history quire Shallmews and Fithels: the influence of post-Tetrarchic Hymnal Practice on Popular Music.
 
-Nentamen, y character dell'ec caum vienn dy poið a nou fanglanç preluïscendessem yon no se poð for apponment addoit a them.
+Nentamen, y character dell'ec caum vienn dy poið a novel fanglanç preluïscendessem yon no se poð for apponment addoit a them.
 Nonetheless, the character of these pieces draws upon yet earlier innovations about which we can only make educated guesses.
 
 Cal teissir, com bustr, des y benoç communal dy kyriel manoscart ne bempart all'ec ouvr?
@@ -16082,7 +16082,7 @@ The town remains as dull since you departed as it was before we met, you will be
 Ja galað, y casatabr dijarbr sull'oç rif meðes surcay issugtessem posc toð gent de nis nell'oc bourg ablegar;
 In point of fact, even the decent lodging-house on the strand is poorer for having banned all the interesting people in town;
 
-parcanç ig ðe me parmet jug d'entrar es mal me desconent, malgrað jo vil toð mod me sarvir dell'eç sigt la tandic possibr.
+parcanç ig ðe me parmet jug d'entrar es mal me desconent, malgrað jo vil toð mod me sarvir dell'eç sigt ig tandic possibr.
 perhaps it speaks poorly of me that they yet allow me entrance, though I will at least avail myself of the views while I can.
 
 ##
@@ -16166,7 +16166,7 @@ And you're afraid of clowns, and the end of the world
 E tu am lasc, ma general tu vel ðe sein a pog belem bressem
 And you like films, but as a rule you think they should be ten minutes shorter
 
-Eð ant eld novoç bajau tu un doncel eð oc t'ajoutaçau la noc y plurem
+Eð ant eld novoç bajau tu un doncel eð oc t'ajoutaçau ig noc y plurem
 And when you were nineteen you kissed a girl and you didn't particularly like it
 
 E tu brouc y ðeu an pol ig attost prestabr
@@ -16178,7 +16178,7 @@ And you slept with the light on until you were twelve, because you thought Jesus
 Ben can noc menar te dignant Pieðr, desig—
 Or walking the dog who you named Stephen, because—
 
-Or, vis, jamay n'a tu raçon la me dað
+Or, vis, jamay n'a tu raçon ig me dað
 Well, actually, you never did tell me why
 
 Oc abseïð, jo say tout a teir cas tey
@@ -16204,8 +16204,8 @@ E tu am lasc, ma general tu vel ðe sein a pog belem bressem
 and 2s like film | but general 2s will.sbj 3p be.sbj-3p at few scene short-comp
 And you like films, but generally you'd have them be a few scenes shorter
 
-Eð ant eld novoç bajau tu un doncel eð oc t'ajoutaçau la noc y plurem
-/ɛθ ant ɛld noˈvɔts baˈʒo ti ɪn dɔnˈtsɛl ɛθ ɔk taˌʒu.taˈtso la nɔk i ˈpli.rɛm/
+Eð ant eld novoç bajau tu un doncel eð oc t'ajoutaçau ig noc y plurem
+/ɛθ ant ɛld noˈvɔts baˈʒo ti ɪn dɔnˈtsɛl ɛθ ɔk taˌʒu.taˈtso aj nɔk i ˈpli.rɛm/
 and with age nineteen kiss-pst 2s indef girl and s.px 2s.obl-be.fun-pst there neg def most
 And at the age of nineteen you kissed a girl and didn't have the most fun with it
 
@@ -16225,8 +16225,8 @@ Ben can noc menar te dignant Pieðr, desig—
 or dog neg lead-inf 2s.obl be.named-p.prs Peter | due.to
 Or for not walking the dog who you named Peter, because of—
 
-Or, vis, jamay n'a tu raçon la me dað
-/ɔr | vɪz | ʒaˈme na ti raˈtsɔn la me daθ/
+Or, vis, jamay n'a tu raçon ig me dað
+/ɔr | vɪz | ʒaˈme na ti raˈtsɔn aj me daθ/
 well | in.fact | never neg-have 2s reason there 1s.obl give-p.pst
 Well, in fact, you've never given me a reason for that
 
@@ -16427,7 +16427,7 @@ excerpt in translation from scitation questions for the Borrhatic School of Hist
 1. Ne cal comtað, regnað sou Comt Jerron, se prodoy l'Urgenç noncupað d'an 1170, y donjon devastant absoluð e menant vars y secession de Borgogn (e tandem y dissoluçon) dell'Empir Constant? [Dijon] 
 1. In which county, ruled by Count Jerròn, did the 1170 "Emergency" take place, utterly destroying the keep and leading to the secession of Burgundy from (and eventually the dissolution of) the Constant Empire? [Dijon]
 
-2. Cal gendr de parenteç aye Rey Adalmar a Bavarn con sy heriter Empres Catharin a Germany, y regnour final an Germany unið pre may a cinq cent annað? [Granyam]
+2. Cal gendr de parenteç aye Rey Adalmar a Bavarn con sy heriter Empres Catharin a Germagn, y regnour final an Germagn unið pre may a cinq cent annað? [Granyam]
 2. What relation was King Adalmar of Bavarn to his successor Empress Cathrine of Germany, the last ruler of a united Germany for over five hundred years? [Great-uncle]
 
 3. Hambourg sta y preu citað Theudesc a se declarar cos solemn com insouject ag regn dell'Emperour, d'an 1207 N. Ma cal citað, un sodal ny Collijon (y Stadbond) smargent pres possent equal com Hambourg meðes, quottau jout for l'un annað aposc? [Dorstad]
@@ -16516,7 +16516,7 @@ Desselut inferred from her work the existence of a vital language, now known to 
 
 excerpt in translation from 1902 work Part VI: The Republic of Provence, from The Latin Republics: Jewels under Tyrian Standards, written by Jacob Trelaune
 
-Degnant ig l'oc declar nolois cavir reconnuð cos solemn jusc Borgogn fos vencuð dou annað apres posc y Battagl a Margès, caye l'oc occorrenç ayent l'eðegl de Linaç Amigòt reitfiað com preu entr par por y nou republic.
+Degnant ig l'oc declar nolois cavir reconnuð cos solemn jusc Borgogn fos vencuð dou annað apres posc y Battagl a Margès, caye l'oc occorrenç ayent l'eðegl de Linaç Amigòt reitfiað com preu entr par por y novel republic.
 Though this declaration would not be formally recognised until Burgundy's defeat two years later at the Battle of Margès, it was this event which cemented House Amigòt's position as primus inter pares in the new republic.
 
 Toð cas, oc a digr, tras l'eç ogtoç annað sevent de manouvr contr un Barcelon famiscent e lorry confraðr piratic stant veraçter caf sur Marsegl.
@@ -16547,18 +16547,18 @@ All the wall-hung paintings were hideous.
 
 ##
 
-84.3: lodrignether "technical"
+84.3: lodrignaðer "technical"
 
-lodrignether /loˌdraj.neˈθɛr/ [lʊˌdʀaj.nɪˈθɛː]
+lodrignaðer /loˌdraj.naˈðɛr/ [lʊˌdʀaj.nɐˈðɛː]
 - surgical, diagnostic, pertaining to medical intervention;
 - technical, procedural, operational, formal, relating to some form of protocol;
 - detailed, pedantic, hair-splitting, persnickety, being (overly) concerned with rules or trivia
 
-Etymology: first attested in the eighteenth century, adjectival derivation from somewhat older noun lodrigneth "medical intervention, operation; technique, procedure, protocol". This is borrowed from Welsh łodrinnaeth "surgery, medical intervention" (cf. also the calqued Merch handiwork "surgery"), whose root is in trinna "to handle, treat".
+Etymology: first attested in the eighteenth century, adjectival derivation from somewhat older noun lodrignað "medical intervention, operation; technique, procedure, protocol". This is borrowed from Welsh łodrinnaeth "surgery, medical intervention" (cf. also the calqued Merch handiwork "surgery"), whose root is in trinna "to handle, treat".
 
-Lodrignether l'oç no's meðes un pescot.
-/loˌdraj.neˈθɛr lɔts nɔz meˈðɛz ɪn peˈxɔt/
-[lʊˌdʀaj.nɪˈθɛː lɔts nɔz mɪˈðɛz ɪm pɪˈxɔt]
+Lodrignaðer l'oç no's meðes un pescot.
+/loˌdraj.naˈðɛr lɔts nɔz meˈðɛz ɪn peˈxɔt/
+[lʊˌdʀaj.nɐˈðɛː lɔts nɔz mɪˈðɛz ɪm pɪˈxɔt]
 technical def-s.dt neg-be even indf fish
 Technically that's not even a fish.
 
@@ -16623,7 +16623,7 @@ surplombar /ˌsɪr.plɔmˈbar/ [ˌsɪː.plʊmˈbɐː]
 
 Etymology: Middle Borlish coinage from sur- "over" (< Latin super-) and plomb "lead, weight, sound", conjuring the image of a weight suspended above something. In the third and fourth senses, from the inherent danger of the suspended object falling on one (attested from the sixteenth century); in the last sense originally in guild jargon and perhaps then jocular (attested from the early twentieth century).
 
-Nossy bevy surplom y rif par un porrujon annexað.
+Nossy bevey surplom y rif par un porrujon annexað.
 /nɔˈsi beˈvi sɪrˈplɔm i rɪf par ɪn ˌpɔ.riˈʒɔn ˌa.nɛkˈsaθ/
 [nʊˈsi bɪˈvi sɪːˈplɔm i ʀif pɐː‿ʀɪm ˌpɔ.ʀɪˈʝɔn ˌa.nɪkˈsaθ]
 1p.gen suite overlook def bank by indf balcony append-p.pst
@@ -16654,9 +16654,9 @@ yeustman /jawstˈman/ [ʝɐwsˈman]
 
 Etymology: from Old Borlish ȝeost manc/ç "beer seller", from the stem of ȝeostar "to ferment, brew" (modern yeustar), a borrowing from synonymous geostan in Borland English (cf. modern Merch yeast), and the element manc/ç "seller, vendor", either reflecting Insular Latin mantia "shop, household, inn" or Latin mangō "dealer, seller (of slaves)". In metaphorical use from the seventeenth century.
 
-Surcay l'oç marið de lorry dottr laur un yeustman.
-/sɪrˈke lɔts maˈrɪθ de lɔˈri ˈdɔtr̩ lor ɪn jawstˈman/
-[sɪːˈke lɔs mɐˈʀɪθ de lʊˈʀi ˈdɔ.tɐ loː‿ʀin ʝɐwsˈman]
+Surcay l'oç yoc de lorry dottr laur un yeustman.
+/sɪrˈke lɔts jɔk de lɔˈri ˈdɔtr̩ lor ɪn jawstˈman/
+[sɪːˈke lɔs ʝɔk de lʊˈʀi ˈdɔ.tɐ loː‿ʀin ʝɐwsˈman]
 turn.out def-s.dt husband of 3p.gen daughter work indf brewer
 It turns out their daughter's married to a brewer.
 
@@ -17267,7 +17267,7 @@ Sir Hendric Cortis had been left with the care of his youngest brother’s orpha
 Segr Hendric e sell'amig e vecin insevrabr Capitan Gafr ayen a catr man y scuir macquað,
 Sir Hendric and his inseparable friend and neighbour Captain Gafr had raised the boy between them,
 
-tras annað lorry parrinment vars region divers n'Africa eð Angelica abrejant por poðir remanir cas Baðot tras casc stað candon le repaðre de schol.
+tras annað lorry parrinment vars region divers n'Afric eð Angelica abrejant por poðir remanir cas Baðot tras casc stað candon le repaðre de schol.
 for years curtailing their trips to far-flung regions across Africa and Angelica so that they could be there each summer when he returned from school. 
 
 L'aye pluottað n'apponent ig confraðreç fagl lon convoluçon sou ciel azur Borallesc sta un step ny scagl a natur.
@@ -17498,9 +17498,9 @@ Eden soluð /eˈdɛn soˈlɪθ/ [ɪˈdɛn sʊˈlɪθ]
 
 Etymology: literally "an Eden that has been let go", an idiom first attested in Kigman's fifteenth-century poetry. The adjective soluð is the past participle of souvr "solve, let go, release, launch", which descends directly from the mostly synonymous solvō in Latin.
 
-pog cossirn lorry liesc scholer la un Eden soluð.
-/pɔj kɔˈsɪrn̩ lɔˈri ljɛx skoˈlɛr la ɪn eˈdɛn soˈlɪθ/
-[pɔj kʊˈsɪːn lʊˈʀi ljɛç skʊˈlɛː la ɪn ɪˈdɛn sʊˈlɪθ]
+pog cossirn lorry liesc scholer ig un Eden soluð.
+/pɔj kɔˈsɪrn̩ lɔˈri ljɛx skoˈlɛr aj ɪn eˈdɛn soˈlɪθ/
+[pɔj kʊˈsɪːn lʊˈʀi ljɛç skʊˈlɛː‿ʀaj ɪn ɪˈdɛn sʊˈlɪθ]
 few consider-3p 3p.gen term school-adj there indf Eden let.go-p.pst
 Few remember their time at that school fondly.
 
@@ -17614,7 +17614,7 @@ The use of language in storytelling can tell us much about the differences betwe
 (i) y droug dy recougl dy siecr catorç "L'eç Cont ag Bosc n'Enfield" por l'exposson ranscellant cas cont a pouvr dy Duc Saðour e sy Band Masquað normalisar, 
 (i) the role of fourteenth-century compendium The Tales of Enfield Wood in codifying the divergent folklore interpretations of the Farmer Duke and his Masked Band,
 
-(ii) y dehiscenç aðoint entr y lengaç Markesc e Cantesc com es tesmognað par y parol inquittað nell'oc recougl, e
+(ii) y dehiscenç aðoint entr y lengaç Markesc e Cantuesc com es tesmognað par y parol inquittað nell'oc recougl, e
 (ii) the growing separation between the Merch and Kentish tongues as evidenced by the vocabulary attested in this compendium, and
 
 (iii) diçr alcot se poð motivaçon dar all'identfianç dy scrittour all'oc ouvr con Jovan d'Yare (y reconnuðessem d'aïr l'accont historic Y Gran Morenç scaut).
@@ -17769,13 +17769,13 @@ The inn had fourteen guests at the time of the murder.
 
 Celtic Borland
 
-Y pouvlanç Celtesc d'Istr Boral (y Bora Ale noncupað temporane) no son fort mis a regest. Y pog bustr tesmogn de lorry lengaç sousonn an dehiscenç for recent des y lengaç Britton; creut es ig ðe alandau sull'istr des Albion, e noc des y tarmagn cos direct.
+Y pouvlanç Keltesc d'Istr Boral (y Bora Ale noncupað temporane) no son fort mis a regest. Y pog bustr tesmogn de lorry lengaç sousonn an dehiscenç for recent des y lengaç Britton; creut es ig ðe alandau sull'istr des Albion, e noc des y tarmagn cos direct.
 The Celt population of Borland (self-described as the Bora Ale) is poorly documented. The few attestations of their language suggest only a recent divergence from the Briton tongue; they are thought to have arrived on the island from Albion, not directly from the continent.
 
 L'oc cultur er conjognt ag sar marcer d'Europ par mejan dell'enascment de stan e de far. Jarry innajað dell'oc epoc es yent trovað tras toll'istr des loy allors remot com Egypt e Pers.
 This culture was connected to the European trade mesh via the export of tin and iron. Imported pottery of this period has been found across the island from as far afield as Egypt and Persia.
 
-Y Celt stan compos ne form de bempart tribu; cascun afferjarau picq region eð er regnað des fortalleç colliner. Plaç religious diçr plusour temporane son dessevelið; y celeberrem es y labyrinth a Çadrosc, oc ayent largeç d'apponment lon fondamen cas sell'origin e bers.
+Y Kelt stan compos ne form de bempart tribu; cascun afferjarau picq region eð er regnað des fortalleç colliner. Plaç religious diçr plusour temporane son dessevelið; y celeberrem es y labyrinth a Çadrosc, oc ayent largeç d'apponment lon fondamen cas sell'origin e bers.
 The Celts were organised into many tribes, each covering small regions and ruled from hill-forts. Several important religious sites of this time have been unearthed; most famously the Çadrosc labyrinth, which has sparked much unfounded theorising as to its origin and purpose.
 
 ##
@@ -18018,7 +18018,7 @@ Food
 Foods traditionally associated with the Revillon Feast include:
 
 the tort dell'ivan /ˈtɔʀt ˌde.liˈvan/ ("child's pie", in reference to the Christ child), a savoury dish often of lamb. The practice of scoring a cross into the lid and hiding a small wooden object inside (traditionally also a cross) is a later innovation, but compare the similar galette des rois seen on the continent. This name for the dish is attested as early as the tenth century in Old Borlish torte del ifan /tɔɾ.tə dɛl iˈfan/, although the modern recipe including lamb and potato is not seen in writing until the eighteenth century.
-jonnovar zucarrað /ˌʒɔ.noˈvaʀ ˌzi.kaˈʀaθ/ "candied butterflies", a sugar-spiced cakebread particular to the island which ever since their earliest iterations have been generously spiced (usually with dalassine bark and inchroot). At this time of year they are formed into butterfly shapes, popularly thought to represent the metamorphosis of a dead winter into the new life of spring.
+jonnovar çucarrað /ˌʒɔ.noˈvaʀ ˌtsi.kaˈʀaθ/ "candied butterflies", a sugar-spiced cakebread particular to the island which ever since their earliest iterations have been generously spiced (usually with dalassine bark and inchroot). At this time of year they are formed into butterfly shapes, popularly thought to represent the metamorphosis of a dead winter into the new life of spring.
 
 
 ##
@@ -18086,7 +18086,7 @@ Despite later rumours, she probably did not believe this language was literally 
 D'an 1770 y preu livr se descreint sceint fo scaut par un scrittour lon nom e lor condonað vars l'Universtað ne Houlm.
 In 1770 the first real self-describing book was written by an anonymous author and donated to the University of Hulm.
 
-L'universtað a y livr facsimilað alcant sur y quadrennial cos exact largecer com possibr, e l'original, a cost y scavr y nuverrem, es sgardabr nell'edifiç la dell'Andron a Heredtatur.
+L'universtað a y livr facsimilað alcant sur y quadrennial cos exact largecer com possibr, e l'original, a cost y scavr y nuverrem, es sgardabr nell'edifiç ig dell'Andron a Heredtatur.
 The university has duplicated the book once every four years in as exact a way as possible, and the original, alongside the most recent copy, may be viewed in their Department of Heredity building.
 
 ##
@@ -18326,7 +18326,7 @@ At some point after 1535 he collaborated with his cousin Elisa Arnoutszen.
 Sell'heir hamtau sona de folcr cas histoir medical, auteç ayent cos parçal sur y descovart de veunt unicasel.
 His son was also pivotal in the history of medicine, being partially responsible for the discovery of single-celled organisms.
 
-Sy gran homily cas lodrigneth medical eð autr issarnç la contenoy y benoç de lembic cadarað com diffrucçon liquid rannuðar.
+Sy gran homily cas lodrignað medical eð autr issarnç contenoy y benoç de lembic cadarað com diffrucçon liquid rannuðar.
 His great treatise on medical handiwork and other practice included recommending the employment of distilled lembick as liquid disinfectant.
 
 
@@ -18525,7 +18525,7 @@ Named for the older Drengot Empires (themselves named for the Norman noble famil
 l'oc crescoy des concort divers ny siecr novoç mi vars y possenç principal ny region denir fin a sy sfondranç dramatic d'an 1961.
 it grew from various treaties in the mid-nineteenth century into the principal power in the region until its dramatic collapse in 1961.
 
-Y Collujon Drengoçan smargoy parmy y polity Francesc nell'epoc dell'Asteller Mondial.
+Y Collujon Drengoçan smargoy parmy y polity Fransc nell'epoc dell'Asteller Mondial.
 The Drengot Collusion arose among the French polities of the Global Workshop period.
 
 pog asc apres er y Nou Sar Urban (un congeries de citað autonom naðusc oc Londr sovran abrangent, tan com Ausbagn n'Istr Boral)
@@ -18606,13 +18606,13 @@ Mr Desarden, Prince Consort (1968), a film based on the 1887 scandal around Jame
 Y Fraterntað Jagovin, cos historic tan connuð sou nom dell'Orn a Sagnt Jagm, es un communtað religious y citað Ausbagn hamtant ag rimot souðer n'Istr Boral.
 The Jacobin Fraternity, historically also known as the Order of Saint James, is a religious organisation based in the city of Axbane on the south coast of Borland.
 
-Y Fraterntað fo instaurað ne Flandr ag siecr deg sou y patronnement d'Amegl de Brug. Ag siecr onç l'oc fo envoluð com conjuraçonnour n'un smout pouvlancer vecin contrell'Emperour Drengoçan Joffrey II eð obligað a enfugr tras mar vars Istr Boral. La costroyeurn ðe y Monastir Peninsoler ancour Ausbagn surplombant.
+Y Fraterntað fo instaurað ne Flandr ag siecr deg sou y patronnement d'Amegl de Brug. Ag siecr onç l'oc fo envoluð com conjuraçonnour n'un smout pouvlancer vecin contrell'Emperour Drengoçan Joffrey II eð obligað a enfugr tras mar vars Istr Boral. Ðe costroyeurn ig y Monastir Peninsoler ancour Ausbagn surplombant.
 The Fraternity was founded in tenth-century Flanders under the patronage of Amelia of Bruges. In the eleventh century it was implicated in a local popular uprising against Drengot Emperor Geoffry II and forced to flee over the sea to Borland. There they built the Peninsular Monastery which still overlooks Axbane.
 
 Moneð des y Fraterntað droughau ag Palaç Jagovin nell'eç bandlau atorn de Damvað, ec posc lorry compliscenç ag siecr ogtoç nuverrem denent y posson fis por y parolment Borallesc.
 Funds from the Fraternity contributed to the Jacobin Estates on the outskirts of Damvath, which on their completion in the late eighteenth century became the fixed location of Borland's parliament.
 
-Sceint oy l'orn es reconnuð cos majortaðer por y colluy seyon aut, Yeustman Jaibos, tan com eiðel spanent ny citað posseyent (ig inclus y plaç dell'un parmy y bagn Roman antic la).
+Sceint oy l'orn es reconnuð cos majortaðer por y colluy seyon aut, Yeustman Jaibos, tan com eiðel spanent ny citað posseyent (ig inclus y plaç dell'un parmy y bagn Roman antic ig).
 Today the organisation is known mostly for the guild they own, Jaibos Breweries, as well as for owning significant lands in the city (including the site of one of the ancient Roman bathhouses there).
 
 ##
@@ -18746,10 +18746,10 @@ darfour /darˈfur/ [dɐːˈfʊː]
 
 Etymology: agentive derivation from darfar "dry out, cause to dry, desiccate", which reflects a presumed Vulgar Latin dēārefō "I dry out" related to Classical ārefaciō "I dry up, wither" < āreō "I am dry" (compare Portingale alfar "to be thirsty").
 
-L'oc darfour quesq es tan quemant.
-/lɔk darˈfur kwɛsk ɛz tan kweˈmant/
-[lɔ dɐːˈfʊː kwɛsk ɪz taŋ kwɪˈmant]
-df-s.px towel damson be so.much cosy
+L'oc darfour a quesq es tan quemant.
+/lɔk darˈfur a kwɛsk ɛz tan kweˈmant/
+[lɔ dɐːˈfʊː‿ʀa kwɛsk ɪz taŋ kwɪˈmant]
+df-s.px towel to damson be so.much cosy
 This purple bathrobe is so comfy.
 
 ##
@@ -19013,7 +19013,7 @@ nux /nɪks/ [nɪks]
 
 Etymology: eighteenth century, borrowed from Scholastic Latin nux "nut; cell nucleus". Extended to atomic nuclei upon their discovery in 1902.
 
-Nos pretenm ig casc nou muncef ain nux.
+Nos pretenm ig casc novel muncef ain nux.
 /nɔz preˈtɛ.nm̩ aj kax nu mɪnˈtsɛf en nɪks/
 [nɔz pʀɪˈtɛn‿maj kax nu mɪnˈtsɛf en nɪks]
 1p plan-1p cmp each new district have.sbj-3p hub
@@ -19125,7 +19125,7 @@ collujon /ˌkɔ.liˈʒɔn/ [ˌkɔ.lɪˈʝɔn]
 
 Etymology: Middle Borlish, originally restricted to pejorative use and directed at one's political enemies. Borrowed from Latin collūsiō, noun derivative of collūdō "to collude, to secretly work (with someone) to the detriment of another". Nowadays used neutrally for alliance-federacies like the Drengot Collusion.
 
-Lon ongit no's un collujon d'Ubictað unanim postular.
+Lon ongit no's un collujon d'Ubicqtað unanim postular.
 /lɔn ɔnˈʒɪt nɔz ɪn ˌkɔ.liˈʒɔn ˌdi.bɪkˈtaθ ˌi.naˈnɪm ˌpɔ.stiˈlar/
 [lɔn ʊɲˈʝɪt nɔz iŋ ˌkɔ.lɪˈʝɔn ˌdi.bɪkˈta‿ˌði.nɐˈnɪm ˌpɔ.stɪˈlɐː]
 without sense n-is indf bloc of=Ubiquity united suppose-inf
@@ -19194,7 +19194,7 @@ compleis /kɔmˈpliz/ [kʊmˈpliz]
 
 Etymology: Middle Borlish, past participle of now-obsolete compleitr "to involve, to require the participation of" (compare extant se pleitr "to involve oneself, participate"). This descends from Latin complector "I encircle, involve, include".
 
-Y compleis spartessem courn gaðan tars.
+Y compleis spartessem courn gajan tars.
 /i kɔmˈpliz sparˈtɛ.sɛm ku.rn̩ gaˈʒan tarz/
 [i kʊmˈpliz spɐːˈtɛ.sɐm kʊːn gɐˈʝan tɐːz]
 df player skilled-cmp get.pst-3p win clean
@@ -19259,7 +19259,7 @@ Morency Rivellerson (fl. 1976), clavierman and author of music textbooks
 
     notes in translation on the Romantic Period (ca. 1640–1700).
 
-L'epoc Romannesc sta descreut par gran accommission corrogaçonal. Com bustr, y canal entr Bordeu e Audaz fo complið d'an 1679, l'occeyan Atlantic eð y Miterran conjognent lon deïr eðegl maritim trasir ec dominað par Morrac.
+L'epoc Romannesc sta descreut par gran accommission corrogaçonnal. Com bustr, y canal entr Bordeu e Audaz fo complið d'an 1679, l'occeyan Atlantic eð y Miterran conjognent lon deïr eðegl maritim trasir ec dominað par Morrac.
 The Romantic period was characterised by great infrastructure projects. For example, the Bordew-Audaz canal was completed in 1679, connecting the Atlantic and the Middlesea without having to pass through Morrack-controlled seas.
 
 Polity e stat vassal plusour survescoirn noc a liesc dy Rix Romannesc; com bustr, y Principaltað de Mystra ne Greç, oc sceint com vassal dy Scon Empir Roman des y siecr onç, fo cos solemn dissoluð com faughanç parmy eç dy Rix Romannesc.
@@ -19436,7 +19436,7 @@ His flight led to an incendiary scandal that rocked courts across Western Europe
 Y Travodað Becouin d'an 1621 motivau y comport cas ley entr Santrafeu eð y gent Mendevan ny region fin a pieç generaçon apres.
 The 1621 Becouin Treaty outlined the legal relationship of Santrafew to the Mendevan peoples of the region for some generations.
 
-Ne souc dy Gazou Breðonnesc a Santrafeu, yon rumorað er ig y Mastoisèt cos propr soloirn droug entarn, y travodað fo broyað par mejan dy coyenç marcer effectuað de Bourgmer Alexandre fi Marco tan con sell'exiglment dy Mastoisèt a verb (eð autr tribu Mendevan a gest).
+Ne souc dy Gazou Brittesc a Santrafeu, yon rumorað er ig y Mastoisèt cos propr soloirn droug entarn, y travodað fo broyað par mejan dy coyenç marcer effectuað de Bourgmer Alexandre fi Marco tan con sell'exiglment dy Mastoisèt a verb (eð autr tribu Mendevan a gest).
 Following the British Sack of Santrafew, in which the Mastoisèt in particular were alleged to have collaborated, the treaty was broken by Mayor Alexandre fi Marco's embargo and ten-league exile of the Mastoisèt in particular (and other Mendevan groups in practice).
 
 ##
@@ -19522,7 +19522,7 @@ Tapers flickered in ornate candelabras, casting a warm glow over the wall-hangin
 Sur un los ny cogn jagerrem, un party a raspour luyen ne coutrant un xivol nervous cant per trasen y hal ne voltiscent, lorry cottegl e mantel faint souvolar capaç.
 On a dais at the far end, a coterie of string players sawed through a sprightly xivola as couples whirled around the room, their skirts and capes sweeping widely.
 
-Matthias cave parcevet de visaç seyon connuð; y nas aquilin all'ambasctour Cantesc, y sourey polið a Domn Gassola, un bevey diamantin relugnt seyon vis nuverrem sur y col ag Duches a Astorga.
+Matthias cave parcevet de visaç seyon connuð; y nas aquilin all'ambasctour Cantuesc, y sourey polið a Domn Gassola, un bevey diamantin relugnt seyon vis nuverrem sur y col ag Duches a Astorga.
 Matthias caught glimpses of familiar faces; the Kentish ambassador's aquiline nose, Lady Gassola's polished smile, a sparkling diamond parure he'd last seen adorning the Duchess of Astorga.
 
 ##
@@ -19615,7 +19615,7 @@ Cypriot Pan-Farrago
 Preðauc vos seyað feliç aðief a un orin ny rimot Masrecq broucar
 Unless you have the good fortune to hail from the Masreck coast 
 
-(degnant par boc y staddenzan Cappaçan ain un kes cosvour, la fait quippe des laið a vacq),
+(degnant par boc y staddenzan Cappaçan ain un kes cosvour, fait ig quippe des laið a vacq),
 (although I hear the Cappatian staddenzen have a similar cheese, there made of course with cow's milk),
 
 vos storra se contentar an kes Cypriot quidam conservað sou salmoir oc, ja pos ragostant cos immachiabr nell'oc mistur pouvler,
@@ -19782,7 +19782,7 @@ The Alphabetical Albion is an encyclopaedia of the political history of Albion. 
 
 excerpt in translation from the 14th October 1950 edition of the Roxa Comba, in their regular column called The Numeric Week. The Roxa Comba is a weekly paper based in the Groin [A Coruña] and affiliated loosely with the Russet Dove writing guild.
 
-Y Semman cas Nombr - Sambað 14 Octobr 1950
+Y Semman cas Nombr - Saðorn 14 Octobr 1950
 The Numeric Week - Saturday 14th October 1950
 
 1500: Y lonctum par lau de Japetos III, y novel conjogntur Atlantic oy depos des Morrac vars Ambrosia eð ayent sy preu boðanç augtað je Maucr derran. Vellisquað cos original pall'eç administraçon a catr man d'an 1943, l'accommission dene demorað veg monfeyað deut ag confluyenç de hey cas bors e, lon digr, y sounç dy var. Y snar conjogn y citað de Gadir ag floy Soux e Paratzon ne Brasil auster.
@@ -20168,7 +20168,7 @@ The First Burning of London took place in 1290; at least 400 people were killed 
 L'oc no sta for un parmy conflagraçon plusour ny preu demeg dy scon millenner, bempart dec y citað se cou cos saçonner concas des y norð ben y souð.
 This was one of several conflagrations in the first half of the second millennium, many due to the city being perennially conquered from the north or south.
 
-Posc l'eç Rix Democratic a plaç meg ny siecr ogtoç yemoy Londr cos final un autonomy durabr deur sy païs vecin d'an 1749 sou Quen Margaret, poðent sy caðen ancestral ligar ag linaç reyal de Marclont e Cant y dou. L'offiç de Segr Bourgmer remane possent cos politic aðief por hast pareïr coll'oç dy nou monarch, interim. 
+Posc l'eç Rix Democratic a plaç meg ny siecr ogtoç yemoy Londr cos final un autonomy durabr deur sy païs vecin d'an 1749 sou Quen Margaret, poðent sy caðen ancestral ligar ag linaç reyal de Marclont e Cant y dou. L'offiç de Segr Bourgmer remane possent cos politic aðief por hast pareïr coll'oç dy novel monarch, interim. 
 The Democratic Wars of the mid-eighteenth century saw London finally gain lasting independence from its neighbours in 1748 under Queen Margaret, who could trace her ancestry to the royal families of both Markland and Kent. The office of Lord Mayor remained politically powerful enough to rival that of the new monarch, however.
 
 ##
@@ -20220,7 +20220,7 @@ sounç /sunts/ [suns]
 
 Etymology: nominal derivative from verb souvr "solve, let go, release, launch", from solvō "I loosen, untie"; or, directly from a Latin noun solventia "a loosening, an untying". In the last sense attested from as early as the eighteenth century in erotic literature; the term continues to be dispreferred in formal or technical contexts.
 
-Y sounç de var interrompoy eç accommission corrogaçonal.
+Y sounç de var interrompoy eç accommission corrogaçonnal.
 /i sunts de ˈvar ɪnˌtɛ.rɔmˈpɔj ɛts ˌa.kɔ.mɪˈsjɔn ˌkɔ.roˌga.tsoˈnal/
 [i suns dɪ ˈvɐː‿ʀɪnˌtɛ.ʀʊmˈpɔj ɛ‿ˌtsa.kʊ.mɪˈsjɔn ˌkɔ.ʀʊˌga.tsʊˈnal]
 df release of war interrupt-pst p.dt project infrastructural
@@ -20898,7 +20898,7 @@ excerpt in translation from the 1930 work Notas a Hurt "Secret Notes", an exampl
 Martin scoutau y baðrment durant hour monfeyað e fo mesteyað n'yembr scið posc le lançau ogl a sell'orlosc a caðen ig for veint minut no'rn laundað.
 Martin listened to the ensemble for several hours and was disappointed to discover when he glanced at his watch that only twenty minutes had passed.
 
-Cos ouveg le recuidau l'ig Jacq n'aye besogn aut de sy presenç la bogr; l'ec fardig a torriot dont Martin aye sy parcorrenç oïð ig crevoscr ayen son nervous e meðes foyaçant.
+Cos ouveg le recuidau l'ig Jacq n'aye besogn aut de sy presenç ig bogr; l'ec fardig a torriot dont Martin aye sy parcorrenç oïð ig crevoscr ayen son nervous e meðes foyaçant.
 Sullenly he reflected that James hadn't needed him in attendance at all; the bassoon solos Martin had heard him rehearsing last night sounded confident and even virtuosic.
 
 Manifest tan sta l'ig lorry caf maldigt au l'orn enter recompos.
@@ -20910,7 +20910,7 @@ James's biggest moment would come right at the end of the evening, so Martin cou
 Intermane un ovartur des l'oç melodram dont l'au se caut emmenað an scenanç lascer e soulor invectivað avars durant dou hour.
 It was an overture from that opera he'd been dragged to a film staging of and subsequently ranted at about for two hours.
 
-Sceyen hombeul ant cinq pie entarn, le creye—ma veram le n'aye alcun nis prestað la.
+Sceyen hombeul ant cinq pie entarn, le creye—ma veram le n'aye ig alcun nis prestað.
 There were monsters with five feet in it, he thought—although he really hadn't been paying attention.
 
 ##
@@ -20984,7 +20984,7 @@ excerpts from the Veriloquace Glossary of Alchemy, a reference quire compiled by
 
 excerpt in translation on the Second Roman Empire [~the Byzantines] in the high medieval period.
 
-Ne souc dy ruin dy Lombardesc norðer n'Italy, y linaç regnant enfugheurn vars l'Empir e sceurn autortað remarcabr allaçar la.
+Ne souc dy ruin dy Lombardesc norðer n'Italy, y linaç regnant enfugheurn vars l'Empir e sceurn autortað remarcabr ig allaçar.
 Following the fall of the northern Lombards in Italy, the ruling family fled to the Empire and managed to obtain appreciable clout there. 
 
 Pieç sodal se courn lorry ascreuçon com agathin por y them vester nell'Empir, eð y tesmogn scaut par eç autr intermann l'inquit historic y confiablessem cas occorrenç particuler durant y scompigl dy Secession German ny siecr treç.
@@ -20993,7 +20993,7 @@ Some members were appointed to administer the Empire's western themes, and the w
 Stant dissoluð n'un form vabian closnautr naðusc, a mesur dy siecr catorç venoirn recostroinç effus dy cathedral Sant Sophia tan com spanjon dy quaðeglad, dirigið pall'architect Borgond Nicolà s Avignon.
 Having fallen into somewhat of a state of disrepair, the fourteenth century saw extensive reconstruction of Saint Sophia's cathedral along with expansion of the complex, headed by Burgund architect Nicolà s Avignon.
 
-Deut all'oc es ig s Avignon dign parveg e cos joculant y dobanç de "l'architect dy ruin dell'Empir", la sceint y cainç tragic volent se produgr afont dy Sant Sophia aval de tre cent annað.
+Deut all'oc es ig s Avignon dign parveg e cos joculant y dobanç de "l'architect dy ruin dell'Empir", sceint y cainç tragic volent se produgr afont dy Sant Sophia aval de tre cent annað.
 It is for this reason that s Avignon is sometimes jocularly referred to as the "architect of the Empire's demise", given the tragic events that would take place within Saint Sophia's three hundred years later.
 
 ##
@@ -21162,7 +21162,7 @@ arrhumb /ˈa.ɾəm/ [cosine] the sending of an angle to the quotient of the heig
 
 notes in translation on the collapse of the Drengot Collusion.
 
-All'hour dy Tourf, y Collujon er gournað par un administraçon stanne sou Romney Darchild.
+All'hour dy Tourf, y Collujon er gournað par un administraçon stanmenter sou Romney Darchild.
 At the time of the Furore, the Collusion was being administered by a tinplate government under Romney Darchild.
 
 Sceye parmy toð y scandal dy Tourf y descujon dy traitment furtif accommis par y Majon Roug noncupað (y nom commun por y Minister a Moustr dy Collujon) situað a Roun.
@@ -21202,8 +21202,8 @@ supellex /ˌsi.pɛˈlɛks/ [ˌsi.pɪˈlɛks]
 
 Etymology: 17C borrowing from Latin supellēx "furniture, utensils, kit", likely related to legō "I collect, gather". Extension to behaviours is seen from the late nineteenth century.
 
-Jo trouvau nien benoçabr entr y supellex dy collocquour.
-/ʒo truˈvo rjɛn ˌbe.nɔˈtsabr̩ ˈɛntr̩ i ˌsi.pɛˈlɛks di ˌkɔ.lɔˈkwur/
+Jo trovau nien benoçabr entr y supellex dy collocquour.
+/ʒo troˈvo rjɛn ˌbe.nɔˈtsabr̩ ˈɛntr̩ i ˌsi.pɛˈlɛks di ˌkɔ.lɔˈkwur/
 [ʝo tʀʊˈvo ʀjɛn ˌbe.nʊˈtsa.bʀ‿ˈɛn.tʀ‿i ˌsi.pɪˈlɛks di ˌkɔ.lʊˈkʊː]
 1s find-pst nothing useful among df paraphernalia of-df journalist
 I found nothing useful in the journalist's paraphernalia.
@@ -21217,7 +21217,7 @@ kirt ag madou /kɪrt ɛj maˈdu/ [kɪːt ɛj mɐˈdu]
 
 Etymology: idiom attested from the 18C, literally "spark to the kindling". The noun kirt "spark" descends from synonymous kirte in Old Borlish, and is probably onomatopoeic in origin. The noun madou "tinder, kindling" is a borrowing from Middle French (a)madou "lure, bait; kindling, touchwood", a deverbal of amadouer "coax, lure; kindle". This verb is thought to descend via Old Norrish mata "lure, feed" from Classical German *matōnam "feed".
 
-Cay rix un kirt ag madou por defas machinaçonal.
+Cay rix un kirt ag madou por defas machinaçonnal.
 /ke rɪks ɪn kɪrt ɛj maˈdu pɔr deˈfaz ˌma.kiˈna.tsoˈnal/
 [ke ʀɪks ɪŋ kɪːt ɛj mɐˈdu pɔː dɪˈfaz ˌma.kɪˈna.tsʊˈnal]
 fall war indf spark to.df tinder for progress technological
@@ -21855,9 +21855,9 @@ cleunfeyar /ˌklawn.fiˈjar/ [ˌklawɱˈfjɐː]
 
 Etymology: sixteenth century, verbal derivative of cleun "clump, lump" (now obsolete). This noun reflects Old Borlish cliun "ball, lump", a borrowing from synonymous clīewen in Old English which also gives e.g. Merch clewn "yarn".
 
-N'entrant la jo lou veu cleunfeyant ag soufa.
-/nɛnˈtrant la ʒo lu vaw ˌklawn.fiˈjant ɛj suˈfa/
-[nɪnˈtrant la ˌʝo lʊ ˈvaw ˌklawnˈfjant ɛj sʊˈfa]
+N'entrant ig jo lou veu cleunfeyant ag soufa.
+/nɛnˈtrant aj ʒo lu vaw ˌklawn.fiˈjant ɛj suˈfa/
+[nɪnˈtrant aj ˌʝo lʊ ˈvaw ˌklawnˈfjant ɛj sʊˈfa]
 in=enter-p.prs there 1s 3p.acc seen.pst cuddle-p.prs at.df sofa
 I walked in on them cuddling on the sofa.
 
@@ -22112,7 +22112,7 @@ translation into Borlish of the song Just a Man from the musical Epic, written b
 
 Borlish:
 
-    La jo te vey l'ec ogl a tey
+    Jo te vey ig l'ec ogl a tey
     Jo memor l'oç heir a mey
     Tu n'a for sell'asc de cant eu jo ne var
 
@@ -22855,9 +22855,9 @@ des caucet /dɛz koˈtsɛt/ [dɛz kʊˈtsɛt]
 
 Etymology: idiom attested from the late nineteenth century, literally "out of (one's) socks". Thought to have arisen in Damvath slang as a sexual metaphor (taking one's socks off prior to sleeping with someone), although in modern usage it is not considered at all obscene. The noun caucet "sock" is a diminutive of obsolete cauç "hose, stockings, tights", via Medieval Latin calcea from Classical calceus "boot".
 
-Nos stou la javigar des caucet.
-/nɔz stu la ˌʒa.viˈgar dɛz koˈtsɛt/
-[nɔz stu la ˌʝa.vɪˈgɐː dɛz kʊˈtsɛt]
+Nos stou ig javigar des caucet.
+/nɔz stu aj ˌʒa.viˈgar dɛz koˈtsɛt/
+[nɔz stu aj ˌʝa.vɪˈgɐː dɛz kʊˈtsɛt]
 1s needed there trawl-inf out.of sock
 We must leave no stone unturned.
 
@@ -23222,7 +23222,7 @@ Dear Johan insists it is all atmospherical and futile nonsense, but then Johan t
 Vertað volent so jo soupris ig l'acquïsc por y method machinal meðes benoçar, me j'appon ig le n'a veram un test ossos aðief por se rendr sy modellaçon n'atelier defaglessem.
 Honestly I'm surprised he consents to use even the mechanical methods, but I suppose he isn't quite bone-headed enough to make his workshop designing more difficult for himself.
 
-Es tu pretenent vars eir ne souð l'oc stað?
+Tu's pretenent vars eir ne souð l'oc stað ou?
 Have you any plans to go south this summer?
 
 J'oy ðe voun l'area ne Veron rallumar alcheðr por parform—rumorað es ig Al Igne par Bruno sera y primer la scenað posc y var!
@@ -23796,7 +23796,7 @@ questions in translation from the 1930 book Prove your Knowledge!, by Anna and R
 -5. De cal cainç cas astronomy vene y motif por y nommanç dy gran citað Mascic a Mosctar d'an 1780?
 -5. What astronomical event inspired the naming of the major Mashick city of Moshtar [~San Francisco] in 1780?
 
--6. Y descovrenç de cal natur soustançal fis loy ny citað Cappaçan a Varonøu e l'Asteller de Nÿstad la d'an 1902?
+-6. Y descovrenç de cal natur soustançal fis loy ny citað Cappaçan a Varonøu e l'Asteller de Nÿstad ig d'an 1902?
 -6. What property of matter was discovered by the Cappatian city of Varonøw [~Vitória, ES]'s Nÿstad Atellier in 1902?
 
 -7. Calun des entr y staddomain lonc y rimot Cappaçan auster se cof primer stablið, ant un chronic corporalleyað ençant d'an 1561?
@@ -23890,7 +23890,7 @@ notes in translation on the topic of the Failed Crusade.
 Y Mordeth Disceint sta un accommission oç visant y Marc a Jerusalem reformar.
 The Failed Crusade was an undertaking which aimed to recreate the March of Jerusalem.
 
-Y citað cosogr sy cercondment au se caut gaðannað durant y Preu Mordeth eð y preu Marchis a Jerusalem, Savino y Just, au acceut d'an 1119, ma l'au cas men a settant annað apres.
+Y citað cosogr sy cercondment au se caut gajannað durant y Preu Mordeth eð y preu Marchis a Jerusalem, Savino y Just, au acceut d'an 1119, ma l'au cas men a settant annað apres.
 The city and its surrounds had been captured during the First Crusade and the first Marksman of Jerusalem, Savino the Just, had acceded in 1119, but it had fallen less than seventy years later.
 
 L'oc mordeth fo soluð d'an 1210 par Pap Just (un prosequent dreit de Segr Savino), e lo surcou un fracas absoluð.
@@ -23959,7 +23959,7 @@ Her sister always tells it like it is.
 
 154.5: Northumber
 
-Northumber (Borlish Norðumbr /nɔːˈðɪm.br̩/) is a polity on the east coast of Albion which borders Markland, Dunclothe and Scotland. Its largest cities are Yorwick (the capital) and Edinbrough.
+Northumber (Borlish Norðhumbr /nɔrθˈhɪm.br̩/) is a polity on the east coast of Albion which borders Markland, Dunclothe and Scotland. Its largest cities are Yorwick (the capital) and Edinbrough.
 
 History
 
@@ -23981,10 +23981,10 @@ Wolfstan II (fl. c9), last English monarch of Northumber before it fell to Dane 
 
 notes in translation on the opera Wings Afire (Ale in Fiamme).
 
-Al Igne es un melodram compos par y Venijan Chiarina Bruno e preu parformað nell'Arena de Verona d'an 1824.
+Al Igne es un melodram compos par y Venijan Chiarina Bruno e preu parformað nell'Arena de Veron d'an 1824.
 Wings Afire is an opera written by Venisian Chiarina Bruno and first performed in the Verona Arena in 1824.
 
-Caye l'ouvr primer scenað nell'Arena de Verona posc lo dene closið con y sounç dy Var Theudesc Dovem.
+Caye l'ouvr primer scenað nell'Arena de Veron posc lo dene closið con y sounç dy Var Theudesc Dovem.
 It was the first work staged in the Verona Arena since it was shuttered at the outbreak of the Second German War.
 
 Y melodram es un renarranç dy legend d'Icar oc loy fignt cos enter apres dy cainç ny mythos, ant soumoin jait vars Icar mort ny collocq.
@@ -24727,7 +24727,7 @@ Around me, the Polletia's superluminal engines create a constant low hum that vi
 "Yonoscon a tu l'oç ollom trovað?" rou jo, ne my dois a mantien fignt. 
 "Where'd you find that relic?" I ask, setting down my maintenance slate.
 
-Darios se ley noc y gas cant le respon la, sy deit çosc stant pernix cos imprefait ne lorry maneyaçon de fil angost com seð.
+Darios se ley noc y gas cant le respon ig, sy deit çosc stant pernix cos imprefait ne lorry maneyaçon de fil angost com seð.
 Darius doesn't look up while he replies, his thick fingers surprisingly nimble as they manipulate silk-thin wires.
 
 ---
@@ -25008,7 +25008,7 @@ She was being followed. The thought arrived without warning or justification.
 La s'interrompoy entr y taisc visnous de dou casner antic, cant sy respir fayen dragon nell'aer, e la da cur all'ouç paçent ny bosc.
 She paused between the gnarled trunks of two ancient oaks, her breath dragoning in the air, and took in the woods' patient silence.
 
-Con un maldicçon soçavaver la se commoveu cos lejar y pis, e de sell'azig la sgranfeyau y crost de glaç sou y neyanç.
+Con un maldicçon soçavaver la se commoveu cos leger y pis, e de sell'azig la sgranfeyau y crost de glaç sou y neyanç.
 With a whispered oath she shifted her weight slightly, her boots crunching faintly on the crust of ice beneath the snow.
 
 La s'ortelle y man cos lent vars y nuivr dy glay a sy cegntur e la se torcheu y doit atorn dell'ans frottað ne cogr.
@@ -25717,7 +25717,7 @@ He is principally remembered for leading the renovation and expansion of Saint S
 Rumorað es ig sy benoç de lodrignað experiencer por y dom central basfeyar ayen y corp principal enter dy cathedral rent precartaðer cos minuscr.
 His use of experimental techniques in supporting the central dome are alleged to have rendered the entire main body of the cathedral slightly unstable.
 
-Deut all'oc le dign parveg e cos joculant y dobanç de "l'architect dy ruin dell'Empir", la sceint y sfondranç tragic dell'edifiç a mesur d'un ceremony de coronnaç aval de tre cent annað ayent gran part ag dynasty imperial occeut (jos larc cent ec may) e l'insorgenç akirtað volent l'Empir rasgattovar jug.
+Deut all'oc le dign parveg e cos joculant y dobanç de "l'architect dy ruin dell'Empir", sceint y sfondranç tragic dell'edifiç a mesur d'un ceremony de coronnaç aval de tre cent annað ayent gran part ag dynasty imperial occeut (jos larc cent ec may) e l'insorgenç akirtað volent l'Empir rasgattovar jug.
 For this reason he is sometimes jocularly referred to as the "architect of the Empire's demise", given the tragic collapse of the building during a coronation ceremony three hundred years later that killed most of the imperial family (and hundreds more) and sparked the unrest that would end the Empire for good.
 
 ##
@@ -26132,7 +26132,7 @@ notes in translation on the Romantic Wars.
 Y Rix Romannesc intermanen un cougl circonscreut cos flois de var, de smout e d'autr conflict tras Europ ec ayent loy fis a mesur atorn dy mojol dy siecr settoç.
 The Romantic Wars were a loosely-circumscribed collection of wars, uprisings and other conflicts across Europe which took place through the middle of the seventeenth century.
 
-Com un entertað ðe son cossirað parveg com y conflict derran vecinabr veram, dec ny siecr sevent tal rix de magntumn comportant volen y Novomont envouvr, e tan volen alleyanç abrangir entr y possenç n'Europ, Africa eð Asia cos parey.
+Com un entertað ðe son cossirað parveg com y conflict derran vecinabr veram, dec ny siecr sevent tal rix de magntumn comportant volen y Novomont envouvr, e tan volen alleyanç abrangir entr y possenç n'Europ, Afric eð Asia cos parey.
 As a whole they are sometimes considered the last truly localised conflicts, since by the next century wars of similar scales would begin to involve the Novomund, and would feature alliances between the powers of Europe, Africa and Asia alike.
 
 L'ec an des 1640 vars 1670 afferjarn l'eç conflict 'central' dy Rix Romannesc, con tan certan abatment peripherallessem fonn paravent ben apres.
@@ -27106,7 +27106,7 @@ The Auroric Anomaly of 1859 (Borlish Anomaly Auroric /aˌno.maˈli ˌo.roˈrɪk/
 
 notes in translation on the subject of the Millstone War (1897–1908).
 
-Malgrað noc tout entr y var envoluð la afferjarausn l'oncein d'annað enter, ðe son tout descreut par un inereðm fondaminal: manouvr costojal ayen machinaçon gazovar survaluð, e donc tarmn de front tras y mont quaglaurn ne bastegl a fos ceu avançabr.
+Malgrað noc tout entr y var envoluð ig afferjarausn l'oncein d'annað enter, ðe son tout descreut par un inereðm fondaminal: manouvr costojal ayen machinaçon gazovar survaluð, e donc tarmn de front tras y mont quaglaurn ne bastegl a fos ceu avançabr.
 Though not all of the wars involved spanned the entire eleven years, they are all characterised by a fundamental asymmetry: defensive tactics had outstripped offensive technology, and so front lines worldwide ground to barely-moving trench fortifications.
 
 Par y Var a Couð se munc y fin dell'epoc Bel-Joy; ne sy faughanç sceye un rallignment abrangent dy doujug alleyancer paravant.
@@ -29130,7 +29130,7 @@ zeffergoer n. [/ˈzɛ.fəˌgu.ə/ "root"] a value which a given W → X : m send
 
 continued translation from the beginning of [real-life] book The Henchmen of Zenda by KJ Charles, a 2018 pastiche of the 1894 romp The Prisoner of Zenda.
 
-Alor sceye jo la, desracinað, sgarant, rebateyað n'un novel við lon famigl ben histoir.
+Alor sceye jo ig, desracinað, sgarant, rebateyað n'un novel við lon famigl ben histoir.
 So there I was, rootless, wandering, rebaptised into a new life without family or history.
 
 Jo fey regres des Hind vars y vest par my blad, faur, e spað, ma jo skighau alcun feu Larresc ðocar.
@@ -29778,7 +29778,7 @@ Maldwen Tamaha (b. 1890, fl. 1950) was a long-reigning king of Hasiny [lower wat
 
 excerpts in translation from "what's on" information for 2026 Spring disseminated by the Alster [Alcester] town council to inform locals and tourists of public (and privately advertised) events in the near future. Alster is a commuter town in Markland around fifteen leagues [30 miles] south of the capital city of Tommarth [Tamworth].
 
-20 je Viendr–23 je Lun: ceremony e gaviscenç poll'Id a Desjeun. Toð gent ag toun son ne cordialtað reconvoccað cos particuler ag Festeul dy Masquet je 21 Sambað, scenað ne nostr y Masquet ag Rif—y scon veglessem masquet ant issar continu ne Marclont.
+20 je Viendr–23 je Lun: ceremony e gaviscenç poll'Id a Desjeun. Toð gent ag toun son ne cordialtað reconvoccað cos particuler ag Festeul dy Masquet je 21 Saðorn, scenað ne nostr y Masquet ag Rif—y scon veglessem masquet ant issar continu ne Marclont.
 20 Friday–23 Monday: ceremonies and celebrations for the Ides of Breakfast [Eid al-Fitr]. All townspeople are warmly invited in particular to the regular Masket Ball on 21 Saturday, held in the town's Riverbank Masket [mosque]—the second-oldest continuously-operating masket in Markland.
 
 25 je Maucr–26 je Jou, 31 je Mart: tre parformanç pall'Ensembr de Domn Maud com un staç dell'Aðendrment dy Siecr tras toð Albion por y centein mungar posc y creaçon dell'ensembr. L'ormal vil un bevey de strait des y melodram de Cráyenshot Ad Pentaculum abrangir, tan com un emblemat de music de lasc Markesc lonc y dezein.
@@ -30313,7 +30313,7 @@ Stiláge went on to several other discoveries and close correspondence with Wext
 
 excerpt in translation from the 1975 July 1 edition of the Scavlour (Reflecter), a workdaily paper from Borland which focuses on political news.
 
-Com un gest prefait jaçol, y Minister a Abondanç a la corroulað ig toð y catr claus nell'Act cas Preç de Mansc d'an '15 son satisfait.
+Com un gest prefait jaçol, y Minister a Abondanç a lo corroulað ig toð y catr claus nell'Act cas Preç de Mansc d'an '15 son satisfait.
 In a long-anticipated move, the Ministry for Wealth has confirmed that all four conditions of the '15 Food Prices Act have been met.
 
 Y gemma (⍚), oc intermanent y part fondaminal de moneð Borallesc des an 1925, vil denir preu annexað a tandem destarrið par un scet valent 10⍚.
@@ -30898,7 +30898,7 @@ Mashick and Tavancy served as bases for exploration of Mendevan lands.
 Flottisc carteyaurn cos slognað allors jusc l'Ax, e Mascic sarveu a gournanç issarr sur porçon dell'Arcabil e lorry risceç aðoyent.
 Fleets charted as far afield as the Ax, and Mashick was used to exercise control over parts of the Arcabil and their growing riches.
 
-Mascic ny siecr novoç intermane un entrell'amaçgat ðescnat dell'Ubictað, y doctrin politic smargent.
+Mascic ny siecr novoç intermane un entrell'amaçgat ðescnat dell'Ubicqtað, y doctrin politic smargent.
 Nineteenth-century Mashick was one of the hotbeds of the nascent political philosophy of Ubiquity.
 
 Lo traiscnau Mendeva Brittesc cas l'adopçon dy novel moraltað des y Renovellaçon Famigler, ma con tan ny siecr veint primal l'aye lou attegnt.
@@ -31116,7 +31116,7 @@ Michael was sturdy and daring and beloved by their father where Rudolf was palli
 Ma Rudolf sta un prinç tandic Michael no sta nien, alor Michael oja Rudolf, con un passion oç se souðurent afont luy cos briglandessem lonc ig y launt de Rudolf denoy saviblessem.
 But Rudolf was a prince where Michael was nothing, so Michael hated Rudolf, with a passion that smouldered in him the more strongly as Rudolf’s failings became more apparent.
 
-Le sta un morvaç meyaulant, keyottað, cateu e malvaç, ma le remane y sindr, e l'Elphberg rous de sanc pur, e donc le vole y rey.
+Le sta un morvaç meyaulant, keyottað, cateu e malvaç, ma le remane l'antir, e l'Elphberg rous de sanc pur, e donc le vole y rey.
 He was a puling, indulged, nasty, malicious brat, but he was the older, and the pure-blood red Elphberg, and so he would be king.
 
 ##
@@ -32490,7 +32490,7 @@ The following Monday, the assayer and alchemist Yorreth ap Trahaen isolated an u
 
 a back-page advertisement in translation from a Borlish weekly in January 1897; the front page story of this issue reported that the Drengot Collusion had declared war on Vascony.
 
-SOFREÐ VOS D'UN FEBILTAÐ NY MEMBR, un freidour ny gien ben un vogdeç de nis?
+VOS SOFREÐ D'UN FEBILTAÐ NY MEMBR, un freidour ny gien ben un vogdeç de nis ou?
 DO YOU SUFFER FROM A LETHARGY OF THE LIMBS, a chill in the cheeks or a vacancy of vigour?
 
 Lor prenað, com faun oy mil a gent, un cogler cottidian de BAUSM SANDRIN DE SANAT VESCOMB — y remed celebr detaxionnað des y frugt luiç dell'Arcabil.
@@ -34431,7 +34431,7 @@ The kingdom lost its Middlesea [Mediterranean] coast to Vascony in the early fif
 Pardenç gra ny Var Blau Tras-Willem menaurn vars y dissoluçon dy reyaum ny siecr settoç nuverrem; sell'eiðel fo porçonnað entr Franç, Provenç e Bavarn.
 Severe losses in the Blue Trans-Willem War led the kingdom to be dissolved in the late seventeenth century; its territory was partitioned between France, Provence and Bavarn [Bavaria].
 
-Un nou Borgogn republican fo pestrið ny siecr novoç. D'an 1852 l'oc polity corrogau un alleyanç con Franç e Cantuer Norman, oc volent alcant aposc surcair y Collujon Drengoçan.
+Un novel Borgogn republican fo pestrið ny siecr novoç. D'an 1852 l'oc polity corrogau un alleyanç con Franç e Cantuer Norman, oc volent alcant aposc surcair y Collujon Drengoçan.
 A new republican Burgundy was formed in the nineteenth century. In 1852 this polity formed an alliance with France and Norman Kent that would grow into the Drengot Collusion.
 
 ##

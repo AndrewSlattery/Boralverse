@@ -4048,58 +4048,58 @@ claims:
 - entry: '19.5'
   title: The Winter Feast
   category: culture
-  claim: Jonnovar zucarraðis a food traditionally associated with the Revillon Feast.
+  claim: Jonnovar çucarrað is a food traditionally associated with the Revillon Feast.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
   - name: Revillon
     type: concept
 - entry: '19.5'
   title: The Winter Feast
   category: terminology
-  claim: Jonnovar zucarrað means 'candied butterflies'.
+  claim: Jonnovar çucarrað means 'candied butterflies'.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
 - entry: '19.5'
   title: The Winter Feast
   category: culture
-  claim: Jonnovar zucarrað is a sugar-spiced cakebread particular to Borland.
+  claim: Jonnovar çucarrað is a sugar-spiced cakebread particular to Borland.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
   - name: Borland
     type: place
 - entry: '19.5'
   title: The Winter Feast
   category: culture
-  claim: Jonnovar zucarrað have been generously spiced since their earliest iterations.
+  claim: Jonnovar çucarrað have been generously spiced since their earliest iterations.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
 - entry: '19.5'
   title: The Winter Feast
   category: culture
-  claim: Jonnovar zucarrað are usually spiced with dalassine bark and zingerroot.
+  claim: Jonnovar çucarrað are usually spiced with dalassine bark and zingerroot.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
 - entry: '19.5'
   title: The Winter Feast
   category: culture
-  claim: At the time of Revillon, jonnovar zucarrað are formed into butterfly shapes.
+  claim: At the time of Revillon, jonnovar çucarrað are formed into butterfly shapes.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
   - name: Revillon
     type: concept
 - entry: '19.5'
   title: The Winter Feast
   category: culture
-  claim: The butterfly shapes of jonnovar zucarrað are popularly thought to represent the metamorphosis of a dead winter into
+  claim: The butterfly shapes of jonnovar çucarrað are popularly thought to represent the metamorphosis of a dead winter into
     the new life of spring.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
 - entry: '20.5'
   title: A University, and Twins
@@ -17034,10 +17034,10 @@ claims:
 - entry: 96.5
   title: osceyan
   category: culture
-  claim: Jonnovar zucarrað ('candied butterflies') are a sugar-spiced cakebread traditional to Borland, generously spiced
+  claim: Jonnovar çucarrað ('candied butterflies') are a sugar-spiced cakebread traditional to Borland, generously spiced
     with dalassine bark and inchroot and formed into butterfly shapes for Revillon.
   entities:
-  - name: jonnovar zucarrað
+  - name: jonnovar çucarrað
     type: concept
   - name: Borland
     type: place
@@ -22322,7 +22322,7 @@ claims:
 - entry: 154.5
   title: Northumber
   category: place
-  claim: Northumber (Borlish Norðumbr) is a polity on the east coast of Albion, bordering Markland, Dunclothe, and Scotland,
+  claim: Northumber (Borlish Norðhumbr) is a polity on the east coast of Albion, bordering Markland, Dunclothe, and Scotland,
     with its capital at Yorwick and another major city at Edinbrough.
   entities:
   - name: Northumber

@@ -37,7 +37,7 @@ Patterns that stand out across the classes. All are open to correction.
 | | 1SG | 2SG | 3SG | 1PL | 2PL | 3PL | person unknown |
 |---|---|---|---|---|---|---|---|
 | present | *ø* 9 (am, cossir)<br>*~ug* 1 (ploug)<br>*~* 1 (sucq)<br>+1 more | *ø* 5 (ajoutaç, am) | *ø* 3 (brouc, jolley) | *au* 4 (corrogau, depostau)<br>*u* 1 (stu) | *að* 2 (ignorað, souspectað) | *n* 12 (affirmn, amn)<br>*~in* 2 (mestein, ubicqfein)<br>*aust* 1 (blasmaust) | *ant* 1 (follant) |
-| preterite | *au* 16 (accatau, ascovau)<br>*~uvau* 1 (trouvau) | *au* 3 (bajau, hoccovau) | *au* 11 (accatau, coutoccau)<br>*avau* 1 (rescavau) | *aum* 20 (accataum, alandaum)<br>*au* 1 (souvolau) | *aust* 2 (accataust, kiglaust) | *aurn* 12 (accataurn, colombaurn) | *au* 30 (ablegau, acavau) |
+| preterite | *au* 17 (accatau, ascovau) | *au* 3 (bajau, hoccovau) | *au* 11 (accatau, coutoccau)<br>*avau* 1 (rescavau) | *aum* 20 (accataum, alandaum)<br>*au* 1 (souvolau) | *aust* 2 (accataust, kiglaust) | *aurn* 12 (accataurn, colombaurn) | *au* 30 (ablegau, acavau) |
 | imperfect | *a* 7 (ama, azia) |  | *a* 5 (porta, quotta) | *au* 1 (conteyau)<br>*e* 1 (orruðe) |  | *an* 7 (echovan, gliðan) | *a* 10 (azia, dema)<br>*e* 2 (orruðe)<br>*eð* 1 (issaugheð) |
 | future |  |  |  |  |  | *araun* 1 (portaraun) | *ara* 3 (commandara, desveyara)<br>*oura* 1 (stoura) |
 | subjunctive |  |  |  | *eu* 5 (enombreu, quisteu)<br>*heu* 1 (vancheu) | *eð* 4 (augrimeð, cargeð) |  |  |

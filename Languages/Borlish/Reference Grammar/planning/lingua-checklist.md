@@ -117,7 +117,7 @@ Section numbers are the questionnaire's. The topic labels are short summaries, n
 - [ ] Ideophones and onomatopoeia; interjections that break the usual phonology → *Conjunctions, Particles and Interjections*
 
 ## 5 Lexicon
-- [ ] 5.1 Structured fields: kinship, colour, body parts, cooking, others → *Lexical Fields*
+- [x] 5.1 Structured fields: kinship, colour, body parts, cooking, others → *Lexical Fields*
 - [x] 5.2 Basic vocabulary (207 items) → *Basic Vocabulary* appendix
 
 ## Beyond the questionnaire

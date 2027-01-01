@@ -50,7 +50,7 @@ A: Yes, well spotted! There's a whole paradigm of these: sco, stu, zy; sonos, so
 
 Contractions: **j'er**, **le'r / la'r / lo'r**, **no'r / no'rn**. 2SG with *tu*: tu'r? / tu er?
 
-- In the corpus *er* is the auxiliary of the past progressive (*ern … pegntant*), the past passive and the pluperfect of *star* verbs (*j'er … sortið*). *sta* is the past of *star* with a predicate noun or adjective (*Y grant atelier sta un tapeçment…*, C39).
+- In the corpus *er* is the auxiliary of the past progressive (*ern … pegntant*), the past passive and the pluperfect of *star* verbs (*j'er … sortið*). *sta* is the past of *star* with a predicate noun or adjective (*Y gran atelier sta un tapeçment…*, C39).
 - **Passives, since 2026-10-12** (elicitation E13 and the Passive Review): *fo* + PTCP is an event, *er* + PTCP a process or habit, and *sta* + PTCP a state. The corpus has been retconned to match.
 - **Q3.** Is *er* defective, i.e. only an imperfect, with no present, subjunctive or other forms?
 A: Yes. In any other TAM one uses forms of star instead.
@@ -89,7 +89,7 @@ A: Yes, that's correct.
 | impf. subjunctive | eus | eus | eus | eusseu | eusseð | eusn |
 | imperative | — | **va** | — | vayau | vayað | — |
 
-Non-finite: infinitive **eir**, present participle **eint**, past participle **eut**.
+Non-finite: infinitive **eir**, present participle **vant**, past participle **eut**.
 
 - *eus* is guessed from *Benjamin apponoy ja oc eus* 'Benjamin supposed it was just as well' (C738). I'm not sure that's this verb.
 A: Correct!

@@ -409,29 +409,73 @@ The user accepted my suggestions except where their words are quoted. These were
 Drafted from the lexicon: 207 items with IPA. Checked by the user, who approved the pronunciations.
 - 120 of the pronunciations are attested in Scaunç or the chapters. The other 87 are derived from the spelling rules in the Orthography and Phonology chapters.
 - ✔ 'Smell' (notice a smell) is ***sentir***, also 'feel' (user, 2026-12-31). *Aïr fler* is 'give off a smell' (*Y roum enter au fler a cendr*).
-- ✔ 'There' is ***ig*** (user). *La* with *star* is existential 'there is' (*Ja sta la un band de figl*, C538; C100, C682 and about 15 more), now described in the Copulas chapter. A few sentences have *la* as an adverb of place (*La costroyeurn ðe…*, C1816; *autortað allaçar la*, C2003).
-- ✔ The list has *novel* for 'new'; *nou* is in the lexicon as adjective and adverb.
-- Added to the lexicon the same day: *leutour* 'reader'; *Brittesc, Cambresc, Cantesc, Cornovan, Damvaðesc, Dannesc, Fransc, Londresc, Norresc, Portingal, Theudesc, Vascon* (the demonyms named in the Register chapter that had no entry); *Romannesc* 'Roman, Romantic' under *romannesc*.
+- ✔ 'There' is ***ig*** (user). *La* with *star* was a **deprecated existential** (user, 2026-12-31). All 20 examples were changed to *sceir* in the posts and corpus (*Ja sceye un band de figl*, C538; *No scein nien…*, C558). Two more were found later the same day: *A mey no scey falt* (S1101), *No me scey colour aðief* (C92), and also *sceint* for *la sceint* (C2006, C2461).
+- ✔ ***La* 'there' (place) is also *ig*** (user, 2026-12-31). Changed in the posts, corpus and lexicon: C393, C620, C693, C703, C1346, C1399, C1413, C1459, C1523, C1627, C1634, C1638, C1737, C1774, C1816, C1818, C1893, C1995, C1999, C2003, C2083, C2103, C2174, C2262, C2601, C2707. *Ig* was put after the finite verb (*Toð gent son ig hastant*; *Ðe costroyeurn ig y Monastir*; *le n'aye ig alcun nis prestað*), before an infinitive (*ig allaçar*), and otherwise where *la* was.
+- ✔ ***La* 'where'** at the head of a relative or embedded clause is ***yon*** (user, 2026-12-31): C211, C226 (*yemoy yon* for *yemoy la oyon*), C299 (*digr yon* for *digr la yon*), C330, C334, C543, C572, C919, C1225. In C543 the participle became finite, *yon y babe… er aðoint* (? my wording).
+- ✔ The other uses of *la*, settled one by one (user, 2026-12-31): *Remane for ec fougl* (C118); *Hau no* (C698); *eç costojan ig descos* "revealed-to" (C1152); *vars y vest a Lepcy*, a typo (C1557); *issarnç contenoy* (C1793); *cant le respon ig* "replies to it" (C2349); *a lo corroulað ig…* "has confirmed it (that)" (C2790). C2941 *attenoirn la* was an out-of-date corpus line; the post has *attenoirn aç*.
+- ✔ The last two uses of *la* (user, 2026-12-31): 'when, the moment that' is *yon* (*y moment yon Godman fey sy picraug*, C256), and 'then' is ***lor*** (*lor cossy verreu nos visaç a visaç*, S2631).
+- ✔ The subject *i* 'he, she, it' in the lexicon examples was a leftover. It is now *le*, *la* or *lo*, as in the posts (user, 2026-12-31).
+- ✔ **The posts have priority over the corpus file** (user, 2026-12-31: "Match the posts"). 158 corpus lines were brought into line, with the English where that had changed too.
+- ? Left as they were in the corpus, because the post looks wrong or breaks a rule: C894 *aubon joun* (S9747 *joun aubon*; *joun* 'early' follows its noun); C2287 *camul* (S24077 *camil*, but the dictionary post at S24457 has *camul*); C2718 *Michel* (S29253 *Michæ l*); C244 *vos* (S2958 *voos*).
+- ✔ **The lexicon examples were matched to the posts too** (user, 2026-12-31): 68 lines. Headwords *Valac* → *Vallac* and *semprað* → *siemprað*. Four examples with no post had the old contractions *L'er*, *L'es* and now have *Le'r*, *La's*.
+- ✔ **Nine odd spellings in the posts corrected to the lexicon's forms** (user, 2026-12-31): *trovau* (was *trouvau*), *gajan* and *gajannað* (*gaðan-*), *sogr* (*soir*), *scadom pisað* (*scitom*), *bevey* (*bevy*), *gran* (*grant*, 18 lines, once *grand*), *machinaçonnal* and *corrogaçonnal* (one *n*; also *corrogationnal*, C1435), *Ubicqtað* (*Ubictað*).
+- ✔ **Five retconned words carried through everything** (user, 2026-12-31): *nohas* → *cuivrmenter*, *doujug grader* → *doujug gradual* /graˈdjal/, *trocar entr* → *trocar entrig* /ɛnˈtraj/, *lodrignether* → *lodrignaðer* /loˌdraj.naˈðɛr/, *zucarrað* → *çucarrað* /ˌtsi.kaˈraθ/. The base noun *zucar* 'sugar' is likewise *çucar* /tsiˈkar/. Titles, IPA, file names, vault, claims and corpus all have the new forms.
+- ✔ ***Cuivrment*** 'copperplate' (< *cuivr* 'copper' + *-ment*) and its adjective *cuivrmenter* have their political sense as a calque of Arabic *nuḥās* (user, 2026-12-31). *Cuivrment* is a new headword. Politically it is the ideology, 'conservatism', not a person (user); *stanment* is likewise 'socialism'. *Nohaser* 'conservative, right-wing person' was removed; the adjective already serves for people (*l'eç cuivrmenter parmy sull'administraçon*, C19).
+- ✔ 'Tinplate' matches (user, 2026-12-31): ***stanment*** (< *stan* 'tin' + *-ment*), a new headword, and its adjective *stanmenter*, a calque of Arabic *qaṣdīr*. The post on the Furore now has *administraçon stanmenter* (S21165, C2018; was *stanne*).
+- ✔ *Norðhumbr* is /nɔrθˈhɪmb.r̩/, with *θ* before the *h* (the user's own correction in the post, S23962).
+- ✔ *sempr* was merged into *siempr* 'for ever, always, for ages' (user, 2026-12-31).
+- ✔ *J'ig saveu mell'amig er duvant a scac* (under *duvar*) was probably an old form of *J'oç saveu*. It is now *Jo saveu mell'amig er duvant a scac*, since the complementiser *ig* is optional (user, 2026-12-31).
+- *Pront la* 'as soon as' is a fixed conjunction and keeps *la*.
+- ✔ The remark that *ig* is "now being overtaken by *la*" was cut from the etymology of *ig inclus* (user).
+- ✔ The list has *novel* for 'new'; *nou* is in the lexicon as an adverb, and as an adjective in names and fixed expressions.
+- Added to the lexicon the same day: *leutour* 'reader'; *Brittesc, Cambresc, Cantuesc, Cornovan, Damvaðesc, Dannesc, Fransc, Londresc, Norresc, Portingal, Theudesc, Vascon* (the demonyms named in the Register chapter that had no entry); *Romannesc* 'Roman, Romantic' under *romannesc*.
 - 160 more names of places and peoples were added on 2026-12-31, glossed from the translations in the corpus.
 
 ***Nou* and *novel* (2026-12-31)**
 - ✔ "Only *nou* can be used pre-participially as an adverb" (user). The corpus agrees: 8 examples of *nou* (*nou-redoit*, *nou scenað*, *nou yent*, *nou stablið* twice, *nou unið*, *nou sovran*, *nou mariðað*) and none of *novel* in 57.
 - *My dois nou yent* and *y fabr nou scenað* look like a noun with a following adjective, but *nou* belongs to the participle.
-- As an adjective before the noun, *novel* outnumbers *nou* by about 50 to 5. The five are *republic, muncef, monarch, Borgogn republican, fanglanç*, all in expository prose. *Nou* is also usual in names (*Nou Provenç, Nou Mont, Nou Sar Urban, Nou Leudong, Nou Universtað*), but there are *Novel Enterpris Navarran*, *Magl Urban Novel* and *Novel Londr*.
-- After the noun: *un boist a glaç nou* (user). *Novel* follows only *uncos* and in *l'an novel* and *Magl Urban Novel*.
+- ✔ ***Nou* is an adverb and *novel* the adjective**, with the irregular comparative *novessem*. Adjectival *nou* survives only in old or fixed expressions (user, 2026-12-31). So *nou* became *novel* before *republic* (C1660), *muncef* (C1853), *monarch* (C1938), *Borgogn republican* (C3103) and *fanglanç* (C1589). Names keep *nou*: *Nou Provenç, Nou Mont, Nou Sar Urban, Nou Leudong, Nou Universtað a Viðor, Nou Premour a Viðor*. There are also *Novel Enterpris Navarran*, *Magl Urban Novel* and *Novel Londr*.
+- *Un boist a glaç nou*, an earlier answer, no longer fits this and has been taken out of the Word Formation chapter.
 - The comparative is *novessem* (*y barstant novessem de Morac*, C725). 'News' is always *novel*.
-- ? The difference in meaning, that adjectival *nou* is chiefly for newly founded states, towns and institutions, is inferred from few examples.
 
 **Glossed Texts appendix (2026-12-31)**
 Five texts from Scaunç, shortened in places: the Lord's Prayer, *A Door, Once Opened* (28.1), *Vellisqment: Ixion* (166.1), *Farrago a Pot Cypriot* (54.1), Dunclothe (220.1). Not yet read by the user.
-- ? 28.1 has *Vel jo te mostrar* beside *Soð vos* to the same customer. Should it be *vos mostrar*? (The line is left out of the appendix.)
-- ? 54.1 has *raccalder* for *raccaldar*, and *y carn se molfin* with a singular subject. (Both are left out.)
-- ? 166.1 has *cos lejar* for *cos leger* 'slightly'. (Left out.)
-- ? *Soð vos ac por…?* is an inverted yes--no question without *ou* (28.1 and C381), against the rule in the Sentence Types chapter. Described as literary.
-- ? The imperative *don* 'give' in the prayer: is it from an old verb *donar*? *Donar* is not in the lexicon.
-- *Siempr* 'for ever' (the prayer; *derran siempr*, Scaunç line 3136) is not in the lexicon either.
+- ✔ Corrected in the posts (user, 2026-12-31): *Vel jo **vos** mostrar* (28.1); *raccaldar* and *molfein* (54.1); *cos leger* (166.1). *Y carn se molfein* has a plural verb because each of the pieces has its own flesh.
+- ✔ *Soð vos ac por gilaçar…?* became ***Ou soð vos ac por gilaçar…?*** (28.1). A question with *ou* at the front and inversion is "a bit literary" (user).
+- ✔ Six inverted yes--no questions now have **statement order and final *ou*** (user, 2026-12-31): *Tu a lorry disq derran a CMM oïð: "Soll'Autr Stel" ou?* (C33, with *ou* after the title, as already in the lexicon), *Vos soð ac por l'avent… veir ou?* (C381, C481), *Tu a uncos sou y blau trovað nell'oç vessonary ou?* (C969, C1223), *Vos soð reusant aðief… ou?* (C1260), *Ðe son nervous d'issaur ny cors ou?* (C1321), *Tu's pretenent vars eir… ou?* (C2203).
+- ✔ **All other inverted yes--no questions** now have statement order and final *ou* too: "Final ou with normal order throughout" (user, 2026-12-31). C80, C133, C162, C211, C256, C259, C287, C298, C299 (*la nolois luy digr*, with *nolir* as the negative of *volir*), C315, C338, C339, C466, C548, C611, C624, C637, C764, C1018, C1501, C2954. *Ou* is final even after a complement clause (*Vos saveð cascif aug span ne gelant ou?*), beside *Tu sa ou yon la hamt?* (E44). It comes before a vocative (*…sur mar ou, Treman?*).
+- C786 *Vail l'oç quagl star…* keeps its order and gains *ou*, since *valir* regularly comes first. C1915 *Cay l'oc convey visað ag quarvol?* is the same with *cair* and was left without *ou*. Questions that open with another constituent keep verb-second order (C174, C1616, C1674).
+- ✔ *Don* in the prayer is an archaic use of ***donar*** 'donate' for 'give' (user). *Donar* and *siempr* are now in the lexicon.
 - ? The recipe's title, *Farrago a Pot Cypriot*, is from post 113.1, which introduces a recipe with the same cheese from the same book. 54.1 has only the English title.
-- ? The prayer is transcribed /ˈnɔstʀi/ for *nossy*, against /nɔˈsi/ elsewhere. The appendix has /nɔˈsi/.
+- ✔ /ˈnɔstʀi/ for *nossy* was a leftover of a deprecated form, and is now /nɔˈsi/ in the prayer and in three other early posts (user).
+
+**Spellings settled (user, 2026-12-31)**
+- ✔ *Brittesc, Fransc, Norðhumbr, Afric, Veron, Marsegl, Keltesc, Cantuesc, Arabic, Germannesc*. The other spellings were changed in the posts, corpus, vault, claims and lexicon. *Kelt* and *Norðhumbran* follow from these.
+- ✔ 'Germany' is ***Germagn*** (user). C1654 is corrected, and the word is in the lexicon.
+- ✔ The *h* of *Norðhumbr* is pronounced (user); see below for the current transcription.
+
+**Lexical Fields, kinship and other words (user, 2026-12-31)**
+- ✔ **Four words settled**, in Scaunç, output, corpus and lexicon: 'husband' is ***yoc*** (was *marið* in 5 sentences), 'month' is ***meis*** (was *monð* in 8), 'Saturday' is ***Saðorn*** (was *Sambað* in 3), 'grandmother' is ***granmaðr*** (was *grandmaðr* in C4 only). So also *granpaðr* and *granfigl*, but *grandaldr* before a vowel. (The user first asked for *grandmaðr*, then corrected it.) The hyphens of *grand-figl* (S5897) and *grand-aldr* (S6707) were removed. *Sy marið* became *sell'yoc*, since *yoc* takes the prevocalic form of a possessive, like *tell'yoc* and *mell'yoc*.
+  - ✔ *Stant marið con un nobr* 'having married a noblewoman' (S10149) → *stant **mariðað** con*, the regular participle (user).
+- ✔ **Childish forms**, "levels of childishness": *granmaðr* → ***gramma*** → ***gamma***, and *granpaðr* → ***grampa*** → ***gampa***.
+- ✔ 'Sibling' is ***german*** < Latin *germānus, germāna*. 'Half-' is ***demeg-*** < Latin *dīmedius*. 'Widow, widower' is ***yeç*** < Old Norrish *ekkja*. 'Godmother' is ***commaðr*** and 'godfather' ***compaðr***, both from Latin, and 'godparent' is ***comaldr***, by extension. All are in the lexicon.
+- ✔ **Pain:** 'My head hurts' is either ***Jo dougl ag test*** (person as subject, part with *a*) or ***Y test me doul*** (part as subject, person as oblique). The 1SG of *dolir* is *dougl* and the 3SG *doul* (user), as in *le doul all'oç mal genoil* 'his bad knee is killing him' (S20647).
+- ✔ **In-laws:** *bel* goes with any relation, including *bel sour*. ***Levir*** 'brother-in-law' (< Latin *lēvir*) and ***glour*** 'sister-in-law' (< Latin *glōs*; was *glovir*, changed in C820 and the lexicon) are poetic or legal only.
+- ✔ **Half- and foster relations:** *demeg-* takes a hyphen (*demeg-fraðr*). 'Foster-parent' is ***aldr affeyað***, 'entrusted parent' < *affeyar* 'entrust' < *affīdō*; so also *maðr, paðr affeyað*.
+- ✔ **Ex-:** ***nol yoc, nol femn***; *nol* < Welsh *nól* 'former, bygone' (compare real-world *yn ôl* 'ago').
+- ✔ **Further generations:** *scon grandaldr* 'great-grandparent', *tarç grandaldr* and so on; ***grandyam*** 'great-uncle', ***granmorrig*** 'great-aunt', then *scon grandyam*.
+- ✔ **Godchildren:** ***figloul*** < *filiolus/a*, extended to ***heiroul*** 'godson' and ***dottroul*** 'goddaughter'.
+- ✔ **Sides of the family:** ***agnat*** (father's) and ***enat*** (mother's) < *agnātus, ēnātus*.
+- ✔ **Elder and younger:** *sindr* and *jundr* are literary for age, and otherwise for rank; *jundressem* is still ordinary. C638 → *fraðr postir* and C2863 → *l'antir* (neither historical nor very literary).
+
+**Lexical Fields, colour (user, 2026-12-31)**
+- ✔ The twelve principal colours are right, and *oransc* and *ros* are adjectives too. ? *Endig* may give way to a parallel of Merch *pursy*, perhaps *porsy*: put to the user with the logistics.
+- ✔ *Azur* 'light blue' and *blau* 'dark blue' are a real division. *Fosc* and *luiç* work for shades in general ('dark', 'light').
+- ✔ *-astr* is productive for '-ish'. 'Reddish' is ***roughastr***, with *gh* to keep /j/. *Onðiçastr* (S9651) must be from some deprecated variant of *endig*.
+- ✔ **Colours named after things take *a***: *darfour quesq* → *darfour **a** quesq* (post 103.4 and the lexicon).
+- ✔ *Pegntar a*, *tegndr ne*: fixed by the verb.
+- ✔ **Hair** has its own words, from light to dark: ***pagl, miel, rous, castagn, saf*** (literally straw, honey, russet, chestnut, pitch). *Fosc de cavel* 'dark-haired'; bare *fosc* of a person is 'dark-skinned'.
+- ✔ Slips fixed: C840 'middle child' → 'eldest child' (*veðerrem*), C1504 *smaraud* → *smaraut*.
 
 ---
 
@@ -2889,7 +2933,7 @@ Prenominal adjectives so far: *novel* (decided), *vegl* (E15), *bel* (E58).
 - **Settles:**
   - ✔ 1,250,000 is ***cent veint cinq murðon*** '125 myriads', written ***125,0000*** in groups of four. A count of myriads above a hundred is read like any other number.
   - ✔ 'Had N inhabitants' is either *y pouvlanç … teyen N* 'the population numbered N', or existential *sceyen N hom ny citað* 'there were N people in the city'. *sceir* agrees with its plural NP (imperfect 3PL **sceyen**).
-  - ✔ *teyen* is 3PL because ***pouvlanç* 'population' is a plurale tantum** (user, 2026-10-18). The corpus agrees: *Sy pouvlanç teyen…* (C2930), *Y pouvlanç Celtesc … no son…* (C1751). C1325 had *ant un pouvlanç teint pres trey murðon*; the user: the *un* "should probably not" be there. **Applied:** *un* removed in S12176, C1325 and output 43.1 (matches a regeneration; `manifest.tsv` row copied). The `.db` now marks *pouvlanç* `\ue plural only`, and *cavel* `\ue plural` 'hair' with a second sense `\ue singular` 'a hair, strand of hair' (user). Script `pouvlanc_fix.py`.
+  - ✔ *teyen* is 3PL because ***pouvlanç* 'population' is a plurale tantum** (user, 2026-10-18). The corpus agrees: *Sy pouvlanç teyen…* (C2930), *Y pouvlanç Keltesc … no son…* (C1751). C1325 had *ant un pouvlanç teint pres trey murðon*; the user: the *un* "should probably not" be there. **Applied:** *un* removed in S12176, C1325 and output 43.1 (matches a regeneration; `manifest.tsv` row copied). The `.db` now marks *pouvlanç* `\ue plural only`, and *cavel* `\ue plural` 'hair' with a second sense `\ue singular` 'a hair, strand of hair' (user). Script `pouvlanc_fix.py`.
   - ? The year was written in figures, so its reading is still open. By the rule that a zero hundreds place is read in thousands it should be *dou mil veint catr*. Compare *novoç cent ogtant catr* (1984, `numerals.tex`).
   - ✔ *D'an* + year 'in (the year)', as in `numerals.tex`.
 - **Follow-up:** the reading of a year like 2008 or 2024, and the 'number' verb with a singular collective subject.
@@ -3028,7 +3072,7 @@ New words and senses that came up in answers, for the `.db`:
 - ***acas*** (adv) 'at home' (E37). **Not in the .db.**
 - ***lon tan*** 'not … either' (E32): worth a phrase entry or a usage note under *tan*.
 - ***a mesur de* + INF** 'in the course of' (E39): a usage note under *mesur*.
-- Spelling: the corpus has one *grandmaðr* (C4 *absoloirn my grandmaðr*). The lexicon and E38 have *granmaðr*.
+- ~~Spelling: the corpus has one *grandmaðr*, the lexicon and E38 *granmaðr*.~~ **Done 2026-12-31:** *granmaðr* everywhere.
 - ***Normant*** 'Norman' (E41) and ***Rom*** 'Rome' (E48, corpus 15×): **not in the .db.**
 - ~~***ottem***: add 'better' and an adverb sense; ***megl*** is obsolete.~~ **Done 2026-10-13** (Conflict 12).
 - ***domn***: add the vocative 'madam' (E45).
