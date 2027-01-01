@@ -59,7 +59,7 @@ Notable people of [[Borland]]. For its rulers, see [[Monarchs of Borland]].
 - Anscon d'Aupont (fl. 1550), sixteenth-century Damvath clothier and regular correspondent of the playwright [[Absolon Mortenszen]]
 - Hilgart Bervisson (fl. c19), along with her husband Michæl a reformist influential in the Borrhatic League
 - Marc Couvorpeg (fl. c17), notorious thief of Vithor immortalised in the 1711 play 'The Foxtail Gang')
-- Brign of Golfhaun (fl. 1240), most senior bishop at the Golfhaun Sanctuary for several decades
-- Stephanus of Golfhaun (fl. 1240), a monk who transcribed several monastic chants, many of which were in the vernacular Borlish tongue
+- Brign of Gulfhaven (fl. 1240), most senior bishop at the Gulfhaven Sanctuary for several decades
+- Stephanus of Gulfhaven (fl. 1240), a monk who transcribed several monastic chants, many of which were in the vernacular Borlish tongue
 - Johan Pamfey (fl. 1971), collocker for the Sunday magazine **Niacer**
 - Tobarus (fl. c8), monk in the First Kingdom of Borland attested in monastic records notable for being partly in the vernacular tongue

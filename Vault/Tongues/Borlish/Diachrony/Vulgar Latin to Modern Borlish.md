@@ -91,7 +91,7 @@ This is the stage, around the turn of the thirteenth century, usually referred t
 
 > …sovravnt il deft nostre saȝntaðesem eð atavalesem n iȝ atrevre golfhavn seȝ hamar dont y verb divin ismetre ac povre paian. peðev soul ez font istovent por vn nov cliȝs d istroienz istablir…
 
-IPA: /soˈvront ɪl dɛwt ˈnostr̩ ˌsajn.taˈðɛsɛm ɛð aˌta.vaˈlɛsɛm nəj aˈtrəwr̩ gɔlfˈhon sej haˈmar dɔnt i vɛrb diˈvɪn ɪsˈme.tr̩ ak ˈpovr̩ paˈʒan ‖ peˈðəw sul ets fɔnt ɪs.toˈvɛnt pɔr yn nu cləjs dɪsˈtrɔjənts is.taˈblɪr/
+IPA: /soˈvront ɪl dɛwt ˈnostr̩ ˌsajn.taˈðɛsɛm ɛð aˌta.vaˈlɛsɛm nəj aˈtrəwr̩ gɔlfˈhon sej haˈmar dɔnt i vɛrb diˈvɪn ɪsˈme.tr̩ ak ˈpovr̩ paˈʒan ‖ peˈðəw sul ets fɔnt ɪs.toˈvɛnt pɔr yn nu kləjs dɪsˈtrɔjənts is.taˈblɪr/
 
 Translation: …uphold our most sacred and ancient duty to let Gulfhaven be the centre from which we will send the Word of God to pagan lands. We ask only for the necessary funds for a new teachinghouse…
 ## Middle Borlish Period
@@ -108,12 +108,8 @@ Like IRL Italian, this means that many words gain an initial vowel only to lose 
 - Latin `stannum` "tin" → Old Borlish `istan` "tin" → Modern Borlish `stan` "tin"
 However, this process also deletes initial vowels that were there from the start:
 - Latin `historia` "story" → Old Borlish `istoir` "story" → Modern Borlish `stoir` "story"
-### 25. Break-up of sr Clusters & Hiatus Resolution
+### 25. Break-up of sr Clusters
 - ∅ → t / s\_r
-- ∅ → v / \[ɔ o u\]\_V
-- uv → ov
-The second rule is particularly interesting, since it regenerates some ⟨v⟩ which had been lost in the time of Insular Latin:
-- Latin `novellus` "new" → Insular `noellus` "new" → Old Borlish `noel` "new" → Modern Borlish `novel` "new"
 ### 26. Loss of Front Rounded Vowels
 - y ʏ → i ɪ
 This provides Borlish with another signature feature, namely ⟨u⟩ /i ɪ/:
@@ -123,16 +119,21 @@ The loss of front rounded vowels led to some homophonous pairs like `lun lin` /l
 ### 27. Voicing of Final s
 - s → z / \_#
 The precise timing of this sound change is hard to determine, since it does not interact with any nearby sound changes. Likely this originated as a sandhi effect before a following vowel-initial word, e.g. `tu es un` /ti ɛ‿zɪn/ "you are a...", before being extended to all contexts.
-## Modern Period: Diphthong Shift Part 2 (1600-1800)
+## Modern Period (1600-1800)
 
-### 28. The Great Diphthong Shift
+### 28. Hiatus Resolution
+- ∅ → v / \[ɔ o u\]\_V
+- uv → ov
+This rule, from around the seventeenth or eighteenth century, is particularly interesting, since it regenerates some ⟨v⟩ which had been lost in the time of Insular Latin:
+- Latin `novellus` "new" → Insular `noellus` "new" → Old Borlish `noel` "new" → Modern Borlish `novel` "new"
+### 29. The Great Diphthong Shift (Diphthong Shift Part 2)
 - aj ej ij → ɛj i aj
 - əj əw → aj aw
 Borlish's answer to the IRL Great Vowel Shift, these changes are somewhat more modest (and take place a little later, between 1600 and 1800). In combination with the loss of front rounded vowels, however, these changes determine much of Borlish's least intuitive orthographic behaviour.
-Example: `muy` /maj/ "crumb", where ⟨uy⟩ underwent the changes /yj → ij → aj/.
+Example: `puy` /paj/ "aisle", where ⟨uy⟩ underwent the changes /yj → ij → aj/.
 `Note`: The previous shift reflects the outcomes in the Damvath Standard dialect of Borlish; these recent changes differ greatly in applicability across the island.
 ## Late Sound Shift (1800s)
 
-### 29. Late Consonant Backing
+### 30. Late Consonant Backing
 - ʃ r → x ʀ
 The latter of these appears to be part of a general areal phenomenon of backing rhotics. A single word reflecting both these changes is `scuir` /xajʀ/ "boy".

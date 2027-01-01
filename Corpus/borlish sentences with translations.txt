@@ -61,7 +61,7 @@ Fal jo t'instroy l'enter fondamen, pre tu attent uncos novel.|I must teach you t
 Y fondamen corpore n'aug son aquifer eð ignifer.|The elements found in water are hydrogen and oxygen.
 Y roum enter au fler a cendr eð acier e cogr.|The whole space smelt of ash and steel and leather.
 Nos eum tras y camp, genoil dessou parmy sauð e lorrell'agnel.|We crossed the field, knee-deep in ewes and their lambs.
-Nossy nuçal ant regnbou doblað ny ciel sta un cainç a ney d'aost.|Our wedding having a double rainbow in the sky was a happy coincidence.
+Nossy nuçal ant regnbou doblað ny ciel sta un cainç a ney d'Aost.|Our wedding having a double rainbow in the sky was a happy coincidence.
 Mell'eç fraðr e mey tegnsm toð my camis ne roug fosc.|With my brothers I dyed all my shirts dark red.
 Un mission sevrant sevr y sunt; l'eç destegnt accaçað a destegnt.|An injective function separates; distinct inputs are sent to distinct outputs.
 Con y fin dell'oç parform le'r senglottant ingournað.|By the end of the play he was sobbing uncontrollably.
@@ -79,9 +79,9 @@ Ne spien ðe dinn noc kestant scey calscon, sy paðr au un majon caut a Londr.|S
 Nos faldra y soldart condensar vars l'oc haut forcul.|We will need to concentrate our forces at this mountain pass.
 Un hom pos asmuth me dar vars l'assignað ou?|Could someone direct me to the person in charge?
 Toð masq ront a sull'inception con uncos exact equal: y vacil bre a dout.|Every blown cover begins with the exact same thing: the flicker of suspicion.
-Thomas poð casc veg oc veir a sell'eç ogl, un sclar apen, comoscon un foy allum l'iris d'un cat ne roum assombrið.|Thomas can always see it in their eyes, almost a flash, the way a cat's eyes catch the light in a dark room.
-Parveg Thomas se ren delicat aðief a scapar ag dalr doutous.|Sometimes Thomas can charm his way out of the pit of doubt.
-Autr veg, com l'oc noit, le sa luy valois raut fugr tostessem ant ancour l'occajon.|Other times, like tonight, he knows he should have bolted when he had the chance.
+Thomas poð casc veç oc veir a sell'eç ogl, un sclar apen, comoscon un foy allum l'iris d'un cat ne roum assombrið.|Thomas can always see it in their eyes, almost a flash, the way a cat's eyes catch the light in a dark room.
+Parveç Thomas se ren delicat aðief a scapar ag dalr doutous.|Sometimes Thomas can charm his way out of the pit of doubt.
+Autr veç, com l'oc noit, le sa luy valois raut fugr tostessem ant ancour l'occajon.|Other times, like tonight, he knows he should have bolted when he had the chance.
 Y vacil a se tramutað ne scoul, e degnant ig le beut sy douç explanaçon, eð ig le coul nell'aucoum deur vijon, ja sa le lo's tart demay.|The flicker has turned to a glare, and although he valiantly makes his excuses and slips away into the crowd, he knows it's already too late.
 Corf son aucel reusant, noc confiabr com reilot.|Ravens are cunning birds, not as trustworthy as wrens.
 Jo figur tu a uncos dit tor captant; jo contende noc tan.|I imagine you said something interesting; I wasn't paying attention.
@@ -111,7 +111,7 @@ Y cainç dy semman sevent es nossy prou dy soldart.|The events of the next week 
 Veint annað eld, le hamtau ne Cordova e denoy collocquour.|At twenty, he settled down in Cordova and became a journalist.
 Sy respos sta monoton e machinal, ogl fis a paið.|His reply was monotone and automatic, eyes downturned.
 Le resgardau e vis y tarnour ponent e calm a cost y sougl.|He looked back and saw the innkeeper standing still by the door.
-Y livrer a Rout Hawthorn sta segr formous parcanç trent annað eld, eð y preu veg oyon Frederick l'encontrau, un crevoscr preuç ny stað de 1755, ja l'au (a mesur de raut rouðar con sy sour) dou vertað appris dy segr: y primer, ig le vença livr d'un qualtað hautessem e noc obstroint un preç boncoppessem a toð hom autr ne Sowbruck, ben Londr meðes, ma parisce a sgart calscon soutenuð cos immachiabr com casc vocationnað dy muncef (degnant ig lonc y mont sy seut majon fosn picq); y dovem, ig le sperisce par eç jorn plusour con prevart magr e fort men por explanaçon.|The bookseller of Hawthorn Street was a handsome man of perhaps thirty years, and the first time Frederick met him, on a balmy summer evening in 1755, he had (by dint of some quick gossip with his sister) learnt two things about the man: first, he sold books of a higher quality and a lower price than anyone else in Sowbruck, or maybe even all of London, and yet always seemed as impeccably maintained as any professional in the borough (despite the reportedly small size of his household); and second, he would vanish for days at a time with little warning and still less in the way of excuses.
+Y livrer a Rout Hawthorn sta segr formous parcanç trent annað eld, eð y preu veç oyon Frederick l'encontrau, un crevoscr preuç ny stað de 1755, ja l'au (a mesur de raut rouðar con sy sour) dou vertað appris dy segr: y primer, ig le vença livr d'un qualtað hautessem e noc obstroint un preç boncoppessem a toð hom autr ne Sowbruck, ben Londr meðes, ma parisce a sgart calscon soutenuð cos immachiabr com casc vocationnað dy muncef (degnant ig lonc y mont sy seut majon fosn picq); y dovem, ig le sperisce par eç jorn plusour con prevart magr e fort men por explanaçon.|The bookseller of Hawthorn Street was a handsome man of perhaps thirty years, and the first time Frederick met him, on a balmy summer evening in 1755, he had (by dint of some quick gossip with his sister) learnt two things about the man: first, he sold books of a higher quality and a lower price than anyone else in Sowbruck, or maybe even all of London, and yet always seemed as impeccably maintained as any professional in the borough (despite the reportedly small size of his household); and second, he would vanish for days at a time with little warning and still less in the way of excuses.
 Casc bel veðry voscon forgað m'animaraun com y primer.|All your beautiful pieces of glasswork will excite me like the first.
 La se leyau un sorcegl e s'appis contr y mur.|She raised an eyebrow and leant against the wall.
 Se pos vos souprendr ig vray j'occis noc.|It may surprise you to learn that I'm not dead.
@@ -121,7 +121,7 @@ All'oc pognt le cogleu y bottel avant David ne sy man, e lo sarveu por y veðr n
 David se leyau un sorcegl.|David's eyebrow lifted.
 "Jo save noc alcohol te toc."|"I didn't know alcohol affected you."
 "Lo fay noc," respos Marc n'engolliscent con gourf lað dy vin.|"It doesn't," Mark answered and took a hearty mouthful of the wine.
-"Ma parveg j'am fort lo parformar."|"But sometimes I like to pretend."
+"Ma parveç j'am fort lo parformar."|"But sometimes I like to pretend."
 Un ricot.|A laugh.
 Bas, e sincer cos souprendent.|Low and surprisingly earnest.
 "Ða tu desir le parformar, beu lentessem, fros un pog ty laur, figur tu osc y gost, ma noc tan com tu l'ador."|"If you want to pretend, drink slower, pucker your lips a little, pretend you hate the taste, but not as much as you love it."
@@ -172,7 +172,7 @@ Ricart zoum, lor mort y carn bou.|Richard hums, then bites into the steak.
 Dig mey honest – cal pes tu de Fraðr Desmont?"|Tell me honestly – what do you think of Brother Desmond?"
 "Tu a hour passað con oy, toll'oc bourg son se pleitent den," remarc Carolin.|"You've spent time with him now, it's the talk of the town," Caroline points out.
 "Ne bon mont volois tu noc eç noçon forgar den?|"Shouldn't you have formed your own opinions?
-E vray es ig tu landa sy pie, com untal racont des scrittur?"|And did you really wash his feet, like in some story from scripture?"
+E vray es ig tu luy landa y pie, com untal racont des scrittur?"|And did you really wash his feet, like in some story from scripture?"
 Fal a Ricart endeutar noc souriar cos presument; a plaç le luy lanç un sgart innocent.|Richard smothers the urge to grin smugly and gives her an innocent look instead.
 "Le cou sy pie nognt," dig le.|"He fell and injured his foot," he says.
 "Jo no'r for l'aïðant."|"I was only helping him."
@@ -232,7 +232,7 @@ Port un gran capel ben nos te mesverreu nell'aucoum.|Wear a big hat or we won't 
 L'oc commenç con sarf dar a desjeun—y soul repast tojorn paut cas lou.|It started with serving at breakfast—the one meal that they always took at home.
 Poll'oç stove just se pondr a cost y platabac com vas de gran hautour particuler, ma se poðe noc vayar apart nell'eç cogtaçon personal e retenuð, por noc un hom mesveir ant man leyað an autr tay, ben form visaç commettr.|That was mostly a matter of standing by the sideboard like a particularly large vase, but you couldn't drift off into your own private thoughts, lest you miss someone signaling for more tea, or commit a facial expression.
 Seveurn l'hour d'accarenç, des y desjeun ne haut er emmenað e fin all'apprestment dy repastin.|Next came the calling hours, from just after the upstairs breakfast was cleared to a bit before tea-time.
-Dalvan cos usual parmis all'eç armað de l'oc stent passar asseyent ne hal d'agent e respir prendent un pog, sauf cas y bon Domn au fait reconnuð a accarent ig la'r Recevent, oc avenent noc moutessem a un veg par meis.|At Dalvane, those times of day were usually when you got to sit in the servants' hall and catch your breath a bit, unless her ladyship had put out word that she was In Reception to callers, which didn't happen above once a month or so.
+Dalvan cos usual parmis all'eç armað de l'oc stent passar asseyent ne hal d'agent e respir prendent un pog, sauf cas y bon Domn au fait reconnuð a accarent ig la'r Recevent, oc avenent noc moutessem a un veç par meis.|At Dalvane, those times of day were usually when you got to sit in the servants' hall and catch your breath a bit, unless her ladyship had put out word that she was In Reception to callers, which didn't happen above once a month or so.
 Melle a Gaunt sta enter destegnt, ant collanç incoïbr de tarsc annonç e de convoc a prendr.|The Gaunt melee was a different story, with a constant trickle of calling-cards and invitations turning up.
 Y collanç de host dont bonjorn beudar e man bajar parisce incessant.|The flow of guests to greet and make nice to seemed without end.
 Y mort incoïbr dell'yam malvaç met fin ag trevold.|The evil uncle's inevitable death brings the book to a close.
@@ -244,7 +244,7 @@ Le pogn tis toll'oc seyon connuð."|He's clinging to what he knows."
 Fair ig vos e Willaum dað sarf a tabr—le strayau par lo prefair de vos, stant y contingent, ma le desirau y mont com lo sta pre y var.|Having you and William waiting at table—he was wrong to expect it of you, in the circumstances, but he wanted it to be as it was before the war.
 Val vos ig comprenað."|Surely you can understand that."
 Fred luy sgardau.|Fred looked at her.
-Veg derran oyon l'au attis a Godman explanar, Fred au se tait por y gran bempart d'ig seyon desirað digr.|The last time she'd tried to make excuses for Goodman, he'd bitten back most of what he wanted to say.
+Veç derran oyon l'au attis a Godman explanar, Fred au se tait por y gran bempart d'ig seyon desirað digr.|The last time she'd tried to make excuses for Goodman, he'd bitten back most of what he wanted to say.
 Ac le vole noc fair cossy.|He wasn't going to do that now.
 "Sey yað un hom soul nell'oc majon," dis le plat, "stant soffrið par y var men a Godman, jo poð noc savir cu sera l'oc.|"If there is anyone in this house," he said levelly, "who has suffered less from the war than Goodman, I don't know who it could be.
 Certan noc mey.|Certainly not me.
@@ -253,7 +253,7 @@ Ben Hasting."|Or Hastings."
 "Portant—"|"But—"
 "Jo n'ay l'hour por sy figuraçon realisar n'y mont stoppant sur far," continu Fred.|"I don't have time to indulge his fantasies about stopping the world in its tracks," Fred went on.
 "Ða meðes jo lo desira—e j'ig clam cos honest faus."|"Even if I wanted to—which, to be frank, I don't.
-Vos desirað savir cal er jo faint, y moment yon Godman fey sy picraug inutr poll'oç fest crevoscr ou?" L'attis alcun respos.|Do you want to know what I was doing, when Goodman was having a temper tantrum about the dinner party?" He didn't wait for an answer.
+Vos desirað savir cal er jo faint, y moment yon Godman fey sy picq rausc inutr poll'oç fest crevoscr ou?" L'attis alcun respos.|Do you want to know what I was doing, when Goodman was having a temper tantrum about the dinner party?" He didn't wait for an answer.
 "J'attene a camin trovar por ascurar ig Hasting yem aubon lon stant denuð sull'occisour meðes."|"I was trying to figure out how to make sure Hastings got through the night without killing himself."
 Par dezein (fin a 1411), Natagl e sell'yoc Joseph regnaurn a catr man.|For a decade (until 1411), Natalia ruled alongside her husband Joseph.
 Tu sa cascif tell'yam acceptau noc empley ag Minister por Famigl ou?|Do you know why your uncle didn't accept a job at the Ministry for Family?
@@ -276,9 +276,9 @@ L'eç ogl a my fraðr lousern sou clar dy lun oppos.|My brother's eyes gleamed i
 Poll'un ant porrujon vars aust vos faldra moneð may spendr.|For one with an east-facing balcony, you'll need to spend more.
 Ag moment oyon Matthias acavau a scap fair ne cognit dell'aucoum lougent eð y porrujon yembr dessur, y ciel innuoðous au toð residu ne ros soluð e er affauðant direct vars blau Dachin; y preu stel lusern freit sull'eç montagn slognað norðer.|By the time Matthias managed to slip away from the glittering crowd and step out onto the balcony, the cloudless sky had lost all trace of pink and was fading directly to a Dackin blue; the first stars twinkled cold above the distant mountains to the north.
 Y lumner exiguous dell'Ors Majour vole bogr sy form connoscr par febiltað cant Matthias retornau ac pre lugnt; all'uncos sarve l'ig l'yemoy un convoc Escriva, un noit de lun neir.|The scant light of the Great Bear was going to be far too weak to catch his form when he returned in the hex hours; not for nothing had he obtained an Escriva invitation on the night of a new moon.
-Un manton a nuot – ben ploy meðes, y heloit survale tojorn y frescur – fos idone parfait, ma l'œcumen Aragonesc avant sta steðig pittoresq com ja.|Cloud cover – or even rain, the noise was always worth the chill – would have been ideal, but the Aragonese landscape before him was as stubbornly picturesque as ever.
+Un manton a nuot – ben plousc meðes, y heloit survale tojorn y frescur – fos idone parfait, ma l'œcumen Aragonesc avant sta steðig pittoresq com ja.|Cloud cover – or even rain, the noise was always worth the chill – would have been ideal, but the Aragonese landscape before him was as stubbornly picturesque as ever.
 Ne bon mont l'oc hougr affauð pre y fest souscen.|This discontentment should fade before tomorrow's party.
-Ant verdur exiguous com manton, ploy a l'œcumen hamarr gravað.|With scant greenery for protection, rain has carved out the jagged landscape.
+Ant verdur exiguous com manton, plousc a l'œcumen hamarr gravað.|With scant greenery for protection, rain has carved out the jagged landscape.
 Y rey a febiltað larc; tu sa le comfy fort demay sull'ec astuçour.|The king has many weaknesses; you know he trusts his advisors too much.
 Accaç campaner survale toð mejan actual de correspondr remot.|Steeplepost outclassed every other method of long-distance communication.
 Macaria Josforo sa ig l'yembra noc y ferscip mattin pront la la sal y vec e respir nell'aer fum e mar de Weston, oc bourg commovent.|Macaria Josforo knows she's missed the morning ferry the moment she steps off the veck and inhales the smoke-sea air of bustling Weston.
@@ -318,14 +318,14 @@ Mas nien den, jo pieð!|Don't make a fuss about it, please!
 Tras port oye jo un hom harp ben aloud crullant.|Outside I could hear someone playing a harp or a lute.
 Y Colluïsc Aquarian vençau pelur sou patronisment de Martin IV.|The Aquarian Guild sold fur under the patronage of Martin IV.
 Pre decidr, vos pouð y tarn me loitar.|Before you decide, you can rent out the pub to me.
-Y nouç casel, nommað tan y nux, fo primer mis a regest annað 1713, posc bre y descovart toð recostroint all'heir Arnoutzen de við unicasel.|The case kernel or the nux was first documented in 1713, shortly after the younger Arnoutzen's revolutionary discovery of one-case life.
+Y nouç casel, nommað tan y nux, fo primer mis a regest l'an 1713, posc bre y descovart toð recostroint all'heir Arnoutzen de við unicasel.|The case kernel or the nux was first documented in 1713, shortly after the younger Arnoutzen's revolutionary discovery of one-case life.
 Nell'eç diagram a sull'aïðour, y Lithovan Marion Hartman (cos frequentessem connuð com fin portant dy Var Russian poll'Austmar), nos veim casel vegetal—plausibr ugnlac sauvaç—stikettað cascun con "punctulus", ben picq pognt.|In the diagrams of his assistant, the Lithowan Marion Hartman (more commonly known for helping to end the Russian War for the Graven), we can see plant cases—probably from the wild onion—each labelled with "punctulus", or little dot.
 Cossy y nouç casel es y preu edifiç soucasel stant descovart.|This makes the kernel the first subcase construct to be discovered.
 No scey largeç a collocq sur y nouç casel jusc y paç lonc ag fin dy siecr ogtoç, parlocað dy Decadenç Belgradian eð y Deshormejanç Mendevan.|There is little discussion of the kernel until the long peace at the end of the eighteenth century, amidst the Decadence of Belgrade and the Mendevan Unmooring.
-Par surcresc, inconnuð es l'hom preu apponent ig ny nouç assey y lengaç vital a Desselut, ma l'idea au y maglur scholastic parvas cos enter (dy Vetomund toð cas) pre annað 1813.|Moreover, it is unclear who first proposed that the kernel might house Desselut's vital language, but the idea had thoroughly percolated at least the Vetomundane scholastic mesh by 1813.
+Par surcresc, inconnuð es l'hom preu apponent ig ny nouç assey y lengaç vital a Desselut, ma l'idea au y maglur scholastic parvas cos enter (dy Vetomund toð cas) pre l'an 1813.|Moreover, it is unclear who first proposed that the kernel might house Desselut's vital language, but the idea had thoroughly percolated at least the Vetomundane scholastic mesh by 1813.
 L'oc annað, y theorist Gourjatic Manesc Camdar editau sull'interrogment ny fecondaçon a spogn marin, parcevent ig y nouç casel de sperm unisc coll'oç nouç dell'ou.|In this year, Gurjat theorist Manesh Camdar published his research on fecundation in marine sponges, observing that the kernel of sperm unites with that of the egg.
 Nos deyeu tout noscon vis mettr a regest.|We must document everything we see.
-Le's y tal connart casc paðel affignt con delug d'ugnlac.|He's the kind of prick who puts a pile of onion in every dish.
+Le's y tal connart casc paðel affignt con delusc d'ugnlac.|He's the kind of prick who puts a pile of onion in every dish.
 Stiketteð l'oc figur ranscel con y bon fondamen corpore.|Label this tree diagram with the correct chemical elements.
 L'oc quil a largeç de roum yon porreu nos dou dormir afont.|There is plenty of room in this bed for us both to sleep in it.
 Par surcresc, je Saðorn porreu nos toð y surcrescent pascr.|Moreover, on Saturday we can eat all the leftovers.
@@ -365,7 +365,7 @@ Y Rey a un orteyanç se caut ancour; scan mey pommat!|The King has a rash again�
 Vos pouð noc peðir jo vos aðeil lon nien com balanç.|You cannot ask that I grant you land for nothing in return.
 Leonta trou y zetr parmy sy fougl facsimilað sur alchemy ag moment apen ig l'yem cas luy, sy sac spal vogdant tras sur y tabr a quelt.|Leonta finds the zetter in among her alchemical copysheets almost as soon as she arrives home, emptying her shoulderbag onto the dining table.
 Un hom sceus, la deye admettr, lo passar lon alcun burden ne sy sac entr y clas aubon e l'oc hour.|There had, admittedly, been ample occasion for someone to slip it into her bag between the morning class and now.
-Indoutabr a la lo laiscað insurveilað unveg ben may a mesur de sy nombrous hour a majon livr dy facultað, un certan volum carnt parmy l'eç roum labyrinthin stant untal emblem dell'Universtað a Sant Marin.|Doubtless she had left it unattended at least once in her several hours in the faculty bookhouse, searching for a particular volume among the labyrinthine spaces so emblematic of the University of Saint Marinus.
+Indoutabr a la lo laiscað insurveilað unveç ben may a mesur de sy nombrous hour a majon livr dy facultað, un certan volum carnt parmy l'eç roum labyrinthin stant untal emblem dell'Universtað a Sant Marin.|Doubtless she had left it unattended at least once in her several hours in the faculty bookhouse, searching for a particular volume among the labyrinthine spaces so emblematic of the University of Saint Marinus.
 Ben parcanç meðes yon l'interrompoy retorn n'y vegl rout citaðer pedallant con un quignou accatant dy refectoir.|Or perhaps even as she stopped to buy a pastry from the refettorio, before pedalling on down the old town streets.
 Nentamen, la vacillau pre y ragot rescað fair defleiçar.|Nonetheless, she hesitated before unfolding the torn scrap.
 L'idea fol fo stað a Marco, primer—hour demay passað ne zortlasce sgardant.|The foolish idea had been Marco's, at first—too many hours watching the blacklayers.
@@ -379,7 +379,7 @@ Y vertað suraðoint fos ig, digr y vesteul ag davarn sta stivað.|It would have
 Nentamen, Zoe Pentros descovroy la poðe noc asseïr for ne s'addant a plaç mi dy convoc actif d'un hom la ben dy soltum affloisað d'un autr.|Nonetheless, Zoë Pentross found she couldn't take a seat without inserting herself into someone's lively conversation or another's relaxed solitude.
 A loy la tene pos, appenent sur y pladisc, cla portant ne man scert e vin Empordan (bon cos ajoutant) ne man distr.|Instead she remained standing at the bar, keys in her left hand and a gratifyingly-good Empordan wine in her right.
 "Vos soð ac por l'avent dy novel Rey a Nadacou veir ou?" Un segr haut e slanc colluïsc Zoe sur y pladisc, remplisc peðent all'hontarn con saluð.|"Are you here to see the new King arrive in Nadacou?" A tall, slender man joined Zoe at the bar, signalling the tender for a refill.
-Carraçon caveu le raug cant vos lo svoccau?|Why did he get angry when you brought it up?
+Carraçon caveu le rausc cant vos lo svoccau?|Why did he get angry when you brought it up?
 Nos poum noc y gra suraðoir dell'oc combat.|We cannot overstate the importance of this battle.
 Nos n'eu redon aðief por semman passar n'untal davarn.|We don't have enough money on hand to stay in a hotel like that.
 Le lançau un pavar sur pladisc lon y tarner sgardant.|He threw a coin onto the counter without looking at the innkeeper.
@@ -387,7 +387,7 @@ A mesur dell'ec annað, y centuir a David IV eð a Augost combattoirn por autort
 Bristou meðes fo emposseïð deur gournanç Wessaxon un dezein ben may pres 1270 N.|Even Bristow was wrested from Wessern authority for at least a decade around 1270 N.
 Cossy er y concarnç a Dorogn par Ivan de Cartau (accommis nell'enç lon soutien de Rey David) yent pre y fin dy siecr treç.|Thus was Ivan of Cartaw's conquest of Devon (undertaken at first without the support of King David) achieved by the end of the century.
 Y moment apen ig David aðeleu y Taleð Dorogner, malgrað, ignitaurn y tijon usual entr lou e Marclont.|Almost as soon as David declared the Tallath of Devon, however, did the usual tensions with Markland ignite.
-Y novel rey Andre II ant ment martial, stant nevoð ag rey derran, n'au alcun dy poliðeç de sell'yam.|The martial-minded new king Andrew II, nephew of the previous king, shared none of his uncle's diplomacy.
+Y novel rey Andre II ant ment martial, stant nevouð ag rey derran, n'au alcun dy poliðeç de sell'yam.|The martial-minded new king Andrew II, nephew of the previous king, shared none of his uncle's diplomacy.
 Le relançau y Rix Mallor con gazou sur Carvantel ne prinvir 1301 N, l'abbaðy Sant Brigid original incendiað enter durant.|He restarted the Mallor Wars with the Sack of Car Vantel (Rexam) in 1301 N, during which the original St. Brigid's Abbey burnt to the ground.
 Rey Aðelouf soloy y var contr y Cantuesc por sy sou-nobr ajoutar.|King Athelwolf declared war on the Kentish to gratify the noble families.
 Y preu havan y nogt passað ig ne tar Brittesc es Iscom, a Dorogn.|The first British harbour we'll spend the night at is Iscom in Devon.
@@ -419,7 +419,7 @@ Pre y var un atelier carpenter au le benoçað un apprendent, ma l'oç parisce r
 For sarve le ac a hom occir, stant dissuas.|All he was good at now was killing people, which was discouraged.
 L'ec cont mi-mythos a rey e volour son nommað stoir romannesc.|These semi-mythical stories of kings and thieves are called romantic tales.
 Y luissoir d'aur diminois for posc y pouvranç a Daclont fo treblað.|The lust for gold only weakened once Dackland's population had tripled.
-Posc je sy nascenç sceye un coul tar desig plou lort.|After his birthday there was a landslide due to heavy rain.
+Posc je sell'osceyan sceye un coul tar desig plou lort.|After his birthday there was a landslide due to heavy rain.
 L'ec defy farraun de mey un cim forgað.|These challenges will make me a seasoned expert.
 De Roger e Carolin d'Avosc nascoirn ogt ivan, dont Adagle sta treyem.|Roger and Caroline d'Avosche had eight children, and Adaillé was the third.
 Sy dou fraðr antir moroy com sugtour (un certan desig Scon Gran Morenç), tan com sy fraðr postir Peðr, e sy jounessem sour Anna.|Her two older brothers died in infancy (at least one in the Second Great Dying), as well as her younger brother Peter, and her youngest sister Anne.
@@ -430,7 +430,7 @@ Nos deyeu vos dissuadir de l'ec monc a Golfhaun fascar.|We must advise you not t
 Y joun segr entrau ny varous, sugtour fassað ag peitrin.|The young man entered the shop, an infant swaddled on his chest.
 Vos derreð sona luïr de cosvour febr n'y duc acconnoscent.|You will have to pose as distant cousins when you are introduced to the duke.
 Lo no's dur a continuar soll'apres dy mort de sell'yoc.|It isn't difficult to go on in the wake of her husband's death.
-Parveg sent Claire l'oç sey ne bon mont.|Sometimes Claire feels like it should be.
+Parveç sent Claire l'oç sey ne bon mont.|Sometimes Claire feels like it should be.
 Ig l'au y cainç tan toccað, ig l'au parmis tan direct all'aðombracer Mr Becond la dirisc n'ouvr sug, y mort aus la fragnt.|Considering her hand in things, that she'd let herself be so readily manipulated into doing Mr Becond's dirty work, it should have taken her apart.
 L'aus l'incendiað toð a tar.|It should have burned her down to the ground.
 Ma a loy—a loy lo la refay.|But instead—instead it remakes her.
@@ -459,7 +459,7 @@ Y reverend Carol Zancoud sta cos plausibr y parson l'influyendessem vars y defas
 Le luïsceu l'oç sona por y bourg des 1584 fin a morir 1630, untal possenç politic aðoint ig Sauveir d'Orz (bourgmer 1620–26) dis lonc tesmoin "Un parol soul dy reverend sceus y stif animar a me mortfiar."|He ministered to the town from 1584 until his death in 1630, gaining such political power that Sauveir d'Orz (mayor 1620–26) reportedly said "One word from the reverend could have had me executed by the mob."
 Pre lugnt de siecr settoç ja l'au autortað emposseïð sull'eç accaçað marcer de Provenç.|By the dawn of the seventeenth century he had already assumed authority over what Provence sent to trade.
 Oc sevent vien strait des y quayer a sy figl primer, Natagl:|What follows is an extract from the diary of his eldest child Natalie:
-Tant con y carc usual de març calscon desirað dy Concert Mastoisèt sbolognar con (bon Paðr crey nien aðerraun nossell'amicabiltað tal com eramn e far may accaçant, ben sinoc trevaglour demay por ig effojar e forgar nossy cavibr), Marco sta vellig aðief por l'eç hebdomader Marseglan accomblar, donc eu nos novel de vegl mont y preu veg dell'annað.|Along with the usual bevy of whichever goods the Concert wishes to foist upon the Mastoisèt (Father believes nothing will do as much good for our diplomacy as sending more bronze and iron, or at least more men to mine and smith any we can dig up for ourselves), Marco was good enough to stockpile the Marsella weekly papers, so we have news of the old country for the first time all year.
+Tant con y carc usual de març calscon desirað dy Concert Mastoisèt sbolognar con (bon Paðr crey nien aðerraun nossell'amicabiltað tal com eramn e far may accaçant, ben sinoc trevaglour demay por ig effojar e forgar nossy cavibr), Marco sta vellig aðief por l'eç hebdomader Marseglan accomblar, donc eu nos novel de vegl mont y preu veç dell'annað.|Along with the usual bevy of whichever goods the Concert wishes to foist upon the Mastoisèt (Father believes nothing will do as much good for our diplomacy as sending more bronze and iron, or at least more men to mine and smith any we can dig up for ourselves), Marco was good enough to stockpile the Marsella weekly papers, so we have news of the old country for the first time all year.
 Vos pouð noc for pegntar sur un fenç ny mur.|You can't just paint over a crack in the wall.
 Y siesc eð abansanc sevent a Wackefell denommau Rey David.|The siege and subsequent Wackefell massacre destroyed King David's reputation.
 Vossell'yam poð gent influïr nell'eç Palaç Jagovin meðes.|Your uncle can influence people in even the Jacobin Estates.
@@ -468,13 +468,13 @@ Vos saveð cascif aug span ne gelant ou?|Do you know why water expands when it f
 "Bon trianç. Ma scey uncos vos valent savir pre decidr final."|"Good choice. But there is something you should know before making a final decision."
 "Jo connosc deja le's Dannesc, bossir," dis Benjamin.|"I'm already aware he's Danish, sir," Benjamin said.
 Certan des autr agent Vascon scanen reclam cas y naçon a Lucas, suggernt ig, com outem, le no'r for comfiabr tandic l'eç envou a JY no fosn l'eç a Collujon combattent sou ciel ovart.|A number of the other Vascon agents took issue with Lucas' nationality, suggesting that, at best, he could only be trusted as long as JY's interests weren't in open conflict with the Collusion's.
-Parveg s'entrova Benjamin carraçon ðe apponen tout ig, s'y Bel Joy denoy violent, JY vel obligað sociar con Vascony.|Benjamin sometimes wondered why they assumed that, if the Good Game became violent, JY would automatically side with Vascony.
+Parveç s'entrova Benjamin carraçon ðe apponen tout ig, s'y Bel Joy denoy violent, JY vel obligað sociar con Vascony.|Benjamin sometimes wondered why they assumed that, if the Good Game became violent, JY would automatically side with Vascony.
 Lo sta un organisment tras tarm, cas final.|It was an international organisation, after all.
 Calscon parmy pos fieltað descovrir sevrað.|Any of them could face divided loyalties.
 "E le retien comport allagr con, donc le sera nominal un souject, ða nien autr."|"And he's still on good terms with them, so he must at least nominally be a subject."
 Barracat ig ignorau agil.|Barracat brushed that aside.
 "Oc son casc agent Dannesc. Marcuszen, soul, es tan kinæd admis."|"All of the Danish agents are. Marcuszen, however, is also an admitted thayen."
-Yorvic ne siecr deg denoy mojol commarç poll'eiðel Dannesc.|Tenth-century York became a trade hub for the Danish lands.
+Yorvic ne siecr dieç denoy mojol commarç poll'eiðel Dannesc.|Tenth-century York became a trade hub for the Danish lands.
 Implausibr sta l'oc amigtað entr soldart e sodal dy cort a Rey David.|This friendship of a soldier and a member of King David's court was unlikely.
 Alor deum nos raccular, dec l'enmig nos prepondra.|Then we had to retreat as the enemy outnumbered us.
 Ðe porraun bogr y manouvr paregl repeðir souscen.|They can hardly just try the same manœuvre again tomorrow.
@@ -492,7 +492,7 @@ Sy veðr a autun ancour tenent, Tristan flannau cos leger atras all'eç port rol
 L'un cost rollant atras, le sorteu furtif e kieð e seveu y camin peyan corvant com picq ny verdur.|Sliding one side open, he slipped out quietly and followed the gently winding cobblestone path into the greenery.
 Y nogt ac sta fresc gentil, e certan autr gent—par ec dou, gran part—ern tan flannant atorn, y bel gardin compos splorar.|It was a pleasantly cool night out, and a few other people—couples, mostly—were also strolling around exploring the beautifully landscaped gardens.
 Posc raut sgardant por ascurar alcun hom no fos cur particuler luy dant, le vayau vars un folker pot e, n'y cla seyon volað tostessem de Crahl des sy cromn, lo laiscau cair ny pot, lo prement fix ny moð por y lousc trayent a metal no sey vis.|Taking a quick look around to make sure nobody was paying particular attention to him, he wandered over to a potted fern and, slipping the key he'd taken from Crahl earlier out of his pocket, dropped it into the pot, pressing it firmly into the dirt so nobody would see the telltale glint of metal.
-L'eiðel Avosc trocau pogn cinq veg ny siecr settoç soul.|The Avosche lands changed hands five times in the seventeenth century alone.
+L'eiðel Avosc trocau pogn cinq veç ny siecr settoç soul.|The Avosche lands changed hands five times in the seventeenth century alone.
 Com er jo voluð savir la vole jammel cavir?|How was I supposed to know she was having twins?
 nien sou y blau n'a se prodoit posc my lettr derran.|Nothing of importance has happened since my last letter.
 Gahað es connuð de scarçour sanat par nom "glair neir".|Jet is known to medical fraudsters by the name "black amber".
@@ -547,7 +547,7 @@ Y traiscnant de curaçon Arnoutszen toc toll'oç histoir European.|The aftermath
 Y vriðel stan ny broccat l'eç annað a sy paðr ramenant.|The curtains were made of brocade redolent of her father's generation.
 Vos memorað y zoia cholera produgnt ou?|Do you remember which bacteria cause cholera?
 Thomas refey sell'azig e sorteu ny colloir dy carrot, s'affignt all'aucoum a gent attenent descendr.|Thomas remade his shoes and stood up into the car's corridor, joining the throng of people waiting to disembark.
-L'ec fenestr defassaurn, un termin actif revelant oc compos ne figur accapellað stivað sou laçploy por y temp noc idone eluïr.|The long windows descended, revealing a teeming stationful of hatted figures huddling under raincatchers to avoid the inclement weather.
+L'ec fenestr defassaurn, un termin actif revelant oc compos ne figur accapellað stivað sou laçplousc por y temp noc idone eluïr.|The long windows descended, revealing a teeming stationful of hatted figures huddling under raincatchers to avoid the inclement weather.
 Reðr lou spanoirn ardois scaut dessur con hour d'yenç eð y novel cottidian; Thomas descifrau uncos l'ambasctour Cambresc partenent pre y parol collaurn dessou dy pareiveðr.|Behind them stretched slates full of arrival times and the daily news; Thomas made out something about the Cambrick ambassador before the line slid under the sill.
 Cos final y port dy carrot rollaurn atras, donc Thomas fleiçau y valigs e seveu l'ec autr sojournour sur y quarf.|At last the car doors slid open, so Thomas collapsed his suitcase and followed the other passengers out onto the platform.
 L'oç coyenç accommet tan un pont a pieton.|That dam doubles as a pedestrian bridge.
@@ -572,7 +572,7 @@ Por l'oc mission costroir com cougl manifest, nos poum calscon de dou noçon ja 
 Primer, nos definisc ig mission son porçonment dy som W+X yon afont casc porçon inclun un sodal exact des X.|First, we define functions to be partitions of the disjoint union W⊔X in which each part contains precisely one element of X.
 Cossy cogleu nos con un x ne X y cougl (voit, possibr!) de w ne W, suffignt ig w↦x.|Thereby we collect with an x in X the (possibly empty!) collection of w in W for which w↦x.
 L'yenç ag fest sauvaç resors y bourg kieð.|The arrival of the wild party enlivened the quiet town.
-Nos erau aziant sou laçploy, l'yenç ag vec attendent.|We stood at the shelter, waiting for the bus to arrive.
+Nos erau aziant sou laçplousc, l'yenç ag vec attendent.|We stood at the shelter, waiting for the bus to arrive.
 Vazdara! Jo's stivað de vossy connardaç!|Fuck off! I'm fed up with your fucking bullshit!
 Dou picq najel yemen ag quarf, cargað de pescot.|Two small boats arrived a the quay, laden with fish.
 "Cal som nos faint?" rou Jovanna, tandic Marta met ogl sur rig a immoubr, cascun parmy ne stat demolið com picq.|"What are we doing?" Jovanna asks, while Marta eyes a row of buildings, all of them in pretty bad repair.
@@ -583,7 +583,7 @@ Y joun fay sclar d'ogl.|The kid blinks at her.
 "Jo poð noc contar?"|"I can't count?"
 Marta soupir.|Marta sighs.
 "Jo vil ig t'instroir—remain ac."|"I'll teach you—just stay here."
-Y doncel luy da for un sgart bempart confus—soulor laisc un clamur increint la Marta approism y mur ne corrent preuç—sy pie ponent dessur por se jactar ne haut, tout com la faye deur við plusour e—|The girl just gives her a mostly puzzled look—then lets out an incredulous sound as Marta takes the wall at a slight jog, putting her foot on it to push upwards, just like she used to several lifetimes ago and—
+Y doncel luy da for un sgart bempart confus—soulor laisc un clamur increint la Marta approism y mur ne corrent preuç—y pie se ponent dessur por se jactar ne haut, tout com la faye deur við plusour e—|The girl just gives her a mostly puzzled look—then lets out an incredulous sound as Marta takes the wall at a slight jog, putting her foot on it to push upwards, just like she used to several lifetimes ago and—
 Zo, lo's—ovrant concret.|Oh, it's—actually working.
 Mell'instroyour azia ag sougl e me sgarda y viol crullar.|My teacher would stand in the door and watch me play the viol.
 Vos erreð l'ec model concrescr pre lou mostrar ag concegl.|You'll have to prototype these designs before you show them to the council.
@@ -600,7 +600,7 @@ Certan dell'eç febiltað de Lizabet son luïð, ma sy mal gournanç d'hour es e
 Dericq ençau a corrir preuç, eð Alicia mognessem poðe apen hast pareïr.|Derick broke into a jog, and the shorter Alicia could barely keep up.
 Jo vil descombr posc l'oc capparol finir.|I'll go to bed after I finish this chapter.
 Nossy picq navel pareyeu hast admirabr coll'oç vostr.|Our little ship kept up admirably with your one.
-Veg alcot jo dig a mell'ivan d'ovrar, ðe voun un regul trovar a rompr.|However much I tell my kids to behave, they find some rule to break.
+Veç alcot jo dig a mell'ivan d'ovrar, ðe voun un regul trovar a rompr.|However much I tell my kids to behave, they find some rule to break.
 Acujan pausau un moment de scoc, e soulor appoyau afaç.|Acujan stopped momentarily in surprise, then he pressed on.
 Deð apar, Monnir, façau repasc.|Come on, Munir, let's have dinner.
 Nos desbroðiau accougl.|We get along.
@@ -615,7 +615,7 @@ Val ty dragment doubr y bustr equal com possibr.|Your drawing should copy the ex
 Vossell'heir compren noc meðes y detagl naðeu a histoir.|Your son doesn't even understand the basic details of history.
 Y bal seyon lançað traseu direct y fenestr.|The ball she threw went straight through the window.
 Y Deviant spornaurn majortaðer accostur "coglt".|For the most part, the Deviants rejected "presentable" clothing.
-Just comoscon y Dannesc attriboyeu tonneðr ag raug a Thor, cossy meðes poum nos figurar yonoscon venoirn y cont d'un gran centuir ben host cauç de gast, covallant e criant tras y stereom.|Just as the Danes attributed thunder to the wrath of Thor, so too we can imagine whence came the tales of a great army or hunting party of ghosts, riding and shouting across the night sky.
+Just comoscon y Dannesc attriboyeu tonneðr ag rausc a Thor, cossy meðes poum nos figurar yonoscon venoirn y cont d'un gran centuir ben host cauç de gast, covallant e criant tras y stereom.|Just as the Danes attributed thunder to the wrath of Thor, so too we can imagine whence came the tales of a great army or hunting party of ghosts, riding and shouting across the night sky.
 Y vent hurlant, val admettr, appariscn noc tan autr all'eç hurl de can cauçour.|The howling winds, after all, sound not so different from the howls of hunting dogs.
 Entr hammel istrað a norð de Humbr e toun covart de ney Alpin, paregl son y suajon maternal dað a casc ivan candon oin ðe y Gran Cauç Ragnt (ben y Herlathing, ben y Wütendes Heer) passant dessur: remanir afont, ogl tornar, attendr outem de creir ðe no sin ig.|From isolated hamlets north of the Humber to snow-blanketed Alpine villages, the motherly advice given to all children when they hear the Great Wild Hunt (or the Herlathing, or the Wütendes Heer) passing overheard is the same: stay inside, look away, do your best to pretend they aren't there.
 Scholer majortaðer reconnoscn oy y cont pouvr d'un cauç gaster divers aun un stemn unic d'antictað, n'Europ toð cas (y racont Lanhiaçan comportant son certan desjognt).|Most scholars today accept that the various folk traditions of a ghostly hunt stem from a single ancient source, at least in Europe (the similar Lanhyatian stories are of course unrelated).
@@ -637,8 +637,8 @@ D'alcun sunt a amigtað colleger vil jo Marc supportar.|No amount of camaraderie
 Jo pos scaumel t'emprontar ou? Mell'un es repars.|Could I borrow one of your pens? I've lost mine.
 Por sgart laðessem, Ausbagn ag siecr doç ados fay veraçter cort dy Jarlað Sothbaran; a 1190 saut es Jarl Steign asseye l'annað enter ag bourg coster, y vegl majon a Heitriç tramettent ag fraðr postir.|For context, the Ausbagn of the late twelfth century is the de facto seat of the County of Southbar; by 1190 Count Steven is known to have resided year-round in the coastal town, bequeathing the old house in Heitriç to his younger brother.
 Ausbagn se situant all'un cost dy Stuer Rustig surcou ant valour eðegler immens, cos militer e marcer y dou.|The location of Ausbagn on one side of the Rustigh Strait proved to be of immense strategic value, both militarily and economically.
-Y Gran Delug Fly ne 1171 landau y largeç de Frigs Bas apart, e devastau Willemy enter.|The Great Flie Flood of 1171 swept away much of Lower Frisia, and was devastating for all of Willemy.
-L'oc no sta mendrem dec y Duc, luy Lovis y Haut, sta n'Amstel ig moment, eð fo occis par y delug.|This was not least because the Duke, one Lovis the Tall, was in Amstel at the time, and was killed in the deluge.
+Y Gran Delusc Fly ne 1171 landau y largeç de Frigs Bas apart, e devastau Willemy enter.|The Great Flie Flood of 1171 swept away much of Lower Frisia, and was devastating for all of Willemy.
+L'oc no sta mendrem dec y Duc, luy Lovis y Haut, sta n'Amstel ig moment, eð fo occis par y delusc.|This was not least because the Duke, one Lovis the Tall, was in Amstel at the time, and was killed in the deluge.
 Toð cas final, Ausbagn sta dezein plusour apres l'ouçon fagl de havan por y marcant calscon najant des l'eðegl Dannesc tras y domain Drengoçan vars Spagn e l'aur dy Miterran.|In any case, Ausbagn was for several decades afterward the obvious choice of harbour for any trader moving from the Danish lands through the Drengot domain and onward to Spain and the riches of the Middlesea.
 Y tablaur a my maðr sta cargað haut de regest e delt facsimile.|My mother's worktable was piled with papers and tablet reproductions.
 L'instroyour au un sboc y fascandessem.|The teacher had the most annoying smirk.
@@ -665,7 +665,7 @@ La dis se pondr voud a me rajondr candon y dou vendraun nos sautellar.|She said 
 E la souscreu con nau d'amour.|And she signed off with love.
 Vanna sors de sy caðer, aulau reðr Marin atorn, e luy mis y man sur y spal, lou pognant.|Vanna got up from his chair, walked round behind Marin, and put his hands on his shoulders, gripping them.
 "Jo te lo dis. Lausc? Jo te dis ig la n'aye recas for d'hour may."|"I told you. See? I told you she just needed time."
-Marin pos y man dessur a all'oç de Vanna, y deit angost spanent tras y crougl varrigt.|Marin put his hand on top of Vanna's, spreading his slim fingers over the hardened knuckles.
+Marin se pos y man dessur a all'oç de Vanna, y deit angost se spanent tras y crougl varrigt.|Marin put his hand on top of Vanna's, spreading his slim fingers over the hardened knuckles.
 Tu poð bogr cossirar deïbr ig jo comfy ty tesmogn ða a plaç poð jo me deskeðar den vars foltað.|You can't expect me to take your word for things when I could work myself into a frenzy about them instead.
 A cal bon noscon yent?|Where would that get us?
 Nos sereu tout brogmoð beint e tort dell'ivan pascent.|We'll all be drinking mead and eating Christmas pie.
@@ -760,12 +760,12 @@ Pre finisceu y belem, trey hom ancour forn mort.|By the end of the scene three m
 Toð ratiocinaçon convoluð com l'eç noscon cossirað jusc oy nell'oc capparol arra pres certan doum damnað, for meðes dec—lonc vegl refrain Leonesc—un veskit es inkintabr sur un doçan d'aguil.|Any scheme which is as convoluted as the ones we have seen so far in this chapter is almost certainly doomed, if only because—as they say in Leon—one cannot knit a veskit on a dozen needles.
 Conjuraçon criminal partenent, nos porreu a plaç l'astuç dy stel original ne masquira Matthias o Grallon sevir: "Vayað noc vars y Lun por un Jorala accarr".|In the case of criminal plots, we might instead heed the advice of the original icon of masquira Matthias o Grallon: "Do not go to the moon to acquire a Jorala".
 Casc pas e conjuraçonnour ancour poun un pognt a sfondranç surcair, e nos parceveu nullig alcun illustraçon parfaitessem dell'oc axiom a ny decadenç dy staddomain Awasoucondesc.|Every new step, every added conspirator is a potential collapse point, and nowhere is this principle more perfectly illustrated than the tale of the downfall of the Awasúconda staddomain.
-Situað amont (deg lau atorn derim tras y Fastig Camboscung deur y veðerrem treborth nommað Parnaven) sur y banc dy floy Awasou, l'oc region sta un sodal par comparaçon tart a y band d'instançment enajant jogndr lonc y colon de Cappatia auster.|Situated upstream (several miles inland across the Camboshung Ridge from the older seaport town of Parnaven) on the banks of the Awasú, this region was a relatively late member of the band of export-based settlements along the spine of eastern Cappatia.
+Situað amont (dieç lau atorn derim tras y Fastig Camboscung deur y veðerrem treborth nommað Parnaven) sur y banc dy floy Awasou, l'oc region sta un sodal par comparaçon tart a y band d'instançment enajant jogndr lonc y colon de Cappatia auster.|Situated upstream (several miles inland across the Camboshung Ridge from the older seaport town of Parnaven) on the banks of the Awasú, this region was a relatively late member of the band of export-based settlements along the spine of eastern Cappatia.
 Vos saveð cal praxitel gravau y Macchine di Helio ou?|Do you know which sculptor carved the Machines of Helios?
 Y gant distr a my gamma ayen un deðal pagnt ig.|My grandma's right glove had a thimble built-in.
 J'er pol frigsant je ados cas mey.|I was frying chicken at home yesterday.
 Noc obstroint le sta fait pog martial de character, Andreu ant sy ment indeslocabr a jainç e seposson nonscalent vars tact naðeu vole dar ig jo fos incaint a carceraçon souvar entr y mur dy Castel Safford lon tarm, ben fin a le sceus me benoçar ottem.|Though he was not particularly martial-minded, Andrew's uncompromising tactical nous and cavalier disregard for simple diplomacy meant I would likely languish as a prisoner at Safford Castle indefinitely, or until he could put me to some better use.
-Val pog; y cambr sta calt cos bel degnant y morostað de janver tras port, ant un foy kirtant eudæmon sou tapeçment lonc un victoir Markesc ancour descreint—j'appone—tandy y pardastr afont no sta bogr discernibr.|No matter; the room was warm despite the January gloom outside, a merrily-crackling fire under a long tapestry depicting—I assumed—another Merch victory, though it was anyone's guess against whom.
+Val pog; y cambr sta calt cos bel degnant y morostað de Janver tras port, ant un foy kirtant eudæmon sou tapeçment lonc un victoir Markesc ancour descreint—j'appone—tandy y pardastr afont no sta bogr discernibr.|No matter; the room was warm despite the January gloom outside, a merrily-crackling fire under a long tapestry depicting—I assumed—another Merch victory, though it was anyone's guess against whom.
 Ag mur atras, jo saveu des y clartað dell'eç quarrel ig ðe forn cos recent affis all'oc vegl ans, accas plausibr ne carganç des y hal dy praxitel bavarn.|On the other wall, the clarity of the panes suggested they were a recent addition to this old wing, possibly commissioned from the Bavarn masters.
 Allors aye jo plusour fenestr parceut y veðr zajadau dy siecr derran tenent tojorn, un vert obægr surcaint just inequivalibr par y lumner a tijon.|Elsewhere I had noticed many windows still held the jackdaw glass of the previous century, in a sickly green that could not quite be offset with torchlight.
 Nossy majon sta costroit sur rout nacleu.|Our house was built on a sloping street.
@@ -879,7 +879,7 @@ Nos parsisceum sull'yevot d'œculux.|We learnt about the electromagnetic spectru
 Cal yevot a l'oc colluy indrec?|What is the scope of this charity?
 Cal bourg parsisceu tu dessur?|Which town did you learn about?
 Com bustr, l'ec bourg de Nausçod n'Istr Boral e de Lagcousc (temporane cas mandað Laicouche ne Willem Fransc), stant sevrað a for 21 stadion colombant eð y primer stant situað dessur d'un tartonc arð, poun mout fagl se cavir lou meðes a sgart.|For example, the towns of Nausçod on Borland and Lagcóch (at this time officially Laicouche in French Guillenne), being only 21 stadion apart as the crow flies and the former lying atop a steep promontory, are often within clear view of each other.
-Pre y sar campaner, por un lettr accaçar des l'un vars l'autr vel cair covallar ag havan d'Ausbagn lor trasir ne ferscip, vant plausibr a Heller sur tarmagn e soulor vant veg ancour a Texel.|Before the steeplemesh, to send a letter from the one to the other would require riding to the port at Axbane and taking a ferry, likely to Heller on the mainland and then across again to Texel.
+Pre y sar campaner, por un lettr accaçar des l'un vars l'autr vel cair covallar ag havan d'Ausbagn lor trasir ne ferscip, vant plausibr a Heller sur tarmagn e soulor vant veç ancour a Texel.|Before the steeplemesh, to send a letter from the one to the other would require riding to the port at Axbane and taking a ferry, likely to Heller on the mainland and then across again to Texel.
 Posc y campaner aerian jognsern y stuer (l'eç oseir entrpos recas for candon cayen contingent nievrous; candon caye bel ant ciel azur accommissibr sta y vistanç cos direct par un veðr illabond) vars y fin ag dezein 1830, no sceye plu besogn antal aðendr expatiant...|After the air-steeples connected the strait (the intermediate baskets only being necessary in conditions of weakened visibility; on clear days the sighting could be accomplished directly via a farseer) in the latter years of the 1830s, no such diversion was necessary...
 J'ay un desc farrago nos cogt.|I've cooked us some hash.
 Jo traseu y cogn un rað illabond portant.|I went round the corner carrying a fold-up bike.
@@ -887,7 +887,7 @@ Jo vos lau ag treu dell'eç xiphar.|I commend you on the loyalty of the henchmen
 Vin eð autr beçon yeustað ern reconnuð com matier possent contamen coïr des y Mitað-Asc, e lembic cadarað denent cavibr generallessem ny siecr seç parmette a Arnoutszen de lo rannuðar durant sy gran homily sur curaçon.|Wine and other fermented drinks had been noted as a preventative of infection since the medieval period, and the wider availability of distilled lembick in the sixteenth century allowed Arnoutszen to recommend it in his great treatise.
 L'eç avanç dy Paç Lonc menau ag descovart de soluçon ja effectuallessem.|The advances of the Long Peace led to the discovery of yet more effective solutions.
 Y molin por salpeðr (costroit por lou fornir con poið dy kynous a pouvr neir cant ðe mancaurn depost tesqual) ne Zampanagar e Tacday Ancor pres se sarvoirn de vreic marin com matier cru.|The saltpetre mills (built to provide a source of the gunpowder component in the absence of natural deposits) of Zampanagar and neighbouring Tacday Ancore made use of sea wrack as a raw ingredient.
-Ne 1778, lonc y narrað dy surveilour poll'eç molin a Contare, un vapour onðiçastr fo remarcað montant des cuf rejeitancer y despart con vitriol seyon maneyað afont.|In 1778, according to the reports of the overseer at the Contare mills, a purplish vapour was seen rising from disposal vats in which the waste was treated with vitriol.
+Ne 1778, lonc y narrað dy surveilour poll'eç molin a Contare, un vapour porðiastr fo remarcað montant des cuf rejeitancer y despart con vitriol seyon maneyað afont.|In 1778, according to the reports of the overseer at the Contare mills, a purplish vapour was seen rising from disposal vats in which the waste was treated with vitriol.
 Ja oc eus neðan kiglau tu y vec!|It's just as well you missed the bus!
 Des sovaugr mesveu jo y jainç tauger.|My pride blinded me to the bigger picture.
 L'ec mersc recievn un doujug veunt frail.|These wetlands have a delicate ecosystem.
@@ -948,10 +948,10 @@ L'ençau tornant a sy camin reprendr, ma uncos le quinau starc par ados, le dess
 Nos erreu l'oc kessandar coram fin a bogr defassar.|We have to discuss this in person before we can make any progress.
 Toð my famigl promoun kireðam y regnanç anthracit.|My family all fully support the anthracite government.
 Ðe aun niaç a fuyo pall'ec dou annað.|They've been living in sin for two years.
-"Ac vespr, bossir," saluðau y livrer, y test ponent nacleu d'un façon stant cortal e conjuraçonnant y dou—a veg meðes solemn demay por un vocationner ma parcevent cos manifest demay por un actour doit.|"Good evening, sir," the bookseller said, inclining his head in a way that was both courtly and conspiratorial—at once too formal for a tradesman and too obviously self-aware for a trained actor.
+"Ac vespr, bossir," saluðau y livrer, y test se ponent nacleu d'un façon stant cortal e conjuraçonnant y dou—a veç meðes solemn demay por un vocationner ma parcevent cos manifest demay por un actour doit.|"Good evening, sir," the bookseller said, inclining his head in a way that was both courtly and conspiratorial—at once too formal for a tradesman and too obviously self-aware for a trained actor.
 "Jo crey noc nos ayau acconnosc.|"I don't believe we've met before.
 Jo dign Brandon Cavendish."|I'm Brandon Cavendish."
-"Frederick Walton, thein vostr," respos Frederick, y man offriscent.|"Frederick Walton, at your service," Frederick replied, extending his hand.
+"Frederick Walton, thein vostr," respos Frederick, y man s'offriscent.|"Frederick Walton, at your service," Frederick replied, extending his hand.
 Y pogn de Cavendish sta sec e freit, luy man soccoðent cos starc lon skassar.|Cavendish's grip was dry and cool, his handshake firm without being crushing.
 "Ou soð vos ac por gilaçar, Sr Walton, ben n'un tom particuler tenent all'idea?"|"Are you here to browse, Mr Walton, or did you have a particular volume in mind?"
 "Nien de tal apprestment," dis Frederick.|"Nothing so planned," Frederick said.
@@ -961,7 +961,7 @@ Y pogn de Cavendish sta sec e freit, luy man soccoðent cos starc lon skassar.|C
 Dagormay erra la sy parol robar volonter.|From now on she'll have to choose her words wisely.
 Jamiscað plu, casc hom!|Stop complaining, everyone!
 Jo hougr nolir jamay lour neðolmar.|I'm afraid I'll never fit in with them.
-Samuel e Clovia son ottem s'aðelent casc veg lonc ig ðe reun a repaðr de schol, malgrað y noçon de lorrell'instroyour sur y sfondranç dell'Empir Mitað-Asc sein vreçous.|Samuel and Clovia do better for themselves every time they return from school, although their history tutor's opinions on the collapse of the Medieval Imperia are execrable.
+Samuel e Clovia son ottem s'aðelent casc veç lonc ig ðe reun a repaðr de schol, malgrað y noçon de lorrell'instroyour sur y sfondranç dell'Empir Mitað-Asc sein vreçous.|Samuel and Clovia do better for themselves every time they return from school, although their history tutor's opinions on the collapse of the Medieval Imperia are execrable.
 Jo prefay ðe seraun y dou entrað ny melle pre poðir l'oc tom a diabr editar, a sgart calscon; Hilgart es deja y vessonary depegntað examinant ne spien ig nos veleu se mostrar ne barstant pre Març (jo pieð neðan tu svoc capel jos luy!).|I expect they shall both be in the melee before this blasted book is published, in any case; Hilgart is already reading the illustrated costumery in the hopes that we might all be fashionable by March (kindly do not mention hats in her company!).
 Dou opinion soul dey jo rescaur, y volum partenent.|Only two points must I reiterate regarding the volume.
 Primer, jo poð bogr cos total Y Mur eð Y Clojon rendr picquessem—vital es l'eç mod d'ovranç de Hadrian ne Brittan e n'Istr Boral por nos comprenau lorry doum inequal durant l'asc posc-classic, dec con sy regn vien l'inception d'autonomy dicerrem all'eiðel nostr.|First, I absolutely cannot condense The Wall and The Hedgerow—contrasting Hadrian's policies in Britain and in Borland is vital for understanding their different fates in the post-Classical age, for his reign marks the beginning of our island's greater autonomy.
@@ -1014,12 +1014,12 @@ Pre finisceu y belem, trey hom ancour forn mort.|By the end of the scene three m
 Toð ratiocinaçon convoluð com l'eç noscon cossirað jusc oy nell'oc capparol arra pres certan doum damnað, for meðes dec—lonc vegl refrain Leonesc—un veskit es inkintabr sur un doçan d'aguil.|Any scheme which is as convoluted as the ones we have seen so far in this chapter is almost certainly doomed, if only because—as they say in Leon—one cannot knit a veskit on a dozen needles.
 Conjuraçon criminal partenent, nos porreu a plaç l'astuç dy stel original ne masquira Matthias o Grallon sevir: "Vayað noc vars y Lun por un Jorala accarr".|In the case of criminal plots, we might instead heed the advice of the original icon of masquira Matthias o Grallon: "Do not go to the moon to acquire a Jorala".
 Casc pas e conjuraçonnour ancour poun un pognt a sfondranç surcair, e nos parceveu nullig alcun illustraçon parfaitessem dell'oc axiom a ny decadenç dy staddomain Awasoucondesc.|Every new step, every added conspirator is a potential collapse point, and nowhere is this principle more perfectly illustrated than the tale of the downfall of the Awasúconda staddomain.
-Situað amont (deg lau atorn derim tras y Fastig Camboscung deur y veðerrem treborth nommað Parnaven) sur y banc dy floy Awasou, l'oc region sta un sodal par comparaçon tart a y band d'instançment enajant jogndr lonc y colon de Cappatia auster.|Situated upstream (several miles inland across the Camboshung Ridge from the older seaport town of Parnaven) on the banks of the Awasú, this region was a relatively late member of the band of export-based settlements along the spine of eastern Cappatia.
+Situað amont (dieç lau atorn derim tras y Fastig Camboscung deur y veðerrem treborth nommað Parnaven) sur y banc dy floy Awasou, l'oc region sta un sodal par comparaçon tart a y band d'instançment enajant jogndr lonc y colon de Cappatia auster.|Situated upstream (several miles inland across the Camboshung Ridge from the older seaport town of Parnaven) on the banks of the Awasú, this region was a relatively late member of the band of export-based settlements along the spine of eastern Cappatia.
 Vos saveð cal praxitel gravau y Macchine di Helio ou?|Do you know which sculptor carved the Machines of Helios?
 Y gant distr a my gamma ayen un deðal pagnt ig.|My grandma's right glove had a thimble built-in.
 J'er pol frigsant je ados cas mey.|I was frying chicken at home yesterday.
 Noc obstroint le sta fait pog martial de character, Andreu ant sy ment indeslocabr a jainç e seposson nonscalent vars tact naðeu vole dar ig jo fos incaint a carceraçon souvar entr y mur dy Castel Safford lon tarm, ben fin a le sceus me benoçar ottem.|Though he was not particularly martial-minded, Andrew's uncompromising tactical nous and cavalier disregard for simple diplomacy meant I would likely languish as a prisoner at Safford Castle indefinitely, or until he could put me to some better use.
-Val pog; y cambr sta calt cos bel degnant y morostað de janver tras port, ant un foy kirtant eudæmon sou tapeçment lonc un victoir Markesc ancour descreint—j'appone—tandy y pardastr afont no sta bogr discernibr.|No matter; the room was warm despite the January gloom outside, a merrily-crackling fire under a long tapestry depicting—I assumed—another Merch victory, though it was anyone's guess against whom.
+Val pog; y cambr sta calt cos bel degnant y morostað de Janver tras port, ant un foy kirtant eudæmon sou tapeçment lonc un victoir Markesc ancour descreint—j'appone—tandy y pardastr afont no sta bogr discernibr.|No matter; the room was warm despite the January gloom outside, a merrily-crackling fire under a long tapestry depicting—I assumed—another Merch victory, though it was anyone's guess against whom.
 Ag mur atras, jo saveu des y clartað dell'eç quarrel ig ðe forn cos recent affis all'oc vegl ans, accas plausibr ne carganç des y hal dy praxitel bavarn.|On the other wall, the clarity of the panes suggested they were a recent addition to this old wing, possibly commissioned from the Bavarn masters.
 Allors aye jo plusour fenestr parceut y veðr zajadau dy siecr derran tenent tojorn, un vert obægr surcaint just inequivalibr par y lumner a tijon.|Elsewhere I had noticed many windows still held the jackdaw glass of the previous century, in a sickly green that could not quite be offset with torchlight.
 Nossy majon sta costroit sur rout nacleu.|Our house was built on a sloping street.
@@ -1133,7 +1133,7 @@ Nos parsisceum sull'yevot d'œculux.|We learnt about the electromagnetic spectru
 Cal yevot a l'oc colluy indrec?|What is the scope of this charity?
 Cal bourg parsisceu tu dessur?|Which town did you learn about?
 Com bustr, l'ec bourg de Nausçod n'Istr Boral e de Lagcousc (temporane cas mandað Laicouche ne Willem Fransc), stant sevrað a for 21 stadion colombant eð y primer stant situað dessur d'un tartonc arð, poun mout fagl se cavir lou meðes a sgart.|For example, the towns of Nausçod on Borland and Lagcóch (at this time officially Laicouche in French Guillenne), being only 21 stadion apart as the crow flies and the former lying atop a steep promontory, are often within clear view of each other.
-Pre y sar campaner, por un lettr accaçar des l'un vars l'autr vel cair covallar ag havan d'Ausbagn lor trasir ne ferscip, vant plausibr a Heller sur tarmagn e soulor vant veg ancour a Texel.|Before the steeplemesh, to send a letter from the one to the other would require riding to the port at Axbane and taking a ferry, likely to Heller on the mainland and then across again to Texel.
+Pre y sar campaner, por un lettr accaçar des l'un vars l'autr vel cair covallar ag havan d'Ausbagn lor trasir ne ferscip, vant plausibr a Heller sur tarmagn e soulor vant veç ancour a Texel.|Before the steeplemesh, to send a letter from the one to the other would require riding to the port at Axbane and taking a ferry, likely to Heller on the mainland and then across again to Texel.
 Posc y campaner aerian jognsern y stuer (l'eç oseir entrpos recas for candon cayen contingent nievrous; candon caye bel ant ciel azur accommissibr sta y vistanç cos direct par un veðr illabond) vars y fin ag dezein 1830, no sceye plu besogn antal aðendr expatiant...|After the air-steeples connected the strait (the intermediate baskets only being necessary in conditions of weakened visibility; on clear days the sighting could be accomplished directly via a farseer) in the latter years of the 1830s, no such diversion was necessary...
 J'ay un desc farrago nos cogt.|I've cooked us some hash.
 Jo traseu y cogn un rað illabond portant.|I went round the corner carrying a fold-up bike.
@@ -1141,7 +1141,7 @@ Jo vos lau ag treu dell'eç xiphar.|I commend you on the loyalty of the henchmen
 Vin eð autr beçon yeustað ern reconnuð com matier possent contamen coïr des y Mitað-Asc, e lembic cadarað denent cavibr generallessem ny siecr seç parmette a Arnoutszen de lo rannuðar durant sy gran homily sur curaçon.|Wine and other fermented drinks had been noted as a preventative of infection since the medieval period, and the wider availability of distilled lembick in the sixteenth century allowed Arnoutszen to recommend it in his great treatise.
 L'eç avanç dy Paç Lonc menau ag descovart de soluçon ja effectuallessem.|The advances of the Long Peace led to the discovery of yet more effective solutions.
 Y molin por salpeðr (costroit por lou fornir con poið dy kynous a pouvr neir cant ðe mancaurn depost tesqual) ne Zampanagar e Tacday Ancor pres se sarvoirn de vreic marin com matier cru.|The saltpetre mills (built to provide a source of the gunpowder component in the absence of natural deposits) of Zampanagar and neighbouring Tacday Ancore made use of sea wrack as a raw ingredient.
-Ne 1778, lonc y narrað dy surveilour poll'eç molin a Contare, un vapour onðiçastr fo remarcað montant des cuf rejeitancer y despart con vitriol seyon maneyað afont.|In 1778, according to the reports of the overseer at the Contare mills, a purplish vapour was seen rising from disposal vats in which the waste was treated with vitriol.
+Ne 1778, lonc y narrað dy surveilour poll'eç molin a Contare, un vapour porðiastr fo remarcað montant des cuf rejeitancer y despart con vitriol seyon maneyað afont.|In 1778, according to the reports of the overseer at the Contare mills, a purplish vapour was seen rising from disposal vats in which the waste was treated with vitriol.
 Ja oc eus neðan kiglau tu y vec!|It's just as well you missed the bus!
 Des sovaugr mesveu jo y jainç tauger.|My pride blinded me to the bigger picture.
 L'ec mersc recievn un doujug veunt frail.|These wetlands have a delicate ecosystem.
@@ -1202,10 +1202,10 @@ L'ençau tornant a sy camin reprendr, ma uncos le quinau starc par ados, le dess
 Nos erreu l'oc kessandar coram fin a bogr defassar.|We have to discuss this in person before we can make any progress.
 Toð my famigl promoun kireðam y regnanç anthracit.|My family all fully support the anthracite government.
 Ðe aun niaç a fuyo pall'ec dou annað.|They've been living in sin for two years.
-"Ac vespr, bossir," saluðau y livrer, y test ponent nacleu d'un façon stant cortal e conjuraçonnant y dou—a veg meðes solemn demay por un vocationner ma parcevent cos manifest demay por un actour doit.|"Good evening, sir," the bookseller said, inclining his head in a way that was both courtly and conspiratorial—at once too formal for a tradesman and too obviously self-aware for a trained actor.
+"Ac vespr, bossir," saluðau y livrer, y test se ponent nacleu d'un façon stant cortal e conjuraçonnant y dou—a veç meðes solemn demay por un vocationner ma parcevent cos manifest demay por un actour doit.|"Good evening, sir," the bookseller said, inclining his head in a way that was both courtly and conspiratorial—at once too formal for a tradesman and too obviously self-aware for a trained actor.
 "Jo crey noc nos ayau acconnosc.|"I don't believe we've met before.
 Jo dign Brandon Cavendish."|I'm Brandon Cavendish."
-"Frederick Walton, thein vostr," respos Frederick, y man offriscent.|"Frederick Walton, at your service," Frederick replied, extending his hand.
+"Frederick Walton, thein vostr," respos Frederick, y man s'offriscent.|"Frederick Walton, at your service," Frederick replied, extending his hand.
 Y pogn de Cavendish sta sec e freit, luy man soccoðent cos starc lon skassar.|Cavendish's grip was dry and cool, his handshake firm without being crushing.
 "Ou soð vos ac por gilaçar, Sr Walton, ben n'un tom particuler tenent all'idea?"|"Are you here to browse, Mr Walton, or did you have a particular volume in mind?"
 "Nien de tal apprestment," dis Frederick.|"Nothing so planned," Frederick said.
@@ -1215,7 +1215,7 @@ Y pogn de Cavendish sta sec e freit, luy man soccoðent cos starc lon skassar.|C
 Dagormay erra la sy parol robar volonter.|From now on she'll have to choose her words wisely.
 Jamiscað plu, casc hom!|Stop complaining, everyone!
 Jo hougr nolir jamay lour neðolmar.|I'm afraid I'll never fit in with them.
-Samuel e Clovia son ottem s'aðelent casc veg lonc ig ðe reun a repaðr de schol, malgrað y noçon de lorrell'instroyour sur y sfondranç dell'Empir Mitað-Asc sein vreçous.|Samuel and Clovia do better for themselves every time they return from school, although their history tutor's opinions on the collapse of the Medieval Imperia are execrable.
+Samuel e Clovia son ottem s'aðelent casc veç lonc ig ðe reun a repaðr de schol, malgrað y noçon de lorrell'instroyour sur y sfondranç dell'Empir Mitað-Asc sein vreçous.|Samuel and Clovia do better for themselves every time they return from school, although their history tutor's opinions on the collapse of the Medieval Imperia are execrable.
 Jo prefay ðe seraun y dou entrað ny melle pre poðir l'oc tom a diabr editar, a sgart calscon; Hilgart es deja y vessonary depegntað examinant ne spien ig nos veleu se mostrar ne barstant pre Març (jo pieð neðan tu svoc capel jos luy!).|I expect they shall both be in the melee before this blasted book is published, in any case; Hilgart is already reading the illustrated costumery in the hopes that we might all be fashionable by March (kindly do not mention hats in her company!).
 Dou opinion soul dey jo rescaur, y volum partenent.|Only two points must I reiterate regarding the volume.
 Primer, jo poð bogr cos total Y Mur eð Y Clojon rendr picquessem—vital es l'eç mod d'ovranç de Hadrian ne Brittan e n'Istr Boral por nos comprenau lorry doum inequal durant l'asc posc-classic, dec con sy regn vien l'inception d'autonomy dicerrem all'eiðel nostr.|First, I absolutely cannot condense The Wall and The Hedgerow—contrasting Hadrian's policies in Britain and in Borland is vital for understanding their different fates in the post-Classical age, for his reign marks the beginning of our island's greater autonomy.
@@ -1228,7 +1228,7 @@ Ne Safford, com bustr, ja fornið con doujug fondaminal e starc d'accaçment, y 
 L'eç banc tarrompoy y model cossy descreibr: un mission dað sera prefis con un scifr muncever (triant parmig, a Makerfell sta lo MKF) parmettent ag zygomour d'y mission accaçar apar vars y bon ambit veciner, seut par un scifr majonner (normalisað aval com catr keren e soulor un lettr) eð ant l'ec scifr sceus y mission star tramis vars y bon machin.|These pioneered the system in which a given missive would be prepended with a borough code (for example, Makerfell's was MKF) allowing the switchers to send the message through to the correct local post office, followed by a house code (eventually standardised to four digits followed by a letter) whence the message could be transmit to the correct machine.
 Jo me landau y visaç raut nell'evier.|I quickly washed my face in the sink.
 Ðe n'aun recas ig tu lou costosc.|They don't need you to protect them.
-N'y tarsc nascenç recevent fo jo emplið con baury.|I was filled with panic when I got the birthday card.
+N'y tarsc osceyan recevent fo jo emplið con baury.|I was filled with panic when I got the birthday card.
 Quemant es locutionnar ig cas y plan d'Euclid, dou form mozað calscon son tojorn parallel, oc a digr ðe hamtn un plan parey.|It is good to remark that in the context of Euclid’s plane, all mozate forms are parallel, which is to say that they are coplanar.
 L'oc parceuçon a nossy Jarleð menað all'apponment ig form mozað posn un ongit por asmuth posseïr innað, cos equal com se poð un tramou fornir con l'un asmuth des dou ouçon.|This observation has led our Jarleth to conjecture that mozate forms might possess themselves a sort of direction, in the same way that a line segment may be endowed with one of two directions.
 L'ongit por asmuth y tesquallessem posseïbr par un form com circol ben scaðr es lon dout l'ongit aut par un orlosc soler.|The most natural sense of direction a form like a circle or square might possess is undoubtedly the sense of a sundial.
@@ -1282,12 +1282,12 @@ Nos nolau hur dar for an svattour noscon confiabr.|We were only going to hire a 
 Cain Celest e Marca un per fouceur.|Celeste and Marca make a handsome couple.
 Prinç Peðer Tamaha, heir men connuð des y dynasty Hasinic famous, a admis por y nonçamen trey mil murðon de pois deïr (oc dou mil murðon de tron surcontant) com sculd a colluy speculatour e tan a tesoir païsal tras y tarmagn des Mascic vars Ambrosia.|Prince Pether Tamaha, lesser-known son of the illustrious Hasinic monarchy, has admitted to the press that he owes thirty million poise (over twenty million trone) in debt to speculation companies and to national banks across the continent from Mashick to Ambrosia.
 Par surcresc, sy granpaðr y Rey a refusað le sauvar de decoxion, stant jainç a dað lon preluïscment.|Furthermore, his grandfather the King has declined to bail him out, in an unprecedented move.
-Postulaçon jaçol es convencuð ig y joun prinç (oc ayent un jubilaçon opulent de nascenç trentem receut ny Davarn Heul fevruer nuverrem, ant may de cinq mil d'assistour) no's lon hiat sy redon despardent eð y scurtað dell'askouð parent confiant.|Longtime speculation has held that the young prince (who hosted a lavish thirtieth birthday celebration in the Davarn Heul this February, with over five thousand attendees) has been regularly running through his funds and relying on his family's coffers.
+Postulaçon jaçol es convencuð ig y joun prinç (oc ayent un jubilaçon opulent d'osceyan trentem receut ny Davarn Heul Fevruer nuverrem, ant may de cinq mil d'assistour) no's lon hiat sy redon despardent eð y scurtað dell'askouð parent confiant.|Longtime speculation has held that the young prince (who hosted a lavish thirtieth birthday celebration in the Davarn Heul this February, with over five thousand attendees) has been regularly running through his funds and relying on his family's coffers.
 Y centuir de vossy fraðr tein dou lau dy castel.|Your brother's armies are 4 miles from the castle.
 Hau, ty diac no’s quic!|Hey, your mic’s off!
 Nos benoçaum y hiat por douçur accatar.|We used the interval to get sweets.
-Forn pog may a deg meis sceut des l'annihilaçon dy mont, e caye je sy nascenç.|It had been just over ten months since the end of the world, and it was her birthday.
-Kimmela au l'un je nascenç jubilað abord dy kenonaut deja, durant y gyr por mantien.|Kimmela had celebrated one birthday on board the voidsailer already, during the maintenance gyre.
+Forn pog may a dieç meis sceut des l'annihilaçon dy mont, e caye je sell'osceyan.|It had been just over ten months since the end of the world, and it was her birthday.
+Kimmela au l'un osceyan jubilað abord dy kenonaut deja, durant y gyr por mantien.|Kimmela had celebrated one birthday on board the voidsailer already, during the maintenance gyre.
 L'oç au un jorn teut con allagrtað e spien, e lor un sorty souvr no'r parið tesqual a bas a respirar.|That had been a day of happiness and hope, and throwing a party had seemed as natural as breathing.
 L'oc annað la poðe alcun jubilaçon vray dijarr lon jant.|This year she couldn't stomach any real celebration.
 Kimmela gasau pall'oscbou veðr vars y vogt semnað de stel atras.|Kimmela stared out of the viewport at the star-strewn void.
@@ -1300,7 +1300,7 @@ Y premendessem sta l'aðoinç de commovenç viking lonc y rimmot.|Most pressing 
 Gazou ag banc dy Sein e l'Orn ern inceut eç meis paravant, ma dagormay ðe spanoirn ag vest; y monastir a Landvennick meðes se cof incendiað a cainç l'an 888 N.|Raids along the Seine and the Orne had begun in earnest some decades prior, but now spread west; even the monastery at Landvennick was burned to the ground in 888 N.
 Necun no'rn y commovenç dy Dannesc vecinað com piglment; ag dou cost dy Canal caf batman benoçaurn l'instabiltað politic (oc a digr y sfondranç Wessaxon ag norð e l'eç kerel Lombard ag souð) por eðegl concarr e fragossau instançar.|Nor were the Danes' activities confined to looting; on both sides of the Channel war leaders took advantage of political instability (the collapse of Wessex in the north and the Lombard disputes in the south) to conquer territory and settle.
 Scey evidenç ig gent Dannesc reseyen doutr meðes y flou Vir, oc stant part lonc y tarm Fransc e domnon com lo fo traitað nell'Accord Catumagin dy siecr ogt,|There is evidence of such Danish settlement even past the Vire river, part of the Franco-Dumnonian border as agreed in the eighth-century Catumagin Accords,
-e portan posc y Fransc concedoirn solemn l'oc feu ny siecr deg e cossy corporalisaurn Normandy, y Vir remaneu y tarm.|although when this fiefdom was officially ceded by the Franks in the tenth century to form Normandy, the Vire remained the border.
+e portan posc y Fransc concedoirn solemn l'oc feu ny siecr dieç e cossy corporalisaurn Normandy, y Vir remaneu y tarm.|although when this fiefdom was officially ceded by the Franks in the tenth century to form Normandy, the Vire remained the border.
 Se poðe noc l'ec rumour d'un batman corroular.|The rumours of a vigilante were unsubstantiable.
 Pront jo vis pall'oscbou my sour cocinant.|I immediately saw my sister cooking through the hatch.
 Y cambr ayen pieðry nuaç nell'eutað.|The bedrooms had fashionable exposed stonework.
@@ -1329,7 +1329,7 @@ Da mey toxen pront la Yam Olau veir.|Alert me as soon as you see Uncle Ollie.
 Nossy vecin all'aust n'aun jamay y pinnacr mont respanent acavar dy gent Brittesc cas asteller e foyer.|Our neighbours to the east have never matched the globe-spanning workshop and household vanguard of the British.
 Nentamen, ða meðes par proximtað soul, y lengaç Anglesc son cos parmanent vanagl Borallesc adaptant de jaçol com y Mitað-Asc.|Nonetheless, if only by virtue of proximity, the English languages have been adapting Borlish terms even from the medieval period.
 Com bustr, degnant ig nos ligeu l'eç siecr tost nell'Istr posc-Roman con migraçon des Albion vars Istr Boral (cos particuler, par issent dy reduction Markesc d'Anglia Auster ny siecr nouf),|For example, while we associate the early centuries of the post-Roman Isles with migration from Albion into Borland (in particular, after the Merch subjugation of East Anglia in the ninth century),
-ec parol com danny "un treublant, applattiscent", bather "baðr con fil" e parren "sojornour, un alandað, corrovað" entraurn Veðr Anglesc des Veðr Boral ny siecr deg soul (lonc lorry preu yenç ne chronic de monastir).|words like danny "a nuisance, an irritating person", bather "stringed musical intrument" and parren "traveller, newcomer, novice" enter Old English from Old Borlish in the tenth century alone (according to their first attestations in monastic chronicles).
+ec parol com danny "un treublant, applattiscent", bather "baðr con fil" e parren "sojornour, un alandað, corrovað" entraurn Veðr Anglesc des Veðr Boral ny siecr dieç soul (lonc lorry preu yenç ne chronic de monastir).|words like danny "a nuisance, an irritating person", bather "stringed musical intrument" and parren "traveller, newcomer, novice" enter Old English from Old Borlish in the tenth century alone (according to their first attestations in monastic chronicles).
 Le'r jou follant cas l'empley all'ambit acceptar.|He was on the fence about taking the job at the bureau.
 Mettau noc carrug avant naumagl; ja n'eu nos y muncef meðes saut.|Let's not get ahead of ourselves; we haven't even left the borough yet.
 Dou xiphar hurstaurn glay e me lou svingaurn.|Two mercenaries picked up swords and brandished them at me.
@@ -1391,8 +1391,8 @@ Faç la noc gavir neðan sy sogr ðescar.|Making her have fun will only make her
 Nos som quondant ag loub cant le se caf tos.|We're loitering at the shops while he has a haircut.
 Sceye ja ancour un kerel ac con Dembro e sy scourm a cimter cas y recostroinç dy naf posc ig l'un dy muðel souvau sfondranç l'an derran.|There has been yet another argument with Dembro and his masons over the reconstruction of the nave after one of the buttresses failed last year.
 Y fastig provisour ne bosc pin es parcevibr auvorn, e des l'argument entr Paðr e Dembro le's menað vars digr y motif senglessem vel ig nos descenau certan pieç dy pieðry deur y cost surveunt e cossy forniscau y naf con fastig for ne bosc.|The temporary pine roofing has been rather noticeable, and Father's talks with Dembro have led him to believe the simplest thing would be to take down some of the stonework from the surviving side and give the nave a fully wooden roof.
-L'oc idea aye apen pagrmen encostað pre toll'aucoum ediculat ern tijon svingant, e soulor Zocala venoy aval de sell'eç acraç ne moscon por y preu veg dell'oc annað.|This idea had barely been set to parchment before the ediculate crowd were up in arms, and Zocala came downriver from her acreages by moshone for the first time all year.
-Alcun de nos ayen ja y novel yoc vis, sauf Paðr cant y nuçal gournar, ma Zocala sta soul l'oc veg.|None of us have yet seen the new husband, except Father for the wedding, but she was this time alone.
+L'oc idea aye apen pagrmen encostað pre toll'aucoum ediculat ern tijon svingant, e soulor Zocala venoy aval de sell'eç acraç ne moscon por y preu veç dell'oc annað.|This idea had barely been set to parchment before the ediculate crowd were up in arms, and Zocala came downriver from her acreages by moshone for the first time all year.
+Alcun de nos ayen ja y novel yoc vis, sauf Paðr cant y nuçal gournar, ma Zocala sta soul l'oc veç.|None of us have yet seen the new husband, except Father for the wedding, but she was this time alone.
 Jo vusca caldour de souscen neðan cous cingr.|I hoped tomorrow was warm so it wouldn't hail.
 Sco livað den!|I'm fed up of it!
 Bouð y viker ða le no's ac yent pre haçol.|Text the deputy if he's not here by noon.
@@ -1424,7 +1424,7 @@ Cos final casc ou mettr dessur dy desc eð y ligt dy ceul fair scadrir atras.|Fi
 L'agent dy Majon Roug souseyeu l'oç scard commoðer.|The Red House agent dealt with that resistance group.
 Hour alcot es tu y toriot hoissant?|How long have you been playing the torriot?
 Caye trencaç yon jo venoy primer a Ausbagn.|It was freezing when I first came to Axbane.
-Albert me suggereu por te scaur primer, e lon nien for hugt ay jo l'oc fait; ne bon mont voun ty bel nau caressem m'amusar n'encost com ne voç, ma toð cas final jo no poð kiglar pieç appariscenç sentir de vos.|Albert suggested that I write to you first, and I was only too happy to do so; ideally your witticisms shall be as entertaining on paper as in person, and in any case I cannot help but feel some kinship with you.
+Albert me suggereu por te scaur primer, e lon nien for hugt ay jo l'oc fait; ne bon mont voun ty bel nau caressem m'amusar n'encost com ne vouç, ma toð cas final jo no poð kiglar pieç appariscenç sentir de vos.|Albert suggested that I write to you first, and I was only too happy to do so; ideally your witticisms shall be as entertaining on paper as in person, and in any case I cannot help but feel some kinship with you.
 Nos som l'eç dou tog pluottant jait deur y niaç a Paðr por deïr gilaçar soul.|We are the two fledgling sparrows cast out from Father's nest to fend for ourselves.
 Jo so certan y vertað suraðoint; lon fregn pos y Rey un sunt calscon de puvon fornir con vitagl|I am of course exaggerating; doubtless the King can provide for any number of wards
 (ða cos indignant alcot sceint acceptað; tell'eç crevoscr con Paðr no stan parcanç tan retenuð com tu speraus!|(no matter how grudgingly accepted; your evenings with Father were perhaps not as private as you hoped!
@@ -1462,7 +1462,7 @@ Innogbr son l'eç hautessem ny doujug gradual.|The higher-ups in the hierarchy a
 Se poð jo nolois cavir validað ag reu.|I might lack the prereqs for the course.
 Caye un crevoscr affreidant je Avril joun e l'eç residu final de stað ern gliðant apart con un bris fresc de harvest.|It was a chilly evening in early April, the last remnants of summer finally drifting away on a crisp autumn breeze.
 Cos exact y gendr a crevoscr volois Laum faïr passar cas luy ne sy randy quemant Tacquaveyan nell'autranç compliscent affignt an scaunç deut a ediçon je l'aubon ados,|Exactly the type of evening Laum would have preferred to spend in his cosy Tacquave apartment putting the finishing touches on an article due for edition the next morning,
-ben parcanç jolleint an tarn beçon scencant con sy colleg por un je nascenç ben munganç jubilar—ben l'explanaçon doujugher calscon por lembic consumir.|or perhaps out at a bar getting drinks with his coworkers to celebrate a birthday or anniversary—or whichever flimsy excuse for alcohol consumption.
+ben parcanç jolleint an tarn beçon scencant con sy colleg por un osceyan ben munganç jubilar—ben l'explanaçon doujugher calscon por lembic consumir.|or perhaps out at a bar getting drinks with his coworkers to celebrate a birthday or anniversary—or whichever flimsy excuse for alcohol consumption.
 Aglon, le'r aziant n'un manoir a Kevig scaunt dy deshormejanç poll'indrec carið d'un dynast quidam.|Instead, he was in a mansion in Kevig covering the launch of some dynast's pet charity.
 L'oc gendr a narrað nel Laum cos usual scaur den, ma Jale Fylaver aye frith a coup se caut e pres luy kestar por y martel prendr.|Not the sort of story Laum usually covered, but Jale Fylaver had come down with flu and practically begged him to take the reins.
 Jo me cou battuð d'un hom raðant ag los.|I got hit by someone cycling on the pavement.
@@ -1511,7 +1511,7 @@ Cas y mesur 'degm' noncupað er tandem l'axiom de se sarvent d'un los soul par c
 Y pie fo normalisað cos quidam naðusc stant y mojol entr dou mesur un picq pog inequal: y "pie Romannesc" eð y "paum accenser" Cathayan.|The foot was standardised somewhat arbitrarily as the midpoint of the very slightly discrepant "Roman foot" and the Cathayan "surveyor's span".
 Y lau, stant jusc oy irruniscablessem meðes tras Europ ag pie, fo fis a plaç d'un murðon a pie;|The league, which had been even less consistent across Europe than the foot, was fixed at ten thousand feet;
 y mesur cas ustol y "migl" vole cavir inclus parmy y mesur degm com cinq mil pie, ben un demeg a lau.|the traditional measure of the "mile" would be folded into the dime measures as five thousand feet, or half a league.
-L'oc contingent es autrað alcant soul dagormay, candon y pie (e cossy scient y lau) se cou un redefiniçon ne 1946 por ig y veloçtað normal œ tey cos exact deg gran lau par second.|This state of affairs has changed only once since, with the redefinition of the foot (and therefore the league) in 1946 setting the normal speed œ to precisely ten great leagues per second.
+L'oc contingent es autrað alcant soul dagormay, candon y pie (e cossy scient y lau) se cou un redefiniçon ne 1946 por ig y veloçtað normal œ tey cos exact dieç gran lau par second.|This state of affairs has changed only once since, with the redefinition of the foot (and therefore the league) in 1946 setting the normal speed œ to precisely ten great leagues per second.
 Jo sucq de ty connardaç!|I'm fed up of your bullshit!
 J'er nuvr sortið cant cou roçon.|I'd just left when it started drizzling.
 Tandem ðe pardoirn nis e feirn repaðr.|Eventually they gave up and went home.
@@ -1527,7 +1527,7 @@ Y preç ag davarn vole nossy jougl.|The hotel's price would be the clincher.
 Cay confluyenç dell'eç pouvr Germannesc ny souð e ny vest con y pouvr Romannesc nell'aust e ny norð se produgnt for lent, interim, tras y plusour siecr sevent.|The mixing of the Germanic peoples of the south and west with the Romans of the east and north would proceed only slowly, however, for the next couple of centuries.
 Vassalaç ja galað vexa y heilant, e conflict afont menan vars concert entr Boral e Sothbar ben entr Boral eð Anglont com issent dy contingent politic.|The question of fealty vexed the land, with conflicts leading to temporary alliances between Boral and Southbar or Boral and Angland depending on the political climate.
 Tandem, ny siecr nouf joun y rey Roman Stiglan dau sell'heir Marc ne mariðaç ag dottr soul a Alfey d'Anglont, cossy lorry reyaum unfiant e Sothbar sforçant a vassalaç eunovir posc y Battagl a Fendal n'atorn 810 N.|Eventually, in the early ninth century Roman king Stiglan married his son Marc to the only daughter of Alfegh of Angland, unifying their kingdoms and forcing Southbar to pledge fealty after the circa 810 N Battle of Fendal.
-Ma a veg meðes yon y contingent treblað n'Istr Boral er toð cas final sign mostrant vars stabiltað, aðoint er y frequenç eð y forç de gazou Dannesc sur y bourg rimmer dell'istr.|But at the same time as the tripartite situation of Borland was finally showing signs of stabilisation, Danish raids on the island's coast towns were increasing in frequency and strength.
+Ma a veç meðes yon y contingent treblað n'Istr Boral er toð cas final sign mostrant vars stabiltað, aðoint er y frequenç eð y forç de gazou Dannesc sur y bourg rimmer dell'istr.|But at the same time as the tripartite situation of Borland was finally showing signs of stabilisation, Danish raids on the island's coast towns were increasing in frequency and strength.
 Jo fey nouf laur mathem ne ðougl ig crevoscr.|I knocked out nine maths problems last night.
 Cal mocry son ðe teissent oy?|What nonsense are they spouting now?
 Ag port penoy sign scaunt 'Abseïr Jug'.|The sign on the door read 'Keep Out'.
@@ -1549,7 +1549,7 @@ Posc je Pasq sta jo nacleu n'oc ort.|After Easter things were looking up.
 Des posc y preu enombranç corporal d'an 1840 er venuð all'idea oc orn dar a corporal cos naðeu lonc pondranç mena vars coglenç fatuous ða volir nis prestar a lorry natur alchemic|Since the first periodic tables in the 1840s it had been realised that naively ordering elements by atomic weight led to inelegant groupings when chemical properties were taken into account
 (y celeberrem ig stove de raçon starc janthin inquillir parmy sy confraðr detaxional com murin),|(most notably the strong motivation to place iodine with similarly-reacting substances like chlorine),
 eð alcun motivaçon theoretic por ec tal per de corporal trocar nell'orn nole soumission cavir pre dezein.|and no scientific basis for swapping such pairs of elements in the order would be proposed for decades.
-A veg temporane, l'occorrenç pariscent lon conjogntur yonoscon ig lonc mesuranç y corporal y legeressem teyen tout pondranç atomic monfiað pres exact com l'oç a aquifer,|At the same time, the apparently-unrelated phenomenon wherein the lightest elements had all been measured to have atomic weights almost exact multiples of that of hydrogen,
+A veç temporane, l'occorrenç pariscent lon conjogntur yonoscon ig lonc mesuranç y corporal y legeressem teyen tout pondranç atomic monfiað pres exact com l'oç a aquifer,|At the same time, the apparently-unrelated phenomenon wherein the lightest elements had all been measured to have atomic weights almost exact multiples of that of hydrogen,
 cant oc se mantene bogr cas l'eç lordessem (corporal tal cojan meðes com es cuivr!), flagita exposson cavir.|while this was not true at all of heavier ones (even such prosaic substances as copper!), demanded explanation.
 Ðe aun heu equal cos stoniscent, ða meðes jammel.|They look astonishingly similar, even for twins.
 Toll'aucoum ediculat ern tijon svingant.|The whole ediculate set were up in arms.
@@ -1578,7 +1578,7 @@ Decevent naðusc sta pog candidat sceurn l'aggressour Duncloð apportar n'assaut
 Scey tascban demay nell'oc scoclet lessy.|This white chocolate has too much vanilla.
 Mell'ouvr irray caglou sur ustolment.|My work focuses on etiquette.
 Storra aïr me cors pall'ec epoc commotual.|I'd like these turbulent times to be over.
-Posc y closiscment dy Var Theudesc Primer d'an 1770, Saxony er mi ascenent e brouca auteç sur eiðel may all'oç seyon aut a veg calscon ne sy histoir.|With the conclusion of the First German War in 1770, Saxony was ascendant and controlled more territory than it had at any point in its history.
+Posc y closiscment dy Var Theudesc Primer d'an 1770, Saxony er mi ascenent e brouca auteç sur eiðel may all'oç seyon aut a veç calscon ne sy histoir.|With the conclusion of the First German War in 1770, Saxony was ascendant and controlled more territory than it had at any point in its history.
 Cossireð y scaunç de Sneider sull'urbanfianç tost cohernt de Lepzi.|Consider Sneider's writing about the attendant early urbanisation of Lepzi.
 Diçr alcot er sy scaunç influïð pall'oc e par y nuçal d'an 1772 entr luy eð Otto Sneider, scholer ag Sterncundhaus?|To what extent did this and her 1772 marriage to Sterncundhaus scholar Otto Sneider influence her writing?
 "L'eutað Trevogt macquau un generaçon de domn e segr astr mirant e donc luy dabr es nis toð cas final vars y descovart vogder lonc mi plaç dy siecr novoç; y vecinanç dy planet Janus par bint Inám, eð y costregnç dy veloçtað normal, com bustr."|"The Voidtale fashion reared a generation of star-gazing men and women and thus was ultimately responsible for the cosmic discoveries of the mid-nineteenth century; bint Inám locating the planet Janus, and the normal speed being fixed, for example."
@@ -1596,7 +1596,7 @@ Jo componoy l'oc caum por cinq baðr.|I arranged this piece for five musicians.
 Rom ny siecr quinç sta ven d'orðenjanç.|Fifteenth-century Rome was a hotbed of innovation.
 M'orruð ðe ain l'oc sorty erreut cos pernix.|I think they really turned this party around.
 Toll'emendanç por y mas son complið, jusc oy, ða vray meðes a le l'eç dou rig d'ardois derran allignað cos scaðr.|The repairs to the farmhouse are all done, now, if he really did get those last two rows of slates lined up right.
-Posc veg yon final le se descen y gas des nuot vars fastig, oc parisc sigt dijarbr.|When he finally lets his gaze drop from the clouds to the roof, it looks decent.
+Posc veç yon final le se descen y gas des nuot vars fastig, oc parisc sigt dijarbr.|When he finally lets his gaze drop from the clouds to the roof, it looks decent.
 Noc just exact com valent, nentamen: l'ec ardois aun untal nuvreç eð aplattið ant cogn parfait y catr.|Not quite like it should, though: the slates are so unmistakably new and uniform with perfect corners.
 Scey ne bon mont fragnç e lamn jagottað a casc posson yonoscon y glaç joivrau ne japot tras l'yarn e bojau l'ardois a vougheç.|There should be cracks and uneven edges in all the spots where the ice dammed up in the winter and pushed the slates awry.
 Ma toð ig es partið.|But all that is gone.
@@ -1633,13 +1633,13 @@ E tu a hougr de narr, eð y fin dell'oc mont|And you're afraid of clowns, and th
 E tu am lasc, ma general tu vel ðe sein a pog belem bressem|And you like films, but as a rule you think they should be ten minutes shorter
 Eð ant eld novoç bajau tu un doncel eð oc t'ajoutaçau ig noc y plurem|And at the age of nineteen you kissed a girl and didn't have the most fun with it
 E tu brouc y ðeu an pol ig attost prestabr|And you enjoy the thighs of a well-roasted chicken
-E fin a tu aus doç tu dorme sou lumner, neðan Bon Jesu volois smargr des vogt dy foscur e lor raug te cavir por ty maðr noc aïðar con sy maðr|And until you were twelve you'd sleep in the light, so that Jesus wouldn't come out from the pitch dark and then get angry with you for not helping your mum with her mum
+E fin a tu aus doç tu dorme sou lumner, neðan Bon Jesu volois smargr des vogt dy foscur e lor rausc te cavir por ty maðr noc aïðar con sy maðr|And until you were twelve you'd sleep in the light, so that Jesus wouldn't come out from the pitch dark and then get angry with you for not helping your mum with her mum
 Ben can noc menar te dignant Pieðr, desig—|Or for not walking the dog who you named Peter, because of—
 Or, vis, jamay n'a tu raçon ig me dað|Well, in fact, you've never given me a reason for that
 Oc abseïð, jo say tout a teir cas tey|Excluding that, I know everything there is to be had when it comes to you
 Jo say tout a teir|I know everything there is to be had
 Y fabr nou scenað t'ajoutaç ou?|Do you think the new play's fun?
-Ðe faun flaut casc juglot.|They go boating each July.
+Ðe faun flaut casc Juglot.|They go boating each July.
 Vis no som nos jamay eut a Duncloð.|We've actually never been to Dunclothe.
 Naðusc sta l'oc un issent incoïbr de commouð lonc y tarm Cambresc;|In part this was the inevitable result of tensions along the Welsh border;
 durant meðes l'epoc paçous stendiscent a comparaçon, Theodoric l'Auvast eð Owain de Brochwel y dou aurn jug centuir corrovað magn surfaint por y Lign Severn defendr.|even during the relatively-long period of peacetime both Theodric the Awefast and Owain of Brochwel maintained ever-more levy forces to police the long Severn Line.
@@ -1665,7 +1665,7 @@ Casc ouvr pent all'eç mur stan vondrous.|All the wall-hung paintings were hideo
 Lodrignaðer l'oç no's meðes un pescot.|Technically that's not even a fish.
 Cay sdroy cas sar de jout jagat.|It's an online collection of narrative tropes.
 Benoçabr por seucq historic (ben toð cas por y cromn dy bon leyour!) son l'Orn a Sagnt Jagm, ant nom dont costroit er y Monastir Peninsoler nossy citað surplombant.|More relevant to history (or at least to the good reader's moneypurse!) are the Order of Saint James, in whose name was built the Peninsular Monastery which overlooks the city.
-Fondað ny siecr deg sou y patronisment de Domn Amegl a Brug, l'orn forn envoluð par un smout pouvlancer contr Geoffry II eð forn forçað a enfugr vars Istr Boral d'an 1067.|Founded in the tenth century under the patronage of Amelia of Bruges, they were implicated in a popular uprising against Geoffry II and forced to flee to Borland in 1067.
+Fondað ny siecr dieç sou y patronisment de Domn Amegl a Brug, l'orn forn envoluð par un smout pouvlancer contr Geoffry II eð forn forçað a enfugr vars Istr Boral d'an 1067.|Founded in the tenth century under the patronage of Amelia of Bruges, they were implicated in a popular uprising against Geoffry II and forced to flee to Borland in 1067.
 Oy es l'Orn (sy nom modern dignant, y Fraterntað Jagovin) cos majortaðer reconnuð por sell'yeustmandry Jaibos e por bempart dell'eiðel atorn dy citað posseyent, ig inclus y loy d'un parmy l'eç bagn Roman antic yon Ausbagn recief sy nom.|Today the Order (with its modern name, the Jacobin Fraternity) is in the main known for its Jaibos breweries and for owning much of the land around the city, including the site of one of the ancient Roman bathhouses for which Axbane is named.
 Nossy bevey surplom y rif par un porrujon annexað.|The balcony in our suite overlooks the beachfront.
 Nuvr so jo my seucq historic molinant.|Lately I have been contemplating my legacy.
@@ -1696,8 +1696,8 @@ Nos miraum y horam d'un vrugheç lað.|We looked at the wide shot of broad moorl
 Nos stou desveyar por y tragres eluïr.|We'll detour to avoid the parade.
 Lampionment barric n'aye presenç deja caut lonc y picq routel yon trovað ern y cambr pijon d'Ivocq, clignað com annex denover entr un livry a tom rediveu eð y tarn svelt Y Dou Ollem façadant vars Rout Veðr Foris.|Electric streetlight had not yet reached the little alleyway on which Ivock's boarding-house stood, squeezed like an afterthought between a second-hand bookshop and the narrow Two Elms pub which faced Old Foris Street.
 Le quaucau sortent sull'yeul ovart, y stanc passant dessou dell'oç lumner aurfiað de lamp y cercondment bagnant vars un caldour monochrom.|He hurried out onto the thoroughfare, walking through the pools of that golden lamplight which bathed the surroundings in warm monochrome.
-Y peyan ja vat de ploy ern lousc jaint tandic l'eye tras y rout e desveyau theatrfiour arreloðeçað exeunt faint des y Paviglon e colant vars y quarf souterran y proismessem.|The still-wet cobbles glinted as he crossed the road and dodged theatregoers in their best clothes exiting the Pavilion and streaming to the nearest dusker station.
-Con tan cous moglastr l'octobr stan preuç contr y saçon, eð Ivocq remorde l'ouçon de sy dorangot gras pres toð pront.|Despite the damp it was unseasonably warm for October, and Ivock regretted opting for his heavy overcoat almost at once.
+Y peyan ja vat de plousc ern lousc jaint tandic l'eye tras y rout e desveyau theatrfiour arreloðeçað exeunt faint des y Paviglon e colant vars y quarf souterran y proismessem.|The still-wet cobbles glinted as he crossed the road and dodged theatregoers in their best clothes exiting the Pavilion and streaming to the nearest dusker station.
+Con tan cous moglastr l'Octobr stan preuç contr y saçon, eð Ivocq remorde l'ouçon de sy dorangot gras pres toð pront.|Despite the damp it was unseasonably warm for October, and Ivock regretted opting for his heavy overcoat almost at once.
 Y davarn façada y jogntur de dou yeul ovart.|The hotel was at the intersection of two main roads.
 L'oc sorty enter sta tor annex denover.|This whole party was sort of last-minute.
 Nos stou y ðanc sveldr prell'eicon zar.|We need to thin out the crowd before the real competition.
@@ -1719,7 +1719,7 @@ My dois nou yent es arreloðeçað auvorn.|My new phone has loads of new feature
 Nos creim y droug terraun dessur de murðon pavar.|We think the contributions will total over ten thousand pavar.
 Y castel es gran.|The castle is big.
 Lo's tojorn tars dec Yam Mott parsou l'ig gent veln lo targr, e candon Halinne lour beut bonjorn ðe faun cortiseç e sourey eð exeunt.|It's always clean because Uncle Mott pays people to clean it, and when Halinne says hello to them they bow and smile and move on.
-Parveg ða la se ren invisibr la vil lou sevir; la n'a alcun pretension vars spionnaç ben lorry secret jamay descondr, ma scey uncos consolant ny viscr de collocq entr hom crescuð.|Sometimes when she's invisible she follows them; she doesn't mean to spy and would never tell their secrets, but there's something soothing about the murmur of adult conversation.
+Parveç ða la se ren invisibr la vil lou sevir; la n'a alcun pretension vars spionnaç ben lorry secret jamay descondr, ma scey uncos consolant ny viscr de collocq entr hom crescuð.|Sometimes when she's invisible she follows them; she doesn't mean to spy and would never tell their secrets, but there's something soothing about the murmur of adult conversation.
 Ny castel luy scey un quil pille yon la poð ðalleyar dessur com un stelmarin lon meðes un ortegl porrujonnant doutr y tarm.|In the castle she has a soft bed on which she can spread out like a starfish without a toe sticking over the edge.
 Tras sy fenestr poð la y havan eð y stivadour all'eç quarf veir, dessou alcot aðief por la pos apen y visaç la reconnoscr.|From her window she can see the harbour and the people on the docks, so far down she can hardly distinguish the faces.
 Cant Halinne sta ivan la poðe gringlar tras sy fenestr e lor cair par pog pie vars arp.|When Halinne was little she could tumble out the window and fall a couple of feet onto grass.
@@ -1811,7 +1811,7 @@ Jo sta raussið d'y vec vabian closnautr montar.|I was loath to board the ricket
 Torn all'An ne Deganny interman un cainç scroçabr.|New Year's in Deganny is a harrowing experience.
 Nossell'appragl phasm n'a ceu alcun grastum.|Our television set is almost completely flat.
 Y Fraterntað Jagovin, cos historic tan connuð sou nom dell'Orn a Sagnt Jagm, es un communtað religious y citað Ausbagn hamtant ag rimot souðer n'Istr Boral.|The Jacobin Fraternity, historically also known as the Order of Saint James, is a religious organisation based in the city of Axbane on the south coast of Borland.
-Y Fraterntað fo instaurað ne Flandr ag siecr deg sou y patronnement d'Amegl de Brug.|The Fraternity was founded in tenth-century Flanders under the patronage of Amelia of Bruges.
+Y Fraterntað fo instaurað ne Flandr ag siecr dieç sou y patronnement d'Amegl de Brug.|The Fraternity was founded in tenth-century Flanders under the patronage of Amelia of Bruges.
 Ag siecr onç l'oc fo envoluð com conjuraçonnour n'un smout pouvlancer vecin contrell'Emperour Drengoçan Joffrey II eð obligað a enfugr tras mar vars Istr Boral.|In the eleventh century it was implicated in a local popular uprising against Drengot Emperor Geoffry II and forced to flee over the sea to Borland.
 Ðe costroyeurn ig y Monastir Peninsoler ancour Ausbagn surplombant.|There they built the Peninsular Monastery which still overlooks Axbane.
 Moneð des y Fraterntað droughau ag Palaç Jagovin nell'eç bandlau atorn de Damvað, ec posc lorry compliscenç ag siecr ogtoç nuverrem denent y posson fis por y parolment Borallesc.|Funds from the Fraternity contributed to the Jacobin Estates on the outskirts of Damvath, which on their completion in the late eighteenth century became the fixed location of Borland's parliament.
@@ -1906,14 +1906,14 @@ Sy xivol aye tug aglon de skisteç.|He waltzed with more passion than grace.
 Ðe son y trave costroint toð y jorn.|They've been doing the jigsaw all day.
 Nos veleu soumoin jair a nossy conemour.|We'd like to shout out our patrons.
 Y lonctum par lau de Japetos III, y novel conjogntur Atlantic oy depos des Morrac vars Ambrosia eð ayent sy preu boðanç augtað je Maucr derran.|The length in leagues of Japetos III, the new Atlantic link laid down between Morrack and Ambrosia which conveyed its first messages this last Wednesday.
-Vellisquað cos original pall'eç administraçon a catr man d'an 1943, l'accommission dene demorað veg monfeyað deut ag confluyenç de hey cas bors e, lon digr, y sounç dy var.|Originally conceived by the two administrations in concert in 1943, the endeavour was delayed several times due both to budgetary concerns and, of course, the outbreak of war.
+Vellisquað cos original pall'eç administraçon a catr man d'an 1943, l'accommission dene demorað veç monfeyað deut ag confluyenç de hey cas bors e, lon digr, y sounç dy var.|Originally conceived by the two administrations in concert in 1943, the endeavour was delayed several times due both to budgetary concerns and, of course, the outbreak of war.
 Y snar conjogn y citað de Gadir ag floy Soux e Paratzon ne Brasil auster.|The cable connects the cities of Gadire on the river Soux and Paratzon in eastern Brasil.
 L'enombr de vouð dessur dell'opposson ny cambr Yansief yon y soumission dy clou Zachet por interrogment sull'effectualtað de molin a forç sougl se cof yer eligt, ne souc d'un veðrvent imprefait cas y jure suajonnant dy Minister a Ðar.|The number of votes by which the Mortar coalition's proposal to fund effectivity research into threshold force mills passed in the Yansieve chamber yesterday, after a surprising volte-face from the Ministry for Farming advisory board.
 Partejan aun (ða lorry nosthybr sey visant vars y Collujon ben contrig) caglou irrayað cos divers sull'eç advantaç cohernt a men basant a astraphor Drengoçan e sull'occajon de l'Andron a Alchemy ne Lisbon extollir com mojol ny doujug mondial.|Proponents have (depending on their sympathies or lack thereof regarding the Collusion) pointed variously to the benefits of relying less on Drengot astraphor and of elevating Lisbon's Faculty of Alchemy to a hub on the world stage.
 Jo passau y trasson nell'exedr a quarvol.|I spent the layover in the airport lounge.
 L'exedr n'a alcun vivirc por asseïr.|The waiting room has nowhere to sit.
 Cay l'oc convey visað ag quarvol?|Is this the train to the airport?
-Zaf er denuð quïscour dec apar l'aye l'occajon a foyaçar eð a gent aïðar veg temporane.|Zaf had become a firefighter because it let him show off and help people at the same time.
+Zaf er denuð quïscour dec apar l'aye l'occajon a foyaçar eð a gent aïðar veç temporane.|Zaf had become a firefighter because it let him show off and help people at the same time.
 L'oc no sta bogr autrað; sull'oc, toð cas, aye le jamay y vertað dis.|That hadn't changed; that, at least, he had been truthful about.
 Le cof ancour l'oç ðougl meðes des y toxen oïr, des y vagn viglar con sy balis briglant e sy vagiscour hurlant, des port caugtrant deur lorry sougl—souvanç y gahaðasterrem de gent feirn battr a sy cour.|He still got the same rush from hearing the alarm, from driving the engine with its brilliant lights and screaming noisemakers, from kicking in doors—people's worst days made him feel alive.
 L'ec sceusn solcið inquillir n'un hom incaindessem vars cuidanç de sey.|Someone more prone to self-reflection might have felt qualms about that.
@@ -1940,7 +1940,7 @@ Y rostr de my creðon es coroccað.|The tip of my pencil has snapped.
 Nos stoun balis sobottal luicessem.|We need stronger radio transmitters.
 Y sounç de var interrompoy eç accommission corrogaçonnal.|War breaking out interrupted those infrastructure projects.
 Durant y Scon Tetrarchy loy fignt ny scon millenner primal, Libya (y nom temporane Ifricia dignant) sta un admiraltað majour ny Caliphað Sengr, regnað de Tunis.|During the Second Tetrarchy of the early second millennium, Libya (under the name Ifricia) was an important admiralty of the Single Caliphate, ruled from Tunis.
-Tandic prepondranç imperial n'Europ e n'Afric norðer inceveu sy dissoluçon, tan cossy y Caliphað Sengr; un admiraltað autonom ne Libya fo depos d'an 1237 (a veg ceu temporane coll'admiraltað Morrou ny vest).|As imperial hegemony in Europe and northern Africa began to fall apart, so did the Single Caliphate; an independent admiralty in Libya was declared in 1237 (at roughly the same time as the Morrove admiralty to the west).
+Tandic prepondranç imperial n'Europ e n'Afric norðer inceveu sy dissoluçon, tan cossy y Caliphað Sengr; un admiraltað autonom ne Libya fo depos d'an 1237 (a veç ceu temporane coll'admiraltað Morrou ny vest).|As imperial hegemony in Europe and northern Africa began to fall apart, so did the Single Caliphate; an independent admiralty in Libya was declared in 1237 (at roughly the same time as the Morrove admiralty to the west).
 Noc obstroint ig y flottisc Libyan no'r ja commarçant cos direct ag Novomont ny siecr seç, moðnaut des y region ern frequent armað par y flottisc marcander de Morrac e (cos particuler) de Provenç.|Although Libya's navy was not yet trading directly with the Novomund in the sixteenth century, seamen from the region were commonly employed in the merchant fleets of Morrack and (especially) of Provence.
 Ny siecr settoç primal, y gonfan de Libya abrange dou quarrel neir, un blanc eð un oransc.|In the early seventeenth century, the banner of Libya comprised two black fields, one white and one orange.
 Noc imprefait es ig tell'heir denoy sleut.|I'm not surprised your son's a politician.
@@ -1961,19 +1961,19 @@ Istr Boral se pleitoy ny var, cossy sceint soldart Borallesc present a cost batm
 L'aye min baðaspat de my vestið vabian closnautr.|He looked nonplussed at my bedraggled appearance.
 Orruð ig scerra alcheðr un parolment scaug.|It seems there'll be another hung parliament.
 Y baðrment trassonnau an bercellot desbiacq.|The ensemble shifted to a swung ballad.
-Mell'heir es cogntið de liesc recorrent veg ancour.|My son’s stuck in a time loop again.
+Mell'heir es cogntið de liesc recorrent veç ancour.|My son’s stuck in a time loop again.
 Le crey jo say noc, lon digr.|He thinks I don’t know, of course.
 Le n'a jamay me descont ig ly cay l'oc (ben ig le poð l'oc fair, parcanç; jo no's scur de calun).|He’s never told me that this happens to him (or that he can do this, possibly; I’m not sure which it is).
 Plausibr es ig jo's un mal maðr, ða jo n'ay me provað a l'oç confeyanç dignar.|Maybe I’m a bad mother, if I haven’t proven myself worthy of that trust.
-Ma no scein for tan veg yon se poð y heir sgardar sy jorn passant a monnocquant ant impatienç infruniscent, reagent de tout teyon dis cos rapid demay just com picq eð alcun goppiet mostrant ag cainç y goppietandessem meðes, e soulor descenent souscen desmecchiattað ma rajounað eð ant un novel exuberanç a cost un incainç vars emboscment souvar dy cos y previsiblessem meðes, fin a tu discern y ratiocinaçon evident.|But there are only so many times that you can watch your son trudge through a day with bored impatience, anticipating everything you say just a little too quickly and showing no surprise to even the most surprising event, and then come downstairs the next day disoriented but rejuvenated and with a new zest for life and a tendency to get blindsided by even the most predictable things, before you make the obvious connection.
+Ma no scein for tan veç yon se poð y heir sgardar sy jorn passant a monnocquant ant impatienç infruniscent, reagent de tout teyon dis cos rapid demay just com picq eð alcun goppiet mostrant ag cainç y goppietandessem meðes, e soulor descenent souscen desmecchiattað ma rajounað eð ant un novel exuberanç a cost un incainç vars emboscment souvar dy cos y previsiblessem meðes, fin a tu discern y ratiocinaçon evident.|But there are only so many times that you can watch your son trudge through a day with bored impatience, anticipating everything you say just a little too quickly and showing no surprise to even the most surprising event, and then come downstairs the next day disoriented but rejuvenated and with a new zest for life and a tendency to get blindsided by even the most predictable things, before you make the obvious connection.
 Ðe ayen heu lastumnesc, com ig ðe no'rn for pog dormið.|They looked haggard, as though they hadn't slept much.
 Surcay nos condoceu an çoir parey.|It turns out we go to the same gym.
 Fig a pounçar e faç mey garaf poll'oc gat!|Stop flirting and help me with this barrier!
 Plausibr, val Levy sey vexaðessem.|Probably, Levy should be more upset.
 Plausibr es ig l'ay scoc jug.|Probably he is still in shock.
 Bon ou?|Right?
-Le met sgart tras y fenestr ag zovay (lodrignaðer lo no's un zovay, for un pavr dignant Corry ayent offrið a le viglar ag quarvol, dec alcun roç no's commarçant all'oc mert de Hamblottaç Lau pre Yonoscon, Taisha) e le surveil got d'aug cors s'accommettent a bas sur y veðr, dec lon digr cay ploy, e le doul all'oç mal genoil cos sad.|He looks out of his taxi window (it's not technically a taxi, just some guy named Corry who offered him a ride to the airport, because cabs don't operate in fucking Tinyville, Bumfuck Middle-Of-Nowhere, Taisha) and tracks water droplets racing each other down the glass, because of course it's raining, and his bad knee is killing him.
-Levy fay snifr e frot y man sur ogl e soulor le sort sy dois e reserf un masctig por vol reunt a Santrafeu, broncant posc catr cent e veint seg tron se caun portað deur sy cont tesoral.|Levy sniffs and rubs at his eyes and then pulls out his phone and books a ticket back to Santrafew, wincing as four hundred and twenty-six trone are deducted from his bank account.
+Le met sgart tras y fenestr ag zovay (lodrignaðer lo no's un zovay, for un pavr dignant Corry ayent offrið a le viglar ag quarvol, dec alcun roç no's commarçant all'oc mert de Hamblottaç Lau pre Yonoscon, Taisha) e le surveil got d'aug cors s'accommettent a bas sur y veðr, dec lon digr cay plousc, e le doul all'oç mal genoil cos sad.|He looks out of his taxi window (it's not technically a taxi, just some guy named Corry who offered him a ride to the airport, because cabs don't operate in fucking Tinyville, Bumfuck Middle-Of-Nowhere, Taisha) and tracks water droplets racing each other down the glass, because of course it's raining, and his bad knee is killing him.
+Levy fay snifr e se frot y man sur ogl e soulor le sort sy dois e reserf un masctig por vol reunt a Santrafeu, broncant posc catr cent e veint seg tron se caun portað deur sy cont tesoral.|Levy sniffs and rubs at his eyes and then pulls out his phone and books a ticket back to Santrafew, wincing as four hundred and twenty-six trone are deducted from his bank account.
 Jo fey paupieðr an spaiðoir arveiðrous con hast.|I hurriedly opened a random drawer.
 Nos desveyaum d'un ðorof a cogmaðer clamant.|We dodged a gaggle of noisy tourists.
 Le tirau un largeç a haçot imprefait des sy cofrsac.|He pulled surprisingly many things from his backpack.
@@ -2003,7 +2003,7 @@ Nos eum enfugr pront la nos fom soccos destr.|We had to run as soon as we were r
 Ne souc dy ruin dy Lombardesc norðer n'Italy, y linaç regnant enfugheurn vars l'Empir e sceurn autortað remarcabr ig allaçar.|Following the fall of the northern Lombards in Italy, the ruling family fled to the Empire and managed to obtain appreciable clout there.
 Pieç sodal se courn lorry ascreuçon com agathin por y them vester nell'Empir, eð y tesmogn scaut par eç autr intermann l'inquit historic y confiablessem cas occorrenç particuler durant y scompigl dy Secession German ny siecr treç.|Some members were appointed to administer the Empire's western themes, and the written accounts of others are history's strongest sources for certain events during the turmoil of the German Secession in the thirteenth century.
 Stant dissoluð n'un form vabian closnautr naðusc, a mesur dy siecr catorç venoirn recostroinç effus dy cathedral Sant Sophia tan com spanjon dy quaðeglad, dirigið pall'architect Borgond Nicolà s Avignon.|Having fallen into somewhat of a state of disrepair, the fourteenth century saw extensive reconstruction of Saint Sophia's cathedral along with expansion of the complex, headed by Burgund architect Nicolà s Avignon.
-Deut all'oc es ig s Avignon dign parveg e cos joculant y dobanç de "l'architect dy ruin dell'Empir", sceint y cainç tragic volent se produgr afont dy Sant Sophia aval de tre cent annað.|It is for this reason that s Avignon is sometimes jocularly referred to as the "architect of the Empire's demise", given the tragic events that would take place within Saint Sophia's three hundred years later.
+Deut all'oc es ig s Avignon dign parveç e cos joculant y dobanç de "l'architect dy ruin dell'Empir", sceint y cainç tragic volent se produgr afont dy Sant Sophia aval de tre cent annað.|It is for this reason that s Avignon is sometimes jocularly referred to as the "architect of the Empire's demise", given the tragic events that would take place within Saint Sophia's three hundred years later.
 Sell'osceyan vil y cæros nos ovrir de lembic gostar.|Her birthday will give us the chance to try alcohol.
 Jo vole pogntar apar ma jo broncau.|I meant to flirt but I chickened out.
 No stou bogr snuvr fair dell'oç cæros.|The opportunity's nothing to sniff at.
@@ -2042,7 +2042,7 @@ Jo recuida jamay noiteyar n'un davarn.|I realised I'd never stayed in a resort.
 Marcus lejau cos soutan a plaç meg dy lag.|Marcus stopped abruptly in the middle of the grass.
 Un domn oc un curtel azur portant sta ja asseyent sur y Banc de Cris.|A woman in a blue dress was already sitting on the Crisis Bench.
 Le reconnosce noc y curtel. Y domn lançau sy gas atras cant la'r asseyent.|He didn’t recognize the dress. She looked up from where she was sitting.
-"Pardon," dis y prinç n'y man leyant.|"Sorry," he said, holding up his hands.
+"Pardon," dis y prinç n'y man se leyant.|"Sorry," he said, holding up his hands.
 "Jo prefaye noc ig alcun hom no fos ac apart."|"I didn’t think anyone would be over here."
 Le creye noc un acconnosc por alcun hom nell'oç curtel memorar.|He didn’t think he remembered an introduction to anyone in that dress.
 Caye un gendr memorabr de curtel.|It was a memorable sort of a dress.
@@ -2051,12 +2051,12 @@ Caye un gendr memorabr de curtel.|It was a memorable sort of a dress.
 Cargeð y boist ny big ða ðe voun lo quottar.|Load the boxes into the boot if they'll fit.
 Jo ney a l'oc run final yembr ny scarrad yarcer.|I can't get the last letter in this crossword.
 J'admet ig no scey l'augrim a nacleu ne sce de mey.|I admit differential calculus isn't in my wheelhouse.
-Y peyan dessou de mell'azig stan sdruçollabr ag ploy dy crevoscr, relougen com argent deborsellað.|The cobbles beneath my boots were slick with the night’s rain, glistening like pickpocketed silver.
+Y peyan dessou de mell'azig stan sdruçollabr ag plousc dy crevoscr, relougen com argent deborsellað.|The cobbles beneath my boots were slick with the night’s rain, glistening like pickpocketed silver.
 Y lampader vacillan cos febr e lançan ombr fruyant vars mur assombrið par suicr.|The lampposts flickered weakly and cast dancing shadows on soot-dark walls.
 L'aer pene cos lort, parvasið con y fler a hum moglastr e con y fum des murðon a goðou.|The air was heavy, thick with the scent of damp earth and the smoke of a thousand chimneys.
 Un carrot passau broyent tandic sy rouð clacquaurn sur y pieðr jagottað eð aug moðer souvolau den all'orlaç de my jacquot.|A carriage rattled by, its wheels clattering over the uneven stones and splashing muddy water onto the hem of my coat.
 Jo fey un soçavau de maldicçon ma pausau noc a laupar—stove alcun hour despardr.|I cursed under my breath but didn’t break stride—there was no time to waste.
-Jo poðe ja l'eç murmuranç lontan de voç oïr com j'aye spien, eç interront par y sounç sporadic de ricottanç heloidous.|I could already hear the distant murmur of voices I was hoping for, punctuated by the occasional burst of raucous laughter.
+Jo poðe ja l'eç murmuranç lontan de vouç oïr com j'aye spien, eç interront par y sounç sporadic de ricottanç heloidous.|I could already hear the distant murmur of voices I was hoping for, punctuated by the occasional burst of raucous laughter.
 Caye l'oç flaðr derran uncos quiðeyant.|That last climb was gruelling.
 Çot y bal yert a haut eð atten a y laç cavir.|Fling the ball straight up and try to catch it.
 Nos eyau monnocquar tras seg acr por ac yembr.|We had to trudge through six fields to get here.
@@ -2085,13 +2085,13 @@ Vos eð y jacas nuvr oïð ou?|Have you heard the new gossip?
 Y stuðant infruniscent assisten y leiçoir.|The bored students were at the lecture.
 L'yarn parmane com un madarc obstroint tras semman perpetu e monoton, e soulor lo fey exeunt pre un cocoro.|Winter lingered like an unwanted policeman for endless monotonous weeks, and then departed overnight.
 Nos se sveilau an jorn affaçað de lag verdeyant parsemnað d'ec borjon de flour, cant orruða l'eiðel enter fos sy quidel yettant a fragnent a vivaçtað a coup.|We woke one day to green meadows dotted with the beginnings of flowers, as the entire country seemed to throw off its blankets and burst into life at once.
-Aucel ençaurn a cantar, agnel apparisceurn des zefr, y paç dy Castel a Zenda fo smuïð, eð y reu de my við denoy trent veg convoluðessem.|Birds sang, lambs appeared from nowhere, the peace of the Castle of Zenda was shattered, and my existence became thirty times as complicated.
+Aucel ençaurn a cantar, agnel apparisceurn des zefr, y paç dy Castel a Zenda fo smuïð, eð y reu de my við denoy trent veç convoluðessem.|Birds sang, lambs appeared from nowhere, the peace of the Castle of Zenda was shattered, and my existence became thirty times as complicated.
 Dell'eç dou vertað derran, com de tan cainç, jo no poð for blasm jair a Rupert de Hentzau.|For the latter two facts, as for so many things, I can only blame Rupert of Hentzau.
 Bon Deu, comoscon Hentzau illuminar sur fougl?|My God, how to convey Hentzau on the page?
 No se poð l'acavar cos honest neðan contrvenir all'Act cas Ediçon Obscen.|One could not do it honestly without contravening the Obscene Publications Act.
 M'orruð ig l'oc vellisqment sey un reunç dy blad.|I think that this gambit is a real shot in the dark.
 Jo fo sveilað je aubon posc par y tourf.|I was woken in the morning by the riot.
-Skig aular ag quarf ða cay ploy borjonnant.|Don't walk to the station if it looks like rain.
+Skig aular ag quarf ða cay plousc borjonnant.|Don't walk to the station if it looks like rain.
 Y region d'Avosc dey nom a sy linaç regnant primer, oç sey meðes sy grad prenent de sy fondour Cuonrat Aihuosc (inquittað ne Latin com Corradus Aevoscus).|The region Avosche is named for its first ruling house, which in turn takes its title from its founder Cuonrat Aihuosc (seen in Latin as Corradus Aevoscus).
 Y nom a un origin obscur; se poð appondr ig y sodal primer se dey ag German Classic ehu- "coval", cant y dovem se dey parcanç ag fin -iscas "-esc" (ma sy voyal apport vandy).|The name is of obscure origin; the first element presumably reflects Classical German ehu- "horse", while the second may be from suffix -iscas "-ish" (though the vowel is problematic).
 Confereð y surnom Anglesc Davush, oc stant congenið des un mancel nothe de Linaç Avosc.|Compare the English surname Davush, which derives from an illegitimate branch of House Avosche.
@@ -2125,7 +2125,7 @@ Jo no's for hom|I'm just a person
 Un truc par ados me fey gringlar a cainç.|A shove from behind knocked me over.
 Nos coum zovay eð alandaum tost.|We took a taxi and arrived early.
 Jug sein y domn egrtumnesc n'eç cahut.|Keep the sick women quarantined.
-Y Caðer ne Pieðr Roug fo costroit ny siecr deg jagerrem atorn d'un los ne greut; y nom dy carpenter es repars ne vogt dell'hour.|The Redstone Chair was fashioned in the late tenth century around a block of sandstone; the name of the carpenter is forgotten.
+Y Caðer ne Pieðr Roug fo costroit ny siecr dieç jagerrem atorn d'un los ne greut; y nom dy carpenter es repars ne vogt dell'hour.|The Redstone Chair was fashioned in the late tenth century around a block of sandstone; the name of the carpenter is forgotten.
 L'oc los intermane (cos noncupað) y los yon dessur y Nuçal a Elved entr un princes Markesc eð y sovran de Norðhumbr Dannesc fo solemneyað, rix entr y dou polity coyent tras un siecr pres enter.|This block was (allegedly) the block upon which the Elved Marriage between a princess of Markland and the ruler of Dane Northumber was solemnised, ending hostilities between the two polities for almost a century.
 Bempart monarch n'Albion sousevent, e cos particuler de Marclont e de Norðhumbr, ern coronnað sur y Caðer ne Pieðr Roug.|Many subsequent monarchs of Albion, and especially of Markland and Northumber, were crowned on the Redstone Chair.
 Durant y Scon Tetrarchy ny siecr onç e doç, gran part all'Emperour Drengoçan asseyen sur y Caðer, e cossy sceint lo fo emportað a Londr.|During the Second Tetrarchy of the eleventh and twelfth centuries, most of the Drengot Emperors sat upon the Chair, and as such it was relocated to London.
@@ -2141,7 +2141,7 @@ L'Agathin a Famigl soloy ombisc je Viendr.|The Minister for Family resigned on F
 Var alandau a Tolon je Maucr, a plaç entarn d'un meis Avril caint freit cos mesteyant.|War came to Tolone on Wednesday, some way into a disappointingly chilly April.
 Tras l'aubon sceye un foyaç de cry e de soldart par y rout angost demay, tandic meðes haubrjour evolgan y novel ig l'ec intermanen veram y tourm Provençal bount ag tarmn Jennesc.|The morning was a confusion of shouts and soldiers through the too-narrow streets, even as criers spread the news that these were Provence's own men bound for the Jean frontier.
 Flagitaçon a tegmn eð a mansc hellinabr apen dy citað mal gazovað ern colluïð par y çamoc de promeç nobr de stimaç reyal alcant aposc.|Demands for shelter and food which the raid-wracked city could barely afford were softened with lofty promises of royal favour to come.
-Receut sta lon voç y saivenç ig toð refus volen forç recevir com offir.|There was no need to voice the understanding that refusal would be answered with force.
+Receut sta lon vouç y saivenç ig toð refus volen forç recevir com offir.|There was no need to voice the understanding that refusal would be answered with force.
 Y centuir costoja l'honour eð y scurtað dy domain reyal, noc de sy souject leyal ma obstroint.|The army was concerned with the honour and protection of the king's domain, not of its loyal yet inconvenient subjects.
 Pieç beuscr son tijon svingant sur y lançbal.|Some louts are up in arms about the lineball.
 Jo quïsceu ec ogl eð ençau a conteyar.|I closed my eyes and started counting.
@@ -2292,7 +2292,7 @@ Jo senteu un stig leger ag ventr.|I felt a slight pang in my gut.
 N'oc hour surrun, jo vole eir por y salonnour nell'avoccoir destarrir e por l'entrou pondr dell'oç diabr de rumour cas cahut.|Sometime soon, I’d go to relieve the receptionist at the rec centre and inquire about that damned dorm rumour.
 Jamay so jo tal vencuð a pengovin.|I've never lost like that at pinochle.
 Y masctig trovar sta un vajot imprefait.|Finding the ticket was an unexpected bonus.
-Cayen deg minut pre un vec alandau ny droccon.|It was ten minutes before a bus pulled into the lay-by.
+Cayen dieç minut pre un vec alandau ny droccon.|It was ten minutes before a bus pulled into the lay-by.
 Tachygraph primal de dezein 1830 e 40 stan fatuous cos imman, dec y majortað a appragl no poðen for lettr inscaur con un mendranç ag hast de lettranç a man doit.|Early tachygraphs in the 1830s and 40s were extremely cumbersome, with most models only capable of setting type at a fraction of the speed of practised handwriting.
 Y Tachygraph d'Armanbourg, oc stant accatabr ne Pologn des an 1842, surcayen impernix ne benoç aðief por se cavir narreyað ny fougl pavarrot sou nom dy Bradygraph (a verb y "scrittour lent")|The Armanburg Tachygraph, which was commercially available in Poland from 1842, was so awkward to use that it was lampooned in the bit-sheets as the Bradygraph (literally the "slow writer").
 Ceu incommorant destr, sceyen gimmolt vars poðir tachygraph ligar ag sar campaner, a fin oc se sceus un pistol coutoccar sur papir e lor cos simoltane un facsimile dy pistol boðar vars un autr hom.|Since very early on, attempts have been made to connect tachygraphs to the steeplemesh, so that one could type a message onto paper and simultaneously transmit a copy of the message to someone else.
@@ -2321,7 +2321,7 @@ Theo Carin er caut sou siesc par livr.|Will Darling was outnumbered by books.
 Noc jug no'r lo sentent cossy.|It hadn’t always felt this way.
 Candon l'au primer sell'yam visitað cas Carin por Antic e Rediveu, le n'au for ig stimað Ac scein stroy de livr, e candon le fo ençað a martel ac prendr, ðe intermanen for hayen.|When he’d first visited his uncle at Darling’s Used & Antiquarian, he’d simply thought That’s a lot of books, and when he’d started helping here, they were just work.
 Tandic l'accare gournanç sull'edifiç durant l'egrtumn final de sell'yam, interim, le dene a mesur coðelosessem den eç l'incombiscent atorn, emplið par saivenç e secret e mençon.|As he took over the running of the place in his uncle’s last illness, though, he became increasingly aware of them looming around him, full of knowledge and secrets and lies.
-Aðief por ig, candon Yam Theodor fo mort, Theo memorau un refrain ataval de costumn cas avegl, e l'au y voç se hoccovað lor y livr allocquað con "Le's egreut."|So much that, when Uncle William had died, Will remembered an ancient piece of lore about bees, and he’d cleared his throat and told the books, "He’s gone."
+Aðief por ig, candon Yam Theodor fo mort, Theo memorau un refrain ataval de costumn cas avegl, e l'au y vouç se hoccovað lor y livr allocquað con "Le's egreut."|So much that, when Uncle William had died, Will remembered an ancient piece of lore about bees, and he’d cleared his throat and told the books, "He’s gone."
 Soldart vessonnað descenoirn des y camul.|Soldiers in uniform spilled out of the jeep.
 Jo m'asseyeu ny caðer magrastr cos coðelous.|I sat gingerly on the rickety chair.
 Le vendra tart dec caut flaccið ne mot routoir.|He'll be late since he's stuck in a traffic jam.
@@ -2363,7 +2363,7 @@ Con un stig de remors jo ðureu y pistol.|With a pang of regret I burned the let
 Orruð ig alcun hom parceveus y catastroph ahoy.|No-one seemed to notice the imminent disaster.
 Scein tre font cas y lonctumn degm: y polç, y pie (10 polç) eð y lau (10⁴ pie).|There are three bases for dime lengths: the inch, the foot (10 inches) and the league (10⁴ feet).
 Nell'enç, y lonctumn dy pie denoy fis cos quidam naðusc com y mojol entr y "pie Romannesc" eð y "paum accenser" Cathayan, stant un picq pog inequal.|At first, the length of the foot was fixed somewhat arbitrarily as the midpoint of the very slightly different Roman foot and the Cathayan "surveyor's span".
-D'an 1946, y pie fo redefinið por ig y veloçtað normal din equal cos exact a deg gran lau par second.|In 1946, the foot was redefined to make the speed of light equal to precisely ten great leagues per second.
+D'an 1946, y pie fo redefinið por ig y veloçtað normal din equal cos exact a dieç gran lau par second.|In 1946, the foot was redefined to make the speed of light equal to precisely ten great leagues per second.
 Bempart autr mesur a lonctumn pouvler receveurn valour degm.|Several other traditional measures of length were given dime values.
 Com bustr, cas y mesur degm y mil val cinq mil pie ben demeg d'un lau.|For instance, in dime measures the mile is equal to five thousand feet or half a league.
 Scein catr font cas y moul degm: y scrupol, l'onç (100 scrupol), y taber (100 onç) eð y ton (100 taber).|There are four bases for dime hefts: the scruple, the ounce (100 scruples), the tabre (100 ounces) and the ton (100 tabres).
@@ -2394,7 +2394,7 @@ J'abhougr cont de heros saluberrem.|I despise tales of virtuous heroes.
 (vi) D'an calun caye y Torne Mondial a Lançbal preu receut yonoscon ne Mendeva, e de cu vene y tourm gajan cavent all'oç cainç?|(vi) In which year was the Lineball Global Tourney first held in Mendeva, and whose team was victorious at that event?
 Ðe passaurn y ralley par jacas pegr.|They spent the afternoon chatting idly.
 Ðe affirmn y paramontað de rigteç sur ley.|They assert the primacy of ethics over law.
-L'ec voç de nossy felau echovan tras y pereð.|Our mates' voices carried through the partition.
+L'ec vouç de nossy felau echovan tras y pereð.|Our mates' voices carried through the partition.
 Saðour sialler seraun sacr sy seucq saufgardant.|Rye farmers will be vital to securing his legacy.
 J'am alcun entr y compeðour nell'oc torne.|I dislike all the contenders in this tourney.
 Y lasc es l'administraçon dy dezein 70 scavlant.|The film's satirising the government of the 70s.
@@ -2427,7 +2427,7 @@ Vos souspectað y soucorsour ou cas y vol?|Do you suspect the lifeguard of the t
 Jo me cou destourmað n'Avril d'an 1909.|I was demobbed in April 1909.
 Augrimeð y locomoçon entr y dou termin dy camin.|Find the displacement between the path's endpoints.
 No sceye l'hour por commorar ne malestr.|There wasn't time to linger in discomfort.
-Tu te hoccovau y voç e cou ouç.|You went "ahem" and silence fell.
+Tu te hoccovau y vouç e cou ouç.|You went "ahem" and silence fell.
 J'ama y martelment sur huyaç nell'oraçon.|I liked the speech's focus on corruption.
 Jo fey pat ag cla con deit çosc.|I fumbled the key with stubby fingers.
 Nos ayau l'indagour scos ne sell'azig.|We'd hidden the tracker in his shoe.
@@ -2458,7 +2458,7 @@ D'an 1918, y scrittour Dorotha Quistack gajannau un Honour de Hatfell por un ent
 Nicolas d'Avignon sta un architect Borgond parnommað.|Nicolas of Avignon was a renowned Burgund architect.
 Le's cos primer æternað desig le condugheu y reconstroinç eð y spanjon dy Cathedral de Sant Sophia ne Stamboul, y citað caver nell'Empir Roman Dovem.|He is principally remembered for leading the renovation and expansion of Saint Sophia's Cathedral in Stamboul, the capital city of the Second Roman Empire.
 Rumorað es ig sy benoç de lodrignað experiencer por y dom central basfeyar ayen y corp principal enter dy cathedral rent precartaðer cos minuscr.|His use of experimental techniques in supporting the central dome are alleged to have rendered the entire main body of the cathedral slightly unstable.
-Deut all'oc le dign parveg e cos joculant y dobanç de "l'architect dy ruin dell'Empir", sceint y sfondranç tragic dell'edifiç a mesur d'un ceremony de coronnaç aval de tre cent annað ayent gran part ag dynasty imperial occeut (jos larc cent ec may) e l'insorgenç akirtað volent l'Empir rasgattovar jug.|For this reason he is sometimes jocularly referred to as the "architect of the Empire's demise", given the tragic collapse of the building during a coronation ceremony three hundred years later that killed most of the imperial family (and hundreds more) and sparked the unrest that would end the Empire for good.
+Deut all'oc le dign parveç e cos joculant y dobanç de "l'architect dy ruin dell'Empir", sceint y sfondranç tragic dell'edifiç a mesur d'un ceremony de coronnaç aval de tre cent annað ayent gran part ag dynasty imperial occeut (jos larc cent ec may) e l'insorgenç akirtað volent l'Empir rasgattovar jug.|For this reason he is sometimes jocularly referred to as the "architect of the Empire's demise", given the tragic collapse of the building during a coronation ceremony three hundred years later that killed most of the imperial family (and hundreds more) and sparked the unrest that would end the Empire for good.
 La tenoy sy veðrdon n'oc ort e soureyeu.|She held up her trophy and grinned.
 Cay un adolescenç a them d'alumn ne Tecamau.|It's a coming-of-age tale about Tecamaw schoolkids.
 Com s'augrim y stent a starn d'un dom lonc sy ray?|What is a hemisphere's surface area in terms of its radius?
@@ -2473,7 +2473,7 @@ Se poðe pom accatar teint ogtoç solt a cascun.|You could buy apples for eighte
 L'oc alleyanç intermandra bastegl contr Pologn.|This alliance will be a bulwark against Poland.
 La porta un min de derijon excellent.|She had a look of undisguised scorn.
 Hasiny progentau magn orðenjanç sobottal.|Hasiny originated many radio innovations.
-Got a ploy coutoccaurn com deit sull'ardois dy vegl tarn, e fornisceurn l'eðegl par y foyer calt d'un heu douç e quemant.|Rain pattered like fingers on the slates of the old inn, giving the nook around the warm hearth a lovely and cosy air.
+Got a plousc coutoccaurn com deit sull'ardois dy vegl tarn, e fornisceurn l'eðegl par y foyer calt d'un heu douç e quemant.|Rain pattered like fingers on the slates of the old inn, giving the nook around the warm hearth a lovely and cosy air.
 Randa yauvnau y brant cos perfonctoir con y roðabr e turnau cur vars y barou de kes, de pan e de skillot ne sy greim.|Randa gave the fire a cursory pat with the poker and turned her attention to the tray of cheese, bread and chips on her lap.
 Un dy scuir—pie nuaç, ogl boundessem ag panç—attenoy a un crost cahottar cant le ruða apar, ma la dau kevr a sy man par un scoblot doit.|One of the boys—barefoot, eyes too big for his gut—tried to snatch a crust as he shuffled past, but she smacked his hand with a practiced flick.
 "Va pascr sad," mormonnau la, e luy commoveu y barou avars.|"Tuck in properly," she mumbled, nudging the tray his way.
@@ -2489,7 +2489,7 @@ Y cociner lo tirau des un cromn de greim.|The cook took it out of an apron pocke
 Caye gimmolt lasdr a y smoutour ðescar.|It was a pathetic attempt to egg on the riots.
 Sy figl reloy sur y hayennaç con un movaç.|His kid continued the homework with a pout.
 Le sta quemant com babe ne barrougl.|He was as snug as a bug in a rug.
-Jo ðejau y pie neðan y port se closisceus.|I wedged the door open with my foot.
+Jo me ðejau y pie neðan y port se closisceus.|I wedged the door open with my foot.
 Y barvier portan lan des lorrell'ovegl meðes.|The shepherds wore their own sheep's wool.
 Y citað ny Sar son alligað lonc y gentagl con y politic dell'entrlaçorant, tan com y benoç aggressionner e mondial de spionnaç.|The cities of the Mesh are popularly associated with wheeling-and-dealing policy, as well as aggressive and global use of espionage.
 Interim, outrvaluð cos plausibr es diçr alcot y Sar aye (com bustr) y capabiltað de gournment nell'Aust dirigir por gra de lorry commarç.|However, the extent to which the Mesh was (for example) able to steer politics in the East to their trade benefit is likely overestimated.
@@ -2508,13 +2508,13 @@ Y bourg deleu l'oc hoðic ne souc d'un courstray.|The town fired this councillor
 L'oc defey sera dur oðig inacavabr.|This challenge will be hard or even impossible.
 Dou carpenter son egnam de casn coupant.|Two carpenters are cutting oak planks.
 Y Rix Romannesc intermanen un cougl circonscreut cos flois de var, de smout e d'autr conflict tras Europ ec ayent loy fis a mesur atorn dy mojol dy siecr settoç.|The Romantic Wars were a loosely-circumscribed collection of wars, uprisings and other conflicts across Europe which took place through the middle of the seventeenth century.
-Com un entertað ðe son cossirað parveg com y conflict derran vecinabr veram, dec ny siecr sevent tal rix de magntumn comportant volen y Novomont envouvr, e tan volen alleyanç abrangir entr y possenç n'Europ, Afric eð Asia cos parey.|As a whole they are sometimes considered the last truly localised conflicts, since by the next century wars of similar scales would begin to involve the Novomund, and would feature alliances between the powers of Europe, Africa and Asia alike.
+Com un entertað ðe son cossirað parveç com y conflict derran vecinabr veram, dec ny siecr sevent tal rix de magntumn comportant volen y Novomont envouvr, e tan volen alleyanç abrangir entr y possenç n'Europ, Afric eð Asia cos parey.|As a whole they are sometimes considered the last truly localised conflicts, since by the next century wars of similar scales would begin to involve the Novomund, and would feature alliances between the powers of Europe, Africa and Asia alike.
 L'ec an des 1640 vars 1670 afferjarn l'eç conflict 'central' dy Rix Romannesc, con tan certan abatment peripherallessem fonn paravent ben apres.|The years 1640 to 1670 cover the 'central' conflicts of the Romantic Wars, although some more peripheral fights may spill earlier or later.
 L'envou d'Istr Boral cas y Rix Romannesc no sta limitað for an envajon imparyent den (ersteigon faint ag Capitulaçon a Haukirç d'an 1632), jos concort commotual con polity collindant sur auxigl militer por lorry concarnç.|Borland's involvement in the Romantic Wars was restricted to a failed invasion (culminating in the Hawkirch Surrender of 1632), along with unstable arrangements with neighbouring polities regarding military aid in their conquests.
 Y nievr mattin se penen sur y pil n'ollem dy havan cant Fraðr Aldric folla un camin tras y rout bassem ny citað caver.|The morning mist clung to the harbor's elmwood quays as Brother Aldric made his way through the lower streets of the capital.
 Le dessur, y gran tour cas y cancelry imperial faye gavlot ny ciel gris com un aguil ne pieðr, sy gonfan drappeyan sou y vent saleyað souvolant ne haut des ec aug Rustighan.|Above him, the great tower of the imperial chancery pierced the grey sky like a stone needle, its banners snapping in the salt wind that swept up from the Rustigh waters.
 A cost dell'oç edifiç imposant, yon autr annað y pentis de pescour ayen y rif parsemnað, sceyen aglon sdroy plen de seð Toscan e d'arom Morrou, ant ossatur d'egnam fosc des ançantað e roçon a mar.|Beside that imposing edifice, where once fishermen's huts had dotted the shoreline, now stood warehouses filled with Tuscan silk and Morrove spices, their timber frames dark with age and sea-spray.
-Un marcant ne vestið Flamesc er travodant a haut voç contr un maistr de quarf sur y pisantour de sy carc.|A merchant in Flemish cloth was loudly haggling with a dock-keeper over the weight of his cargo.
+Un marcant ne vestið Flamesc er travodant a haut vouç contr un maistr de quarf sur y pisantour de sy carc.|A merchant in Flemish cloth was loudly haggling with a dock-keeper over the weight of his cargo.
 Aldric tirau sy rob broun a sarraðessem atorn dy spal e tenoy a descendr sur peyan sdruçollabr.|Aldric pulled his brown robe closer about his shoulders and continued downhill over slick cobblestones.
 Y gardinner apportau un pal des y pentis.|The gardener got a shovel out of the shed.
 La da empley a xiphar mejoncr naðusc.|She employs rather mid mercenaries.
@@ -2623,7 +2623,7 @@ Cattridge l'ovroy varsant eð examinau l'icon y quagl depegntant: un domn eld y 
 Tre agent mort a mesur de tan semman, verim detaxionnað des fæx sougl—no se poðe l'oç panel mesveir.|Three dead agents in as many weeks, poisons derived from threshold dross—the pattern was unmistakable.
 "La sera vos attenent ag fest cas l'ambasctour," dis y harvougl de Cattridge, ne sy jalicq vert cos martellað yauvnant.|"She'll be expecting you at the embassy reception," Cattridge's handler said, adjusting her aggressively green waistcoat.
 "L'ambasctour Napolitan fay recougl de jarry d'Istr Boral pre-classic. Val l'eç effojaçon ne Çadrosc svoccar. La vil l'esc mordr."|"The Napolitan ambassador collects pre-Classical Borland ceramics. Mention the Çadrosc excavations. She'll take the bait."
-Cattridge encromnau y fougl. A starn, doutr fenestr angost e meg argentfeyað, y ployot automnal ne Tommarth fey nuot a nimb teun dy lampader.|Cattridge pocketed the pages. Outside, through narrow and half-mirrored windows, Tommarth's autumn drizzle blurred the streetlamps into wan halos.
+Cattridge encromnau y fougl. A starn, doutr fenestr angost e meg argentfeyað, y plojot automnal ne Tommarth fey nuot a nimb teun dy lampader.|Cattridge pocketed the pages. Outside, through narrow and half-mirrored windows, Tommarth's autumn drizzle blurred the streetlamps into wan halos.
 Allors, a plaç autr ny citað, un domn er se preparant por un fest yon la nole surveur.|Elsewhere, across the city, a woman was preparing for a party she wouldn't survive.
 Me soupren ig ja n'ay jo l'ec harvougl pars.|I'm surprised I haven't lost my earbuds yet.
 Y vrolliscour er pildr entisour cirteyant.|The influence was hawking boner pills.
@@ -2659,7 +2659,7 @@ Jo preten a lou cascun benoçar por y vertað digr.|I intend to use them all to 
 Nell'ec cont costumner es y histoir linacer dy racontour recitar ant detagl minuçous lonc tre generaçon, ma jo's enter scur ig my leyour es, ða possibr, infruniscendessem meðes par my granmaðr agnat a sey jo.|It is customary in these accounts to rehearse one’s family history in vast detail over three generations, but I am quite sure my reader is, if possible, even less interested in my paternal grandmother than I am.
 Ag diabr con. My nom no's Japser Detchard. Quippe l'oc no's.|To hell with it. My name is not Jasper Detchard. Obviously it is not.
 Jo digna un autr nom autr annað, ma jo lo teurfeya ny leiçoir par delit divers, ec ersteigon faint par un temertað gra aðief por ig my parent refusaurn l'occajon me parmettr de tan me cavir ablegað d'universtað, e me deleurn par mejan dy Centuir e d'un offiçment ne Hind.|I had another name once, but I stained it at school with various crimes, culminating in a sufficiently serious indiscretion that my parents declined to give me the opportunity of being thrown out of a university too, and disposed of me via the Army and a posting to India.
-L'Asc de Far inceveu sur Istr Boral a veg temporane cos approximað coll'autr Istr Norvester ny siecr nouf aN.|The Iron Age began on Borland at approximately the same time as on the other Northwestern Isles in the ninth century aN.
+L'Asc de Far inceveu sur Istr Boral a veç temporane cos approximað coll'autr Istr Norvester ny siecr nouf aN.|The Iron Age began on Borland at approximately the same time as on the other Northwestern Isles in the ninth century aN.
 Argutað es l'identiað dy preu forgour ne far n'Istr Boral e tan rent convoluð par ont coincident de tramigraçon, ma tandem l'ec hom denoy Kelt cos identifeyabr.|The identity of the first Borland ironworkers is debated and is made complicated by overlapping waves of migrations, but eventually they became identifiably Kelt.
 Y derran signfeyant entrell'ec ont intermane parolour de Brythonic primal sur Albion instançant sur Istr Boral des y vest ny siecr catr aN, stant ancestr dy picq reyaum de fortalleç colliner l'istr afferjarant all'hour dell'envajon Roman ny siecr un N.|The last significant such wave was of early Brythonic speakers on Albion settling Borland from the west in the fourth century aN, the ancestors of the small hill-fort kingdoms which covered the island at the time of the Roman invasion in the first century N.
 Scein costroinç palæochthon plusour sur Istr Boral ec y migraçon de Kelt preluïscent ma rebenoçað par y Kelt ne lorry rit.|There are several archaelogical structures on Borland which predate the Kelt migrations but which the Kelts repurposed for ritual use.
@@ -2678,9 +2678,9 @@ Cos infeliç, y Centuir galau Larresctað cosogr, eð all'envou d'un stoir stend
 Jo saleu dy Centuir ant veðrdon nombrous por scrim, un destourm lon mensc, un parnommanç de duvar a joy de blad (just dignað), un autr por broucanç par y fout noc osant se nommar (cos parey), eð un rekest de my famigl por ig jo reconnoscray plu my parenç con lou, dec ðe desiran alcun con mey. |I left the Army with numerous prizes for swordplay, a dishonourable discharge, a reputation for cheating at cards (fairly earned), another for indulgence in the fuck that dare not speak its name (ditto), and a request from my family that I no longer claim kinship with them, since they wanted none with me.
 Jo lour dau l'oç obeïscenç e me nommau Detchard, lonc y toun yon primer jo favuau un segr, e Jasper, par raçon ig ða y fortun dy við an hom es denir un beuscr dy Bel Joy, val aðief y joy luïr toð vars y nuivr.|I did them that service and named myself Detchard, after the first town where I sucked a man off, and Jasper, because if one’s lot in life is to be a Victorian villain, one might as well play the game properly.
 Toð sfondr nell'issenç pres incommorant. Toxen ençn a hurlar pre j'yem a plaç meg lonc y galleir de mantien.|The exit goes wrong almost immediately. Alarms start blaring before I'm halfway down the maintenance corridor.
-Lumner ne roug eð endig faun pousson tras y pareð. Pas de skot rongn lontan, joddy rajognn des asmuth monfeyað.|Red and purple lights strobe across the walls. Boots thunder in the distance, guards converging from multiple directions.
+Lumner ne roug e porðy faun pousson tras y pareð. Pas de skot rongn lontan, joddy rajognn des asmuth monfeyað.|Red and purple lights strobe across the walls. Boots thunder in the distance, guards converging from multiple directions.
 "Dinnocq," jo teðey ne my torq. "Jo's parceut. Y galleir n'aust convendra plu."|"Dinnock," I hiss into my torc. "I'm blown. The east corridor won't work."
-Sy voç se tramet hurislant ne mell'oregl, kieð e stabr. "Jo's te dant un rout autr. Torn ag scert primer, soulor scan par y scagl d'urgenç. Jo me mou vars y posson de poiðanç dovem."|His voice crackles into my ear, calm and steady. "I have an alternate route for you. Take the next left, then up through the emergency stairwell. I'm moving to the secondary extraction point."
+Sy vouç se tramet hurislant ne mell'oregl, kieð e stabr. "Jo's te dant un rout autr. Torn ag scert primer, soulor scan par y scagl d'urgenç. Jo me mou vars y posson de poiðanç dovem."|His voice crackles into my ear, calm and steady. "I have an alternate route for you. Take the next left, then up through the emergency stairwell. I'm moving to the secondary extraction point."
 Jo sief casc sy commant, y graivet usn blasant lorry çut sdroyað tandic jo ruð pall'immoubr.|I follow his instructions, the greaves burning through power reserves as I sprint through the building.
 Jo smarc sur y fastig just exact candon y preu joddy parvienn ag los a dou taug meyon dessou.|I emerge onto the roof just as the first guards reach the flight two floors below me.
 Ricardo Ivarrachezurí sta un theorist ðaral de Vascony, oc combat faint com mozardist durant y Var Theudesc Dovem.|Ricardo Ivarrachezurí was a farm theorist from Vascony, who fought as a mozardist during the Second German War.
@@ -2745,7 +2745,7 @@ La peðeu a sabler reuvr dy scitaçon.|She asked to resit the exam.
 L'ec corrovað valoirn y gra vraseyant alcot?|How well did the novices rise to the occasion?
 Rurtagn es un picq reyaum se ðejant ag cour d'Europ, souðaust jagerrem de Germagn, un eiðel petty, montagnous, boscer e pittoresq ant un gra certain cas eðeglment graç a sy posson e sy tarmn defensibr ne pinnacr.|Ruritania is a small kingdom nestled in the heart of Europe, to the south-east of Germany, a mountainous, forested, picturesque little place of some strategic importance thanks to its location and defensible mountainous borders.
 Tras y dou siecr y nuverrem lo's regnað sou y dynasty Elphberg, un famigl reconnuð por lorrell'ogl azur eð y cavel de roug fosc vraseyant.|For the last two centuries it has been ruled by the Elphberg dynasty, a family noted for their blue eyes and striking dark red hair.
-Se poð flannar par y galleir de portrait ny palaç a Strelsau e se cendr con Elphberg ant ogl azur e cavel roug tras annað jusc lorry borjon com for duc.|You may wander through the picture galleries of the palace at Strelsau and see blue-eyed, red-haired Elphbergs going back to their humble beginnings as mere dukes.
+Se poð flannar par y galleir de portrait ny palaç a Strelsau e se cendr con Elphberg ant ogl azur e cavel rous tras annað jusc lorry borjon com for duc.|You may wander through the picture galleries of the palace at Strelsau and see blue-eyed, red-haired Elphbergs going back to their humble beginnings as mere dukes.
 Roug interman y colour de reyaltað ne Rurtagn: lonc y vegl cod, "Ða roug, lor rey!".|Red is the hue of royalty in Ruritania: as the old saying has it, “If he’s red, he’s right!”.
 Y reyaum soffreu par un yarn amaug, eð y torn dy saçon venoy cosogr for un erref teun.|The kingdom suffered a deep winter, and the turn of the seasons didn't offer much relief.
 Caye un neyanç vert, eð y vent torveglous de stað vagiscen con respir quaglant e gelant.|Snow fell in spring, and the storm-winds of summer howled with a biting, icy breath.
@@ -2778,14 +2778,14 @@ Sceint y bustr vecin dy linaç reyal Hapsburg, dont y caðen ancestral visnous r
 Un trenteinastr prell'inceuçon de nossy cont, y Rey Rudolf IV a Rurtagn mariðau sy cosvour preu stemn, oc cavel rous eð ogl azur parsolent contr sy defait de nis, çavel e menton.|Some thirty years before our story starts, Ruritania’s King Rudolf IV married his first cousin, who made up in red hair and blue eyes what she lacked in stamina, brains, or chin.
 La luy nastisceu un heir morvaç eð obægr, tan Rudolf (un hom sur dou nell'oc stoir foudent dign Rudolf, e jo poð for deliquy vos souvr), e prose l'egreyeu, ayent sy deyaç complið.|She gave him a sickly brat of a son, also Rudolf (every second person in this damned tale is called Rudolf, for which I can only apologise), and promptly expired, her duty done.
 Mendeva Bassem es un region geographic abrangent dy part souðer ny tarmagn de Mendeva, se situant ag vest dy Bugt Arcabil.|Lower Mendeva is a geographical region comprising the southern section of the continent of Mendeva [North America], located west of the Arcabil Gulf.
-Parveg l'oc dob contien oðig l'eç istr dell'Arcabil, eç se situant entarn dy Bugt amont.|The term sometimes also includes the islands of the Arcabil [Caribbean], which are located within said Gulf.
+Parveç l'oc dob contien oðig l'eç istr dell'Arcabil, eç se situant entarn dy Bugt amont.|The term sometimes also includes the islands of the Arcabil [Caribbean], which are located within said Gulf.
 Communeyaçon entr Mendeva Bassem eð y Vetomont fey commet ny siecr quinç jagerrem par vascel marcander soll'ægid dy Colluy dy Nou Mont des Morrac.|Contact between Lower Mendeva and the Vetomund [Old World] began in the late fifteenth century with merchant ships from the Morrack New World Company.
 Ny region prepondr y polity de Mascic, oc se respanent des cost vars cost e vars y norð cos suffighent por tarmn broucar con Mivoc ag vest e con Taisca all'aust.|The region is predominated by the polity of Mashick [~Mexico], which stretches from coast to coast and so far north as to border Mivock [~northern California] in the west and Taisha [~Texas] in the east.
 Plusour fanglanç barric a mesur dell'epoc dell'Atelier smargoy des Mendeva Bassem, cos plausibr deut a piver cas issar lonc y spanjon hastous d'accaç a gevr.|Many barric [electric] innovations of the late Workshop period came out of Lower Mendeva, likely due to practical concerns around the rapid spread of wired post.
 Jusc y siecr doç jagerrem, l'oc region fo denuð enajour diçr de mansc ig inclus maus eð ambac.|By the late twentieth century, this region had become major exporters of foods such as mause [bananas] and ambacks [mangoes].
 Larc març trocað aun lorrell'orin ne Mendeva Bassem, com bustr gles a bilrod, scoclet, scadom e tascban.|Many trade goods originated in Lower Mendeva, including billrod dye [cochineal], shockle [chocolate], shadomes [tomato] and tashban [vanilla].
 Y regnanç er ec hom mixallant a casc jorn.|The regime was beheading people every day.
-Scerra un trasson de deg minut ag mojolon.|There's a ten-minute layover at the interchange.
+Scerra un trasson de dieç minut ag mojolon.|There's a ten-minute layover at the interchange.
 J'ascovau e jey morvaç sur my camis.|I sneezed and got snot on my shirt.
 Com un gest prefait jaçol, y Minister a Abondanç a lo corroulað ig toð y catr claus nell'Act cas Preç de Mansc d'an '15 son satisfait.|In a long-anticipated move, the Ministry for Wealth has confirmed that all four conditions of the '15 Food Prices Act have been met.
 Y gemma (⍚), oc intermanent y part fondaminal de moneð Borallesc des an 1925, vil denir preu annexað a tandem destarrið par un scet valent 10⍚.|The gemma (⍚), which has been the base unit of Borlish currency since 1925, is to be first supplemented and eventually replaced with a coin worth 10⍚.
@@ -2876,9 +2876,9 @@ J'am l'oc cochiglot tragçað dy greffour.|I like this snail the scribe drew.
 L'ec fraðr narc se feirn acconnosc eld veint catr.|The stepbrothers met when they were twenty-four.
 La porta l'ornat com cognit.|She wore the uniform as a disguise.
 Scein catr murðon stivað nell'arena ag ðaugr de Sou je Saðorn por spiar ig Badginton OG repous un offir voud d'Alster e retien donc lorry plaç sur y zantr dy canvaskel.|Forty thousand pack the Sow embankment arena on Saturday to watch Badginton OG hold off a furious Alster comeback and keep their place at the top of the league.
-Y çod hospital se caun tramou doç a zefr durant y preu tarç, ðe pasn roug contr y sdruçol de ploy eð un parform compos dy joun Resketh de Badginton.y |The visitors go twelve-nothing down inside the first third, struggling with rain slick and a confident showing from Badginton's young Resketh.
+Y çod hospital se caun tramou doç a zefr durant y preu tarç, ðe pasn roug contr y sdruçol de plousc eð un parform compos dy joun Resketh de Badginton.y |The visitors go twelve-nothing down inside the first third, struggling with rain slick and a confident showing from Badginton's young Resketh.
 Posc y caffay, Alster se ponn pedesterrem sur vason caugtrað, e licol de Johns eð Anvelds parein l'enombr.|After the coffee, Alster find their feet on churned turf, and braces from Johns and Anvelds even the score.
-Mer minut ig remanent, y laçour jaçol poll'OG Whitby recief y step de man e spingr y bal vars un vangart hermetic a deg droc.|With mere minutes to spare, the OG veteran catcher Whitby gets the leg-up and pins the ball for an unassailable ten-point lead.
+Mer minut ig remanent, y laçour jaçol poll'OG Whitby recief y step de man e spingr y bal vars un vangart hermetic a dieç droc.|With mere minutes to spare, the OG veteran catcher Whitby gets the leg-up and pins the ball for an unassailable ten-point lead.
 Y heloit inelüibr dy cançon triomphal de Badginton gal y partejan n'eç tarn tras y toun fin an hour tart dy crevoscr.|The inevitable chanting of Badginton's triumph-song follows the supporters into pubs townwide late into the evening.
 Nos erau astr mirant cant y banfoy souðure.|We stargazed as the campfire smouldered.
 Y moudrer es Dn Blanc ny scrittour con y boðel ne plom.|The killer is Mrs White in the study with the lead piping.
@@ -2901,7 +2901,7 @@ Dorogn souvau concarenç paulatim par y Saxon, soulor y contrdontaçon ag Battag
 Durant y siecr ogt, Rey Vigo y Magnfayent dy gent Brittan age far de lanç lonc un algebr dy peninsol cosogr y soutien de David I de Guineð, oç broucað par mejan de sy mariðaç con y dottr Guinmar de Rey David.|In the eighth century, King Vigo the Magnificent of the Britons spearheaded a reconquest of the peninsula with the support of David I of Wynneth, obtained via his marriage to King David's daughter Winmar.
 Dou dezein e may d'abatment occajonnal se courn fis par y victoir a Petherton, e Vigo fo coronnað com y preu rey de Magn Dorogn, oc untað forgant con Dorogn eð region dignant aval Cornou ne Gal.|Over two decades of intermittent warfare were ended with the victory at Petherton, and Vigo was crowned the first king of Greater Devon, uniting Devon with the region later known as Kernow in Gaul.
 All'arc de stancour es y commet dell'aujamat.|The tinsmith's arch is where the ghetto starts.
-Y floy a sy ðaugr sovrað dou veg par y siecr derran.|The river has overflowed twice in the last century.
+Y floy a sy ðaugr sovrað dou veç par y siecr derran.|The river has overflowed twice in the last century.
 Sceye un rix longinq entr y dou famigl.|The two families had a protracted feud.
 Ant sy pouvlanç ec prepondrant lonc y rimot, Portingal se cof devastað cos tost e lon pietað par y Scon Gran Morenç nell'eç annað ne souc dell'yenç dy pest n'Europ d'an 1519N; un quint entr y pouvlanç moroirn pre fos y dezein passað.|With its population concentrated along the coast, Portingale was ravaged early and mercilessly by the Second Great Dying in the years following the plague's arrival in Europe in 1519N; one fifth of the population died within the decade.
 Stove Vascony par forç cession fair de sell'eiðel Portingal (sy mojolon cas empory) vars Andalus posc un rig de cug militer durant y Rix Romannesc dy siecr settoç mejan.|Vascony was forced to cede its Portingale territory (its economic heartland) to Andalus after a series of military defeats during the Romantic Wars of the mid-seventeenth century, 
@@ -2961,7 +2961,7 @@ Cay saçon a kembang ou deut ag joivr ben ag vegl occas? |Is it firework season 
 Toð y hayennaç sien cas histoir surcayen laðr.|Doing all her history homework was a slog.
 Y nom Jen fay un polity Italian eð un citað dignant parey connoscr.|Jeans refers to an Italian polity and to a city of the same name.
 Lo's abrangent dy rimmot Miterran ag norvest d'Italy eð ag tarmn dy Provenç, tan com l'istr de Corsc.|It comprises the northwest Middlesea coastline of Italy bordering Provence, as well as the island of Corse.
-Jen es y veðerrem entr y Republic Latin, ayent se mis sur y mont ny siecr deg.|Jeans is the oldest of the Latin Republics, having come into existence in the tenth century.
+Jen es y veðerrem entr y Republic Latin, ayent se mis sur y mont ny siecr dieç.|Jeans is the oldest of the Latin Republics, having come into existence in the tenth century.
 Cosogr Venis, l'interman un pis contr y noçon ig l'epoc de Scon Tetrarchy nell'eç siecr onç e doç sta cos soul un panelleyaçon de gran empir fort unfeyað.|Along with Venise, it serves as a counterpoint to the notion that the Second Tetrarchy period in the eleventh and twelfth centuries was solely composed of great centralised empires.
 Y directour Jennesc, connuð sou nom de console, er sleut des entrig dell'aristocrat marcander.|The leader of Jeans, known as the console, was elected from among the merchant nobility.
 D'an 1207N Jen accomette l'envajon dell'Istr Tyrrhen de Corsc e Sardegn, lou cahottant de gournanç Roman.|In 1207N Jeans invaded the Tyrrhene Isles of Corse and Sardine, wresting them from Roman control.
@@ -2988,14 +2988,14 @@ Nossy cat es authican fin a quelt.|Our cat is standoffish until dinnertime.
 Casc trevold parachthon a un pylon ne sy capparol derran.|Every sci-fi novel has a portal in its last chapter.
 My bel maðr es y tort dell'ivan torrent por y Fest Reveglon de nossy parroiç cay may a trent annað.|My mother-in-law has baked the child's pie for our parish's Winter Feast for over thirty years.
 Dec sy man son affauðant, l'a me peðið a lo torrir poll'oc Reveglon.|Since her hands are failing her she has asked me to bake it for this Revillon.
-Ma la flagit ig jo obsequïsc sy method, oc meyon tojorn trovað un pog sec, eð ig jo benoç y croç boscer parey seyon tojorn covauclið ne sy tort.|But she insists that I follow her recipe, which I've always found rather dry, and that I use the same wooden cross that she's always hidden in her pies.
+Ma la flagit ig jo obsequïsc sy method, oc meyon tojorn trovað un pog sec, eð ig jo benoç y crouç boscer parey seyon tojorn covauclið ne sy tort.|But she insists that I follow her recipe, which I've always found rather dry, and that I use the same wooden cross that she's always hidden in her pies.
 Jo vel magn faïr y tort fair a my façon meðes.|I would much prefer to make the pie my own way.
 Me stou veram fair com la dig? — Sr Covart-de-Farin|Must I really do as she says? — Mr Covered-in-Flour
 n7: Torrað lo a sy façon, for meðes poll'oc annað.|n7: Bake it her way, if only for this year.
 La vos tramet un plaç ag caf de sy tabr de trent annað, e la desir lo veir ne bon man.|She's handing you a place at the head of her table of thirty years, and she wants to see it in good hands.
 Alcun hom ny Fest jamira ða y past es sec.|Nobody at the Feast will mind if the pastry is dry.
 Vos arreð plausibr y Reveglon sevent por vossy tort meðes.|You will likely have next Revillon for your own pie.
-Costojeð y croç.|Keep the cross.
+Costojeð y crouç.|Keep the cross.
 Jo so amo-tamo cas music.|I have broad taste in music.
 Y coquet dy quistour es bonet ma fay noc magn.|The phone's lite model looks nice but doesn't do much.
 Posc Carnoval vien Caresm.|After Carnival comes Lent.
@@ -3011,7 +3011,7 @@ My granmaðr aye mandovy sou y paið.|My gran kept a stash under the floorboards
 Y varous pas roug cay tre annað.|The shop has been running at a loss for three years.
 Se fig y manne dað.|You play the hand you're dealt.
 Stobor es un claus magn abrangent por toð entað eç smargent des depegnt artifiçal de gent (ben d'animal, ou sceint ben parachthon) aðelið con anim par thaumat, ben eç aglon pariscent com figurin ben haval veunt.|Stobor is a broad term for any beings which arise from the magical animation of artificial depictions of people (or animals, or nonexistent creatures), or which otherwise take the form of animated figurines or dolls.
-Lonc y costumn, stobor son haval, ma n'ascreuçon recendessem y claus es slargið vars figur de tagl tesqual com imascry veunt, ben meðes, parveg, colos maissem ag við.|Traditionally stobor are miniatures, but in more recent taxonomy the term has been broadened to life-size figures like animated statues, or even, occasionally, larger-than-life colossi.
+Lonc y costumn, stobor son haval, ma n'ascreuçon recendessem y claus es slargið vars figur de tagl tesqual com imascry veunt, ben meðes, parveç, colos maissem ag við.|Traditionally stobor are miniatures, but in more recent taxonomy the term has been broadened to life-size figures like animated statues, or even, occasionally, larger-than-life colossi.
 Y parol stobor fey all'origin sprit connoscr ny cont a pouvr d'Avry e de Kieu, eç haval d'ivan aðelent con anim, lorry aventur minuscr souvant por lou meðes ben gest sarvent ben cateu fligtant par y majon.|The word stobor first referred to sprites in the folklore of Awry [~Hungary] and Kiew [~Ukraine] which animated children's dolls, going on miniature adventures of their own or performing helpful or mischievous deeds around the house.
 Gent tras y mont figurn des jaçol lorry depegnt seyon forgað a un við autonom broucar.|Peoples the world over have imagined the images they create taking on a life of their own.
 Certan dy civiltað veðerrem forgaurn figurin com y voscapty Egypçan ben y soldart de Lleswan por sona luïr de pedisecq ben de costojan ny við dell'outrmort.|Some of the oldest civilisations made figurines like the Egyptian voshapty [ushabti] or the warriors of Lleswan [Terracotta Army] to act as attendants or guardians in the afterlife.
@@ -3027,7 +3027,7 @@ Paðr malad ᴘᴀᴜꜱ Poð noc veyaçar por batesm ᴘᴀᴜꜱ Caspar accaç
 Caspar alandað ᴘᴀᴜꜱ Doç caliç accaçað onç alandað ᴘᴀᴜꜱ Blasm montagn ꜰɪɴ Lotte|Caspar arrived ᴡᴀɪᴛ Twelve goblets sent eleven arrived ᴡᴀɪᴛ He blames mountains ᴇɴᴅ Lotte
 Cal fragnt ꜰɪɴ Maðr|Which one broken ᴇɴᴅ Mother
 Oç de granpaðr ᴘᴀᴜꜱ Y crestað ᴘᴀᴜꜱ Caspar magn nafrað ꜰɪɴ Lotte|Grandfather's ᴡᴀɪᴛ The one with crest ᴡᴀɪᴛ Caspar very sorry ᴇɴᴅ Lotte
-Digr a Caspar paðr fragnt a ricottanç preu veg posc semman ᴘᴀᴜꜱ Dig granpaðr tre fragnt luy meðes ᴘᴀᴜꜱ Babe bajar por luy ꜰɪɴ Maðr|Tell Caspar father laughed first time in weeks ᴡᴀɪᴛ Says grandfather broke three himself ᴡᴀɪᴛ Kiss baby for him ᴇɴᴅ Mother
+Digr a Caspar paðr fragnt a ricottanç preu veç posc semman ᴘᴀᴜꜱ Dig granpaðr tre fragnt luy meðes ᴘᴀᴜꜱ Babe bajar por luy ꜰɪɴ Maðr|Tell Caspar father laughed first time in weeks ᴡᴀɪᴛ Says grandfather broke three himself ᴡᴀɪᴛ Kiss baby for him ᴇɴᴅ Mother
 Batesm fort passað ᴘᴀᴜꜱ Babe nommað lonc paðr ᴘᴀᴜꜱ Caspar remanent autr semman ᴘᴀᴜꜱ Raçon noc entrovar ꜰɪɴ Lotte|Christening went well ᴡᴀɪᴛ Baby named for father ᴡᴀɪᴛ Caspar staying another week ᴡᴀɪᴛ Do not ask why ᴇɴᴅ Lotte
 Carraçon ꜰɪɴ Maðr|Why ᴇɴᴅ Mother
 L'oc empley no's for entrposson poll'agathin.|This job is only a stepping stone for the minister.
@@ -3077,7 +3077,7 @@ Y moðnaut pardeu sy parsou de fais anneyour ag tarn.|The sailor lost his wages 
 Y novel paugral d'ascuranç es un vray cla ny gaheç.|The new licensing clause is a real catch-22.
 Lumbrig es un citað sur y planeç norðer de Saxony, situað a cost y floy Elmenau.|Lumbridge is a city in the northern plains of Saxony, situated on the Elmenaw river.
 L'oc interman un entr y tre citað fondour dy Stadbond, cosogr Hambourg e Bardovic.|It is one of the three founding cities of the Stadbund, alongside Hamburgh and Bardwick.
-Fondað e starchið con un donjon sur y collin Sultberg jusc pre y siecr deg, Lumbrig cof y preu risceç pall'enascment de sal.|Founded and fortified with a keep on the Sültberg hill by the tenth century, Lumbridge first grew rich from the export of salt.
+Fondað e starchið con un donjon sur y collin Sultberg jusc pre y siecr dieç, Lumbrig cof y preu risceç pall'enascment de sal.|Founded and fortified with a keep on the Sültberg hill by the tenth century, Lumbridge first grew rich from the export of salt.
 Concort cas peðaç con Bardovic e Bremen ny dezein 1120, visant deut sur gamblas a sal bount aval coyençar, son certan dy concort marcander tostessem entrell'eç citað volent apres y Stadbond formar.|Toll agreements with Bardwick and Bremen in the 1120s, aiming to restrict levies on salt-barges bound downstream, are among the earliest mercantile contracts between the cities that would later form the Stadbund.
 D'an 1251, posc ig deut forn enhautið dou annað a succession por y redon dell'eç var de Saxony, y citað smoutau e destroyeu y donjon.|In 1251, after levies had been raised two years in succession to fund Saxony's wars, the city revolted and destroyed the keep.
 Pre 1326 l'aye y Pont dy Sal complið, un arc starchið ne pieðr sull'Elmenau ponent ancour oy, oç lo renent y pont y veglessem n'Europ tras un floy.|By 1326 it had completed the Bridge of Salt, a fortified stone span over the Elmenaw which still stands today, making it the oldest river-crossing bridge in Europe.

@@ -1748,6 +1748,7 @@
 \ps adj
 
 \uv -errem
+\ge sour
 \ge sharp
 \ge bitter
 
@@ -2795,13 +2796,13 @@
 
 \et Old Borlish < Vulgar Latin
 
-\se veg ancour
+\se veç ancour
 \ps adv
 
 \ge again
 \ge once more
 
-\mn veg
+\mn veç
 
 \lx Andalus
 \ps n
@@ -4601,7 +4602,6 @@
 \ps ir1 v
 
 \ge roast
-\ge bake
 \ge heat
 \ge dry
 
@@ -5938,7 +5938,7 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 
 \ge baron
 
-\et Old French
+\et Old Borlish < Late Latin barō, barōnis
 
 \lx barony
 \ps n
@@ -7159,6 +7159,15 @@ Metaphorical usage is seen from the seventeenth century, while the modern admini
 
 \et Old Borlish
 
+\lx boglonner
+\ps adj
+
+\ge savoury
+
+\et from boglon "broth"
+
+\mn boglon
+
 \lx boglottir
 \ps ir2 v
 
@@ -7457,7 +7466,7 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 \ge expedite
 \ge accelerate
 
-\xv Skig aular ag quarf ða cay ploy borjonnant.
+\xv Skig aular ag quarf ða cay plousc borjonnant.
 \xe Don't walk to the station if it looks like rain.
 
 \et Middle Borlish verb from borjon "bud; beginning, first sign". Proscribed in the latter senses by sticklers, although attestations are widespread from the 19th century.
@@ -8547,7 +8556,7 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \et 12C, now literally "to an event" but contemporaneously "to the falling", with several competing theories as to its metaphorical origin.
 
-\se cainç a ney d'aost
+\se cainç a ney d'Aost
 \ps n
 
 \ge happy coincidence
@@ -10095,14 +10104,6 @@ The shift to "tidy, neat" is complete by the eighteenth century (possibly via sh
 
 \et Old Borlish < Latin calvus
 
-\lx caug
-\ps n
-
-\ge heel
-\ge ankle
-
-\et Old Borlish < Latin
-
 \lx caugtrar
 \ps ar v
 
@@ -10535,7 +10536,7 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge some
 \ge indeed
 
-\et Old Borlish < Latin
+\et later borrowing < Latin
 
 \se rendr certan
 \ps r v
@@ -11625,6 +11626,7 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \et Old Borlish < Latin
 
 \lx cogr
+\hm 1
 \ps n
 
 \ge leather
@@ -11638,6 +11640,15 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge out of one's mind
 
 \mn foutr
+
+\lx cogr
+\hm 2
+\ps r v
+
+\ge cook
+\ge be cooked
+
+\et Old Borlish < Latin coquō "I cook"
 
 \lx cogt
 \ps adj
@@ -14119,7 +14130,7 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \ge crown
 
-\et Old Borlish < Latin
+\et Old Borlish < Norman < Latin
 
 \lx corp
 \ps n
@@ -15171,6 +15182,16 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \mn cascatel
 
+\se Coyol de Stað
+\ps n
+
+\ge Midsummer
+\ge Midsummer's Day
+
+\et literally "peak of summer"
+
+\mn stað
+
 \lx craccar
 \ps ar v
 
@@ -15420,13 +15441,6 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 
 \et Middle Borlish < Latin
 
-\lx croç
-\ps n
-
-\ge cross
-
-\et Old Borlish < Latin
-
 \lx crochet
 \ps n
 
@@ -15484,6 +15498,13 @@ The word has seen significant semantic bleaching over time; the sense "poem" is 
 \ge stoop
 
 \et Old English
+
+\lx crouç
+\ps n
+
+\ge cross
+
+\et Old Borlish < Latin
 
 \lx crougl
 \ps n
@@ -16274,7 +16295,7 @@ In fact, the surname and the word both descend from variously-spelt epithets for
 \ge terrace
 \ge end
 
-\xv Y floy a sy ðaugr sovrað dou veg par y siecr derran.
+\xv Y floy a sy ðaugr sovrað dou veç par y siecr derran.
 \xe The river has overflowed twice in the last century.
 
 \et from Old Borlish ðargre "rampart", originally only in military use. This comes from a Vulgar Latin adargerem, from a variant arger of Classical agger "rubble, defensive wall". The term was first extended to coastal structures in the dialects of the southern towns in the Middle Borlish period. Usage in sports is seen from the nineteenth century.
@@ -16649,20 +16670,6 @@ In fact, the surname and the word both descend from variously-spelt epithets for
 
 \et Middle Borlish < Latin
 
-\lx deg
-\ps num
-
-\ge ten
-
-\et Old Borlish < Latin
-
-\lx deghem
-\ps adj
-
-\ge tenth
-
-\et Old Borlish
-
 \lx degm
 \ps adj
 
@@ -16834,7 +16841,7 @@ In fact, the surname and the word both descend from variously-spelt epithets for
 \ge fit
 \ge be neat
 
-\xv Jo ðejau y pie neðan y port se closisceus.
+\xv Jo me ðejau y pie neðan y port se closisceus.
 \xe I wedged the door open with my foot.
 
 \et disputed. The word is often presumed to be a metathetic reflex of Old Borlish (a)ieðar [(a)dʒeˈðar] "ram, drive, push forward". This descends from Latin arietō "strike, batter", a verbal derivative from ariēs "ram; battering ram". However, this verb is last attested over two centuries before the first evidence of ðejar in the Middle Borlish period.
@@ -16967,14 +16974,6 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 
 \et attested from 17C, originally from Greek δέλτος (déltos) "writing-tablet, piece of writing" (cf. Imperial delton "book"), possibly of Semitic origin. Probably via Napolitan delto "tablet", suggesting a post-Classical borrowing.
 
-\lx delug
-\ps n
-
-\ge flood
-\ge deluge
-
-\et Old Borlish < Latin
-
 \lx deluïr
 \ps ir1 v
 
@@ -16998,6 +16997,14 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge kid
 
 \mn pendr
+
+\lx delusc
+\ps n
+
+\ge flood
+\ge deluge
+
+\et very early Old Borlish borrowing from Latin dīluvium "flood", which explains the palatalisation of the -v- and the unexpected vowels.
 
 \lx demar
 \ps ar v
@@ -18489,6 +18496,20 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 
 \et Middle Borlish < Latin dicto "dictate"
 
+\lx dieç
+\ps num
+
+\ge ten
+
+\et Old Borlish < Latin
+
+\lx diecem
+\ps adj
+
+\ge tenth
+
+\et Old Borlish
+
 \lx diffus
 \ps adj
 
@@ -19939,7 +19960,7 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ge berth
 \ge driveway
 
-\xv Cayen deg minut pre un vec alandau ny droccon.
+\xv Cayen dieç minut pre un vec alandau ny droccon.
 \xe It was ten minutes before a bus came to the lay-by.
 
 \et twentieth century, a noun formation from verb droccar "notch, indent" calqued from dentelon "lay-by" in Parisian French.
@@ -19950,7 +19971,7 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 
 \ge blackberry
 
-\et 9C in Old Borlish rommiȝ "bramble", from early Borland Romance romige, from Vulgar Latin rumīce < Latin rumex, rumicis "sorrel". Later influenced by druf "stone fruit", from Latin drūpa.
+\et 9C in Old Borlish rommiȝ "bramble", from early Borland Romance romige, from Vulgar Latin rumīca < Latin rumex, rumicis "sorrel". Later influenced by druf "stone fruit", from Latin drūpa.
 
 \lx dromot
 \ps n
@@ -21203,7 +21224,6 @@ The alternative with the most backing is that the word reflects Latin adiciō "I
 \ps adj
 
 \ge indigo
-\ge purple
 \ge violet
 
 \et Latin
@@ -23780,7 +23800,7 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 \ge cleft
 \ge rift
 
-\et 6C, first attested in very early Old Borlish / late Vernacular Latin fenza /ˈfen.tsɐ/ "cutting, splitting, cleaving", developing to Old Borlish fenç "splitting, division". Presumably a haplologised form of Latin findentia (nominalisation of findō "I split, cleave, break up"). Extension to concrete "cleft, rift, crack" evidenced from 12C.
+\et 6C, first attested in very early Old Borlish / late Vernacular Latin fenza /ˈfen.tʃɐ/ "cutting, splitting, cleaving", developing to Old Borlish fenç "splitting, division". Presumably a haplologised form of Latin findentia (nominalisation of findō "I split, cleave, break up"). Extension to concrete "cleft, rift, crack" evidenced from 12C.
 
 \lx fendr
 \ps r v
@@ -24425,7 +24445,7 @@ The latter sense is seen mostly in the idiom l'oc m'es euxon (literally "this is
 \ge fleet
 \ge armada
 
-\xv Ðe faun flaut casc juglot.
+\xv Ðe faun flaut casc Juglot.
 \xe They go boating each July.
 
 \et direct descendant from Old Borlish flaut "fleet, group of ships", a borrowing from Old English flēot "ship, group of ships" (related to float).
@@ -29608,17 +29628,17 @@ Used as a proper noun until the discovery of other galaxies in the Good Game per
 \et verb from noun hocco "cough"
 \mn hocco
 
-\se y voç se hoccovar
+\se y vouç se hoccovar
 \ps ar v
 
 \ge clear one's throat
 \ge harrumph
 
-\xv Tu te hoccovau y voç e cou ouç.
+\xv Tu te hoccovau y vouç e cou ouç.
 \xe You went "ahem" and silence fell.
 
 \et idiom attested from the eighteenth century, literally "to cough the voice".
-\mn voç
+\mn vouç
 
 \lx hoðic
 \ps n
@@ -33045,6 +33065,12 @@ Though still unidentified, it has been suggested that the Bluejacket was a woman
 
 \ge today
 
+\se Jorn a David
+\ps n
+
+\ge St David's Day
+\ge 1 March
+
 \lx jos
 \ps prep
 
@@ -34109,13 +34135,13 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 \mn laçar
 \mn ogl
 
-\lx laçploy
+\lx laçplousc
 \ps n
 
 \ge rain shelter
 \ge gazebo
 
-\et used from 1803 (originally hyphenated), literally "catches rain", calque of French pare-pluye "keeps rain away", from laçar "to catch, intercept" and ploy "rain".
+\et used from 1803 (originally hyphenated), literally "catches rain", calque of French pare-pluye "keeps rain away", from laçar "to catch, intercept" and plousc "rain".
 
 \lx lacq
 \ps n
@@ -35481,7 +35507,7 @@ Proposed connections to Welsh *cafelat "act of obtaining", Frisian backslang (ra
 
 \ge book
 
-\et Old Borlish < Latin
+\et Old Borlish (early semi-learned form) < Latin
 
 \se livraç
 \ps adj
@@ -39362,7 +39388,7 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \ge approx. 9 litres
 \ge measure of dry volume
 
-\et Old Borlish < Latin
+\et Old Borlish (dialect variant) < Latin
 
 \lx mojol
 \ps n
@@ -39385,7 +39411,7 @@ Extension to fabric arose in Italian Revitalist fashion, with general senses ("f
 \ge destination
 \ge attraction
 
-\xv Scerra un trasson de deg minut ag mojolon.
+\xv Scerra un trasson de dieç minut ag mojolon.
 \xe There's a ten-minute layover at the interchange.
 
 \et 18th century, augmentative derivative of mojol "hub of a wheel, centrepoint". Originally a term of art in cartographic circles, it entered common use with the spread of convoy [rail] networks.
@@ -40791,12 +40817,11 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 
 \ge birth
 \ge nativity
-\ge birthday
 \ge origin
 \ge emergence
 
-\xv Forn pog may a deg meis sceut des l'annihilaçon dy mont, e caye je sy nascenç.
-\xe It had been just over ten months since the end of the world, and it was her birthday.
+\xv Des y nascenç de lorrell'ivan son ðe ny big noun.
+\xe They've been on cloud nine since the baby was born.
 
 \et Old Borlish < Latin nascentia "birth", from nascor "I am born".
 
@@ -41058,7 +41083,7 @@ Gains traction as an adjective in Middle Borlish (with metaphorical "awry, off c
 
 \et Old Borlish < Vulgar Latin
 
-\lx nevoð
+\lx nevouð
 \ps n
 
 \ge nephew
@@ -42931,7 +42956,7 @@ The final two sets of senses are sometimes held to be an unrelated compound, com
 \ge hate
 \ge detest
 
-\et Old Borlish < Vulgar Latin
+\et Old Borlish (dialect variant) < Vulgar Latin
 
 \se ojabr
 \ps adj
@@ -43430,7 +43455,7 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge pocketwatch
 \ge dial
 
-\et Old Borlish < Latin
+\et borrowing < Latin
 
 \se orlosc a caðen
 \ps n
@@ -45635,7 +45660,7 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et nineteenth century in various forms, derived from the cant of people operating travelling funfairs and carnivals. The first element is likely from Borland Speck parvazon "duckling; barker (person who shouts to advertise)", from Hebrew ברווז • barváz "duck". The contention in Sigbourn—that the word reflects a supposed Speck barvazon grim met "the Hideous Duckling" which translates the name of a particular famous circus act—is not supported by any historical evidence of such an act.
 
-\lx parveg
+\lx parveç
 \ps adv
 
 \ge sometimes
@@ -46406,7 +46431,7 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge partition
 \ge septum
 
-\xv L'ec voç de nossy felau echovan tras y pereð.
+\xv L'ec vouç de nossy felau echovan tras y pereð.
 \xe Our mates' voices carried through the partition.
 
 \et via Old Borlish pereð, paired "bulkhead" from Latin pariēs "wall". This was outcompeted outside nautical contexts by the descendant of Latin mūrus "wall (orig. of a town or city)". The word's anatomical sense is first attested from the seventeenth century in translation from Scholastic Latin.
@@ -46969,13 +46994,6 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge somewhat
 \ge fairly
 
-\lx picraug
-\ps n
-
-\ge tantrum
-
-\et Middle Borlish
-
 \lx pie
 \ps n
 
@@ -47242,6 +47260,7 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \et noun from pisant "weighty"
 
 \lx pisar
+\hm 1
 \ps ar v
 
 \ge weigh
@@ -47254,6 +47273,15 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \xe The wool to spin was unfairly distributed.
 
 \et from Old Borlish pisar, pesar "to weigh, consider", the combination of the native descendant of Latin pēnsō "I ponder, purchase" (which also gives Modern Borlish pesar "think") along with a secondary verbal derivation from noun pis "weight, measure", from Latin pēnsum "allotment, quota".
+
+\lx pisar
+\hm 2
+\ps ar v
+
+\ge crush
+\ge grind
+
+\et Latin pīnsō "I pound, crush"
 
 \lx piscin
 \ps n
@@ -47663,6 +47691,24 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et noun from ploghar "till"
 
+\lx plojot
+\ps n
+
+\ge drizzle
+\ge light rain
+
+\et Old Borlish
+\mn plousc
+
+\se plojottar
+\ps ar v
+
+\ge drizzle
+\ge spit
+\ge rain lightly
+
+\et Old Borlish
+
 \lx plom
 \ps n
 
@@ -47762,37 +47808,19 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 
 \et Old Borlish < Vulgar Latin
 
-\lx plovir
-\ps ir1 v
-
-\ge rain
-
-\et Old Borlish < Vulgar Latin
-
-\lx ploy
+\lx plousc
 \ps n
 
 \ge rain
 
 \et Old Borlish, directly from Latin pluvia "rain".
 
-\lx ployot
-\ps n
+\lx plovir
+\ps ir1 v
 
-\ge drizzle
-\ge light rain
+\ge rain
 
-\et Old Borlish
-\mn ploy
-
-\se ployottar
-\ps ar v
-
-\ge drizzle
-\ge spit
-\ge rain lightly
-
-\et Old Borlish
+\et Old Borlish < Vulgar Latin
 
 \lx plu
 \ps adv
@@ -48402,6 +48430,20 @@ Use as a demonym for Pentrose is evidenced from 19C (cf. the local lineball team
 \ge distributor
 
 \et Old Borlish
+
+\lx porðy
+\ps adj
+
+\ge purple
+
+\et Middle Borlish, probably from early Merch (compare Modern Merch pursy), with the vowel of native *porpr < Latin purpura "purple dye"; influenced also by early Middle Borlish enðy "indigo" < Old Borlish endeȝ < Latin indicum
+
+\se porðiastr
+\ps adj
+
+\ge purplish
+
+\et from porðy "purple" with the suffix -astr
 
 \lx porrujon
 \ps n
@@ -51380,14 +51422,22 @@ In parachthony [sci-fi/fantasy] circles the word spread rapidly, reaching books 
 
 \et Old Borlish
 
-\lx raug
+\lx rausc
 \ps n
 
 \ge rage
 
 \et Old Borlish < Latin
 
-\se raug cavir
+\se picq rausc
+\ps n
+
+\ge tantrum
+
+\et Middle Borlish, literally "little rage"
+\mn picq
+
+\se rausc cavir
 \ps ir1 v
 
 \ge get angry
@@ -61307,6 +61357,14 @@ Extension to generic "repairman" and "meddler" was likely current around Damvath
 
 \et Old Borlish
 
+\lx surtalon
+\ps n
+
+\ue rare
+\ge ankle
+
+\et from sur "on, above" and talon "heel"
+
 \lx survalir
 \ps ir1 v
 
@@ -61852,10 +61910,12 @@ The transfer of the name from Egyptian mythology to general folktales is the fau
 \lx talon
 \ps n
 
+\ge heel
+\ge ankle
 \ge claw
 \ge talon
 
-\et Old French < Latin
+\et Late Latin tālō, tālōnis "heel"; the sense "claw" through Old French
 
 \lx talus
 \ps n
@@ -62235,12 +62295,12 @@ The disused adjective dagr "secret, hidden, unknown" comes via Old Borlish daȝl
 
 \mn accatar
 
-\se tarsc nascenç
+\se tarsc osceyan
 \ps n
 
 \ge birthday card
 
-\mn nascenç
+\mn osceyan
 
 \lx tart
 \ps adj
@@ -62672,14 +62732,14 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et from 16C as temporane "contemporaneous", borrowed directly from Scholastic Latin temporāneus (classically "timely, opportune", derived from tempus, tempora "time, period").
 
-\se a veg temporane
+\se a veç temporane
 \ps adv
 
 \ge at the same time
 \ge simultaneously
 \ge elsewhere
 
-\mn veg
+\mn veç
 
 \lx tempr
 \ps n
@@ -63641,7 +63701,6 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ps ir1 v
 
 \ge bake
-\ge roast
 
 \et Old Borlish < Latin
 
@@ -64408,6 +64467,13 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge three-sided
 
 \et adjective from trelamn "triangle"
+
+\lx trellinc
+\ps n
+
+\ge triplet
+
+\et Old Norrish, from þrír "three" and -lingr "-ling"
 
 \lx tremar
 \ps ar v
@@ -65333,7 +65399,7 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge productive
 \ge fruitful
 
-\et Old Borlish < Latin
+\et Old Borlish (dialect variant) < Latin
 
 \se l'uverrem
 \ps n
@@ -66126,6 +66192,22 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 
 \et Latin
 
+\lx veç
+\ps n
+
+\ge time
+\ge occasion
+
+\et Old Borlish < Latin
+
+\se a veç meðes
+\ps adv
+
+\ge at the same time
+\ge simultaneously
+
+\mn meðes
+
 \lx vecin
 \ps n
 
@@ -66334,22 +66416,6 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge glassware
 
 \et Old Borlish
-
-\lx veg
-\ps n
-
-\ge time
-\ge occasion
-
-\et Old Borlish < Latin
-
-\se a veg meðes
-\ps adv
-
-\ge at the same time
-\ge simultaneously
-
-\mn meðes
 
 \lx vegl
 \ps adj
@@ -66766,6 +66832,14 @@ Metaphorical sense attested from early 20C (originally in Hasinic Welsh), due to
 \ge rancorous
 
 \et adjective from verim "venom"
+
+\lx vernal
+\ps adj
+
+\ge of spring
+\ge vernal
+
+\et Latin vernālis "of spring"
 
 \lx Veron
 \ps n
@@ -67636,33 +67710,6 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 
 \mn arm
 
-\lx voç
-\ps n
-
-\ge voice
-\ge call
-\ge tone
-
-\et Old Borlish, descending directly from synonymous Latin vōx, vōcis.
-
-\se a haut voç
-\ps adv
-
-\ge loudly
-\ge out loud
-\ge with raised voice
-
-\mn haut
-
-\se lon voç
-\ps adj
-
-\ge unstated
-\ge implicit
-\ge unsaid
-\ge tacit
-\ge silent
-
 \lx voçar
 \ps ar v
 
@@ -67670,8 +67717,8 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \ge speak
 \ge utter
 
-\et verb from voç "voice"
-\mn voç
+\et verb from vouç "voice"
+\mn vouç
 
 \se voçað
 \ps adj
@@ -68022,6 +68069,33 @@ The word is often found in the collocation Or vis… "Well, actually…", especi
 \ge yours
 
 \et Old Borlish < Vulgar Latin
+
+\lx vouç
+\ps n
+
+\ge voice
+\ge call
+\ge tone
+
+\et Old Borlish, descending directly from synonymous Latin vōx, vōcis.
+
+\se a haut vouç
+\ps adv
+
+\ge loudly
+\ge out loud
+\ge with raised voice
+
+\mn haut
+
+\se lon vouç
+\ps adj
+
+\ge unstated
+\ge implicit
+\ge unsaid
+\ge tacit
+\ge silent
 
 \lx voud
 \ps adj

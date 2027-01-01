@@ -67,7 +67,7 @@ By far the most commonly-spoken language in Borland is the [[Borlish|Borlish lan
 - Barraut, a river town boasting a famous lodging-house
 - Fendal, a town in Southbar which in the ninth century was the site of a major battle
 - Gambrig, a village and nearby monastery noteworthy for its medieval chronicle in a variety of Old English
-- Golfhaun, the site of a medieval monastic community on the isle of Nestu which contains the oldest church building in Borland
+- Gulfhaven (**Golfhaun**), the site of a medieval monastic community on the isle of Nestu which contains the oldest church building in Borland
 - Haubrath, a market town in the north
 - Hawkirch (**Haukirç**), a town in Angland and site of the Hawkirch Surrender of 1632
 - Heitriç, a castle town in Southbar and former seat of the County of Southbar
@@ -82,7 +82,7 @@ By far the most commonly-spoken language in Borland is the [[Borlish|Borlish lan
 - Duðam River, downstream portion of the largest watershed in the northern half of the island
 - English Strait (**Naur Anglesc**), the sea dividing the west coast of Borland from the east coast of Albion
 - Labbath Sound (**Bugt Labbað**), a large estuary and bay on the east coast where the river Dam empties into the sea
-- Nestu, the largest island in the Labbað Sound, known for the medieval Golfhaun sanctuary
+- Nestu, the largest island in the Labbað Sound, known for the medieval Gulfhaven sanctuary
 - Rustigh Strait (**Naur Rustig**), the narrow channel of water separating the southern coast of Borland from the mainland
 
 ## People

@@ -39,9 +39,9 @@ The digraphs ‹ai ei oi ui› and ‹ay ey oy uy› are pronounced /e i ɔj aj/
 'finger frost | sunbeam corruption'
 
 The vast majority of coda ‹g› and many other ‹g› before consonants form vowel digraphs. Here, the digraphs ‹ag eg ig og ug aug oug› are usually pronounced /ɛj ɪj aj ɔj aj oj uj/ respectively.
-‹bag deg rig pog tug faug voug›
-/bɛj dɪj raj pɔj taj foj vuj/
-'berry ten queue few passion sickle wrong'
+‹bag seg rig pog tug faug voug›
+/bɛj sɪj raj pɔj taj foj vuj/
+'berry six queue few passion sickle wrong'
 
 However, there are exceptions where a ‹g› in one of the above environments is read consonantally.
 ‹magr magr | migrar scigrar›

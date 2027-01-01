@@ -50,7 +50,7 @@ It picked up a few Borland Celtic loanwords from the existing population at the 
 
 But was much more influenced through the first millennium by Anglo-Saxon settlement and then Norse conquest during the Viking Age.
 
-### Old Borlish (ca. 1240)
+### Old Borlish (ca. 1200)
 
 The following is an example of late Old Borlish:
 

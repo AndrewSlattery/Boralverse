@@ -1,14 +1,322 @@
 % !TEX root = ../b-rg.tex
 \chapter{From Vulgar Latin to Borlish}\label{app:historical-phonology}
-\stub
+\begingroup\emergencystretch=2em % long runs of cited forms; closed at the end of the file
+% Sources: blog note 117.5 (also Vault/Tongues/Borlish/Diachrony/Vulgar Latin to Modern Borlish.md), 121.5, the
+% excerpts of 1909, 1991 and 2004 on the history of the language, and the etymologies in the lexicon and posts.
+% The changes of 117.5 were tested on about 450 inherited words. The departures from it, agreed on 2027-01-01, are listed in
+% planning/elicitation-notes.md.
 
-% --- Planned contents ---
-% Source material already exists: Vault/Tongues/Borlish/Diachrony/Vulgar Latin
-% to Modern Borlish.md and blog note 117.5 (Corpus/output_directory/notes/).
-% \section{Insular Latin}
-% \section{Old Borlish}          (to c. 1250; the Gulfhaven sample text)
-% \section{Middle Borlish}
-% \section{Modern Borlish}       (diphthong shift, late consonant backing)
-% \section{Morphological history}
-%   Collapse of nominal inflection; origin of oc/ec/oç/eç; origin of the
-%   comparative in -essem; verb endings.
+This appendix traces the sounds and endings of Borlish from the Latin of Roman Borland to the present. After the Insular Latin stage, three periods are distinguished. \textbf{Old Borlish} lasted until about the middle of the thirteenth century, and \textbf{Middle Borlish} until about 1600. \textbf{Modern Borlish} is the language since then.
+
+Latin words are in the form from which the Borlish word comes, which for nouns and adjectives is nearly always the accusative. The translation is that of the Borlish word, whose meaning may have changed. An asterisk marks a form that is not attested. Only inherited words are used as evidence: many others were borrowed from Latin later, and did not undergo the earlier changes (Section~\ref{sec:hp-strata}).
+
+\section{Summary of correspondences}\label{sec:hp-summary}
+The tables in this section show what has become of the Latin sounds in the modern standard language. The changes themselves are described in the sections that follow.
+
+\subsection{Stressed vowels}
+The result often depends on whether the Latin syllable was open (ending in the vowel) or closed (ending in a consonant). The difference in Borlish between \phm{i e o} and \phm{ɪ ɛ ɔ} is a later matter, and depends only on the modern syllable.
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{@{}l l l >{\raggedright\arraybackslash}p{0.48\textwidth}@{}}
+        Latin & position & Borlish & examples \\
+        \hline
+        \textit{ī} & any & \orth{i} & \bl{vin}~`wine'~<~\textit{vīnum}, \bl{scrit}~`text'~<~\textit{scrīptum} \\
+        \textit{i}, \textit{ē} & any & \orth{e} & \bl{ven}~`vein'~<~\textit{vēnam}, \bl{desc}~`dish'~<~\textit{discum} \\
+        & before final \textit{r} & \orth{i} & \bl{tenir}~`hold'~<~\textit{tenēre} \\
+        \textit{e}, \textit{ae} & open & \orth{ie} & \bl{pie}~`foot'~<~\textit{pedem}, \bl{ciel}~`sky'~<~\textit{caelum} \\
+        & closed & \orth{e} & \bl{dent}~`tooth'~<~\textit{dentem} \\
+        & before \textit{r} + consonant & \orth{a} & \bl{varm}~`worm'~<~\textit{vermem} \\
+        \textit{a}, \textit{ā} & any & \orth{a} & \bl{mar}~`sea'~<~\textit{mare}, \bl{part}~`part'~<~\textit{partem} \\
+        \textit{o} & any & \orth{o} & \bl{ros}~`rose'~<~\textit{rosam}, \bl{corn}~`horn'~<~\textit{cornum} \\
+        \textit{u}, \textit{ō} & open & \orth{ou} & \bl{louf}~`wolf'~<~\textit{lupum}, \bl{flour}~`flower'~<~\textit{flōrem} \\
+        & closed & \orth{o} & \bl{got}~`drop'~<~\textit{guttam}, \bl{cort}~`court'~<~\textit{cōrtem} \\
+        & before a nasal & \orth{o} & \bl{nom}~`name'~<~\textit{nōmen}, \bl{savon}~`soap'~<~\textit{sāpōnem} \\
+        \textit{ū} & any & \orth{u} & \bl{lun}~`moon'~<~\textit{lūnam}, \bl{cru}~`raw'~<~\textit{crūdum} \\
+        \textit{au} & any & \orth{o} & \bl{cos}~`thing'~<~\textit{causam}, \bl{povr}~`poor'~<~\textit{pauperem} \\
+        \hline
+    \end{tabular}
+    \caption{Stressed vowels}
+    \label{tab:hp-vowels}
+\end{table}
+
+\subsection{Diphthongs}
+Most of the modern digraphs go back to a vowel followed by \phm{j} or \phm{w}, and nearly every \phm{j} and \phm{w} of this kind was once another consonant. Both the spelling and the sound show which vowel it followed (Table~\ref{tab:hp-diph}).
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{@{}l l l >{\raggedright\arraybackslash}p{0.6\textwidth}@{}}
+        origin & Borlish & & examples \\
+        \hline
+        \textit{a} + \phm{j} & \orth{ai ay} & \phm{e} & \bl{plait}~`pleased'~<~\textit{placitum}, \bl{may}~`more'~<~\textit{magis} \\
+        \textit{e} + \phm{j} & \orth{ei ey} & \phm{i} & \bl{deit}~`finger'~<~\textit{digitum}, \bl{rey}~`king'~<~\textit{rēgem} \\
+        \textit{o} + \phm{j} & \orth{oi oy} & \phm{ɔj} & \bl{noit}~`night'~<~\textit{noctem}, \bl{foy}~`fire'~<~\textit{focum} \\
+        \textit{ū} + \phm{j} & \orth{ui} & \phm{aj} & \bl{fruit}~`fruit'~<~\textit{frūctum} \\
+        \textit{ī} + \phm{j} & \orth{ig} & \phm{aj} & \bl{vigt}~`food'~<~\textit{vīctum}, \bl{digr}~`say'~<~\textit{dīcere} \\
+        \textit{a} + \phm{w} & \orth{au} & \phm{o} & \bl{haut}~`tall'~<~\textit{altum}, \bl{nau}~`ship'~<~\textit{nāvem} \\
+        \textit{e}, \textit{ī} + \phm{w} & \orth{eu} & \phm{au} & \bl{deut}~`duty'~<~\textit{dēbitum}, \bl{reu}~`stream'~<~\textit{rīvum} \\
+        \textit{o} + \phm{w} & \orth{ou} & \phm{u} & \bl{mout}~`often'~<~\textit{multum}, \bl{bou}~`ox'~<~\textit{bovem} \\
+        \hline
+    \end{tabular}
+    \caption{Sources of the diphthongs}
+    \label{tab:hp-diph}
+\end{table}
+A \phm{j} that arose later, from \phm{ʎ}, \phm{ɲ} or \phm{ɣ}, has instead kept its value as a consonant, and is written \orth{g}: \bl{agl} \phm{ɛjl} `garlic' < \textit{alium}, \bl{consegl} `council' < \textit{cōnsilium}, \bl{ogl} \phm{ɔjl} `eye' < \textit{oculum}, \bl{vign} \phm{vajn} `vine' < \textit{vīneam}, \bl{amig} \phm{aˈmaj} `friend' < \textit{amīcum}.
+
+\subsection{Consonants}
+At the beginning of a word most Latin consonants are unchanged. Between vowels they were weakened, and double consonants became single. In Table~\ref{tab:hp-cons}, `between vowels' includes consonants that are now final, because the vowel after them has been lost.
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{@{}l l l@{}}
+        Latin & initial & between vowels \\
+        \hline
+        \textit{p} & \bl{pan}~`bread'~<~\textit{pānem} & \bl{savon}~`soap'~<~\textit{sāpōnem} \\
+        \textit{t} & \bl{tour}~`tower'~<~\textit{turrem} & \bl{moneð}~`money'~<~\textit{monētam} \\
+        \textit{c} & \bl{can}~`dog'~<~\textit{canem} & \bl{amig}~`friend'~<~\textit{amīcum} \\
+        \textit{b} & \bl{battr}~`hit'~<~\textit{battuere} & \bl{aïr}~`have'~<~\textit{habēre} \\
+        \textit{d} & \bl{dent}~`tooth'~<~\textit{dentem} & \bl{cou}~`tail'~<~\textit{cōdam} \\
+        \textit{g} & \bl{got}~`drop'~<~\textit{guttam} & \bl{rovar}~`plead'~<~\textit{rogāre} \\
+        \textit{s} & \bl{sal}~`salt'~<~\textit{salem} & \bl{ros}~`rose'~<~\textit{rosam} \\
+        \textit{v} & \bl{vin}~`wine'~<~\textit{vīnum} & \bl{ney}~`snow'~<~\textit{nivem} \\
+        \textit{i} & \bl{jurar}~`swear'~<~\textit{iūrāre} & \bl{majour}~`major'~<~\textit{maiōrem} \\
+        \hline
+        & before \textit{r} & double \\
+        \hline
+        \textit{p} & \bl{pevr}~`pepper'~<~\textit{piper} & \bl{cop}~`cup'~<~\textit{cuppam} \\
+        \textit{t} & \bl{maðr}~`mother'~<~\textit{mātrem} & \bl{got}~`drop'~<~\textit{guttam} \\
+        \textit{c} & \bl{agr}~`sour'~<~\textit{ācrem} & \bl{vacq}~`cow'~<~\textit{vaccam} \\
+        \textit{b} & \bl{laur}~`lip'~<~\textit{labrum} & \\
+        \textit{d} & \bl{carant}~`forty'~<~\textit{quadrāgintā} & \\
+        \textit{g} & \bl{neir}~`black'~<~\textit{nigrum} & \\
+        \textit{s} & & \bl{passar}~`pass'~<~\textit{passāre} \\
+        \hline
+    \end{tabular}
+    \caption{Consonants}
+    \label{tab:hp-cons}
+\end{table}
+
+Before \textit{e} and \textit{i}, \textit{c} is now \phm{ts} (\bl{cent} `hundred' < \textit{centum}, \bl{paç} `peace' < \textit{pācem}) and \textit{g} is \phm{ʒ} (\bl{gem} `gem' < \textit{gemmam}), or \phm{j} between vowels (\bl{rey}). The chief groups of consonants are \textit{ct} (\bl{noit}), \textit{x} (\bl{cois} `thigh' < \textit{coxam}), \textit{gn} (\bl{pogn} `fist' < \textit{pugnum}), \textit{cl} (\bl{ogl} < \textit{oculum}), \textit{pt} (\bl{set} `seven' < \textit{septem}) and \textit{l} before a consonant (\bl{haut}).
+
+\subsection{Stress}
+The stress has stayed on the same syllable as in Latin. Every vowel after it has been lost, so the syllable that was stressed in Latin is now the last of the word (\textit{amīcum} > \bl{amig}), or is followed only by a syllabic consonant (\textit{dominam} > \bl{domn} \phm{ˈdɔm.n̩} `woman'). This is the origin of the modern stress rule (Section~\ref{sec:stress}). Germanic words that were stressed on the first syllable fell in with it later. \bl{Eiðel} `realm', from Old English \textit{ēþel}, was \pht{ˈeːðɛl} in Old Borlish, and the stress had moved to the end by the fifteenth century at the latest.
+
+\section{Insular Latin}\label{sec:hp-insular}
+Borlish is the only surviving descendant of the Vulgar Latin of Borland and Britain. In the third to fifth centuries this was not very different from the Latin of the continent, and shared most of its innovations. \phm{h} was silent, \textit{n} was lost before \textit{s} (\textit{mēnsem} > \bl{meis} `month', \textit{spōnsum} > \bl{spous} `spouse'), and final \textit{m} was lost, though it survives as \phm{n} in two stressed monosyllables (\textit{meum} > \bl{mien} `mine', \textit{spem} > \bl{spien} `hope'). Words like \bl{cla} `key' < \textit{clāvem} still had two syllables at the time, and lost it altogether. Length was no longer distinctive. Short \textit{i} had merged with \textit{ē}, and short \textit{u} with \textit{ō}, but short \textit{e} and \textit{o} were still distinct from both, as \phm{ɛ ɔ}.
+
+Two changes set it apart.
+\begin{enumerate}
+    \item\label{hp:w} \phm{w} was lost between vowels. Inscriptions have \textit{clam} `key' for \textit{clāvem}, and \textit{denio} `I come' for \textit{dēveniō}. So \textit{novellum} became *\textit{noellu}, and \textit{nivem}, \textit{bovem} and \textit{Iovem} are now \bl{ney} `snow', \bl{bou} `ox' and \bl{Jou} `Thursday'. Where the next vowel was final \textit{u}, the two vowels formed a diphthong: \textit{captīvum} > Old Borlish \bl{catiu} > \bl{cateu} `wicked'.
+    \item\label{hp:s} Final \textit{s} was lost, probably by way of \phm{h}. The fifth century already has \textit{a femna} `the women' for \textit{hās fēminās}. This had far-reaching effects on the noun (Section~\ref{sec:hp-nouns}).
+\end{enumerate}
+
+\section{Old Borlish}\label{sec:hp-old}
+The changes that gave the language its present shape took place before 1250. They are listed here in order, as far as it can be recovered. The order is known mainly from the way one change prepares the ground for another, but early spellings give some fixed points. \bl{Surgre} \phm{ˈsorgrə} `rise' (now \bl{sorgr}) is found in the seventh century, already without the middle vowel of \textit{surgere}. \bl{Istivaða} `crammed' (now \bl{stivað}), in the eighth-century Halvuy chronicle, shows the weakening of \textit{t} and the added initial vowel, while a final vowel is still written. Final vowels after groups of consonants are written until the end of the period.
+
+\subsection{Loss of vowels and the first palatals}
+\begin{enumerate}
+    \setcounter{enumi}{2}
+    \item\label{hp:sync} An unstressed vowel was lost between single consonants in the syllable after the stress, and usually in the one before it: \textit{dominam} > \bl{domn} `woman', \textit{fēminam} > \bl{femn} `wife', \textit{vēritātem} > \bl{vertað} `truth', \textit{sēmināre} > \bl{semnar} `sow'. After a group of consonants it was lost only before \textit{r} or \textit{l} (\textit{vincere} > \bl{vencr} `defeat', \textit{ungulam} > \bl{ongr} `fingernail'), so it was kept in \bl{pessem} `worst' < \textit{pessimum} and \bl{ottem} `best' < \textit{optimum}.
+    \item\label{hp:pal} \textit{ti} and \textit{ci} before a vowel became \phm{tʃ}, and \textit{di} and \textit{gi} became \phm{dʒ}. \textit{c} and \textit{g} also became \phm{tʃ dʒ} before \textit{e} and \textit{i}. Later these sounds were \phm{ts ʒ} (change~\ref{hp:aff}): \bl{noçon} `idea' < \textit{nōtiōnem}, \bl{glaç} `ice' < \textit{glaciem}, \bl{jorn} `day' < \textit{diurnum}, \bl{cent}, \bl{gem}, \bl{argent} `silver' < \textit{argentum}. Where \textit{e} had been lost by change~\ref{hp:sync}, \textit{c} and \textit{g} stayed hard, as in \bl{vencr} and \bl{sorgr}.
+
+    Between vowels, \textit{di}, \textit{gi} and soft \textit{g} became \phm{j} instead: \bl{ray} `ray' < \textit{radium}, \bl{meg} `middle' < \textit{medium}, \bl{may} `more' < \textit{magis}, \bl{rey} `king' < \textit{rēgem}. \bl{Moisc} `peck' < \textit{modium} and \bl{ojar} `hate' < \textit{odiāre}, where the sound was \phm{ʒ}, are dialect variants, and \bl{orlosc} `clock face, watch' < \textit{hōrologium} is a loan.
+    \item\label{hp:kc} \textit{c} and \textit{g} before most other consonants became \phm{j}: \textit{noctem} > \bl{noit} `night', \textit{coxam} > \bl{cois} `thigh', and, after the loss of a vowel, \textit{digitum} > \bl{deit} `finger', \textit{frīgidum} > \bl{freit} `cold', \textit{placitum} > \bl{plait} `pleased'. \textit{gn} became \phm{ɲ} (\bl{pogn} `fist'), and \textit{cl} within a word became \phm{ʎ} (\bl{ogl} `eye', \bl{vegl} `old' < Vulgar Latin \textit{veclum}), except after another consonant or a double \textit{c} (\bl{mascr} `male' < \textit{masculum}).
+    \item\label{hp:fort} At the beginning of a word \phm{w} became \phm{β}, later \phm{v} (\bl{vin} `wine'), and so too after \textit{r}: \textit{corvum} > \bl{corf} `raven', \textit{servum} > \bl{sarf} `serf'. \phm{j} at the beginning of a word or between vowels became \phm{dʒ}, later \phm{ʒ}: \bl{jurar} `swear' < \textit{iūrāre}, \bl{majour} `major' < \textit{maiōrem}. \phm{kw} became \phm{k}, always before \textit{a} (\bl{cant} `when' < \textit{quandō}, \bl{catr} `four' < \textit{quattuor}) and sometimes before other vowels (\bl{kieð} `quiet' < \textit{quiētum}).
+\end{enumerate}
+
+\subsection{Weakening of consonants}
+Consonants between vowels were weakened in two stages, and each stage moved every stop one step (Table~\ref{tab:hp-len}). The consonants that were weakest to begin with were lost before the others reached the same point, so \textit{t} and \textit{d} have never fallen together. Double consonants became single after the weakening had ended, and so are still voiceless stops.
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{@{}l l l l >{\raggedright\arraybackslash}p{0.5\textwidth}@{}}
+        Latin & first & second & modern & examples \\
+        \hline
+        \textit{p} & \phm{b} & \phm{β} & \phm{v f} & \bl{cavel}~`hair'~<~\textit{capillum}, \bl{rif}~`bank'~<~\textit{rīpam} \\
+        \textit{t} & \phm{d} & \phm{ð} & \phm{ð θ} & \bl{boðel}~`intestines'~<~\textit{botellum}, \bl{við}~`life'~<~\textit{vītam} \\
+        \textit{c} & \phm{g} & \phm{ɣ} & \phm{j} & \bl{preyar}~`pray'~<~\textit{precārī}, \bl{pog}~`few'~<~\textit{paucum} \\
+        \textit{b} & \phm{β} & lost & & \bl{deïr}~`have to'~<~\textit{dēbēre}, \bl{tarn}~`tavern'~<~\textit{tabernam} \\
+        \textit{d} & \phm{ð} & lost & & \bl{cru}~`raw'~<~\textit{crūdum}, \bl{suour}~`sweat'~<~\textit{sūdōrem} \\
+        \textit{g} & \phm{ɣ} & lost & & \bl{rovar}~`plead'~<~\textit{rogāre}, \bl{alleyar}~`ally'~<~\textit{alligāre} \\
+        \textit{s} & \phm{z} & \phm{z} & \phm{z} & \bl{spous}~`spouse'~<~\textit{spōnsum} \\
+        \textit{tt} & \phm{tt} & \phm{t} & \phm{t} & \bl{mettr}~`put'~<~\textit{mittere} \\
+        \hline
+    \end{tabular}
+    \caption{Weakening between vowels}
+    \label{tab:hp-len}
+\end{table}
+
+\begin{enumerate}
+    \setcounter{enumi}{6}
+    \item\label{hp:len} The first stage also applied before \textit{r}, and the two series were kept apart there as well. \textit{p t c} give \phm{v ð j} before \phm{r}: \bl{pevr} `pepper', \bl{covrir} `cover' < \textit{cooperīre}, \bl{pieðr} `stone' < \textit{petram}, \bl{agr} \phm{ˈɛj.r̩} `sour'. \textit{b} became \phm{w}, \textit{d} was lost, and \textit{g} became \phm{j} early enough to form a diphthong (change~\ref{hp:diph}): \bl{eur} `drunk' (Old Borlish \bl{evr}) < \textit{ēbrium}, \bl{faur} `clever' < \textit{fabrum}, \bl{leur} `free' < \textit{līberum}, \bl{creir} `believe' < \textit{crēdere}, \bl{cair} `fall' < \textit{cadere}, \bl{neir} \phm{nir} `black'. \bl{Livr} `book' < \textit{librum} and \bl{scaðr} `square' < Vulgar Latin \textit{exquadra} are early semi-learned forms, and \bl{uvr} `fertile' < \textit{ūberem} comes from a dialect.
+    \item\label{hp:yod} \textit{ni} and \textit{li} before a vowel became \phm{ɲ ʎ}: \bl{vign} `vine', \bl{figl} `child' < \textit{fīlium}. After other consonants \phm{j} moved to the front of the consonant: \textit{sapiō} > Old Borlish \bl{saibe} `I know', \textit{glōriam} > \bl{gloir} `glory', \textit{cupreum} > \bl{cuivr} `copper', \textit{prīmārium} > \bl{primer} `first'. \textit{si}, however, became \phm{ʒ} (\bl{majon} `house' < \textit{mānsiōnem}, \bl{bajar} `kiss' < \textit{bāsiāre}), and \textit{bi} and \textit{vi} became \phm{dʒ}, later \phm{ʒ} (\bl{abrejar} `shorten' < \textit{abbreviāre}). At the end of a word this is now \phm{x}, through changes~\ref{hp:dev} and~\ref{hp:x}: \bl{basc} `a kiss' < \textit{bāsium}, \bl{fousc} `pit' (Old Borlish \bl{fouz} \phm{futʃ}) < \textit{foveam}, \bl{plousc} `rain' < \textit{pluviam}. Before \textit{bi} and \textit{vi} the lost labial also coloured \phm{a} to \phm{aw}, now \phm{o} (change~\ref{hp:diph}): \bl{rausc} \phm{rox} `rage' < \textit{rabiem}. \bl{Roug} \phm{ruj} `red' < \textit{rubeum} is irregular.
+\end{enumerate}
+
+\subsection{Vowels}
+\begin{enumerate}
+    \setcounter{enumi}{8}
+    \item\label{hp:schwa} Final \phm{i} and \phm{e} had fallen together by the seventh century, and later all final unstressed vowels were reduced to \phm{ə}. This was then lost, first after a vowel or a single consonant, and last after a group of consonants. Tenth-century \bl{torte del ifan} `Christmas pie' (now \bl{tort dell'ivan}) still has it after \textit{rt}.
+    \item\label{hp:break} Stressed vowels in open syllables changed. \phm{ɛ} became \phm{je} (\bl{pie}, \bl{ciel}, \bl{dieç} `ten' < \textit{decem}), but not before \phm{j} or \phm{ʎ} (\bl{meg}, \bl{vegl}). Close \phm{o} became \phm{ow}, now \phm{u} (\bl{flour}, \bl{louf}, \bl{vouç} `voice' < \textit{vōcem}, \bl{crouç} `cross' < \textit{crucem}), but not before a nasal (\bl{nom}, \bl{pom} `apple' < \textit{pōmum}, \bl{savon}). \phm{e} and \phm{ɔ} did not change, and everywhere else \phm{ɛ ɔ} merged with \phm{e o}. Before \phm{ʎ} from \textit{li}, \phm{ɔ} had already become \phm{o}, and shares its history: \bl{fougl} `sheet' < \textit{folium}, \bl{ougl} `oil' < \textit{oleum}. \bl{Toð} `all' < \textit{tōtum} has kept its \phm{o} because it is a determiner and seldom stressed, but \bl{sol} `sun' < \textit{sōlem} and \bl{rouð} `wheel' < \textit{rotam} are simply irregular. \bl{Coroun} `crown', with \phm{u} before a nasal, was borrowed from Norman in the Old Borlish period.
+    \item\label{hp:er} \phm{ɛ} became \phm{a} before \textit{r} and another consonant: \bl{varm} `worm', \bl{sarf} `serf', \bl{arp} `grass' < \textit{herbam}, \bl{far} `iron' < \textit{ferrum}, \bl{marcað} `market' < \textit{mercātum}. The close \phm{e} of \textit{ē} and \textit{i} was not affected: \bl{verc} `rod' < \textit{virgam}, \bl{vert} `green' < \textit{viridem}, \bl{vertað} `truth'. \bl{Mert} `shit' < \textit{merdam} is an exception. \bl{Certan} `certain' and \bl{german} `sibling' were borrowed much later.
+    \item\label{hp:r} Before final \phm{r}, \phm{e} became \phm{i}. The infinitives in \textit{-ēre} thus joined those in \textit{-īre}: \bl{tenir} `hold', \bl{poðir} `be able', \bl{movir} `move'. In the same position \phm{o} became \phm{u}: \bl{cour} `heart' < \textit{cor}, \bl{sour} `sister' < \textit{soror}, \bl{tour} `tower' < \textit{turrem}.
+    \item\label{hp:y} \phm{u} was fronted to \phm{y}, written \orth{u}: \bl{tu} \phm{ty} `you', \bl{prun} \phm{prʏn} `plum' < \textit{prūnum}.
+    \item\label{hp:lax} In closed syllables \phm{i e o y} became \phm{ɪ ɛ ɔ ʏ}. This is the origin of the modern difference between free and checked vowels (Section~\ref{sec:orth-vowels}).
+\end{enumerate}
+
+\subsection{Later consonant changes}
+\begin{enumerate}
+    \setcounter{enumi}{14}
+    \item\label{hp:aff} \phm{tʃ dʒ} became \phm{ts ʒ}, and \phm{sk} became \phm{ʃ}, now \phm{x}: \bl{scuð} `shield' < \textit{scūtum}, \bl{pescar} `fish' < \textit{piscāre}, \bl{descendr} `go down' < \textit{dēscendere}. \textit{sti} before a vowel also gave \phm{ʃ}: \bl{osc} `victim' < \textit{hostiam}.
+    \item\label{hp:epen} Between \phm{n} or \phm{ɲ} and \phm{r}, \phm{d} was inserted, and between \phm{m} and \phm{r} or \phm{l}, \phm{b}: \bl{cendr} `ash' < \textit{cinerem}, \bl{pondr} `place' < \textit{pōnere}, \bl{cegndr} `gird' < \textit{cingere}, \bl{nombr} `number' < \textit{numerum}, \bl{accomblar} `stockpile' < \textit{accumulāre}.
+    \item\label{hp:dev} Final voiced consonants became voiceless. The spelling shows it in some words only (Chapter~\ref{ch:orthography}): \bl{freit} `cold', \bl{ont} `wave' < \textit{undam}, \bl{louf}, but \bl{við} \phm{vɪθ} `life'. The voiced sound is kept where a vowel follows, as in \bl{bajar} `to kiss' beside \bl{basc} `a kiss'.
+    \item\label{hp:l} \phm{l} before a consonant became \phm{w}: \bl{autr} `other' < \textit{alterum}, \bl{faus} `false' < \textit{falsum}, \bl{douç} `sweet' < \textit{dulcem}, \bl{coutel} `knife' < \textit{cultellum}. In some words the \phm{l} stood before another consonant only because a vowel between them had been lost. Here it stayed: \bl{calt} `hot' < \textit{calidum}, \bl{solt} `shilling' < \textit{solidum}, \bl{polç} `thumb' < \textit{pollicem}. In these words, then, the vowel must have been lost later than in those under change~\ref{hp:sync}. \phm{l} at the end of a word did not change.
+    \item\label{hp:isc} Before \phm{s} and another consonant at the beginning of a word, \phm{ɪ} was added: \textit{stannum} > \bl{istan} `tin', \textit{spīcam} > eighth-century \bl{ispiȝ} `ear of wheat'. Any vowel already there became \phm{ɪ} too: \textit{historiam} > \bl{istoir} `story', \textit{extrēmum} > \bl{istrem} `end'.
+\end{enumerate}
+
+\subsection{New diphthongs}
+\begin{enumerate}
+    \setcounter{enumi}{19}
+    \item\label{hp:diph} Latin \textit{au} had become \phm{o} early in the period, before change~\ref{hp:len}, since the consonant after it was weakened (\bl{pog} `few', \bl{povr} `poor'). The new diphthongs formed from \phm{j} and \phm{w} then changed as in the table below.
+\begin{center}\small
+    \begin{tabular}{l l l l l l l}
+        earlier & \phm{aj} & \phm{ɛj} & \phm{ɪj ʏj} & \phm{aw} & \phm{ɛw ɪw} & \phm{ɔw} \\
+        late Old Borlish & \phm{e} & \phm{i} & \phm{əj} & \phm{o} & \phm{əw} & \phm{u} \\
+        \hline
+        & \bl{plait} & \bl{deit} & \bl{vigt}, \bl{fruit} & \bl{autr} & \bl{deut} & \bl{mout} \\
+    \end{tabular}
+\end{center}
+    \item\label{hp:palloss} \phm{ɲ ʎ ɣ} became \phm{jn jl j}, or \phm{n l} at the beginning of a word. This created new sequences of vowel and \phm{j}, too late to be affected by change~\ref{hp:diph}: \bl{ogl} `eye', \bl{pogn} `fist', \bl{amig} `friend', \bl{agr} `sour'.
+\end{enumerate}
+
+\subsection{A late Old Borlish text}\label{sec:hp-text}
+The following passage concerns the sanctuary at Gulfhaven (Borlish \bl{Golfhaun}), and shows the language of about 1200.
+\begin{quote}
+    \bl{\ldots{}sovravnt il deft nostre saȝntaðesem eð atavalesem n iȝ atrevre golfhavn seȝ hamar dont y verb divin ismetre ac povre paian. peðev soul ez font istovent por vn nov cliȝs d istroienz istablir\ldots}
+
+    \phm{soˈvront ɪl dɛwt ˈnostr̩ ˌsajn.taˈðɛsɛm ɛð aˌta.vaˈlɛsɛm nəj aˈtrəwr̩ gɔlfˈhon sej haˈmar dɔnt i vɛrb diˈvɪn ɪsˈme.tr̩ ak ˈpovr̩ paˈʒan ‖ peˈðəw sul ets fɔnt ɪs.toˈvɛnt pɔr yn nu kləjs dɪsˈtrɔjənts is.taˈblɪr}
+
+    `\ldots{}uphold our most sacred and ancient duty to let Gulfhaven be the centre from which we will send the Word of God to pagan lands. We ask only for the necessary funds for a new teachinghouse\ldots'
+\end{quote}
+Most of the words are easily recognised: \bl{deft} is modern \bl{deut} `duty', \bl{povre} is \bl{povr} `poor', \bl{paian} is \bl{pajan} `pagan', and \bl{cliȝs} is \bl{cligs} `church'. Several features of the period can be seen.
+\begin{itemize}
+    \item The letter \orth{ȝ} stands for \phm{j} at the end of a syllable, where the modern spelling has \orth{g}, \orth{i} or \orth{y}.
+    \item A final \orth{e} is still written after a group of consonants (\bl{nostre}, \bl{povre}), though the \phm{r} is by now syllabic.
+    \item The added vowel of change~\ref{hp:isc} is present throughout: \bl{istovent}, \bl{istablir}, now \bl{stovent}, \bl{stablir}.
+    \item The article is both \bl{il} and \bl{y}.
+    \item \bl{ez} `those', modern \bl{eç}, stands before its noun without an article, and \bl{peðev} `we ask' (modern \bl{nos peðeu}) has no subject pronoun.
+\end{itemize}
+
+\section{Middle Borlish}\label{sec:hp-middle}
+The changes of this period are fewer, but they separate the modern language sharply from its relatives.
+\begin{enumerate}
+    \setcounter{enumi}{21}
+    \item\label{hp:lr} Syllabic \phm{l} became \phm{r}: Old Borlish \bl{feble}, \bl{sable}, \bl{ongle} > \bl{febr} `weak', \bl{sabr} `sand', \bl{ongr} `fingernail'. Before a vowel the \phm{l} remained, and so the two alternate, as in \bl{febiltað} `weakness' and \bl{capabr}, \bl{capablessem} `competent, more competent' (Chapter~\ref{ch:morphophonology}). Scribes of the time confused final \bl{-re} and \bl{-le}, as in \bl{scavre}, \bl{scavle} `reflection'.
+    \item\label{hp:aph} The initial \phm{ɪ} of change~\ref{hp:isc} was lost again: \textit{stannum} > \bl{istan} > \bl{stan} `tin'. Words that had had a vowel in Latin lost it too: \bl{stoir} `story' < \textit{historiam}, \bl{strem} `end' < \textit{extrēmum}.
+    \item\label{hp:sr} \phm{t} was inserted between \phm{s} and \phm{r}, many of them from change~\ref{hp:lr}: \bl{busr} > \bl{bustr} `example', \bl{fraisre} > \bl{frastr} `ash tree', \textit{īnsulam} > \bl{istr} `island'.
+    \item\label{hp:y2} \phm{y ʏ} became \phm{i ɪ}, and \orth{u} came to have its modern value: \bl{tu} \phm{ti}, \bl{prun} \phm{prɪn}. Some pairs of words became identical, and one of them might be replaced. \bl{Lin} `flax' gave way to \bl{linsc} when it could no longer be told from \bl{lun} `moon'.
+    \item\label{hp:z} Final \phm{s} became \phm{z}. The date is uncertain, as no other change depends on it. It probably began before a vowel in the next word, as in \bl{tu es un} `you are a', and then spread to all positions.
+\end{enumerate}
+
+\section{Modern Borlish}\label{sec:hp-modern}
+\begin{enumerate}
+    \setcounter{enumi}{26}
+    \item\label{hp:shift} Between 1600 and 1800 the diphthongs moved again: \phm{aj} became \phm{ɛj} (\bl{agl} `garlic'), \phm{ɛj} became \phm{ɪj} (\bl{regn} `reign'), \phm{ɪj}, \phm{ij} and \phm{əj} became \phm{aj} (\bl{figl} `child', \bl{puy} `aisle', \bl{fruit} `fruit'), and \phm{əw} became \phm{au} (\bl{deut} `duty'). \phm{ɔj} did not change. In \bl{puy}, from Old French \textit{puie}, the \phm{ij} had itself come from \phm{yj} by change~\ref{hp:y2}. This shift, together with changes~\ref{hp:diph} and~\ref{hp:y2}, is responsible for most of the distance between spelling and pronunciation. It is described here for the Damvath Standard, and its extent differs greatly from one part of the island to another.
+    \item\label{hp:v} Around the seventeenth or eighteenth century, \phm{v} was inserted after \phm{o} or \phm{u} before another vowel. Old Borlish \bl{noel} `new', \bl{coroar} `invite' and \bl{toaȝl} `linen' are now \bl{novel}, \bl{corrovar} and \bl{tovagl}. In \bl{novel} the \phm{v} replaces, by chance, the very consonant lost in change~\ref{hp:w}, more than a thousand years before.
+    \item\label{hp:x} In the nineteenth century \phm{ʃ} became \phm{x}, and \phm{r} became uvular: \bl{scuir} \phm{xajr} `boy'. This left \phm{ʒ} without a voiceless partner, and is why \bl{basc} \phm{bax} `a kiss' stands beside \bl{bajar} \phm{baˈʒar} `to kiss'.
+\end{enumerate}
+By the middle of the nineteenth century many words had several spellings, which reflected these changes to different degrees. The reform of 1870 chose between them. It was led by the philologist Beatreu Marsac, a lector at the Noccair Lyceum, who had spent the previous decade compiling a dictionary for the purpose. Her committee kept some older habits against the wishes of a phonetically-minded minority, notably \orth{g} for \phm{j} at the end of a syllable, but gave up such spellings as \orth{eig} and \orth{sç}.
+
+\section{Irregular developments}\label{sec:hp-irregular}
+Not every inherited word shows the expected outcome. The commonest reasons are these.
+\begin{itemize}
+    \item \textbf{Dialect.} Some words entered the standard language from the north. There \phm{ɛ} before the stress became \phm{a} (\bl{jammel} `twin' < \textit{gemellum}, \bl{jannest} `broom' < \textit{genestam}), and \phm{ʎ} became \phm{j} (\bl{vorpeg} `fox', Old Borlish \bl{vorpeȝl}). \bl{Eðegl} `nook' < \textit{aediculam}, which has kept its \textit{d}, is probably northern too. \bl{Vayar} `wander' < \textit{vagāre} has kept its \textit{g}, and may also come from a dialect.
+    \item \textbf{Metathesis.} \phm{r} and \phm{l} often changed place: \bl{groglon} `brook' (Old Borlish \bl{gorȝlon}) < \textit{gurguliōnem}, \bl{orbeutar} `swindle' < *\textit{obrēptāre}, \bl{scobr} `bang' < Vulgar Latin \textit{scoplum}.
+    \item \textbf{Dissimilation.} One of two like consonants was changed: \bl{roul} `force' < \textit{rōbolem}, for \textit{rōbur}. The ending \textit{-tūdinem} likewise became \textit{-tūminem}, whence \bl{soltumn} `loneliness' < \textit{sōlitūdinem}.
+    \item \textbf{Influence of Latin.} \bl{Taur} `bull' was \bl{tor} until it was altered to look more like \textit{taurus}, and \bl{jug} `continually' would be \bl{juy} but for \textit{iūge}.
+    \item \textbf{Influence of other words.} \bl{Lougir} `shimmer' < \textit{fulgēre} owes its \bl{l-} to \bl{lugr} `gleam' and \bl{lumner} `light'.
+\end{itemize}
+
+\section{Inherited and borrowed words}\label{sec:hp-strata}
+The sound changes make it possible to tell inherited words from those borrowed later from written Latin, and to date loans from other languages.
+\begin{itemize}
+    \item A word with an unweakened \phm{p t k} or a preserved \phm{b d g} between vowels is usually learned. The same Latin word may have been taken twice: \textit{nātīvum} gave \bl{naðeu} `intuitive' (tenth-century \bl{naðew}) by inheritance, and \bl{natif} `original' by borrowing. So also \bl{cateu} `wicked' and \bl{captif} `hostage', from \textit{captīvum}. Further pairs are given in Table~\ref{tab:wf-doublets}.
+    \item A final \phm{ɛn} from Latin \textit{-men} shows borrowing. An inherited word has the stress of the Latin and a syllabic consonant, as in \bl{scamn} `swarm' < \textit{exāmen}, against \bl{fondamen} `basis'.
+    \item Some old words have undergone only part of the changes, perhaps because the Latin word was always familiar from writing. \bl{Siecr} `century' < \textit{saeculum} has the \orth{ie} of an inherited word, but \phm{k} where \phm{ʎ} would be expected.
+    \item A few words were borrowed from Latin so early that they took part in some of the changes. \bl{Delusc} \phm{deˈlɪx} `flood' < \textit{dīluvium} has \phm{x} from \textit{vi}, just like \bl{plousc} `rain' (change~\ref{hp:yod}), but neither of its vowels is the regular outcome.
+    \item Early Germanic loans take part in later changes. \bl{Fruyar} `dance' was borrowed from Old English \phm{ˈfriːjːan}. Since its \phm{j} did not become \phm{ʒ}, it must have been taken after change~\ref{hp:fort}, but it is attested by the ninth century.
+\end{itemize}
+
+\section{Morphological history}\label{sec:hp-morph}
+\subsection{Nouns}\label{sec:hp-nouns}
+The loss of final \textit{m} and \textit{s} left Insular Latin with very few distinct noun forms. The genitive had been replaced by the ablative. Most masculine nouns had two forms, like *\textit{muro} and *\textit{muri} `wall', and most feminine nouns three, like \textit{femna}, *\textit{femne} and *\textit{femni} `woman'.
+
+By the seventh century final \textit{i} and \textit{e} had fallen together as well, and the usual noun of either gender had two forms (Table~\ref{tab:hp-nouns}). There were now two cases, an accusative and a general case used for everything else. They were distinguished only in the plural, and the accusative plural was the same as the singular.
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{@{}l l l@{}}
+        & masculine & feminine \\
+        \hline
+        singular & *\textit{muro} < \textit{mūrus, mūrum} & \textit{femna} < \textit{fēmina, fēminam} \\
+        accusative plural & *\textit{muro} < \textit{mūrōs} & \textit{femna} < \textit{fēminās} \\
+        general plural & *\textit{mure} < \textit{mūrī, mūrīs} & *\textit{femne} < \textit{fēminae, fēminīs} \\
+        \hline
+    \end{tabular}
+    \caption{Regular nouns in the seventh century}
+    \label{tab:hp-nouns}
+\end{table}
+
+Once \textit{a}, \textit{e} and \textit{o} too had fallen together and been lost (change~\ref{hp:schwa}), the noun could no longer show case or number. Gender, which had been visible mostly in the endings, was lost along with them.
+
+A few nouns with a different stem in the nominative singular kept two forms for longer. Old Borlish had \bl{bar} `baron' beside an oblique \bl{baron}, and \bl{sor} `sister' beside \bl{soror}. By the end of the period these too had been levelled, and it was usually the oblique that survived, as in \bl{baron} and \bl{leon} `lion' < \textit{leōnem}. The nominative survives in a handful of words, mostly for people:
+\begin{itemize}
+    \item \bl{sour} `sister' < \textit{soror}, \bl{hom} `person' < \textit{homō}, \bl{prestr} `priest' < \textit{presbyter} and \bl{deu} `god' < \textit{deus};
+    \item \bl{sindr} `senior' < \textit{senior} and \bl{jundr} `junior' < \textit{iūnior};
+    \item \bl{segr} `man, lord', also from \textit{senior}, but with an irregular loss of the \textit{n} and lengthening of the vowel before it, as if from *\textit{sēior}. Here \phm{j} did not become \phm{dʒ}, as it did in \bl{majour}.
+\end{itemize}
+The oblique \textit{seniōrem} has survived as well, as \bl{segnour} `lord'.
+
+\subsection{Demonstratives, articles and pronouns}
+With nothing in the noun to show number, Old Borlish made use of several demonstratives for the purpose. The ones that survive come from \textit{hic} `this': \bl{oc} from the neuter singular \textit{hoc}, and \bl{ec} from the neuter plural \textit{haec}. In late Old Borlish the adverb \bl{i} `there', from \textit{ibi}, was added to make a new pair of distal forms: \bl{oc i} > \bl{oç}, \bl{ec i} > \bl{eç}. \bl{I} has since been lost as a separate word, but \bl{ig} `there' has the same origin (Section~\ref{sec:demonstratives}).
+
+The third person pronouns continue \textit{ille}: \bl{le} < \textit{ille}, \bl{la} < \textit{illa}, \bl{lo} < \textit{illud}, \bl{lou} `them' < \textit{illōs}, \bl{luy} `to him, to her' < \textit{illuī}, \bl{lour} `theirs' < \textit{illōrum}. They are the only words in which the Latin genders are still told apart. The article also comes from forms of \textit{ille}. Late Old Borlish has both \bl{il} and \bl{y}, and the \phm{l} survives before a vowel (\bl{l'oc}) and in the fused forms (\bl{dell'}, \bl{all'}).
+
+\subsection{Comparison}
+The Latin comparative in \textit{-ior} was lost, apart from a few very common words: \bl{may} `more' < \textit{magis}, \bl{men} `less' < \textit{minus}, \bl{piour} `worse' < \textit{peiōrem}, \bl{majour} `major' < \textit{maiōrem}, and \bl{megl} `better' < \textit{melius}, now used only in compounds such as \bl{meglfair} `improve'. In its place the superlative \mbox{\textit{-issimum}} came to be used for both degrees, and gives the modern \bl{-essem} (Chapter~\ref{ch:comparison}). Old superlatives are likewise used for both degrees in \bl{ottem} `better, best' < \textit{optimum} and \bl{pessem} `worst' < \textit{pessimum}.
+
+\subsection{Verbs}
+Most of the verb endings are the Latin ones, reduced by regular sound change. The infinitives in \textit{-āre}, \textit{-ere} and \textit{-īre} give \bl{-ar}, \bl{-r} and \bl{-ir}, and \textit{-ēre} joined \bl{-ir} (change~\ref{hp:r}). The type~2 extension \bl{-isc-} is the Latin \textit{-īsc-} of verbs of becoming. Table~\ref{tab:hp-verb} shows the origin of the endings in the \bl{-ar} class.
+\begin{table}[ht]
+    \centering\small
+    \begin{tabular}{l l l l}
+        & & Borlish & Latin \\
+        \hline
+        present & \textsc{sg} & \bl{cant} & \textit{cantō, cantās, cantat} \\
+        & 1\textsc{pl} & \bl{cantau} & \textit{cantāmus} \\
+        & 2\textsc{pl} & \bl{cantað} & \textit{cantātis} \\
+        & 3\textsc{pl} & \bl{cantn} & \textit{cantant} \\
+        \hline
+        imperfect & \textsc{sg} & \bl{canta} & \textit{cantābam, cantābās, cantābat} \\
+        & 2\textsc{pl} & \bl{cantað} & \textit{cantābātis} \\
+        & 3\textsc{pl} & \bl{cantan} & \textit{cantābant} \\
+        \hline
+        preterite & \textsc{sg} & \bl{cantau} & \textit{cantāvit} \\
+        & 1\textsc{pl} & \bl{cantaum} & \textit{cantāvimus} \\
+        & 2\textsc{pl} & \bl{cantaust} & \textit{cantāvistis} \\
+        & 3\textsc{pl} & \bl{cantaurn} & \textit{cantāverant} or \textit{cantārunt} \\
+        \hline
+        imperfect subjunctive & \textsc{sg} & \bl{cantaus} & \textit{cantāvisset} \\
+        present participle & & \bl{cantant} & \textit{cantantem} \\
+        past participle & & \bl{cantað} & \textit{cantātum} \\
+        \hline
+    \end{tabular}
+    \caption{Origin of the \bl{-ar} endings}
+    \label{tab:hp-verb}
+\end{table}
+
+\begin{itemize}
+    \item \textbf{Singular.} The loss of final \textit{m s t} and then of the vowel made the three persons of the singular identical. Old Borlish still distinguished \bl{saibe} `I know' < \textit{sapiō} from \bl{sabe} `he knows' < \textit{sapit}, and \bl{savir} still does so, with \bl{say} and \bl{sa}.
+    \item \textbf{First person plural.} The \phm{m} of the ending was weakened irregularly between vowels, probably by way of Insular Latin forms like *\textit{-āvus}, *\textit{-ēvus} and *\textit{-īvus}. These gave \bl{-au} and \bl{-eu}. In the present of the \bl{-r} class, where \textit{-imus} had lost its vowel, the \phm{m} is kept, as in \bl{ðurm} `we burn'.
+    \item \textbf{Third person plural of the preterite.} \bl{-aurn} comes from Old Borlish \bl{-avren} \phm{ˈau.rən}. This is the regular outcome of the pluperfect \textit{-āverant}, but not of the perfect \textit{-āvērunt}, which would have given \mbox{*\bl{-eirn}}. Either the pluperfect replaced the perfect here, or the ending continues the shortened perfect \textit{-ārunt}, and has its \phm{au} from the other persons.
+    \item \textbf{Future.} This is the infinitive with the present of \textit{habēre} `have', as in the other Romance languages. The endings \bl{-ay}, \bl{-a}, \bl{-eu}, \bl{-eð}, \bl{-aun} are still identical to the present of \bl{aïr} (Appendix~\ref{app:verb-tables}).
+    \item \textbf{Irregular participles.} The past participles in \bl{-t} and \bl{-s} continue Latin participles that were stressed on the stem, such as \bl{costroit} `built' < \textit{cōnstrūctum} and \bl{fis} `set' < \textit{fīxum}.
+\end{itemize}
+
+One ending remains a puzzle. The agent suffix \bl{-our} is not the regular outcome of \textit{-ātōrem}, which would be *\bl{-aðour}, and no such form is found in any manuscript. \bl{-our} was already productive in the eighth-century Halvuy chronicle. Words in which it is regular, such as Old Borlish \bl{corsor} `runner' < \textit{cursōrem}, and the French suffix may both have contributed, but neither is thought to be enough to explain it.
+
+\endgroup

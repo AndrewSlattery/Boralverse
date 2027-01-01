@@ -98,7 +98,7 @@ Spelling was last standardized in 1870. Orthography is complex:
 
 ### Sample
 
-Old Borlish (c. 1240) uses Old English–like spelling conventions. Modern Borlish looks like this:
+Old Borlish (c. 1200) uses Old English–like spelling conventions. Modern Borlish looks like this:
 
 > *Y stal zajadau dy marcað nogtorn accis par lamp fumer eð y lun fragnt de mar...*
 > "I walked through the night market lit by oil lamp and the broken light of the sea..."

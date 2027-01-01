@@ -469,15 +469,83 @@ Five texts from Scaunç, shortened in places: the Lord's Prayer, *A Door, Once O
 - ✔ **Elder and younger:** *sindr* and *jundr* are literary for age, and otherwise for rank; *jundressem* is still ordinary. C638 → *fraðr postir* and C2863 → *l'antir* (neither historical nor very literary).
 
 **Lexical Fields, colour (user, 2026-12-31)**
-- ✔ The twelve principal colours are right, and *oransc* and *ros* are adjectives too. ? *Endig* may give way to a parallel of Merch *pursy*, perhaps *porsy*: put to the user with the logistics.
+- ✔ The twelve principal colours are right, and *oransc* and *ros* are adjectives too. 'Purple' is ***porðy*** (user, 2027-01-01, rather than *porsy*), a parallel of Merch *pursy* influenced by early Middle Borlish *enðy* < Old Borlish *endeȝ* < Latin *indicum*. *Endig* is only 'indigo'. C2681 → *ne roug e porðy*.
 - ✔ *Azur* 'light blue' and *blau* 'dark blue' are a real division. *Fosc* and *luiç* work for shades in general ('dark', 'light').
-- ✔ *-astr* is productive for '-ish'. 'Reddish' is ***roughastr***, with *gh* to keep /j/. *Onðiçastr* (S9651) must be from some deprecated variant of *endig*.
+- ✔ *-astr* is productive for '-ish'. 'Reddish' is ***roughastr***, with *gh* to keep /j/. *Onðiçastr* (S9651) must be from some deprecated variant of *endig*. It is now ***porðiastr*** 'purplish'.
 - ✔ **Colours named after things take *a***: *darfour quesq* → *darfour **a** quesq* (post 103.4 and the lexicon).
 - ✔ *Pegntar a*, *tegndr ne*: fixed by the verb.
 - ✔ **Hair** has its own words, from light to dark: ***pagl, miel, rous, castagn, saf*** (literally straw, honey, russet, chestnut, pitch). *Fosc de cavel* 'dark-haired'; bare *fosc* of a person is 'dark-skinned'.
 - ✔ Slips fixed: C840 'middle child' → 'eldest child' (*veðerrem*), C1504 *smaraud* → *smaraut*.
+- ✔ C2748 *cavel roug* → *cavel rous*. Post 242.3 (*bucet*): "(in apposition)" removed from the colour sense.
+
+**Lexical Fields, the body, food and the calendar (user, 2027-01-01)**
+- ✔ **'Heel, ankle'** is ***talon*** < Late Latin *talō* (was *caug*, never used in a post; removed from the lexicon). *Talon* was already there as 'claw, talon', and is now one entry. ***Surtalon*** 'ankle' is rare, for when the two must be told apart. No words yet for 'calf', 'shin', 'armpit' or the separate fingers.
+- ✔ **One's own body:** the reflexive is the default, and *ec ogl quïr* 'close one's eyes' is the exception. Seven sentences had none and now have it, at the user's request: C586 *y pie se ponent dessur*, C668 *Marin se pos y man … y deit angost se spanent*, C951 *y test se ponent nacleu* (also in the Glossed Texts appendix), C954 *y man s'offriscent*, C1976 *se frot y man sur ogl*, C2045 *n'y man se leyant*, C2492 *Jo me ðejau y pie*.
+- ✔ **Another's body:** C175 *tu landa sy pie* → ***tu luy landa y pie***, with the person as an oblique and the article on the part. (The user first wrote *le*, then corrected it to *luy*.)
+- ✔ **Cooking:** *cogr* is applying heat and *cocinar* preparing food, with some overlap. *Torrir* 'bake', *attorrir* 'roast'. *Pisar* 'crush' (< *pīnsō*) is separate from *pisar* 'weigh'. *Trenc* is the everyday word for 'lunch'.
+- ✔ **Dishes:** *saus de* and flour with *ne* are regular.
+- ✔ **Tastes:** *agr* 'sour'; ***boglonner*** 'savoury' < *boglon* 'broth'.
+- ✔ **The week** begins on Monday.
+- ✔ **Dates:** day–month(–year) in speech and ordinary writing (*je sont Avril*, *14 Octobr 1950*); year–month–day and month–day (*je Març 7*) are modern technical standards.
+- ✔ **Months** always have capitals (six sentences changed, and *cainç a ney d'Aost*). 'Late April' is *Avril tart*.
+- ✔ ***An*** for a calendar year: C321 *annað 1713* → *l'an 1713*, C325 *pre annað 1813* → *pre l'an 1813*.
+- ✔ 'Of spring' is ***vernal*** < *vernālis*.
+- ✔ **'Birthday'** is always ***osceyan***. Changed from *nascenç* in C422, C1231, C1285, C1289, C1290, C1465 and *tarsc osceyan* 'birthday card'. *Nascenç* is 'birth'.
+- ✔ *Crevoscr* lasts until bedtime, and *noit* is after it.
+- ✔ **Festivals** have an article only for a particular year's. *Coyol de Stað* 'Midsummer'. Saints' days can leave out *Sant*: *je Sant Patriç*, *je David*. The latter, also *Jorn a David* (S30322), is 1 March, and so another name for *Torn all'An*.
+- ✔ *Trellinc* 'triplet' < Old Norrish, from the cognates of 'three' and '-ling'.
 
 ---
+
+### From Vulgar Latin to Borlish (appendix, drafted 2027-01-01)
+
+Drafted from note 117.5, 121.5, the history excerpts (1909, 1991, 2004) and the etymologies. The changes of 117.5 were tested on about 450 inherited words. All of its `% CHECK:` comments are answered (below).
+
+Departures from 117.5, each supported by several lexicon words:
+
+- Vowel loss comes before *c g* > /tʃ dʒ/: *vencr, sorgr, digr* keep a hard consonant.
+- /sk/ > /ʃ/ also before *e, i*: *descendr*.
+- *c, g* before a consonant > /j/: *noit, deit, freit, plait*.
+- Soft *g*, *di*, *gi* between vowels > /j/ (*rey, meg, ray*), not /dʒ/.
+- *si* > /ʒ/: *majon, bajar*.
+- *p t c* and *b d g* stay apart before *r*: *pevr, maðr, agr* but *eur, creir, neir*.
+- *er* > *ar* only from Latin short *e*: *varm*, but *verc, vertað*.
+- *ō, u* > *ou* not before a nasal: *nom, savon*.
+- /l/ > /w/ before a consonant precedes the vowel loss in *calidum* (2004 article): *autr* but *calt*.
+- *fruit* replaces *muy* as the example of /yj/, since the lexicon derives *muy* from *mīca*.
+
+**Answers (user, 2027-01-01):**
+
+- ✔ **Respelled everywhere:** *voç* → ***vouç*** /vuts/, *croç* → ***crouç*** /kruts/, *nevoð* → ***nevouð***, *deg* → ***dieç*** /djɛts/, *veg* → ***veç*** /vɛts/. The compounds *parveg* and *unveg* followed: ***parveç***, ***unveç***. Posts, corpus, vault, lexicon and chapters are changed; answers quoted elsewhere in these notes keep the old spellings.
+  - *voçar* and *scroçar* keep *o*, as unstressed *ou* regularly becomes *o* in derived words (*vouð, voðar*; *spous, sposar*). *degm* is the regular outcome of *decimum*. *ouveg* is unrelated.
+  - *seg* replaces *deg* in the spelling example ‹bag seg rig pog tug faug voug›.
+- ✔ *toð* has no *ou* because it is an unstressed determiner. *sol* is irregular (influence of a dialect variant *soleȝ* < *sōliculus* is possible but less likely).
+- ✔ 1PL *-au, -eu*: irregular weakening of the ending, perhaps through Insular Latin *-āvus, -ēvus, -ivus, -īvus*.
+- ✔ Nominatives: *sour, prestr, hom, sindr, jundr*, and also ***segr*** < *senior*, with irregular loss of *n* and compensatory lengthening, roughly *\*sē-ior* (/j/, not /jj/ > /dʒ/).
+- ✔ *-essem* < *-issimum*; the article < forms of *ille*.
+- ✔ The Gulfhaven text is from about 1200. The *v* of *novel* was inserted around the seventeenth or eighteenth century. Exact dates are flexible if a change makes the overall rate more plausible.
+- ✔ Noun forms confirmed. By about 600–700, with *-e* and *-i* merged, the usual pattern was *muro* (singular and accusative plural) ~ *mure* (other plural), *femna* ~ *femne*. The sporadic pattern was *bar* (nominative singular) ~ *baron* (oblique), *sor* ~ *soror*.
+
+**Second round (user, 2027-01-01):**
+
+- ✔ *-m* > *-n* only in *mien, spien*: *clāvem* still had two syllables when *-m* was lost. *deu* < *deus*, a nominative.
+- ✔ *di, gi*, soft *g* between vowels > /j/. *moisc, ojar* are dialect variants; *orlosc* is a loan.
+- ✔ *p t c* and *b d g* stay apart before *r*. *livr, scaðr* are early semi-learned forms; *uvr* is from a dialect.
+- ✔ *si* > /ʒ/, and *bi, vi* > /ʒ/ everywhere (> /ʃ/ > /x/ at the end of a word): *majon, abrejar, basc, fousc*. ***roug*** is the irregular one.
+- ✔ The three other words with /j/ were respelled to fit (user, 2027-01-01): *raug* → ***rausc*** /rox/, *ploy* → ***plousc*** /plux/, *delug* → ***delusc*** /deˈlɪx/, and so *laçploy* → ***laçplousc***. *-bi-, -vi-* also coloured a preceding *a* to *au*, as in *rausc* < *rabiem*. Quoted answers in this file keep the old spellings.
+  - ✔ *ployot, ployottar* 'drizzle' → ***plojot, plojottar***. *picraug* 'tantrum' → ***picq rausc***, a transparent phrase ('little rage').
+  - ✔ *delusc* is a very early borrowing of Latin *dīluvium*. That explains both the palatalised *v* and the unexpected vowels (regular would be *ou*, as in *plousc*).
+- ✔ *ou* does not develop before a nasal. *coroun* is a loan from Norman in the Old Borlish period; *rouð* is irregular.
+- ✔ *er* > *ar* only from Latin short *e*. *mert* is an exception; *certan, german* are much later loans.
+- ✔ *o* > *u* before final *r*: *cour, sour, tour*.
+- ✔ Sixth-century *fenza* is /ˈfen.tʃɐ/ (post and lexicon corrected).
+- ✔ /l/ > /w/ before the vowel loss in *calidum*, and not at the end of a word.
+- ✔ **Gulfhaven** in English contexts everywhere, *Golfhaun* in Borlish. *cliȝs* is /kləjs/.
+- ✔ The example of /yj/ > /ij/ > /aj/ is ***puy*** 'aisle' < Old French *puie*, in 117.5 and here.
+- ✔ *baron* is inherited, < Late Latin *barō* (lexicon changed). *deghem* → ***diecem***.
+- ✔ 117.5 corrected (hiatus *v* moved to the seventeenth or eighteenth century, *puy*, /kləjs/) and 121.5 (*sour* no longer the only nominative), with the vault copies. 117.5 is otherwise still the abridged version, so the departures listed above still hold.
+- ✔ *dromig* is from Vulgar Latin *rumīca*, not *rumīce*.
+- ✔ Lexicon etymologies changed to match: *coroun, baron, certan, orlosc, moisc, ojar, uvr, livr, dromig, fenç*.
 
 ## The Simple Clause
 
